@@ -16,7 +16,7 @@ function method(user){
 function google(){
  var provider=new w.firebase.auth.GoogleAuthProvider();
  provider.setCustomParameters({prompt:'select_account'});
- return auth.signInWithPopup(provider).catch(function(e){
+ return auth.setPersistence(w.firebase.auth.Auth.Persistence.LOCAL).then(function(){return auth.signInWithPopup(provider);}).catch(function(e){
   if(e&&['auth/popup-blocked','auth/operation-not-supported-in-this-environment'].indexOf(e.code)>-1)return auth.signInWithRedirect(provider);
   throw e;
  });
@@ -27,8 +27,10 @@ function guest(){
 function sendPhone(phone,containerId){
  clearVerifier();
  auth.languageCode='en';
- verifier=new w.firebase.auth.RecaptchaVerifier(containerId,{size:'normal'},auth);
- return verifier.render().then(function(){return auth.signInWithPhoneNumber(phone,verifier);}).then(function(result){confirmation=result;return result;});
+ return auth.setPersistence(w.firebase.auth.Auth.Persistence.LOCAL).then(function(){
+  verifier=new w.firebase.auth.RecaptchaVerifier(containerId,{size:'normal'},auth);
+  return verifier.render();
+ }).then(function(){return auth.signInWithPhoneNumber(phone,verifier);}).then(function(result){confirmation=result;return result;});
 }
 function verifyPhone(code){
  if(!confirmation)return Promise.reject(new Error('Pehle phone number par OTP bhejo.'));
