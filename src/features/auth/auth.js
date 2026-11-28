@@ -1,6 +1,6 @@
 (function(w,d){
 'use strict';
-var fb=w.VENU_FIREBASE,auth,db,app,busy=false,profile=null,role='user',guest=false,activeMethod='unknown',authReady=false,recaptchaReady=false;
+var fb=w.VENU_FIREBASE,auth,db,app,busy=false,profile=null,role='user',guest=false,activeMethod='unknown',authReady=false,recaptchaReady=false,pendingLoginNote='';
 if(!fb||!fb.ready||!fb.auth||!fb.db){console.error('VenuJEE auth: Firebase unavailable');return;}
 auth=fb.auth;db=fb.db;app=d.getElementById('app');
 var data=w.VENU_DATA||{},providers=w.VENU_AUTH_PROVIDERS||{};
@@ -28,6 +28,7 @@ function signupView(){app.innerHTML='<section class="in auth-wrap"><div class="a
  d.getElementById('venu-back-login').onclick=function(){loginView();};
 }
 function enter(u){
+ pendingLoginNote='';
  guest=!!u.isAnonymous;
  return adminCheck(u).then(function(isAdmin){
   role=isAdmin?'admin':guest?'guest':'user';
@@ -120,16 +121,37 @@ function helpView(){
  app.innerHTML='<section class="in auth-wrap"><div class="auth-card"><p class="auth-kicker">VENU JEE SUPPORT</p><h1>Help Center</h1><p class="auth-lead">Apni dikkat likho. Admin ise dekh sakega.</p><form id="venu-help-form" class="auth-form"><label>Request type</label><select id="venu-help-type" class="sel"><option value="help">Help request</option><option value="report">Report a problem</option></select><label>Problem / Message</label><textarea id="venu-help-message" rows="5" maxlength="2000" required></textarea><button class="btn pri auth-submit" type="submit">Send request</button><p id="venu-auth-message" class="auth-message"></p></form><p class="auth-foot"><a href="#home">Back to Home</a></p></div></section>';
  d.getElementById('venu-help-form').onsubmit=function(e){e.preventDefault();var m=d.getElementById('venu-help-message').value.trim(),u=auth.currentUser,type=d.getElementById('venu-help-type').value;if(m.length<5||!u)return;db.collection(type==='report'?'reports':'helpRequests').add({uid:u.uid,name:profile.name||'Guest',class:profile.class||'Guest',message:m,createdAt:w.firebase.firestore.FieldValue.serverTimestamp()}).then(function(){if(data.recordEvent)data.recordEvent(type==='report'?'report':'help_request',{message:m});msg('venu-auth-message',type==='report'?'Report bhej di gayi.':'Help request bhej di gayi.',false);d.getElementById('venu-help-message').value='';}).catch(function(x){msg('venu-auth-message',friendly(x),true);});};
 }
-function logout(){var end=data.endSession?data.endSession():Promise.resolve();end.finally(function(){auth.signOut().then(function(){profile=null;role='user';guest=false;activeMethod='unknown';try{sessionStorage.removeItem('venu.guestProfile');sessionStorage.removeItem('venu.loginMethod');}catch(e){}location.hash='login';loginView();});});}
+function logout(note){pendingLoginNote=note||'';var end=data.endSession?data.endSession():Promise.resolve();end.finally(function(){auth.signOut().then(function(){profile=null;role='user';guest=false;activeMethod='unknown';try{sessionStorage.removeItem('venu.guestProfile');sessionStorage.removeItem('venu.loginMethod');}catch(e){}location.hash='login';loginView();});});}
 function guardMock(){
  var h=location.hash.replace(/^#/,'');
- if(/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(h)&&(!auth.currentUser||auth.currentUser.isAnonymous)){if(auth.currentUser&&auth.currentUser.isAnonymous){logout();}else{location.hash='login';loginView('Mock Test / PYQ ke liye Gmail, email ya phone se login karo.');}return true;}
+ if(/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(h)&&(!auth.currentUser||auth.currentUser.isAnonymous)){if(auth.currentUser&&auth.currentUser.isAnonymous){logout('Mock Test / PYQ ke liye Gmail, email ya phone se login karo.');}else{pendingLoginNote='Mock Test / PYQ ke liye Gmail, email ya phone se login karo.';location.hash='login';loginView(pendingLoginNote);}return true;}
  return false;
 }
 d.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href').slice(1);if(/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(h)&&(!auth.currentUser||auth.currentUser.isAnonymous)){e.preventDefault();e.stopPropagation();guardMock();}},true);
-w.addEventListener('hashchange',function(){if(!auth.currentUser){var target=location.hash.replace(/^#/,'');var blocked=/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(target);if(location.hash!=='#login')location.hash='login';loginView(blocked?'Mock Test / PYQ ke liye login zaroori hai.':'');return;}if(guardMock())return;});
+w.addEventListener('hashchange',function(){
+ if(!auth.currentUser){
+  var target=location.hash.replace(/^#/,'');
+  var blocked=/^(mock|mock-|\d|t(11|12)|pyq|instructions)/.test(target);
+  var note=pendingLoginNote||(blocked?'Mock Test / PYQ ke liye login zaroori hai.':'');
+  pendingLoginNote=note;
+  if(location.hash!=='#login')location.hash='login';
+  loginView(note);return;
+ }
+ if(guardMock())return;
+});
 auth.onAuthStateChanged(function(u){
- if(!u){profile=null;guest=false;role='user';authReady=true;if(location.hash!=='#login')location.hash='login';loginView();return;}
- enter(u).catch(function(x){app.innerHTML='<section class="in auth-wrap"><div class="auth-card"><h1>Account error</h1><p>'+esc(friendly(x))+'</p><button class="btn" id="venu-retry">Retry</button></div></section>';d.getElementById('venu-retry').onclick=function(){enter(u);};});
+ if(!u){
+  var target=location.hash.replace(/^#/,'');
+  var blocked=/^(mock|mock-|\d|t(11|12)|pyq|instructions)/.test(target);
+  var note=pendingLoginNote||(blocked?'Mock Test / PYQ ke liye login zaroori hai.':'');
+  pendingLoginNote=note;
+  profile=null;guest=false;role='user';authReady=true;
+  if(location.hash!=='#login')location.hash='login';
+  loginView(note);return;
+ }
+ enter(u).catch(function(x){
+  app.innerHTML='<section class="in auth-wrap"><div class="auth-card"><h1>Account error</h1><p>'+esc(friendly(x))+'</p><button class="btn" id="venu-retry">Retry</button></div></section>';
+  d.getElementById('venu-retry').onclick=function(){enter(u);};
+ });
 });
 })(window,document);
