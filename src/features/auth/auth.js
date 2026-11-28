@@ -41,7 +41,7 @@ function renderHeader(){
  var top=d.querySelector('.topr');if(!top||!auth.currentUser)return;
  var old=d.getElementById('venu-auth-controls');if(old)old.remove();
  var box=d.createElement('div');box.id='venu-auth-controls';box.className='venu-auth-controls';
- box.innerHTML='<button type="button" class="homebtn" id="venu-help-open">Help</button><button type="button" class="venu-profile-chip" id="venu-profile-open" aria-label="Open profile"><span class="venu-avatar">☺</span><span class="venu-class-sticker">Class '+(profile&&profile.class?profile.class+'th':(guest?'Guest':'—'))+'</span></button>';
+ box.innerHTML='<button type="button" class="homebtn" id="venu-help-open">Help</button><button type="button" class="venu-profile-chip" id="venu-profile-open" aria-label="Open profile"><span class="venu-avatar">☺</span><span class="venu-class-sticker">Class '+(profile&&profile.class?(Number(profile.class)?profile.class+'th':'Guest'):(guest?'Guest':'—'))+'</span></button>';
  top.insertBefore(box,top.firstChild);
  d.getElementById('venu-help-open').onclick=helpView;d.getElementById('venu-profile-open').onclick=profileMenu;
 }
