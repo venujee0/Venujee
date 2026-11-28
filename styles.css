@@ -359,3 +359,23 @@ svg text{font-family:inherit}
 .admin-item p{margin:0 0 5px;white-space:pre-wrap}
 .admin-item small{color:var(--muted)}
 .admin-note{margin:18px 0;padding:13px 15px;border-radius:10px;background:var(--soft);color:var(--muted);font-size:.9rem}
+
+/* Revised first-screen login, profile, help and public feedback */
+.venu-auth-controls{display:flex;align-items:center;gap:7px}
+.venu-profile-chip{position:relative;display:flex;align-items:center;gap:6px;border:0;background:transparent;padding:0 2px;cursor:pointer;color:var(--ink)}
+.venu-avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--paper);border:1px solid var(--edge);font-size:1.35rem}
+.venu-class-sticker{font-size:.68rem;font-weight:700;background:var(--accent);color:#fff;border-radius:999px;padding:4px 7px;white-space:nowrap}
+.auth-divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.78rem;margin:18px 0}
+.auth-divider:before,.auth-divider:after{content:"";height:1px;background:var(--edge);flex:1}
+.auth-guest{width:100%;min-height:48px}
+.auth-notice{background:var(--soft);border:1px solid var(--edge);border-radius:12px;padding:14px 16px;margin:18px 0;color:var(--ink);line-height:1.6}
+.auth-notice p{margin:0 0 12px}.auth-notice p:last-child{margin:0}
+.public-feedback{margin:38px auto 70px;max-width:760px;padding:20px;background:var(--paper);border:1px solid var(--edge);border-radius:16px}
+.public-feedback h2{margin:0 0 8px;font:700 1.35rem var(--font-s)}
+.public-feedback form{display:grid;gap:10px}
+.public-feedback textarea,.auth-form textarea{width:100%;padding:12px;border:1px solid var(--edge);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;resize:vertical}
+.public-comments{margin-top:18px}
+.public-comment{padding:12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.public-comment b{font-size:.9rem;color:var(--accent)}
+.public-comment p{margin:5px 0 0;white-space:pre-wrap}
+@media(max-width:480px){.topr{gap:5px}.venu-auth-controls{gap:4px}.venu-auth-controls .homebtn{padding:5px 8px;font-size:.8rem}.venu-class-sticker{font-size:.61rem;padding:3px 5px}}
