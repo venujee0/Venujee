@@ -334,7 +334,8 @@ var files=[
   "src/features/books/book-model.js",
   "src/features/notes/page-renderer.js",
   "src/features/books/navigation.js",
-  "mock-test-engine.js"
+  "mock-test-engine.js",
+  "src/features/auth/auth.js"
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
