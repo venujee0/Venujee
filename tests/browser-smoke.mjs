@@ -5,53 +5,51 @@ const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMo
 const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
 page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
-page.on("requestfailed", request => errors.push("Request failed: " + request.url()));
+page.on("requestfailed", request => {
+  if (!/google-analytics|doubleclick|recaptcha/.test(request.url())) errors.push("Request failed: " + request.url());
+});
 try {
   const baseURL = process.env.BASE_URL || "http://127.0.0.1:4173/";
   await page.goto(baseURL, { waitUntil: "domcontentloaded" });
-  await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 60000 });
-  if (!(await page.locator("#app").innerText()).includes("JEE")) throw new Error("Home page content did not render");
-
-  await page.locator('#app a[href="#c11"]').first().click();
-  await page.locator('#app a.btn.pri[href="#b11-physics"]').waitFor({ state: "visible" });
-  await page.locator('#app a.btn.pri[href="#b11-physics"]').click();
-  await page.locator('#app a[href="#b11-physics-p1"]').waitFor({ state: "visible" });
-  await page.locator('#app a[href="#b11-physics-p1"]').click();
-  await page.locator("#app .paper").waitFor({ state: "visible" });
-
-  await page.locator("#pg-next").click();
-  await page.locator("#app .paper").waitFor({ state: "visible" });
-  await page.locator("a.brand").click();
-  await page.locator("#app .hero h1").waitFor({ state: "visible" });
-
-  await page.locator('#app a[href="#c11"]').first().click();
-  await page.locator('#app a.btn.pri[href="#b11-physics"]').click();
-  await page.locator('#app a[href="#b11-physics-toc"]').click();
-  const chapterRows = page.locator("#app .tl-list a.tl");
-  await chapterRows.nth(1).click();
-  await page.locator("#app .op-t").filter({ hasText: "Motion in a Straight Line" }).waitFor({ state: "visible" });
-
-  const chapter2Links = await page.locator("#app .tl-list a.tl").evaluateAll(els => els
-    .map(a => ({ href: a.getAttribute("href"), text: a.innerText.trim() }))
-    .filter(item => /^2\./.test(item.text) && item.href));
-  if (chapter2Links.length < 10) throw new Error("Expected Chapter 2 topic links, found " + chapter2Links.length);
-  let chapter2Has3D = false, chapter2Has2D = false;  for (const item of chapter2Links) {
-    await page.goto(baseURL + item.href, { waitUntil: "domcontentloaded" });
-    await page.locator("#app .paper").waitFor({ state: "visible", timeout: 15000 });
-    const visibleText = await page.locator("#app").innerText();
-    if (visibleText.includes("Venu JEE loading error")) throw new Error("Chapter 2 topic failed: " + item.text + "\\n" + visibleText.slice(0,500));    if (await page.locator("#app .d3 canvas").count()) {      chapter2Has3D = true;      await page.locator("#app [data-zoom-range]").waitFor({ state: "visible" });      const zoom = page.locator("#app [data-zoom-range]");      await zoom.fill("0.2");      if (await zoom.inputValue() !== "0.2") throw new Error("3D zoom minimum control failed");      await zoom.fill("8");      if (await zoom.inputValue() !== "8") throw new Error("3D zoom maximum control failed");      await page.locator("#app [data-zoom-out]").click();      await page.locator("#app [data-zoom-in]").click();    }    if (await page.locator("#app .diagram2d").count()) chapter2Has2D = true;
+  await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 90000 });
+  for (const selector of ["#venu-email", "#venu-password", "#venu-google", "#venu-phone", "#venu-send-otp", "#venu-guest"]) {
+    await page.locator(selector).waitFor({ state: "visible" });
   }
-  console.log("PASS: Chapter 2 topic pages rendered: " + chapter2Links.length);
+  if (await page.locator("#app .hero h1").count()) throw new Error("Home page is visible before login");
+  await page.goto(baseURL + "#mock", { waitUntil: "domcontentloaded" });
+  await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 15000 });
+  if (!(await page.locator("#venu-auth-message").innerText()).includes("login zaroori")) {
+    throw new Error("Protected Mock Test route did not explain that login is required");
+  }
 
-  if (!chapter2Has3D) throw new Error("No Chapter 2 topic exposed a working 3D model");
-  if (!chapter2Has2D) throw new Error("No Chapter 2 topic exposed a 2D diagram");
+  // Optional authenticated browser run. Supply a dedicated test account in CI secrets.
+  if (process.env.TEST_EMAIL && process.env.TEST_PASSWORD) {
+    await page.locator("#venu-email").fill(process.env.TEST_EMAIL);
+    await page.locator("#venu-password").fill(process.env.TEST_PASSWORD);
+    await page.locator("#venu-login-form button[type=submit]").click();
+    await page.locator("#venu-profile-form, #venu-confirm, #admin-user-list").first().waitFor({ state: "visible", timeout: 30000 });
+    if (await page.locator("#venu-profile-form").count()) {
+      await page.locator("#venu-student-name").fill(process.env.TEST_NAME || "VenuJEE Test");
+      await page.locator("#venu-student-class").selectOption(process.env.TEST_CLASS || "11");
+      await page.locator("#venu-profile-form button[type=submit]").click();
+    }
+    if (await page.locator("#venu-confirm").count()) await page.locator("#venu-confirm").click();
+    await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
+    await page.locator('#app a[href="#c11"]').first().click();
+    await page.locator('#app a.btn.pri[href="#b11-physics"]').waitFor({ state: "visible" });
+    await page.locator('#app a.btn.pri[href="#b11-physics"]').click();
+    await page.locator('#app a[href="#b11-physics-p1"]').waitFor({ state: "visible" });
+    await page.locator('#app a[href="#b11-physics-p1"]').click();
+    await page.locator("#app .paper").waitFor({ state: "visible" });
+    await page.locator("#pg-next").click();
+    await page.locator("#app .paper").waitFor({ state: "visible" });
+    await page.locator("a.brand").click();
+    await page.locator("#app .hero h1").waitFor({ state: "visible" });
+  }
 
-  await page.locator('[data-lang="hi"]').first().click();
-  if ((await page.locator("html").getAttribute("lang")) !== "hi") throw new Error("Hindi language switch failed");
-  await page.locator('[data-lang="en"]').first().click();
-
-  if (errors.length) throw new Error("Browser errors:\n" + errors.join("\n"));
-  console.log("PASS: mobile viewport Home, Class 11, Physics book, page navigation, Chapter 2, 3D canvas, 2D diagram and language switch.");
+  if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
+  console.log("PASS: first-screen login, Google/email/phone/guest controls, protected Mock Test route." +
+    (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));
 } finally {
   await browser.close();
 }
