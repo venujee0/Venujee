@@ -5,7 +5,7 @@ if(!fb||!fb.ready||!fb.auth||!fb.db){console.error('VenuJEE sign-in service is u
 auth=fb.auth;db=fb.db;app=d.getElementById('app');
 var data=w.VENU_DATA||{},providers=w.VENU_AUTH_PROVIDERS||{},authScreen='login',authScreenArg=null;
 function tr(en,hi){return w.VENU_LANGUAGE==='hi'?hi:en;}
-function markScreen(name,arg){authScreen=name;authScreenArg=arg;w.VENU_AUTH_LOCKED=true;}
+function markScreen(name,arg){authScreen=name;authScreenArg=arg;w.VENU_AUTH_SCREEN=name;w.VENU_AUTH_LOCKED=['login','signup','profile','confirmation','dashboard'].indexOf(name)>-1;}
 
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function msg(id,s,bad){var e=d.getElementById(id);if(e){e.textContent=s;e.className='auth-message'+(bad?' is-error':'');}}
@@ -67,7 +67,7 @@ function confirmationView(isGuest){
   var m=getLoginMethod(u);
   var save=isGuest?Promise.resolve().then(function(){try{sessionStorage.setItem('venu.guestProfile',JSON.stringify({name:profile.name,class:Number(profile.class),confirmed:true}));}catch(e){} }):(data.saveProfile?data.saveProfile(u,profile,m):userRef(u).set({name:profile.name,nameLower:profile.name.toLowerCase(),class:Number(profile.class),confirmed:true,loginMethod:m,updatedAt:w.firebase.firestore.FieldValue.serverTimestamp()},{merge:true}));
   var b=d.getElementById('venu-confirm');b.disabled=true;
-  save.then(function(){profile.confirmed=true;w.VENU_PROFILE=profile;if(!isGuest&&data.startSession)return data.startSession(u,m);}).then(function(){w.VENU_AUTH_LOCKED=false;authScreen='';location.hash='home';renderHeader();if(w.VENU_DATA)w.VENU_DATA.recordEvent('visit',{route:'home'});}).catch(function(x){b.disabled=false;msg('venu-auth-message',friendly(x),true);});
+  save.then(function(){profile.confirmed=true;w.VENU_PROFILE=profile;if(!isGuest&&data.startSession)return data.startSession(u,m);}).then(function(){w.VENU_AUTH_LOCKED=false;authScreen='';w.VENU_AUTH_SCREEN='';location.hash='home';renderHeader();if(w.VENU_DATA)w.VENU_DATA.recordEvent('visit',{route:'home'});}).catch(function(x){b.disabled=false;msg('venu-auth-message',friendly(x),true);});
  };
 }
 function dashboard(u){
@@ -124,7 +124,7 @@ function renderHeader(){
 function profileMenu(){
  markScreen('profileMenu');
  app.innerHTML='<section class="in auth-wrap"><div class="auth-card"><p class="auth-kicker">'+tr('YOUR PROFILE','आपकी प्रोफ़ाइल')+'</p><h1>'+tr('Profile','प्रोफ़ाइल')+'</h1><form id="venu-edit-profile" class="auth-form"><label>'+tr('Name','नाम')+'</label><input id="venu-edit-name" maxlength="50" required value="'+esc(profile.name||'')+'"><label>'+tr('Class','कक्षा')+'</label><select id="venu-edit-class" class="sel"><option value="11" '+(Number(profile.class)===11?'selected':'')+'>'+tr('Class 11','कक्षा 11')+'</option><option value="12" '+(Number(profile.class)===12?'selected':'')+'>'+tr('Class 12','कक्षा 12')+'</option></select><button class="btn pri auth-submit" type="submit">'+tr('Save changes','बदलाव सहेजें')+'</button><p id="venu-auth-message" class="auth-message"></p></form><button class="btn auth-submit" id="venu-profile-logout">'+tr('Sign out','लॉग आउट')+'</button><p class="auth-foot"><a href="#home">'+tr('Back to Home','होम पर वापस जाएँ')+'</a></p></div></section>';
- d.getElementById('venu-edit-profile').onsubmit=function(e){e.preventDefault();var n=d.getElementById('venu-edit-name').value.trim(),c=Number(d.getElementById('venu-edit-class').value);if(n.length<2)return;profile.name=n;profile.class=c;w.VENU_PROFILE=profile;if(guest){try{sessionStorage.setItem('venu.guestProfile',JSON.stringify(profile));}catch(x){}w.VENU_AUTH_LOCKED=false;location.hash='home';renderHeader();}else{userRef(auth.currentUser).set({name:n,nameLower:n.toLowerCase(),class:c,updatedAt:w.firebase.firestore.FieldValue.serverTimestamp()},{merge:true}).then(function(){w.VENU_AUTH_LOCKED=false;location.hash='home';renderHeader();}).catch(function(x){msg('venu-auth-message',friendly(x),true);});}};
+ d.getElementById('venu-edit-profile').onsubmit=function(e){e.preventDefault();var n=d.getElementById('venu-edit-name').value.trim(),c=Number(d.getElementById('venu-edit-class').value);if(n.length<2)return;profile.name=n;profile.class=c;w.VENU_PROFILE=profile;if(guest){try{sessionStorage.setItem('venu.guestProfile',JSON.stringify(profile));}catch(x){}w.VENU_AUTH_LOCKED=false;authScreen='';w.VENU_AUTH_SCREEN='';location.hash='home';renderHeader();}else{userRef(auth.currentUser).set({name:n,nameLower:n.toLowerCase(),class:c,updatedAt:w.firebase.firestore.FieldValue.serverTimestamp()},{merge:true}).then(function(){w.VENU_AUTH_LOCKED=false;location.hash='home';renderHeader();}).catch(function(x){msg('venu-auth-message',friendly(x),true);});}};
  d.getElementById('venu-profile-logout').onclick=logout;
 }
 function helpView(){
@@ -167,7 +167,7 @@ auth.onAuthStateChanged(function(u){
  });
 });
 w.addEventListener('venu:languagechange',function(){
- if(!authReady||!w.VENU_AUTH_LOCKED)return;
+ if(!authReady||!authScreen)return;
  var values={};app.querySelectorAll('input[id],textarea[id],select[id]').forEach(function(el){values[el.id]=el.value;});
  if(authScreen==='login')loginView(authScreenArg);
  else if(authScreen==='signup')signupView();
