@@ -194,7 +194,7 @@ function go(href){
 }
 
 window.addEventListener('venu:languagechange',function(){
-  if(window.VENU_AUTH_LOCKED){syncSeg();return;}
+  if(window.VENU_AUTH_SCREEN){syncSeg();return;}
   var h=location.hash.slice(1);
   if(/^(mock|mock-|mock11|mock12|pyq|instructions)/.test(h)){syncSeg();return}
   var y=window.scrollY;route(false,false);syncSeg();window.scrollTo(0,y);
@@ -231,7 +231,7 @@ document.addEventListener('keydown',function(e){
   if(e.key==='ArrowRight'){go(cur.next)}
   if(e.key==='ArrowLeft'){go(cur.prev)}
 });
-window.addEventListener('hashchange',function(){if(window.VENU_AUTH_LOCKED){syncSeg();return;}route(true,true);syncSeg()});
+window.addEventListener('hashchange',function(){if(window.VENU_AUTH_LOCKED){syncSeg();return;}window.VENU_AUTH_SCREEN='';route(true,true);syncSeg()});
 
 syncSeg();
 route(false,false);
