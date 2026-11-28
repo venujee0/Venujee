@@ -9,7 +9,7 @@ function method(user){
  if(user.isAnonymous)return 'guest';
  var ids=(user.providerData||[]).map(function(p){return p.providerId;});
  if(ids.indexOf('google.com')>-1)return 'google';
- if(ids.indexOf('phone')>-1||user.phoneNumber)return 'phone';
+ 
  if(ids.indexOf('password')>-1)return 'email';
  return ids[0]||'unknown';
 }
