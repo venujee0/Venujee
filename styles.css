@@ -408,3 +408,5 @@ svg text{font-family:inherit}
 .admin-detail .admin-item{padding:10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 .admin-detail .admin-item p{margin:5px 0}
 @media(max-width:480px){.admin-stats-row{grid-template-columns:repeat(3,minmax(0,1fr))}.admin-detail-grid{grid-template-columns:1fr}.admin-user-row{align-items:flex-start}}
+
+.langbar{position:relative;z-index:10;background:var(--bg);border-bottom:1px solid var(--edge)}.langbar .in{display:flex;align-items:center;justify-content:flex-end;min-height:42px}.auth-credit{margin-top:24px;padding-top:16px;border-top:1px solid var(--edge);text-align:center;font-weight:600;color:var(--muted)}
