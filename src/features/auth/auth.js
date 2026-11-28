@@ -126,7 +126,7 @@ function guardMock(){
  return false;
 }
 d.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href').slice(1);if(/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(h)&&(!auth.currentUser||auth.currentUser.isAnonymous)){e.preventDefault();e.stopPropagation();guardMock();}},true);
-w.addEventListener('hashchange',function(){if(!auth.currentUser){var target=location.hash.replace(/^#/,'');var blocked=/^(mock|mock-|mock\\d|t(11|12)|pyq|instructions)/.test(target);if(location.hash!=='#login')location.hash='login';loginView(blocked?'Mock Test / PYQ ke liye login zaroori hai.':'');return;}if(guardMock())return;});
+w.addEventListener('hashchange',function(){if(!auth.currentUser){var target=location.hash.replace(/^#/,'');var blocked=/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(target);if(location.hash!=='#login')location.hash='login';loginView(blocked?'Mock Test / PYQ ke liye login zaroori hai.':'');return;}if(guardMock())return;});
 auth.onAuthStateChanged(function(u){
  if(!u){profile=null;guest=false;role='user';authReady=true;if(location.hash!=='#login')location.hash='login';loginView();return;}
  enter(u).catch(function(x){app.innerHTML='<section class="in auth-wrap"><div class="auth-card"><h1>Account error</h1><p>'+esc(friendly(x))+'</p><button class="btn" id="venu-retry">Retry</button></div></section>';d.getElementById('venu-retry').onclick=function(){enter(u);};});
