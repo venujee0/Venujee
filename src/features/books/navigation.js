@@ -194,6 +194,7 @@ function go(href){
 }
 
 window.addEventListener('venu:languagechange',function(){
+  if(window.VENU_AUTH_LOCKED){syncSeg();return;}
   var h=location.hash.slice(1);
   if(/^(mock|mock-|mock11|mock12|pyq|instructions)/.test(h)){syncSeg();return}
   var y=window.scrollY;route(false,false);syncSeg();window.scrollTo(0,y);
