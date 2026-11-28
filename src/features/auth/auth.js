@@ -70,7 +70,8 @@ var adminUsers=[];
 function loadAdminData(){
  db.collection('users').limit(500).get().then(function(s){adminUsers=s.docs.map(function(x){return Object.assign({uid:x.id},x.data());}).sort(function(a,b){return String(a.name||'').localeCompare(String(b.name||''));});renderUserList();d.getElementById('admin-user-count').textContent=adminUsers.length;}).catch(function(e){d.getElementById('admin-user-list').textContent=friendly(e);});
  loadAdminCollection('feedback','admin-feedback-count','admin-feedback-list',true);
- loadAdminCollection('helpRequests','admin-help-count','admin-help-list',false);\n loadAdminCollection('reports','admin-report-count','admin-report-list',false);
+ loadAdminCollection('helpRequests','admin-help-count','admin-help-list',false);
+ loadAdminCollection('reports','admin-report-count','admin-report-list',false);
  d.getElementById('admin-user-search').oninput=renderUserList;
 }
 function renderUserList(){
