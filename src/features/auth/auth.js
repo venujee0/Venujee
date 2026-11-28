@@ -1,7 +1,7 @@
 (function(w,d){
 'use strict';
 var fb=w.VENU_FIREBASE,auth,db,app,busy=false,profile=null,role='user',guest=false,activeMethod='unknown',authReady=false,recaptchaReady=false,pendingLoginNote='';
-if(!fb||!fb.ready||!fb.auth||!fb.db){console.error('VenuJEE auth: Firebase unavailable');return;}
+if(!fb||!fb.ready||!fb.auth||!fb.db){console.error('VenuJEE sign-in service is unavailable');return;}
 auth=fb.auth;db=fb.db;app=d.getElementById('app');
 var data=w.VENU_DATA||{},providers=w.VENU_AUTH_PROVIDERS||{},authScreen='login',authScreenArg=null;
 function tr(en,hi){return w.VENU_LANGUAGE==='hi'?hi:en;}
@@ -135,7 +135,7 @@ function helpView(){
 function logout(note){w.VENU_AUTH_LOCKED=true;pendingLoginNote=note||'';var end=data.endSession?data.endSession():Promise.resolve();end.finally(function(){auth.signOut().then(function(){profile=null;role='user';guest=false;activeMethod='unknown';try{sessionStorage.removeItem('venu.guestProfile');sessionStorage.removeItem('venu.loginMethod');}catch(e){}location.hash='login';loginView();});});}
 function guardMock(){
  var h=location.hash.replace(/^#/,'');
- if(/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(h)&&(!auth.currentUser||auth.currentUser.isAnonymous)){if(auth.currentUser&&auth.currentUser.isAnonymous){logout('Mock Test / PYQ ke liye Gmail, email ya phone se login karo.');}else{pendingLoginNote='Mock Test / PYQ ke liye Gmail, email ya phone se login karo.';location.hash='login';loginView(pendingLoginNote);}return true;}
+ if(/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(h)&&(!auth.currentUser||auth.currentUser.isAnonymous)){if(auth.currentUser&&auth.currentUser.isAnonymous){logout(tr('Sign in with your account to access Mock Tests and PYQs.','मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें।'));}else{pendingLoginNote=tr('Sign in with your account to access Mock Tests and PYQs.','मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें।');location.hash='login';loginView(pendingLoginNote);}return true;}
  return false;
 }
 d.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href').slice(1);if(/^(mock|mock-|mock\d|t(11|12)|pyq|instructions)/.test(h)&&(!auth.currentUser||auth.currentUser.isAnonymous)){e.preventDefault();e.stopPropagation();guardMock();}},true);
@@ -143,7 +143,7 @@ w.addEventListener('hashchange',function(){
  if(!auth.currentUser){
   var target=location.hash.replace(/^#/,'');
   var blocked=/^(mock|mock-|\d|t(11|12)|pyq|instructions)/.test(target);
-  var note=pendingLoginNote||(blocked?'Mock Test / PYQ ke liye login zaroori hai.':'');
+  var note=pendingLoginNote||(blocked?tr('Sign in with your account to access Mock Tests and PYQs.','मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें।'):'');
   pendingLoginNote=note;
   if(location.hash!=='#login')location.hash='login';
   loginView(note);return;
@@ -155,7 +155,7 @@ auth.onAuthStateChanged(function(u){
   w.VENU_AUTH_LOCKED=true;
   var target=location.hash.replace(/^#/,'');
   var blocked=/^(mock|mock-|\d|t(11|12)|pyq|instructions)/.test(target);
-  var note=pendingLoginNote||(blocked?'Mock Test / PYQ ke liye login zaroori hai.':'');
+  var note=pendingLoginNote||(blocked?tr('Sign in with your account to access Mock Tests and PYQs.','मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें।'):'');
   pendingLoginNote=note;
   profile=null;guest=false;role='user';authReady=true;
   if(location.hash!=='#login')location.hash='login';
