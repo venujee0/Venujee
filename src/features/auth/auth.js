@@ -52,6 +52,7 @@ function enter(u){
    });
   }
   w.VENU_PROFILE=profile;
+  if(guest&&/^(mock|mock-|mock\\d|t(11|12)|pyq|instructions)/.test(location.hash.replace(/^#/,''))){logout(tr('Sign in with your account to access Mock Tests and PYQs.','मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें।'));return;}
   renderHeader();
   var view='';try{view=sessionStorage.getItem('venu.view')||'';}catch(e){}
   if(location.hash==='#login'||location.hash===''||location.hash==='#profile'||location.hash==='#confirmation'){location.hash='home';}
