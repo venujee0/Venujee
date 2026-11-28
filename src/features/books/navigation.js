@@ -231,7 +231,7 @@ document.addEventListener('keydown',function(e){
   if(e.key==='ArrowRight'){go(cur.next)}
   if(e.key==='ArrowLeft'){go(cur.prev)}
 });
-window.addEventListener('hashchange',function(){route(true,true);syncSeg()});
+window.addEventListener('hashchange',function(){if(window.VENU_AUTH_LOCKED){syncSeg();return;}route(true,true);syncSeg()});
 
 syncSeg();
 route(false,false);
