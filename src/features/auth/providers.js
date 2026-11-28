@@ -2,8 +2,7 @@
 'use strict';
 var fb=w.VENU_FIREBASE;
 if(!fb||!fb.ready||!fb.auth||!w.firebase)return;
-var auth=fb.auth, verifier=null, confirmation=null;
-function clearVerifier(){if(verifier){try{verifier.clear();}catch(e){}verifier=null;}}
+var auth=fb.auth;
 function method(user){
  if(!user)return 'unknown';
  if(user.isAnonymous)return 'guest';
@@ -24,17 +23,5 @@ function google(){
 function guest(){
  return auth.setPersistence(w.firebase.auth.Auth.Persistence.SESSION).then(function(){return auth.signInAnonymously();});
 }
-function sendPhone(phone,containerId){
- clearVerifier();
- auth.languageCode='en';
- return auth.setPersistence(w.firebase.auth.Auth.Persistence.LOCAL).then(function(){
-  verifier=new w.firebase.auth.RecaptchaVerifier(containerId,{size:'normal'},auth);
-  return verifier.render();
- }).then(function(){return auth.signInWithPhoneNumber(phone,verifier);}).then(function(result){confirmation=result;return result;});
-}
-function verifyPhone(code){
- if(!confirmation)return Promise.reject(new Error('Pehle phone number par OTP bhejo.'));
- return confirmation.confirm(code).then(function(result){confirmation=null;clearVerifier();return result;});
-}
-w.VENU_AUTH_PROVIDERS={method:method,google:google,guest:guest,sendPhone:sendPhone,verifyPhone:verifyPhone,clearPhone:clearVerifier};
+w.VENU_AUTH_PROVIDERS={method:method,google:google,guest:guest};
 })(window);
