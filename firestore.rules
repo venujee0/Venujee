@@ -30,28 +30,27 @@ service cloud.firestore {
         && request.resource.data.name is string
         && request.resource.data.name.size() >= 2
         && request.resource.data.name.size() <= 50
-        && request.resource.data.class in [11,12])
-        || isAdmin();
+        && request.resource.data.class in [11,12]) || isAdmin();
       allow delete: if isAdmin();
 
       match /sessions/{sessionId} {
-        allow create, read, update: if owner(uid) && !isGuest() || isAdmin();
+        allow create, read, update: if (owner(uid) && !isGuest()) || isAdmin();
         allow delete: if isAdmin();
       }
       match /activity/{eventId} {
-        allow create, read: if owner(uid) && !isGuest() || isAdmin();
+        allow create, read: if (owner(uid) && !isGuest()) || isAdmin();
         allow update, delete: if isAdmin();
       }
       match /testAttempts/{attemptId} {
-        allow create, read: if owner(uid) && !isGuest() || isAdmin();
+        allow create, read: if (owner(uid) && !isGuest()) || isAdmin();
         allow update, delete: if isAdmin();
       }
       match /pyqAttempts/{attemptId} {
-        allow create, read: if owner(uid) && !isGuest() || isAdmin();
+        allow create, read: if (owner(uid) && !isGuest()) || isAdmin();
         allow update, delete: if isAdmin();
       }
       match /classTestAttempts/{attemptId} {
-        allow create, read: if owner(uid) && !isGuest() || isAdmin();
+        allow create, read: if (owner(uid) && !isGuest()) || isAdmin();
         allow update, delete: if isAdmin();
       }
     }
@@ -71,8 +70,8 @@ service cloud.firestore {
 
     match /helpRequests/{requestId} {
       allow create: if signedIn()
-        && request.resource.data.keys().hasAll(['uid','message','name','class','createdAt'])
-        && request.resource.data.keys().hasOnly(['uid','message','name','class','createdAt'])
+        && request.resource.data.keys().hasAll(['uid','name','class','message','createdAt'])
+        && request.resource.data.keys().hasOnly(['uid','name','class','message','createdAt'])
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.message is string
         && request.resource.data.message.size() >= 5
@@ -84,6 +83,8 @@ service cloud.firestore {
 
     match /reports/{reportId} {
       allow create: if signedIn()
+        && request.resource.data.keys().hasAll(['uid','name','class','message','createdAt'])
+        && request.resource.data.keys().hasOnly(['uid','name','class','message','createdAt'])
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.message is string
         && request.resource.data.message.size() >= 5
