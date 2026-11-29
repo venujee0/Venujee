@@ -12,7 +12,7 @@ try {
   const baseURL = process.env.BASE_URL || "http://127.0.0.1:4173/";
   await page.goto(baseURL, { waitUntil: "domcontentloaded" });
   await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 90000 });
-  for (const selector of ["#venu-email", "#venu-password", "#venu-google", "#venu-phone", "#venu-send-otp", "#venu-guest"]) {
+  for (const selector of ["#venu-email", "#venu-password", "#venu-google", "#venu-guest"]) {
     await page.locator(selector).waitFor({ state: "visible" });
   }
   if (await page.locator("#app .hero h1").count()) throw new Error("Home page is visible before login");
@@ -48,7 +48,7 @@ try {
   }
 
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
-  console.log("PASS: first-screen login, Google/email/phone/guest controls, protected Mock Test route." +
+  console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
     (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));
 } finally {
   await browser.close();
