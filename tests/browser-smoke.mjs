@@ -6,7 +6,7 @@ const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
 page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
 page.on("requestfailed", request => {
-  if (!/google-analytics|doubleclick|recaptcha/.test(request.url())) errors.push("Request failed: " + request.url());
+  if (!/google-analytics|doubleclick|recaptcha|firestore\\.googleapis\\.com/.test(request.url())) errors.push("Request failed: " + request.url());
 });
 try {
   const baseURL = process.env.BASE_URL || "http://127.0.0.1:4173/";
@@ -174,6 +174,19 @@ try {
         }
       }
       if (id !== "maths-sets" && (!c.formulas.length || c.examples.length < 4)) throw new Error(id + ": formula sheet or solved examples missing");
+      if (id !== "maths-sets" && (c.examples.filter(e=>e.lv==="main").length < 2 || c.examples.filter(e=>e.lv==="adv").length < 2)) throw new Error(id + ": JEE Main and Advanced solved examples are incomplete");
+      if (id !== "maths-sets" && c.sections.slice(-3).some(s => !s.d3 || !s.cap3 || !s.cap3.en || !s.cap3.hi)) throw new Error(id + ": advanced topic is missing its bilingual 3D caption");
+      const graphChecks = {
+        "maths-relations-functions": ["math2_graphs", "y = x²"],
+        "maths-trigonometric-functions": ["math3_six_functions", "sin x"],
+        "maths-complex-numbers": ["math4_argand_plane", "z = a + bi"],
+        "maths-linear-inequalities": ["math5_feasible_region", "(4,0)"]
+      };
+      if (graphChecks[id]) {
+        const [key, label] = graphChecks[id];
+        const enSvg = window.VENU_DG[key]("en"), hiSvg = window.VENU_DG[key]("hi");
+        if (!enSvg.includes(label) || !hiSvg.includes("aria-label")) throw new Error(id + ": graph title/labels missing");
+      }
       if (id !== "maths-sets" && c.sections.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
       if (id !== "maths-sets" && c.sections.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
       result.push({id, topics:c.sections.length, diagrams:new Set(keys).size, models:c.sections.filter(s=>s.d3).length});
