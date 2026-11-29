@@ -84,3 +84,12 @@ ch.examples.slice(0,4).forEach(function(e,i){e.q.hi=old[i][0];e.a.hi=old[i][1]})
  if(c.rev)c.rev.hi=tr(c.rev.hi);
  (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
 })();
+
+
+// Additional Hindi glossary coverage for headings, worked explanations and visual captions.
+(function(){var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-complex-numbers';});if(!c)return;var pairs=[["worked example","हल किया हुआ उदाहरण"],["second worked example","दूसरा हल किया हुआ उदाहरण"],["common trap","सामान्य गलती"],["argand plane","आर्गैंड तल"],["complex plane","सम्मिश्र तल"],["principal argument","मुख्य कोणांक"],["polar operations","ध्रुवीय संक्रियाएँ"],["modulus inequalities","मापांक असमिकाएँ"],["real coefficients","वास्तविक गुणांक"],["quadratic roots","द्विघातीय मूल"],["opposite square roots","विपरीत वर्गमूल"],["square root","वर्गमूल"],["centre","केंद्र"],["radius","त्रिज्या"],["distance","दूरी"],["conjugate pair","संयुग्मी युग्म"],["real axis","वास्तविक अक्ष"],["imaginary axis","काल्पनिक अक्ष"],["argument","कोणांक"],["locus","बिंदुपथ"],["de moivre","डी मॉवर"],["multiplication","गुणा"],["division","भाग"]];
+ function tr(v){if(typeof v!=='string')return v;pairs.forEach(function(p){var esc=p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&');v=v.replace(new RegExp('\\b'+esc+'\\b','gi'),p[1]);});return v;}
+ (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
+ (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
+ if(c.rev)c.rev.hi=tr(c.rev.hi);
+})();
