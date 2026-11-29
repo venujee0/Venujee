@@ -40,6 +40,7 @@ var files=[
   "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/graph3d.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/vectorplane.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/horizontal3d.js",
+  "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/vectorsub3d.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/vectorops.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/dotproduct3d.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/crossproduct3d.js",
@@ -460,7 +461,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=23';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=24';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
