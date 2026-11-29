@@ -208,7 +208,7 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
  };
  function panel(title,fn,h,meta){
   var L=110,R=640,Y0=155,top=48,bottom=255,d='',pen=false;
-  for(var i=0;i<=500;i++){var x=-3+6*i/500,y=fn(x);if(!isFinite(y)||Math.abs(y)>2.1){pen=false;continue;}var px=L+(x+3)/6*(R-L),py=Y0-y*48;d+=(pen?'L':'M')+px.toFixed(1)+' '+py.toFixed(1)+' ';pen=true;}
+  for(var i=0;i<=500;i++){var x=-3+6*i/500,y=fn(x);if(!isFinite(y)||Math.abs(y)>10){pen=false;continue;}var px=L+(x+3)/6*(R-L),py=Y0-y*12.5;d+=(pen?'L':'M')+px.toFixed(1)+' '+py.toFixed(1)+' ';pen=true;}
   var ticks=[-3,-2,-1,0,1,2,3].map(function(x){var px=L+(x+3)/6*(R-L);return '<path d="M'+px+' '+(Y0-4)+'v8" stroke="#64748b"/><text x="'+px+'" y="179" text-anchor="middle" font-size="11">'+x+'</text>';}).join('');
   return '<svg class="diagram2d" viewBox="0 0 720 220" role="img" aria-label="'+title+'"><rect x="8" y="5" width="704" height="210" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="360" y="25" text-anchor="middle" font-size="18" font-weight="700">'+title+'</text><path d="M'+L+' '+Y0+'H'+R+' M375 45V190" stroke="#334155" stroke-width="2"/><path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.5"/>'+ticks+'<text x="645" y="150" font-size="12">x</text><text x="387" y="48" font-size="12">y</text><text x="360" y="205" text-anchor="middle" font-size="12">'+meta+'</text></svg>';
  }
