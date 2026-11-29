@@ -39,7 +39,7 @@ D3.vernier={
   }
   /* Vernier: ten divisions span nine main-scale millimetres (LC = 0.1 mm). */
   for(i=0;i<=10;i++){
-   var vx=xm+0.12+i*0.09,coincident=i===vsr;
+   var vx=xm+i*0.09,coincident=i===vsr;
    S.line([vx,-0.19,0.29],[vx,coincident?-0.43:-0.34,0.29],coincident?'gold':'ink',coincident?2.8:1.05);
    if(i%2===0)S.text([vx,-0.49,0.30],String(i),'ink',7,'center',true);
   }
@@ -52,7 +52,7 @@ D3.vernier={
   S.text([-1.65,1.03,0],T(l,'Inside jaws','आंतरिक जबड़े'),'muted',9,'center',true);
   S.text([-1.65,-1.25,0],T(l,'Outside jaws','बाहरी जबड़े'),'muted',9,'center',true);
   S.text([0.15,0.60,0.23],T(l,'Main scale (mm)','मुख्य पैमाना (mm)'),'ink',9,'center',true);
-  S.text([xm+0.58,-0.64,0.31],T(l,'Vernier scale','वर्नियर पैमाना'),'accent',8,'center',true);
+  S.text([xm+0.48,-0.64,0.31],T(l,'Vernier scale','वर्नियर पैमाना'),'accent',8,'center',true);
   S.text([xm+0.48,0.94,0],T(l,'Lock screw','लॉक स्क्रू'),'muted',8,'center',true);
   S.text([2.55,0.34,-0.18],T(l,'Depth rod','गहराई छड़'),'muted',8,'center',true);
   S.hud(0.5,0.91,T(l,'10 VSD = 9 MSD · LC = 0.1 mm','10 वर्नियर भाग = 9 मुख्य भाग · अल्पतमांक = 0.1 mm'),'accent',10,'center',true);
