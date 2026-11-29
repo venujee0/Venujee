@@ -6,7 +6,7 @@ const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
 page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
 page.on("requestfailed", request => {
-  if (!/google-analytics|doubleclick|recaptcha|firestore\\.googleapis\\.com/.test(request.url())) errors.push("Request failed: " + request.url());
+  if (!/google-analytics|doubleclick|recaptcha|firestore\.googleapis\.com/.test(request.url())) errors.push("Request failed: " + request.url());
 });
 try {
   const baseURL = process.env.BASE_URL || "http://127.0.0.1:4173/";
