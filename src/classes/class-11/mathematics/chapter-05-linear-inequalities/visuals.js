@@ -70,3 +70,20 @@ DG.math5_two_variable=function(l){return old2(l).replace('M100 80L260 300L660 30
 DG.math5_half_planes=function(l){return oldh(l).replace('M100 245L180 85L660 85L660 300L100 300Z','M100 245L180 85L660 85L660 48L100 48Z')};
 DG.math5_test_points=function(l){return oldt(l).replace('M100 80L260 300L660 300L660 80Z','M100 80L260 300L100 300Z')};
 })();
+
+
+/* Audit correction: two-variable linear inequalities are 2D half-plane problems, not 3D volumes. */
+(function(){
+ var ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-linear-inequalities';});
+ if(!ch)return;
+ ch.sections.forEach(function(s){delete s.d3;delete s.cap3;});
+ var DG=window.VENU_DG;
+ DG.math5_feasible_region=function(lang){var h=lang==='hi';return '<svg class="diagram2d" viewBox="0 0 720 380" role="img" aria-label="'+(h?'x≥0, y≥0, x+y≤6, x≤4 का संगत क्षेत्र':'Feasible region for x≥0, y≥0, x+y≤6, x≤4')+'"><rect x="8" y="8" width="704" height="364" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="30" text-anchor="middle" font-size="20">'+(h?'संगत क्षेत्र और शीर्ष बिंदु':'Feasible region and vertices')+'</text><path d="M100 315H650M100 335V55" stroke="#334155" stroke-width="2.3"/><text x="655" y="332">x</text><text x="115" y="58">y</text><path d="M100 315L500 315L500 115L100 15Z" transform="translate(0 0)" fill="#bfdbfe" fill-opacity=".5" stroke="#2563eb" stroke-width="3"/><g font-size="14" fill="#0f172a"><text x="78" y="335">(0,0)</text><text x="500" y="337">(4,0)</text><text x="505" y="115">(4,2)</text><text x="55" y="18">(0,6)</text></g><text x="360" y="355" text-anchor="middle" font-size="13">'+(h?'शर्तें: x≥0, y≥0, x+y≤6, x≤4':'Constraints: x≥0, y≥0, x+y≤6, x≤4')+'</text></svg>'};
+ var qs=[
+ {lv:'adv',q:'Find all values of k for which x+y≤k, x≥2 and y≥1 has a non-empty feasible region.',qh:'k के वे सभी मान निकालो जिनके लिए x+y≤k, x≥2 और y≥1 का संगत क्षेत्र रिक्त नहीं है।',a:'The minimum possible x+y under x≥2 and y≥1 is 3, attained at (2,1). Hence the region is non-empty exactly when k≥3.',ah:'x≥2 और y≥1 के अंतर्गत x+y का न्यूनतम मान 3 है, जो (2,1) पर मिलता है। इसलिए संगत क्षेत्र ठीक तभी रिक्त नहीं होगा जब k≥3।'},
+ {lv:'adv',q:'For which real k is the system x+y≤4, x≥k, y≥k feasible?',qh:'किन वास्तविक k के लिए x+y≤4, x≥k, y≥k का हल मौजूद है?',a:'Since x+y≥2k, feasibility requires 2k≤4, i.e. k≤2. This condition is also sufficient, for example choose x=y=k.',ah:'x+y≥2k होना चाहिए। इसलिए 2k≤4 अर्थात k≤2 आवश्यक है। यह पर्याप्त भी है, क्योंकि x=y=k रखने पर सभी शर्तें पूरी होती हैं।'},
+ {lv:'adv',q:'Determine the feasible region and its vertices: x≥0, y≥0, x+2y≤8, 2x+y≤8.',qh:'x≥0, y≥0, x+2y≤8, 2x+y≤8 का संगत क्षेत्र और शीर्ष निकालो।',a:'The axes intercepts are (4,0) and (0,4). The two lines intersect at x=y=8/3. The vertices are (0,0), (4,0), (8/3,8/3), (0,4).',ah:'अक्षों पर अंतःखंड (4,0) और (0,4) हैं। दोनों रेखाएँ x=y=8/3 पर मिलती हैं। शीर्ष (0,0), (4,0), (8/3,8/3), (0,4) हैं।'}
+ ];
+ qs.forEach(function(e){ch.examples.push({lv:e.lv,q:{en:e.q,hi:e.qh},a:{en:e.a,hi:e.ah}})});
+ ch.formulas.forEach(function(f,i){var names=['ऋणात्मक संख्या से गुणा/भाग','अंतराल संकेत','सीमा रेखा','अर्ध-तल की जाँच','निकाय का साझा हल'];if(f[0]&&typeof f[0]==='object')f[0].hi=names[i]||f[0].hi;});
+})();
