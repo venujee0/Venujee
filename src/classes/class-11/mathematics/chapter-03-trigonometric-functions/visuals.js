@@ -326,9 +326,9 @@ var rows=[
 DG.math3_standard_values=function(lang){
  var h=lang==='hi',headers=h?[
  ['कोण','Angle',''],['रेडियन','Radians',''],
- ['ज्या','Sine','sin θ'],['कोज्या','Cosine','cos θ'],
- ['स्पर्शज्या','Tangent','tan θ'],['कोटिस्पर्शज्या','Cotangent','cot θ'],
- ['छेदज्या','Secant','sec θ'],['कोटिछेदज्या','Cosecant','cosec θ']
+ ['ज्या θ','Sine','sin θ'],['कोज्या θ','Cosine','cos θ'],
+ ['स्पर्शज्या θ','Tangent','tan θ'],['कोटिस्पर्शज्या θ','Cotangent','cot θ'],
+ ['छेदज्या θ','Secant','sec θ'],['कोटिछेदज्या θ','Cosecant','cosec θ']
  ]:[
  ['Angle','कोण',''],['Radians','रेडियन',''],
  ['Sine','ज्या','sin θ'],['Cosine','कोज्या','cos θ'],
