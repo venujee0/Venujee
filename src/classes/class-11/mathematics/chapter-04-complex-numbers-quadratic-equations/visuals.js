@@ -93,3 +93,14 @@ ch.examples.slice(0,4).forEach(function(e,i){e.q.hi=old[i][0];e.a.hi=old[i][1]})
  (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
  if(c.rev)c.rev.hi=tr(c.rev.hi);
 })();
+
+
+/* Detailed JEE Advanced worked solutions for complex numbers. */
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-complex-numbers';});if(!c)return;
+ c.examples.push(
+ {lv:'adv',q:{en:'Find the locus represented by |z−2|=2|z+1|.',hi:'|z−2|=2|z+1| से दर्शाया गया बिंदुपथ निकालो।'},a:{en:'Put z=x+iy. Squaring gives (x−2)²+y²=4[(x+1)²+y²]. Simplifying: 3x²+12x+3y²=0, so x²+4x+y²=0. Complete the square: (x+2)²+y²=4. It is a circle with centre (−2,0) and radius 2.',hi:'z=x+iy रखो। वर्ग करने पर (x−2)²+y²=4[(x+1)²+y²]। सरल करने पर 3x²+12x+3y²=0, अर्थात x²+4x+y²=0। पूर्ण वर्ग बनाने पर (x+2)²+y²=4 मिलता है। यह केंद्र (−2,0) और त्रिज्या 2 वाला वृत्त है।'}},
+ {lv:'adv',q:{en:'If z≠0 and z+1/z is real, prove that z is real or |z|=1.',hi:'यदि z≠0 और z+1/z वास्तविक है, तो सिद्ध करो कि z वास्तविक है या |z|=1।'},a:{en:'Let z=x+iy. Then Im(z+1/z)=y−y/(x²+y²)=y[1−1/(x²+y²)]. Since the expression is real, this is zero. Hence y=0, so z is real; or x²+y²=1, so |z|=1.',hi:'z=x+iy रखो। तब Im(z+1/z)=y−y/(x²+y²)=y[1−1/(x²+y²)]। व्यंजक वास्तविक है, इसलिए यह शून्य होगा। अतः y=0, जिससे z वास्तविक है; या x²+y²=1, जिससे |z|=1।'}},
+ {lv:'adv',q:{en:'Solve z²−(4+2i)z+(3+6i)=0.',hi:'z²−(4+2i)z+(3+6i)=0 हल करो।'},a:{en:'The discriminant is (4+2i)²−4(3+6i)=−8i. Since (2−2i)²=−8i, the roots are [(4+2i)±(2−2i)]/2. Therefore z=3 or z=1+2i.',hi:'विविक्तकर (4+2i)²−4(3+6i)=−8i है। क्योंकि (2−2i)²=−8i, मूल [(4+2i)±(2−2i)]/2 होंगे। इसलिए z=3 या z=1+2i।'}}
+ );
+})();
