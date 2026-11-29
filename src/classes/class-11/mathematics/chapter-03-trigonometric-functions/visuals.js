@@ -254,3 +254,24 @@ out+='</div>';return out;};DG.math3_sixgraphs=DG.math3_six_functions;
   });out+='</div>';return out;
  };
 })();
+
+
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});if(!c)return;
+ var names=['डिग्री-रेडियन रूपांतरण','चाप की लंबाई','एकक वृत्त','पाइथागोरस सर्वसमिका','स्पर्शज्या सर्वसमिका','कोटिस्पर्शज्या सर्वसमिका','ज्या का योग सूत्र','कोज्या का योग सूत्र','द्विकोण सूत्र','आवर्तकाल'];
+ c.formulas.forEach(function(f,i){if(f[0]&&typeof f[0]==='object')f[0].hi=names[i]||f[0].hi;});
+ var map=[
+ ['Convert 135° to radians.','135° को रेडियन में बदलो।','135°×π/180°=3π/4 रेडियन।'],
+ ['Find sin150° and cos150°.','sin150° और cos150° के मान निकालो।','150° द्वितीय चतुर्थांश में है और संदर्भ कोण 30° है। इसलिए sin150°=1/2 तथा cos150°=−√3/2।'],
+ ['Solve sinx=1/2 for 0≤x<2π.','0≤x<2π में sinx=1/2 हल करो।','संदर्भ कोण π/6 है। ज्या प्रथम और द्वितीय चतुर्थांश में धनात्मक होती है। इसलिए x=π/6, 5π/6।'],
+ ['Evaluate sin75°.','sin75° का मान निकालो।','sin(45°+30°)=sin45°cos30°+cos45°sin30°=(√6+√2)/4।']
+ ];
+ c.examples.forEach(function(e){map.forEach(function(m){if(e.q&&e.q.en===m[0]){e.q.hi=m[1];e.a.hi=m[2];}});});
+ var qs=[
+ {q:'Solve sin x + sin 3x = sin 2x for 0≤x<2π.',h:'0≤x<2π में sin x + sin 3x = sin 2x हल करो।',a:'Use sin x+sin 3x=2sin 2x cos x. Then sin 2x(2cos x−1)=0. Thus x=0,π/2,π,3π/2 or cos x=1/2, giving x=π/3,5π/3. The complete set is {0,π/3,π/2,π,3π/2,5π/3}.',ah:'sin x+sin 3x=2sin 2x cos x का उपयोग करो। तब sin 2x(2cos x−1)=0। इसलिए sin 2x=0 से x=0,π/2,π,3π/2 और cos x=1/2 से x=π/3,5π/3। पूरा हल-समुच्चय {0,π/3,π/2,π,3π/2,5π/3} है।'},
+ {q:'Find the maximum and minimum of 3sin x+4cos x.',h:'3sin x+4cos x का अधिकतम और न्यूनतम मान निकालो।',a:'Write 3sin x+4cos x=5 sin(x+α), where cosα=3/5 and sinα=4/5. Since −1≤sin(x+α)≤1, the range is [−5,5]. Maximum 5 and minimum −5.',ah:'3sin x+4cos x=5 sin(x+α) लिखो, जहाँ cosα=3/5 और sinα=4/5। क्योंकि −1≤sin(x+α)≤1, इसलिए परिसर [−5,5] है। अधिकतम 5 और न्यूनतम −5 हैं।'},
+ {q:'If tan A=1/2 and tan B=1/3 for acute A,B, find A+B.',h:'यदि न्यूनकोण A,B के लिए tan A=1/2 और tan B=1/3 है, तो A+B निकालो।',a:'tan(A+B)=(tan A+tan B)/(1−tan A tan B)=((1/2)+(1/3))/(1−1/6)=1. Since A and B are acute and their sum is acute here, A+B=π/4.',ah:'tan(A+B)=(tan A+tan B)/(1−tan A tan B)=((1/2)+(1/3))/(1−1/6)=1। दोनों कोण न्यूनकोण हैं और उनका योग भी न्यूनकोण है, इसलिए A+B=π/4।'},
+ {q:'Solve 2sin²x−3sin x+1=0 on [0,2π).',h:'[0,2π) में 2sin²x−3sin x+1=0 हल करो।',a:'Factor: (2sin x−1)(sin x−1)=0. Hence sin x=1/2 or 1. In [0,2π), x=π/6,5π/6,π/2.',ah:'गुणनखंड करो: (2sin x−1)(sin x−1)=0। इसलिए sin x=1/2 या 1। [0,2π) में x=π/6,5π/6,π/2 हैं।'}
+ ];
+ qs.forEach(function(e){c.examples.push({lv:'adv',q:{en:e.q,hi:e.h},a:{en:e.a,hi:e.ah}});});
+})();
