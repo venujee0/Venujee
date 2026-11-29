@@ -342,3 +342,5 @@ DG.math3_standard_values=function(lang){
  out+='</tbody></table></div><p style="font-size:12px;text-align:center">'+(h?'अपरिभाषित मान वहाँ हैं जहाँ संबंधित हर शून्य होता है। मोबाइल पर पूरी सारणी देखने के लिए दाएँ-बाएँ खिसकाएँ।':'Undefined values occur where the corresponding denominator is zero. Scroll horizontally to view all columns on mobile.')+'</p>';
  return out;
 };
+
+})();
