@@ -48,6 +48,63 @@ try {
     await page.locator("#app .hero h1").waitFor({ state: "visible" });
   }
 
+
+  // Guest path also exercises both visual-heavy physics chapters without test-account secrets.
+  await page.locator("#venu-guest").click();
+  await page.locator("#venu-profile-form").waitFor({ state: "visible", timeout: 30000 });
+  await page.locator("#venu-student-name").fill("VenuJEE Visual Test");
+  await page.locator("#venu-student-class").selectOption("11");
+  await page.locator("#venu-profile-form button[type=submit]").click();
+  await page.locator("#venu-confirm").waitFor({ state: "visible", timeout: 15000 });
+  await page.locator("#venu-confirm").click();
+  await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
+
+  const registryCheck = await page.evaluate(() => {
+    const specs = [
+      ["physics-motion-straight-line", 20, "c2_"],
+      ["physics-motion-in-a-plane", 20, "c3_"]
+    ];
+    const report = [];
+    for (const [id, expected, prefix] of specs) {
+      const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
+      if (!chapter || chapter.sections.length !== expected) throw new Error(id + ": expected " + expected + " topics");
+      const diagramKeys = chapter.sections.map(x => x.dg);
+      const modelKeys = chapter.sections.map(x => x.d3);
+      if (new Set(diagramKeys).size !== expected || new Set(modelKeys).size !== expected) throw new Error(id + ": duplicate topic visual keys");
+      for (const section of chapter.sections) {
+        if (!section.dg || !section.dg.startsWith(prefix) || typeof window.VENU_DG[section.dg] !== "function") throw new Error(id + ": missing 2D diagram for " + section.h.en);
+        if (!section.d3 || !section.d3.startsWith(prefix) || !window.VENU_D3[section.d3]) throw new Error(id + ": missing 3D model for " + section.h.en);
+        const svg = window.VENU_DG[section.dg]("en");
+        if (!svg.includes("<svg")) throw new Error(id + ": invalid SVG for " + section.h.en);
+        const model = window.VENU_D3[section.d3];
+        const S = new Proxy({}, { get: () => () => {} });
+        model.frame(S, 1.25, Object.fromEntries((model.params || []).map(p => [p.k, p.val])), "en");
+      }
+      report.push({ id, topics: chapter.sections.length, unique2D: new Set(diagramKeys).size, unique3D: new Set(modelKeys).size });
+    }
+    return report;
+  });
+  if (registryCheck.length !== 2) throw new Error("Chapter visual registry check failed");
+
+  await page.goto(baseURL + "#b11-physics-toc", { waitUntil: "domcontentloaded" });
+  await page.locator("#app a.tl").filter({ hasText: "Motion in a Straight Line" }).click();
+  await page.locator("#app a.tl").filter({ hasText: "2.1" }).click();
+  await page.locator("#app .fig2 svg").waitFor({ state: "visible", timeout: 15000 });
+  await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
+  const chapter2Controls = await page.locator("#app .fig3 input[type=range]").count();
+  if (!chapter2Controls) throw new Error("Chapter 2 interactive 3D controls are missing");
+  const zoomBefore = await page.locator("#app .fig3 [data-zoom-label]").innerText();
+  await page.locator("#app .fig3 [data-zoom-in]").click();
+  const zoomAfter = await page.locator("#app .fig3 [data-zoom-label]").innerText();
+  if (zoomBefore === zoomAfter) throw new Error("Chapter 2 3D zoom control did not respond");
+
+  await page.goto(baseURL + "#b11-physics-toc", { waitUntil: "domcontentloaded" });
+  await page.locator("#app a.tl").filter({ hasText: "Motion in a Plane" }).click();
+  await page.locator("#app a.tl").filter({ hasText: "3.1" }).click();
+  await page.locator("#app .fig2 svg").waitFor({ state: "visible", timeout: 15000 });
+  await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
+  if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
+
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
     (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));
