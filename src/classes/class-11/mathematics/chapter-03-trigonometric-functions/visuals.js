@@ -397,3 +397,13 @@ DG.math3_standard_values=function(lang){
  c.formulas.forEach(function(f){if(f[0]&&typeof f[0]==='object')f[0].hi=tr(f[0].hi);});
  if(c.rev&&Array.isArray(c.rev.hi))c.rev.hi=c.rev.hi.map(tr);
 })();
+
+/* Detailed JEE Advanced worked solutions for trigonometric functions. */
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});if(!c)return;
+ c.examples.push(
+ {lv:'adv',q:{en:'Solve sin x+sin 3x=sin 2x for 0≤x<2π.',hi:'0≤x<2π में sin x+sin 3x=sin 2x हल करो।'},a:{en:'Use sin x+sin 3x=2sin 2x cos x. Then sin 2x(2cos x−1)=0. So sin 2x=0 gives x=0,π/2,π,3π/2. Also cos x=1/2 gives x=π/3,5π/3. All six values lie in the interval.',hi:'sin x+sin 3x=2sin 2x cos x का उपयोग करो। तब sin 2x(2cos x−1)=0। sin 2x=0 से x=0,π/2,π,3π/2 मिलते हैं। cos x=1/2 से x=π/3,5π/3 मिलते हैं। ये सभी छह मान दिए गए अंतराल में हैं।'}},
+ {lv:'adv',q:{en:'Find the range and the points of maximum and minimum of 3sin x+4cos x.',hi:'3sin x+4cos x का परिसर तथा अधिकतम और न्यूनतम के बिंदु निकालो।'},a:{en:'Write 3sin x+4cos x=5sin(x+φ), where cosφ=3/5 and sinφ=4/5. Since −1≤sin(x+φ)≤1, the range is [−5,5]. Maximum 5 occurs when x+φ=π/2+2kπ; minimum −5 occurs when x+φ=3π/2+2kπ.',hi:'3sin x+4cos x=5sin(x+φ) लिखो, जहाँ cosφ=3/5 और sinφ=4/5। −1≤sin(x+φ)≤1 से परिसर [−5,5] है। अधिकतम 5 तब मिलता है जब x+φ=π/2+2kπ और न्यूनतम −5 तब जब x+φ=3π/2+2kπ।'}},
+ {lv:'adv',q:{en:'Solve tan x+cot x=4 for 0≤x<2π.',hi:'0≤x<2π में tan x+cot x=4 हल करो।'},a:{en:'The expression requires sin x≠0 and cos x≠0. Put t=tan x, so t+1/t=4 and t²−4t+1=0. Thus t=2±√3, which are tan(π/12) and tan(5π/12). Including the period π, x=π/12,5π/12,13π/12,17π/12.',hi:'इस व्यंजक के लिए sin x≠0 और cos x≠0 होना चाहिए। t=tan x रखो: t+1/t=4, इसलिए t²−4t+1=0। अतः t=2±√3, जो tan(π/12) और tan(5π/12) हैं। आवर्तकाल π लेने पर x=π/12,5π/12,13π/12,17π/12।'}}
+ );
+})();
