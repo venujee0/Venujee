@@ -189,6 +189,7 @@ try {
       }
       if (id !== "maths-sets" && c.sections.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
       if (id !== "maths-sets" && c.sections.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
+      if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && c.sections.some(s=>s.d3)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
@@ -211,7 +212,7 @@ try {
     window.mount3d(audit);
     return {expected:sections.length, mounted:audit.querySelectorAll("canvas.d3c").length, expectedSliders:sections.reduce((n,s)=>n+(window.VENU_D3[s.d3].params||[]).length,0), mountedSliders:audit.querySelectorAll("input[type=range][data-k]").length};
   });
-  if (mathModels.mounted !== mathModels.expected || mathModels.expected < 9 || mathModels.mountedSliders !== mathModels.expectedSliders) throw new Error("Maths 3D models or sliders failed to mount: " + JSON.stringify(mathModels));
+  if (mathModels.mounted !== mathModels.expected || mathModels.expected < 1 || mathModels.mountedSliders !== mathModels.expectedSliders) throw new Error("Maths 3D models or sliders failed to mount: " + JSON.stringify(mathModels));
   await page.waitForTimeout(700);
   const paintedMathModels = await page.evaluate(() => {
     const canvases = Array.from(document.querySelectorAll("#venu-maths-visual-audit canvas.d3c"));
