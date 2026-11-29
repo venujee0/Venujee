@@ -230,6 +230,31 @@ try {
     await page.locator("#app .tl-list").getByText(title,{exact:false}).first().waitFor({state:"visible",timeout:15000});
   }
 
+
+  // Targeted regression checks for the recently repaired Class 11 Maths diagrams.
+  const repairedMaths = await page.evaluate(() => {
+    const chapters = window.VENU_CHAPTERS_DATA;
+    const get = id => chapters.find(c => c.id === id);
+    const c2=get("maths-relations-functions"), c3=get("maths-trigonometric-functions"), c4=get("maths-complex-numbers"), c5=get("maths-linear-inequalities");
+    const special=window.VENU_DG.math2_specialgraphs("hi");
+    if ((special.match(/<svg/g)||[]).length!==3) throw new Error("Chapter 2 special-functions diagram must contain three separate graphs");
+    if (!special.includes("चिह्न फलन") || !special.includes("महत्तम पूर्णांक फलन") || !special.includes("fill=\"#fff\"")) throw new Error("Chapter 2 signum/floor graph endpoints or Hindi labels missing");
+    const advanced=c2.sections.find(s=>(s.h.en||"").includes("Piecewise"));
+    if (!advanced || advanced.dg!=="math2_specialgraphs") throw new Error("Chapter 2 special graphs are not attached to the piecewise/special-functions topic");
+    const trig=window.VENU_DG.math3_six_functions("hi");
+    if ((trig.match(/<svg/g)||[]).length!==6 || !trig.includes("π/2") || !trig.includes("3π/2") || !trig.includes("stroke-dasharray=\"6 5\"")) throw new Error("Chapter 3 six-graph atlas is missing key angle ticks or asymptotes");
+    const locus=window.VENU_DG.math4_locus("hi");
+    if (!locus.includes('r="80"') || !locus.includes("दोनों अक्षों का पैमाना समान")) throw new Error("Chapter 4 locus circle is not drawn to equal scale");
+    const regions=window.VENU_DG.math5_regions("hi");
+    if (!regions.includes("stroke-dasharray=\"7 5\"") || (regions.match(/fill=\"#fff\"/g)||[]).length<2) throw new Error("Chapter 5 strict inequality boundary must be dashed with open endpoints");
+    for (const c of [c2,c3,c4,c5]) {
+      if (c.examples.filter(e=>e.lv==="adv").length<3) throw new Error(c.id+": expected at least three JEE Advanced examples");
+      if (!c.formulas.length || c.examples.length<4) throw new Error(c.id+": formula sheet or solved examples missing");
+    }
+    return {chapter2SpecialGraphs:3,chapter3TrigGraphs:6,chapter4EqualScaleCircle:true,chapter5StrictBoundaryOpen:true};
+  });
+  console.log("PASS: targeted Maths diagram checks " + JSON.stringify(repairedMaths));
+
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
     (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));
