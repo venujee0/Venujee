@@ -270,7 +270,7 @@ try {
     const twoVar=window.VENU_DG.math5_two_variable("hi");
     if (!twoVar.includes('M100 110L300 310L100 310Z')) throw new Error("Chapter 5 y≤4−x shaded half-plane is incorrect");
     const systems=window.VENU_DG.math5_systemcases("hi");
-    if ((systems.match(/<svg/g)||[]).length!==2 || !systems.includes("x+y≤7") || !systems.includes("k<3")) throw new Error("Chapter 5 system/parameter diagrams are missing the worked constraints");
+    if ((systems.match(/<svg/g)||[]).length!==2 || !systems.includes("x+y≤7") || !systems.includes("k&lt;3")) throw new Error("Chapter 5 system/parameter diagrams are missing the worked constraints");
     const rational=window.VENU_DG.math5_nonlinear("hi");
     if (!rational.includes("x−1") || !rational.includes("x+2") || !rational.includes("−2 शामिल नहीं")) throw new Error("Chapter 5 rational sign chart is missing its numerator/denominator or endpoint rules");
     const regions=window.VENU_DG.math5_regions("hi");
