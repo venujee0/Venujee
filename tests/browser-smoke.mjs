@@ -174,6 +174,7 @@ try {
         }
       }
       if (id !== "maths-sets" && (!c.formulas.length || c.examples.length < 4)) throw new Error(id + ": formula sheet or solved examples missing");
+      if (id !== "maths-sets" && c.sections.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
       if (id !== "maths-sets" && c.sections.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
       result.push({id, topics:c.sections.length, diagrams:new Set(keys).size, models:c.sections.filter(s=>s.d3).length});
     }
@@ -188,9 +189,9 @@ try {
     audit.innerHTML = sections.map(s => window.d3HTML(s.d3)).join("");
     document.body.appendChild(audit);
     window.mount3d(audit);
-    return {expected:sections.length, mounted:audit.querySelectorAll("canvas.d3c").length};
+    return {expected:sections.length, mounted:audit.querySelectorAll("canvas.d3c").length, expectedSliders:sections.reduce((n,s)=>n+(window.VENU_D3[s.d3].params||[]).length,0), mountedSliders:audit.querySelectorAll("input[type=range]").length};
   });
-  if (mathModels.mounted !== mathModels.expected || mathModels.expected < 12) throw new Error("Maths 3D models failed to mount: " + JSON.stringify(mathModels));
+  if (mathModels.mounted !== mathModels.expected || mathModels.expected < 12 || mathModels.mountedSliders !== mathModels.expectedSliders) throw new Error("Maths 3D models or sliders failed to mount: " + JSON.stringify(mathModels));
   await page.waitForTimeout(700);
   const paintedMathModels = await page.evaluate(() => {
     const canvases = Array.from(document.querySelectorAll("#venu-maths-visual-audit canvas.d3c"));
