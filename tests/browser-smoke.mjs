@@ -189,7 +189,7 @@ try {
     audit.innerHTML = sections.map(s => window.d3HTML(s.d3)).join("");
     document.body.appendChild(audit);
     window.mount3d(audit);
-    return {expected:sections.length, mounted:audit.querySelectorAll("canvas.d3c").length, expectedSliders:sections.reduce((n,s)=>n+(window.VENU_D3[s.d3].params||[]).length,0), mountedSliders:audit.querySelectorAll("input[type=range]").length};
+    return {expected:sections.length, mounted:audit.querySelectorAll("canvas.d3c").length, expectedSliders:sections.reduce((n,s)=>n+(window.VENU_D3[s.d3].params||[]).length,0), mountedSliders:audit.querySelectorAll("input[type=range][data-k]").length};
   });
   if (mathModels.mounted !== mathModels.expected || mathModels.expected < 12 || mathModels.mountedSliders !== mathModels.expectedSliders) throw new Error("Maths 3D models or sliders failed to mount: " + JSON.stringify(mathModels));
   await page.waitForTimeout(700);
