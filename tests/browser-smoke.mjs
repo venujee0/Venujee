@@ -97,7 +97,7 @@ try {
 
   await page.goto(baseURL + "#b11-physics-toc", { waitUntil: "domcontentloaded" });
   await page.locator("#app a.tl").filter({ hasText: "Motion in a Straight Line" }).click();
-  await page.locator("#app a.tl").filter({ hasText: "2.1" }).click();
+  await page.locator('#app a.tl[href^="#b11-physics-p"]').filter({ hasText: "Motion and reference frame" }).click();
   await page.locator("#app .fig2 svg").waitFor({ state: "visible", timeout: 15000 });
   await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
   const chapter2Controls = await page.locator("#app .fig3 input[type=range]").count();
@@ -109,7 +109,7 @@ try {
 
   await page.goto(baseURL + "#b11-physics-toc", { waitUntil: "domcontentloaded" });
   await page.locator("#app a.tl").filter({ hasText: "Motion in a Plane" }).click();
-  await page.locator("#app a.tl").filter({ hasText: "3.1" }).click();
+  await page.locator('#app a.tl[href^="#b11-physics-p"]').filter({ hasText: "Scalars and vectors" }).click();
   await page.locator("#app .fig2 svg").waitFor({ state: "visible", timeout: 15000 });
   await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
