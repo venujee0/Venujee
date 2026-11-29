@@ -184,3 +184,13 @@ DG.math5_test_points=function(l){return oldt(l).replace('M100 80L260 300L660 300
   return '<div class="system-cases-graphs">'+first+second+'</div>';
  };
 })();
+
+/* Detailed JEE Advanced worked solutions for linear inequalities. */
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-linear-inequalities';});if(!c)return;
+ c.examples.push(
+ {lv:'adv',q:{en:'Find all real k for which x+y≤k, x≥2 and y≥1 has a non-empty solution set.',hi:'k के सभी वास्तविक मान निकालो जिनके लिए x+y≤k, x≥2 और y≥1 का हल-समुच्चय रिक्त नहीं है।'},a:{en:'From x≥2 and y≥1, x+y≥3. Thus k must be at least 3. If k≥3, the point (2,1) satisfies all inequalities. Therefore the necessary and sufficient condition is k≥3.',hi:'x≥2 और y≥1 से x+y≥3 मिलता है, इसलिए k कम-से-कम 3 होना चाहिए। यदि k≥3 है, तो बिंदु (2,1) सभी असमिकाएँ पूरा करता है। अतः आवश्यक और पर्याप्त शर्त k≥3 है।'}},
+ {lv:'adv',q:{en:'Determine the feasible values of k for x+y≤4, x≥k and y≥k.',hi:'x+y≤4, x≥k और y≥k के लिए k के संगत मान निकालो।'},a:{en:'Adding x≥k and y≥k gives x+y≥2k. Together with x+y≤4, we need 2k≤4, so k≤2. Conversely, when k≤2, choosing x=y=k satisfies the system. Hence k≤2 is necessary and sufficient.',hi:'x≥k और y≥k जोड़ने पर x+y≥2k मिलता है। x+y≤4 के साथ 2k≤4, अर्थात k≤2 आवश्यक है। उलटे, k≤2 होने पर x=y=k रखने से निकाय संतुष्ट होता है। इसलिए k≤2 आवश्यक और पर्याप्त है।'}},
+ {lv:'adv',q:{en:'Maximize P=3x+4y subject to x≥0, y≥0, x+2y≤8 and 2x+y≤8.',hi:'x≥0, y≥0, x+2y≤8 और 2x+y≤8 के अंतर्गत P=3x+4y का अधिकतम मान निकालो।'},a:{en:'The feasible vertices are (0,0), (4,0), (8/3,8/3) and (0,4). Evaluate P: 0, 12, 56/3 and 16 respectively. The maximum is 56/3 at (8/3,8/3).',hi:'संगत क्षेत्र के शीर्ष (0,0), (4,0), (8/3,8/3) और (0,4) हैं। इन पर P के मान क्रमशः 0, 12, 56/3 और 16 हैं। अतः अधिकतम 56/3 है, जो (8/3,8/3) पर मिलता है।'}}
+ );
+})();
