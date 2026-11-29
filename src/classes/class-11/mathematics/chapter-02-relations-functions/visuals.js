@@ -60,3 +60,32 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
 
 /* Plot y=x² from its actual equation so the labelled sample points lie on the curve. */
 (function(){var DG=window.VENU_DG;DG.math2_graphs=function(l){var h=l==='hi',d='';for(var i=0;i<=56;i++){var x=-1.4+2.8*i/56,px=360+120*x,py=255-90*x*x;d+=(i?'L':'M')+px.toFixed(1)+' '+py.toFixed(1)+' '}return '<svg class="diagram2d" viewBox="0 0 720 370" role="img" aria-label="'+(h?'y = x² का आलेख':'Graph of y = x squared')+'"><rect x="8" y="8" width="704" height="354" rx="14" fill="#fff" stroke="#cbd5e1"/><text x="360" y="30" text-anchor="middle" font-size="20" font-weight="700">'+(h?'द्विघात फलन y = x² का आलेख':'Graph of quadratic function y = x²')+'</text><path d="M80 255H650M360 325V55" stroke="#334155" stroke-width="2.5"/><path d="M650 255l-10 -6v12zM360 55l-6 10h12z" fill="#334155"/><text x="655" y="275">x</text><text x="375" y="58">y</text><text x="345" y="275">0</text><path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="4"/><circle cx="240" cy="165" r="6" fill="#0d9488"/><circle cx="360" cy="255" r="6" fill="#d97706"/><circle cx="480" cy="165" r="6" fill="#0d9488"/><g font-size="15"><text x="190" y="155">(-1,1)</text><text x="370" y="250">(0,0)</text><text x="485" y="155">(1,1)</text><text x="545" y="120" fill="#1d4ed8">y = x²</text></g><text x="360" y="345" text-anchor="middle" font-size="14">'+(h?'शीर्ष (0,0) · प्रांत R · परिसर [0,∞)':'Vertex (0,0) · Domain R · Range [0,∞)')+'</text></svg>'}})();
+
+
+/* Audit correction: this chapter is fundamentally about mappings and 2D function graphs.
+   Do not attach a decorative 3D Cartesian box to abstract relation topics. */
+(function(){
+ var ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-relations-functions';});
+ if(!ch)return;
+ ch.sections.forEach(function(s){delete s.d3;delete s.cap3;});
+ var DG=window.VENU_DG;
+ function graph(titleHi,titleEn,fn,range,domain,period){
+  return function(lang){
+   var h=lang==='hi',x0=360,y0=205,sx=115,sy=62,d='',open=false;
+   for(var i=0;i<=700;i++){var x=-3.05+6.1*i/700,y=fn(x);if(!isFinite(y)||Math.abs(y)>2.5){open=false;continue;}var px=x0+sx*x,py=y0-sy*y;d+=(open?'L':'M')+px.toFixed(2)+' '+py.toFixed(2)+' ';open=true;}
+   return '<svg class="diagram2d" viewBox="0 0 720 330" role="img" aria-label="'+(h?titleHi:titleEn)+'"><rect x="8" y="8" width="704" height="314" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="30" text-anchor="middle" font-size="20" font-weight="700">'+(h?titleHi:titleEn)+'</text><path d="M55 205H665M360 285V50" stroke="#334155" stroke-width="2.3"/><text x="670" y="220">x</text><text x="375" y="55">y</text><text x="346" y="222">0</text><path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.5"/><text x="360" y="305" text-anchor="middle" font-size="13">'+(h?'प्रांत: '+domain+' · परिसर: '+range+' · आवर्तकाल: '+period:'Domain: '+domain+' · Range: '+range+' · Period: '+period)+'</text></svg>';
+  };
+ }
+ DG.math2_modulus=graph('मापांक फलन y = |x|','Modulus function y = |x|',function(x){return Math.abs(x)},'[0,∞)','R','लागू नहीं');
+ DG.math2_signum=graph('चिह्न फलन y = sgn(x)','Signum function y = sgn(x)',function(x){return x<0?-1:x>0?1:0},'{−1,0,1}','R','लागू नहीं');
+ DG.math2_gif=graph('महत्तम पूर्णांक फलन y = [x]','Greatest integer function y = [x]',function(x){return Math.floor(x)},'Z','R','लागू नहीं');
+ var adv=ch.sections.find(function(s){return /advanced|उन्नत/i.test((s.h.en||'')+' '+(s.h.hi||''));});
+ if(adv){adv.dg='math2_modulus';adv.cap={en:'Modulus graph; related signum and greatest-integer graphs are taught alongside it.',hi:'मापांक का आलेख; इसके साथ चिह्न और महत्तम पूर्णांक फलन के आलेख भी समझाए गए हैं।'};}
+ ch.formulas.forEach(function(f,i){var names=['कार्तीय गुणन','क्रमित युग्मों की संख्या','फलन की शर्त','फलन संयोजन','फलनों का भागफल'];if(f[0]&&typeof f[0]==='object')f[0].hi=names[i]||f[0].hi;});
+ var advQs=[
+ {lv:'adv',q:'Let R on Z be defined by aRb iff 7 divides (3a−3b). Prove that R is an equivalence relation and determine the distinct classes.',qh:'Z पर R इस प्रकार है: aRb तभी जब 7, (3a−3b) को विभाजित करे। सिद्ध करो कि R तुल्यता संबंध है और अलग-अलग तुल्यता वर्ग निकालो।',a:'Since gcd(3,7)=1, the condition is equivalent to 7|(a−b), i.e. congruence modulo 7. Reflexivity, symmetry and transitivity follow from divisibility. The seven classes are [0] through [6].',ah:'क्योंकि gcd(3,7)=1, शर्त 7|(a−b) के समतुल्य है, अर्थात modulo 7 सर्वांगसमता। विभाज्यता से परावर्तिता, सममितता और संक्रामकता सिद्ध होती हैं। सात वर्ग [0] से [6] तक हैं।'},
+ {lv:'adv',q:'Find all real a for which f(x)=x²−2ax+a is one-one on [a,∞).',qh:'वे सभी वास्तविक a निकालो जिनके लिए f(x)=x²−2ax+a, [a,∞) पर एकैकी है।',a:'For x≥a, f′(x)=2(x−a)≥0, so f is increasing. For x1<x2 in the interval, f(x2)−f(x1)=(x2−x1)(x1+x2−2a)>0. Hence it is strictly increasing and one-one for every real a.',ah:'x≥a पर f′(x)=2(x−a)≥0। यदि x1<x2 हों तो f(x2)−f(x1)=(x2−x1)(x1+x2−2a)>0। अतः हर वास्तविक a के लिए फलन सख्ती से बढ़ता है और एकैकी है।'},
+ {lv:'adv',q:'If f(x)=|x−1| and g(x)=x²−4x+3, solve f(g(x))=0 over R.',qh:'यदि f(x)=|x−1| और g(x)=x²−4x+3 हैं, तो f(g(x))=0 को R में हल करो।',a:'|g(x)−1|=0 requires g(x)=1. Thus x²−4x+3=1, so x²−4x+2=0 and x=2±√2.',ah:'|g(x)−1|=0 के लिए g(x)=1 होना चाहिए। इसलिए x²−4x+3=1, अर्थात x²−4x+2=0। हल x=2±√2 हैं।'}
+ ];
+ advQs.forEach(function(e){ch.examples.push({lv:e.lv,q:{en:e.q,hi:e.qh},a:{en:e.a,hi:e.ah}})});
+})();
