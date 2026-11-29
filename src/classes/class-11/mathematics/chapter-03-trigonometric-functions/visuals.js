@@ -275,3 +275,15 @@ out+='</div>';return out;};DG.math3_sixgraphs=DG.math3_six_functions;
  ];
  qs.forEach(function(e){c.examples.push({lv:'adv',q:{en:e.q,hi:e.h},a:{en:e.a,hi:e.ah}});});
 })();
+
+
+// Hindi-mode terminology pass for the user-facing chapter fields (mathematical notation is preserved).
+(function(){var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});if(!c)return;
+ var pairs=[["degree-radian conversion","डिग्री-रेडियन रूपांतरण"],["unit circle","एकक वृत्त"],["reference angle","संदर्भ कोण"],["quadrant","चतुर्थांश"],["trigonometric functions","त्रिकोणमितीय फलन"],["trigonometric equation","त्रिकोणमितीय समीकरण"],["trigonometric identity","त्रिकोणमितीय सर्वसमिका"],["half angle","अर्धकोण"],["double angle","द्विकोण"],["sum-to-product","योग से गुणन"],["product-to-sum","गुणन से योग"],["cosecant","कोटिछेदज्या"],["cotangent","कोटिस्पर्शज्या"],["secant","छेदज्या"],["tangent","स्पर्शज्या"],["cosine","कोज्या"],["sine","ज्या"],["radian","रेडियन"],["degree","डिग्री"],["periodic","आवर्ती"],["period","आवर्तकाल"],["maximum","अधिकतम"],["minimum","न्यूनतम"],["domain","प्रांत"],["range","परिसर"],["graph","आलेख"],["equation","समीकरण"],["identity","सर्वसमिका"],["reference","संदर्भ"],["angle","कोण"],["quadrant","चतुर्थांश"],["solution","हल"],["solve","हल करो"],["example","उदाहरण"],["practice ladder","अभ्यास क्रम"],["practice","अभ्यास"],["period","आवर्तकाल"],["real","वास्तविक"],["undefined","अपरिभाषित"]];
+ function tr(v){if(typeof v!=='string')return v;pairs.forEach(function(p){var esc=p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&');v=v.replace(new RegExp('\\b'+esc+'\\b','gi'),p[1]);});return v;}
+ if(c.blurb)c.blurb.hi=tr(c.blurb.hi);
+ (c.formulas||[]).forEach(function(f){if(f[0]&&typeof f[0]==='object')f[0].hi=tr(f[0].hi);});
+ (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
+ if(c.rev)c.rev.hi=tr(c.rev.hi);
+ (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
+})();
