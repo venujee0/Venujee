@@ -3,11 +3,11 @@ var CLS=ctx.CLS,SUBJ=ctx.SUBJ,U=ctx.U,MOTIF=ctx.MOTIF,BRAND=ctx.BRAND,lang=ctx.l
 function formatMathHTML(value){
  var s=String(value==null?'':value);
  /* Common algebraic fractions render as numerator over denominator. */
- s=s.replace(/([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\\([^()<>]+\\))\\s*\\/\\s*([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\\([^()<>]+\\))/g,function(_,n,d){
+ s=s.replace(/([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))\s*\/\s*([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))/g,function(_,n,d){
    return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
  });
  /* Explicit subscripts: relative positions, velocities, accelerations and voltage labels. */
- s=s.replace(/\\b([A-Za-z])_([A-Za-z0-9]+)\\b/g,'$1<sub>$2</sub>');
+ s=s.replace(/\b([A-Za-z])_([A-Za-z0-9]+)\b/g,'$1<sub>$2</sub>');
  return s;
 }
 function coverHTML(cls,lg,href,sub){
