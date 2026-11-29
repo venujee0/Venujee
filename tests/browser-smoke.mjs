@@ -250,7 +250,7 @@ try {
     const tableHost=document.createElement("div");tableHost.innerHTML=valueTable;
     if (tableHost.querySelectorAll("tbody tr").length!==17 || !tableHost.querySelector(".trig-values-scroll")) throw new Error("Full-cycle trig table is not rendered as a scrollable 17-row table");
     const trig=window.VENU_DG.math3_six_functions("hi");
-    if ((trig.match(/<svg/g)||[]).length!==6 || !trig.includes("π/2") || !trig.includes("3π/2") || !trig.includes("stroke-dasharray=\"6 5\"")) throw new Error("Chapter 3 six-graph atlas is missing key angle ticks or asymptotes");
+    if ((trig.match(/<svg/g)||[]).length!==6 || !trig.includes("π/2") || !trig.includes("3π/2") || !trig.includes("x (रेडियन)") || !trig.includes("stroke-dasharray=\"6 5\"")) throw new Error("Chapter 3 six-graph atlas is missing radian axis labels, key angle ticks or asymptotes");
     const locus=window.VENU_DG.math4_locus("hi");
     if (!locus.includes('r="80"') || !locus.includes("दोनों अक्षों का पैमाना समान")) throw new Error("Chapter 4 locus circle is not drawn to equal scale");
 
