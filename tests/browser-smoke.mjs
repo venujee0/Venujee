@@ -18,8 +18,9 @@ try {
   if (await page.locator("#app .hero h1").count()) throw new Error("Home page is visible before login");
   await page.goto(baseURL + "#mock", { waitUntil: "domcontentloaded" });
   await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 15000 });
-  if (!(await page.locator("#venu-auth-message").innerText()).includes("login zaroori")) {
-    throw new Error("Protected Mock Test route did not explain that login is required");
+  const authNotice = await page.locator("#venu-auth-message").innerText();
+  if (!/Sign in with your account to access Mock Tests and PYQs|मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें/.test(authNotice)) {
+    throw new Error("Protected Mock Test route did not show the account-login notice");
   }
 
   // Optional authenticated browser run. Supply a dedicated test account in CI secrets.
