@@ -423,6 +423,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-03-trigonometric-functions/visuals.js",
   "src/classes/class-11/mathematics/chapter-04-complex-numbers-quadratic-equations/visuals.js",
   "src/classes/class-11/mathematics/chapter-05-linear-inequalities/visuals.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/visuals.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
