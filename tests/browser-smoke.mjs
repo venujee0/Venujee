@@ -175,7 +175,7 @@ try {
       }
       if (id !== "maths-sets" && (!c.formulas.length || c.examples.length < 4)) throw new Error(id + ": formula sheet or solved examples missing");
       if (id !== "maths-sets" && (c.examples.filter(e=>e.lv==="main").length < 2 || c.examples.filter(e=>e.lv==="adv").length < 2)) throw new Error(id + ": JEE Main and Advanced solved examples are incomplete");
-      if (id !== "maths-sets" && c.sections.slice(-3).some(s => !s.d3 || !s.cap3 || !s.cap3.en || !s.cap3.hi)) throw new Error(id + ": advanced topic is missing its bilingual 3D caption");
+      if (id !== "maths-sets" && c.sections.some(s => s.d3 && (!s.cap3 || !s.cap3.en || !s.cap3.hi))) throw new Error(id + ": a useful 3D model is missing its bilingual caption");
       const graphChecks = {
         "maths-relations-functions": ["math2_graphs", "y = x²"],
         "maths-trigonometric-functions": ["math3_six_functions", "sin x"],
@@ -189,6 +189,13 @@ try {
       }
       if (id !== "maths-sets" && c.sections.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
       if (id !== "maths-sets" && c.sections.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
+      if (id === "maths-trigonometric-functions") {
+        const six = window.VENU_DG.math3_six_functions("hi");
+        if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
+        const table = window.VENU_DG.math3_standard_values("hi");
+        for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table.includes(label)) throw new Error("Standard-angle table missing " + label);
+        if (c.sections.slice(-3).some(s => s.d3)) throw new Error("Unnecessary 3D models remain on abstract trigonometry topics");
+      }
       result.push({id, topics:c.sections.length, diagrams:new Set(keys).size, models:c.sections.filter(s=>s.d3).length});
     }
     return result;
@@ -204,7 +211,7 @@ try {
     window.mount3d(audit);
     return {expected:sections.length, mounted:audit.querySelectorAll("canvas.d3c").length, expectedSliders:sections.reduce((n,s)=>n+(window.VENU_D3[s.d3].params||[]).length,0), mountedSliders:audit.querySelectorAll("input[type=range][data-k]").length};
   });
-  if (mathModels.mounted !== mathModels.expected || mathModels.expected < 12 || mathModels.mountedSliders !== mathModels.expectedSliders) throw new Error("Maths 3D models or sliders failed to mount: " + JSON.stringify(mathModels));
+  if (mathModels.mounted !== mathModels.expected || mathModels.expected < 9 || mathModels.mountedSliders !== mathModels.expectedSliders) throw new Error("Maths 3D models or sliders failed to mount: " + JSON.stringify(mathModels));
   await page.waitForTimeout(700);
   const paintedMathModels = await page.evaluate(() => {
     const canvases = Array.from(document.querySelectorAll("#venu-maths-visual-audit canvas.d3c"));
