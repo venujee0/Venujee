@@ -15,7 +15,8 @@ function formatMathHTML(value){
   });
   s=s.replace(/(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)\s*\/\s*(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)(?!\s*\()/g,function(_,n,d){
    /* Keep standard physical units inline rather than stacking them as fractions. */
-   if(/^(km|cm|mm|m|kg|g|mg|N|J|W|Pa|Hz|A|V|s|min|h|mol|rad)$/i.test(n) && /^(s|min|h|kg|mol|K)$/i.test(d))return n+'/'+d;
+   if(/^(and|or|either|neither|etc)$/i.test(n) || /^(and|or|either|neither|etc)$/i.test(d))return n+'/'+d;
+   if(/^(km|cm|mm|m|kg|g|mg|N|J|W|Pa|Hz|A|V|s|min|h|mol|rad|L|mL|dL|dm3|cm3|m3|M)$/i.test(n) && /^(s|min|h|kg|mol|K|L|mL|dL|dm3|cm3|m3)$/i.test(d))return n+'/'+d;
    return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
   });
   s=s.replace(/\b([A-Za-z])_\{([A-Za-z0-9]+)\}/g,'$1<sub>$2</sub>');
