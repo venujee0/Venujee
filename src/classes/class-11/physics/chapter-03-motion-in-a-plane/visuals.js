@@ -20,10 +20,14 @@ ch.sections.forEach(function(s){
   s.dg='vectorcomponents2d';s.d3='vectorops';
   s.cap=B('Resolve a vector into perpendicular x- and y-components; their vector sum reconstructs the original.','सदिश को परस्पर लंबवत x और y घटकों में बाँटें; उनका सदिश योग मूल सदिश देता है।');
   s.cap3=B('Change the components and observe the original vectors and resultant against the x, y and z axes.','घटक बदलें और x, y तथा z अक्षों के सापेक्ष मूल सदिश तथा परिणामी देखें।');
- }else if(/triangle law|parallelogram law|vector subtraction/i.test(t)){
+ }else if(/triangle law|parallelogram law/i.test(t)){
   s.dg='vector2d';s.d3='vectorops';
   s.cap=B('The head-to-tail construction gives the resultant; subtraction is addition of the reversed vector.','सिरा-से-पूँछ विधि से परिणामी मिलता है; घटाव में दूसरे सदिश का उलटा जोड़ते हैं।');
   s.cap3=B('Change both vectors and compare A, B and A + B in the coordinate frame.','दोनों सदिश बदलकर निर्देशांक तंत्र में A, B और A + B की तुलना करें।');
+ }else if(/vector subtraction/i.test(t)){
+  s.dg='vectorSubtraction2d';s.d3='vectorsub3d';
+  s.cap=B('Vector subtraction is addition of the reversed vector: A − B = A + (−B).','सदिश घटाव, उलटे सदिश को जोड़ना है: A − B = A + (−B)।');
+  s.cap3=B('The green arrow is −B drawn from the tip of A; the gold arrow is the resultant A − B.','हरा तीर A के सिरे से खींचा गया −B है; सुनहरा तीर परिणामी A − B है।');
  }else if(/dot product/i.test(t)){
   s.dg='dotproduct2d';s.d3='dotproduct3d';
   s.cap=B('The dot product equals the magnitude of A multiplied by the projection of B along A: A · B = AB cos θ.','अदिश गुणनफल A के परिमाण और A की दिशा में B के प्रक्षेप का गुणनफल है: A · B = AB cos θ।');
@@ -49,9 +53,9 @@ ch.sections.forEach(function(s){
   s.cap=B('The projectile follows a parabola; horizontal velocity stays constant while vertical velocity changes by g.','प्रक्षेप्य परवलयाकार पथ पर चलता है; क्षैतिज वेग स्थिर रहता है और ऊर्ध्वाधर वेग g से बदलता है।');
   s.cap3=B('The axes meet at the launch point. Change speed and angle to inspect the path, range and maximum height.','अक्ष प्रक्षेपण बिंदु पर मिलते हैं। चाल और कोण बदलकर पथ, परास और अधिकतम ऊँचाई देखें।');
  }else if(/relative velocity/i.test(t)){
-  s.dg='vector2d';s.d3='vectorops';
+  s.dg='vectorSubtraction2d';s.d3='vectorsub3d';
   s.cap=B('Relative velocity is a vector difference: v_AB = v_A − v_B.','सापेक्ष वेग सदिश अंतर है: v_AB = v_A − v_B।');
-  s.cap3=B('Compare the two velocity vectors in the same coordinate frame; reverse B to form the relative-velocity difference.','एक ही निर्देशांक तंत्र में दोनों वेग सदिशों की तुलना करें; सापेक्ष वेग का अंतर बनाने के लिए B को उलटें।');
+  s.cap3=B('The green arrow is −v_B drawn from the tip of v_A; the gold arrow is v_AB = v_A − v_B.','हरा तीर v_A के सिरे से खींचा गया −v_B है; सुनहरा तीर v_AB = v_A − v_B है।');
  }else if(/uniform circular|circular motion/i.test(t)){
   s.dg='circular2d';s.d3='circular3d';
   s.cap=B('Velocity is tangent to the circular path; centripetal acceleration points toward the centre.','वेग वृत्तीय पथ की स्पर्शरेखा पर होता है; अभिकेन्द्रीय त्वरण केंद्र की ओर होता है।');
