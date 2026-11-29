@@ -87,3 +87,13 @@ DG.math5_test_points=function(l){return oldt(l).replace('M100 80L260 300L660 300
  qs.forEach(function(e){ch.examples.push({lv:e.lv,q:{en:e.q,hi:e.qh},a:{en:e.a,hi:e.ah}})});
  ch.formulas.forEach(function(f,i){var names=['ऋणात्मक संख्या से गुणा/भाग','अंतराल संकेत','सीमा रेखा','अर्ध-तल की जाँच','निकाय का साझा हल'];if(f[0]&&typeof f[0]==='object')f[0].hi=names[i]||f[0].hi;});
 })();
+
+
+// Final QA repair: replace decorative, ungrounded polygons with explicit inequality systems.
+(function(){
+ var ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-linear-inequalities';});
+ if(ch){ch.sections.forEach(function(s){delete s.d3;delete s.cap3;});}
+ var DG=window.VENU_DG;
+ DG.math5_systemcases=function(lang){var h=lang==='hi';return '<div class="inequality-cases"><svg class="diagram2d" viewBox="0 0 720 300" role="img" aria-label="'+(h?'संगत सीमित क्षेत्र':'Bounded feasible region')+'"><rect x="8" y="5" width="704" height="290" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="27" text-anchor="middle" font-size="19" font-weight="700">'+(h?'उदाहरण: सीमित संगत क्षेत्र':'Example: bounded feasible region')+'</text><path d="M100 250H650M100 270V48" stroke="#334155" stroke-width="2"/><path d="M100 200L500 50L500 250L100 250Z" fill="#bfdbfe" fill-opacity=".45"/><path d="M100 200L500 50M100 250H500M500 50V250" fill="none" stroke="#2563eb" stroke-width="3"/><text x="520" y="70" font-size="13">x+y≤4</text><text x="520" y="238" font-size="13">x≤4</text><text x="360" y="280" text-anchor="middle" font-size="12">'+(h?'उदाहरणात्मक क्षेत्र: x≥0, y≥0, x+y≤4, x≤4':'Illustrative constraints: x≥0, y≥0, x+y≤4, x≤4')+'</text></svg></div>'};
+ DG.math5_regions=function(lang){var h=lang==='hi';return '<svg class="diagram2d" viewBox="0 0 720 380" role="img" aria-label="'+(h?'दो असमिकाओं का साझा क्षेत्र':'Common region of two inequalities')+'"><rect x="8" y="8" width="704" height="364" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="28" text-anchor="middle" font-size="19">'+(h?'दो असमिकाओं का साझा क्षेत्र':'Common solution of two inequalities')+'</text><path d="M80 315H650M100 340V55" stroke="#334155" stroke-width="2"/><path d="M100 275L500 75" stroke="#2563eb" stroke-width="3"/><path d="M100 235L500 75" stroke="#0d9488" stroke-width="3" stroke-dasharray="7 5"/><path d="M100 315L100 235L500 75L500 315Z" fill="#bfdbfe" fill-opacity=".45"/><text x="505" y="80" font-size="13">x+y≤4</text><text x="505" y="105" font-size="13">y&gt;x+1</text><text x="360" y="355" text-anchor="middle" font-size="12">'+(h?'ठोस सीमा शामिल, खंडित सीमा शामिल नहीं; साझा भाग नीला है':'Solid boundary included; dashed boundary excluded; blue is the overlap')+'</text></svg>'};
+})();
