@@ -57,7 +57,7 @@ service cloud.firestore {
 
     match /feedback/{feedbackId} {
       allow read: if true;
-      allow create: if signedIn()
+      allow create: if signedIn() && !isGuest()
         && request.resource.data.keys().hasAll(['uid','message','name','class','loginMethod','createdAt'])
         && request.resource.data.keys().hasOnly(['uid','message','name','class','loginMethod','createdAt'])
         && request.resource.data.uid == request.auth.uid
