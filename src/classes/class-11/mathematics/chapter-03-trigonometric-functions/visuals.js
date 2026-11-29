@@ -224,3 +224,33 @@ var d='',open=false,N=1400;for(var j=0;j<=N;j++){var xx=2*Math.PI*j/N,v=s.fn(xx)
 out+='<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/><text x="360" y="314" text-anchor="middle" font-size="12">'+(h?'लाल खंडित रेखाएँ ऊर्ध्वाधर अनंतस्पर्शी हैं।':'Red dashed lines are vertical asymptotes.')+'</text></svg>';});
 out+='</div>';return out;};DG.math3_sixgraphs=DG.math3_six_functions;
 })();
+
+
+// Final QA repair: unit circle is 2D; add key-point labels and axis ticks to six function graphs.
+(function(){
+ var ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-trigonometric-functions';});
+ if(ch){ch.sections.forEach(function(s){delete s.d3;delete s.cap3;});}
+ var DG=window.VENU_DG;
+ var specs=[
+  {n:'sin x',hi:'ज्या फलन',f:Math.sin,p:'2π',r:'[−1,1]',d:'R',a:[],pts:[[0,0],[Math.PI/2,1],[Math.PI,0],[3*Math.PI/2,-1],[2*Math.PI,0]]},
+  {n:'cos x',hi:'कोज्या फलन',f:Math.cos,p:'2π',r:'[−1,1]',d:'R',a:[],pts:[[0,1],[Math.PI/2,0],[Math.PI,-1],[3*Math.PI/2,0],[2*Math.PI,1]]},
+  {n:'tan x',hi:'स्पर्शज्या फलन',f:Math.tan,p:'π',r:'R',d:'x ≠ π/2+kπ',a:[Math.PI/2,3*Math.PI/2],pts:[[0,0],[Math.PI,0],[2*Math.PI,0]]},
+  {n:'cot x',hi:'कोटिस्पर्शज्या फलन',f:function(x){return 1/Math.tan(x)},p:'π',r:'R',d:'x ≠ kπ',a:[0,Math.PI,2*Math.PI],pts:[[Math.PI/2,0],[3*Math.PI/2,0]]},
+  {n:'sec x',hi:'छेदज्या फलन',f:function(x){return 1/Math.cos(x)},p:'2π',r:'(−∞,−1]∪[1,∞)',d:'x ≠ π/2+kπ',a:[Math.PI/2,3*Math.PI/2],pts:[[0,1],[Math.PI,-1],[2*Math.PI,1]]},
+  {n:'cosec x',hi:'कोटिछेदज्या फलन',f:function(x){return 1/Math.sin(x)},p:'2π',r:'(−∞,−1]∪[1,∞)',d:'x ≠ kπ',a:[0,Math.PI,2*Math.PI],pts:[[Math.PI/2,1],[3*Math.PI/2,-1]]}
+ ];
+ DG.math3_six_functions=function(lang){
+  var h=lang==='hi',out='<div class="trig-graph-atlas">';
+  specs.forEach(function(s){
+   var L=86,R=670,Y0=160,top=64,bottom=260,X=function(x){return L+x/(2*Math.PI)*(R-L)},Y=function(y){return Y0-y*42},d='',pen=false;
+   for(var i=0;i<=1000;i++){var x=2*Math.PI*i/1000,y=s.f(x);if(!isFinite(y)||Math.abs(y)>2.35){pen=false;continue;}var px=X(x),py=Y(y);d+=(pen?'L':'M')+px.toFixed(1)+' '+py.toFixed(1)+' ';pen=true;}
+   out+='<svg class="diagram2d" viewBox="0 0 720 320" role="img" aria-label="'+(h?s.hi+' का आलेख':s.n+' graph')+'"><rect x="6" y="5" width="708" height="310" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="27" text-anchor="middle" font-size="21" font-weight="700">'+(h?s.hi:s.n+' graph')+'</text><text x="360" y="47" text-anchor="middle" font-size="12">'+(h?'प्रांत: '+s.d+' · परिसर: '+s.r+' · आवर्तकाल: '+s.p:'Domain: '+s.d+' · Range: '+s.r+' · Period: '+s.p)+'</text><path d="M'+L+' '+Y0+'H'+R+' M'+L+' '+top+'V'+bottom+'" stroke="#334155" stroke-width="2"/>';
+   [-2,-1,0,1,2].forEach(function(v){var yy=Y(v);out+='<path d="M'+(L-4)+' '+yy+'H'+(L+4)+'" stroke="#64748b"/><text x="72" y="'+(yy+4)+'" text-anchor="end" font-size="11">'+v+'</text>';});
+   [0,Math.PI/2,Math.PI,3*Math.PI/2,2*Math.PI].forEach(function(v,i){var xx=X(v);out+='<path d="M'+xx+' '+(Y0-4)+'V'+(Y0+4)+'" stroke="#334155"/><text x="'+xx+'" y="287" text-anchor="middle" font-size="13">'+['0','π/2','π','3π/2','2π'][i]+'</text>';});
+   s.a.forEach(function(v){var xx=X(v);out+='<path d="M'+xx+' '+top+'V'+bottom+'" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5"/>';});
+   out+='<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.4"/>';
+   s.pts.forEach(function(pt){var xx=X(pt[0]),yy=Y(pt[1]);out+='<circle cx="'+xx+'" cy="'+yy+'" r="4.5" fill="#d97706"/><text x="'+(xx+5)+'" y="'+(yy-8)+'" font-size="11">('+(['0','π/2','π','3π/2','2π'][Math.round(pt[0]/(Math.PI/2))]||'')+','+pt[1]+')</text>';});
+   out+='<text x="682" y="'+(Y0+4)+'" font-size="12">x</text><text x="'+(L+8)+'" y="'+(top-5)+'" font-size="12">y</text><text x="360" y="307" text-anchor="middle" font-size="11">'+(h?'लाल खंडित रेखाएँ अपरिभाषित बिंदुओं पर अनंतस्पर्शी हैं':'Red dashed lines mark vertical asymptotes')+'</text></svg>';
+  });out+='</div>';return out;
+ };
+})();
