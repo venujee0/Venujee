@@ -4,46 +4,57 @@ var ch=(window.VENU_CHAPTERS_DATA||[]).filter(function(x){return x.id==='physics
 if(!ch)return;
 var B=function(en,hi){return {en:en,hi:hi};};
 ch.sections.forEach(function(s){
- var title=s.h&&s.h.en||'';
- delete s.dg;delete s.d3;
- if(/scalars and vectors/i.test(title)){
+ var t=s.h&&s.h.en||'';
+ delete s.dg;delete s.d3;delete s.cap;delete s.cap3;
+ if(/scalars and vectors/i.test(t)){
   s.dg='scalarvector2d';
-  s.cap=B('A scalar has magnitude only; a vector has both magnitude and direction.','अदिश में केवल परिमाण होता है; सदिश में परिमाण और दिशा दोनों होते हैं।');
- }else if(/types of vectors/i.test(title)){
+  s.cap=B('A scalar has magnitude only; a vector has magnitude and direction.','अदिश में केवल परिमाण होता है; सदिश में परिमाण और दिशा दोनों होते हैं।');
+ }else if(/vector representation/i.test(t)){
+  s.dg='vectorcomponents2d';s.d3='vectorops';
+  s.cap=B('A vector is represented by an arrow: its length gives magnitude and its arrowhead gives direction.','सदिश को तीर से दिखाते हैं: तीर की लंबाई परिमाण और नोक दिशा बताती है।');
+  s.cap3=B('The coordinate axes show the components of each vector and the resultant in one common frame.','निर्देशांक अक्ष एक ही निर्देश तंत्र में प्रत्येक सदिश के घटक और परिणामी दिखाते हैं।');
+ }else if(/types of vectors/i.test(t)){
   s.dg='vectorTypes2d';
-  s.cap=B('Compare equal, parallel and opposite vectors; a zero vector has zero magnitude.','समान, समांतर और विपरीत सदिशों की तुलना करें; शून्य सदिश का परिमाण शून्य होता है।');
- }else if(/dot product/i.test(title)){
+  s.cap=B('Equal vectors have equal magnitude and direction; opposite vectors have equal magnitude and reverse directions.','समान सदिशों का परिमाण और दिशा समान होते हैं; विपरीत सदिशों का परिमाण समान और दिशाएँ उलटी होती हैं।');
+ }else if(/components of a vector|unit vectors|resolution along/i.test(t)){
+  s.dg='vectorcomponents2d';s.d3='vectorops';
+  s.cap=B('Resolve a vector into perpendicular x- and y-components; their vector sum reconstructs the original.','सदिश को परस्पर लंबवत x और y घटकों में बाँटें; उनका सदिश योग मूल सदिश देता है।');
+  s.cap3=B('Change the components and observe the original vectors and resultant against the x, y and z axes.','घटक बदलें और x, y तथा z अक्षों के सापेक्ष मूल सदिश तथा परिणामी देखें।');
+ }else if(/triangle law|parallelogram law|vector subtraction/i.test(t)){
+  s.dg='vector2d';s.d3='vectorops';
+  s.cap=B('The head-to-tail construction gives the resultant; subtraction is addition of the reversed vector.','सिरा-से-पूँछ विधि से परिणामी मिलता है; घटाव में दूसरे सदिश का उलटा जोड़ते हैं।');
+  s.cap3=B('Change both vectors and compare A, B and A + B in the coordinate frame.','दोनों सदिश बदलकर निर्देशांक तंत्र में A, B और A + B की तुलना करें।');
+ }else if(/dot product/i.test(t)){
   s.dg='dotproduct2d';s.d3='dotproduct3d';
-  s.cap=B('The dot product uses the projection of one vector on the other: A · B = AB cos θ.','अदिश गुणनफल में एक सदिश का दूसरे पर प्रक्षेप लेते हैं: A · B = AB cos θ।');
-  s.cap3=B('Change the magnitudes and angle. The gold segment shows the projection and the HUD gives the scalar dot product.','परिमाण और कोण बदलें। सुनहरा भाग प्रक्षेप दिखाता है और HUD अदिश गुणनफल बताता है।');
- }else if(/cross product/i.test(title)){
+  s.cap=B('The dot product equals the magnitude of A multiplied by the projection of B along A: A · B = AB cos θ.','अदिश गुणनफल A के परिमाण और A की दिशा में B के प्रक्षेप का गुणनफल है: A · B = AB cos θ।');
+  s.cap3=B('The gold segment is the projection of B onto A; change magnitudes and θ to see the dot product change.','सुनहरा भाग A पर B का प्रक्षेप है; परिमाण और θ बदलकर अदिश गुणनफल में परिवर्तन देखें।');
+ }else if(/cross product/i.test(t)){
   s.dg='crossproduct2d';s.d3='crossproduct3d';
-  s.cap=B('The cross product is perpendicular to the plane of A and B; its direction follows the right-hand rule.','सदिश गुणनफल A और B के तल के लंबवत होता है; इसकी दिशा दाएँ हाथ के नियम से मिलती है।');
-  s.cap3=B('Rotate B through 0°–360°. The resultant A × B changes between +z and −z according to the right-hand rule.','B को 0°–360° तक घुमाएँ। दाएँ हाथ के नियम के अनुसार A × B की दिशा +z और −z में बदलती है।');
- }else if(/projectile|horizontal projection/i.test(title)){
+  s.cap=B('The cross product is perpendicular to the plane of A and B; use the right-hand rule for its direction.','सदिश गुणनफल A और B के तल के लंबवत होता है; दिशा के लिए दाएँ हाथ का नियम लगाएँ।');
+  s.cap3=B('Rotate B through 0°–360°; the normal vector changes direction according to the right-hand rule.','B को 0°–360° घुमाएँ; अभिलंब सदिश की दिशा दाएँ हाथ के नियम के अनुसार बदलती है।');
+ }else if(/position, velocity and acceleration/i.test(t)){
+  s.dg='vectorcomponents2d';s.d3='vectorops';
+  s.cap=B('Position, velocity and acceleration are vectors; their directions are shown relative to the coordinate axes.','स्थिति, वेग और त्वरण सदिश हैं; उनकी दिशाएँ निर्देशांक अक्षों के सापेक्ष दिखाई गई हैं।');
+  s.cap3=B('Observe vector components in a common coordinate frame; the z-axis is shown separately for spatial orientation.','एक ही निर्देशांक तंत्र में सदिश घटक देखें; स्थानिक दिशा के लिए z-अक्ष अलग दिखाया गया है।');
+ }else if(/two-dimensional motion/i.test(t)){
   s.dg='projectile2d';s.d3='vectorplane';
-  s.cap=B('Resolve the launch velocity into horizontal and vertical components; the path is parabolic.','प्रक्षेपण वेग को क्षैतिज और ऊर्ध्वाधर घटकों में बाँटें; पथ परवलयाकार होता है।');
-  s.cap3=B('The launch point is the origin. Change speed and angle to see the trajectory, range and maximum height in the same coordinate plane.','प्रक्षेपण बिंदु मूल बिंदु है। चाल और कोण बदलकर उसी निर्देशांक तल में पथ, परास और अधिकतम ऊँचाई देखें।');
- }else if(/uniform circular|circular motion/i.test(title)){
+  s.cap=B('Horizontal and vertical motions are independent; gravity changes only the vertical velocity.','क्षैतिज और ऊर्ध्वाधर गतियाँ स्वतंत्र हैं; गुरुत्व केवल ऊर्ध्वाधर वेग बदलता है।');
+  s.cap3=B('The launch point is the origin; the trajectory stays in the vertical x-y plane.','प्रक्षेपण बिंदु मूल बिंदु है; पथ ऊर्ध्वाधर x-y तल में रहता है।');
+ }else if(/projectile/i.test(t)){
+  s.dg='projectile2d';s.d3='vectorplane';
+  s.cap=B('The projectile follows a parabola; horizontal velocity stays constant while vertical velocity changes by g.','प्रक्षेप्य परवलयाकार पथ पर चलता है; क्षैतिज वेग स्थिर रहता है और ऊर्ध्वाधर वेग g से बदलता है।');
+  s.cap3=B('The axes meet at the launch point. Change speed and angle to inspect the path, range and maximum height.','अक्ष प्रक्षेपण बिंदु पर मिलते हैं। चाल और कोण बदलकर पथ, परास और अधिकतम ऊँचाई देखें।');
+ }else if(/relative velocity/i.test(t)){
+  s.dg='vector2d';s.d3='vectorops';
+  s.cap=B('Relative velocity is a vector difference: v_AB = v_A − v_B.','सापेक्ष वेग सदिश अंतर है: v_AB = v_A − v_B।');
+  s.cap3=B('Compare the two velocity vectors in the same coordinate frame; reverse B to form the relative-velocity difference.','एक ही निर्देशांक तंत्र में दोनों वेग सदिशों की तुलना करें; सापेक्ष वेग का अंतर बनाने के लिए B को उलटें।');
+ }else if(/uniform circular|circular motion/i.test(t)){
   s.dg='circular2d';s.d3='circular3d';
-  s.cap=B('Velocity is tangent to the circle; centripetal acceleration points toward the centre.','वेग वृत्त की स्पर्शरेखा पर और अभिकेन्द्रीय त्वरण केंद्र की ओर होता है।');
-  s.cap3=B('The circular path lies in the x-z plane. Tangential velocity follows the tangent to the path and centripetal acceleration points inward.','वृत्तीय पथ x-z तल में है। स्पर्शरेखीय वेग पथ की स्पर्शरेखा की दिशा में और अभिकेन्द्रीय त्वरण केंद्र की ओर है।');
- }else if(/relative velocity/i.test(title)){
-  s.dg='vector2d';s.d3='vectorops';
-  s.cap=B('Resolve both velocities into components, then subtract vectorially to obtain relative velocity.','दोनों वेगों को घटकों में बाँटकर सदिश रूप से घटाएँ और सापेक्ष वेग पाएँ।');
-  s.cap3=B('Adjust both velocity vectors. The resultant model shows vector addition; reverse the second vector to represent subtraction.','दोनों वेग सदिश बदलें। परिणामी मॉडल सदिश जोड़ दिखाता है; दूसरे सदिश की दिशा उलटकर घटाव समझें।');
- }else if(/vector addition|parallelogram law|vector subtraction/i.test(title)){
-  s.dg='vector2d';s.d3='vectorops';
-  s.cap=B('Use the head-to-tail triangle or parallelogram construction to obtain the resultant vector.','परिणामी सदिश पाने के लिए सिरा-से-पूँछ त्रिभुज या समांतर चतुर्भुज विधि अपनाएँ।');
-  s.cap3=B('Change the x and y components of A and B. Observe both vectors and their resultant in the same plane.','A और B के x तथा y घटक बदलें। उसी तल में दोनों सदिश और उनका परिणामी देखें।');
- }else if(/components|unit vectors|resolution|vector representation|position, velocity and acceleration/i.test(title)){
-  s.dg='vectorcomponents2d';s.d3='vectorops';
-  s.cap=B('Resolve the vector into x and y components; the components add to reproduce the original vector.','सदिश को x और y घटकों में बाँटें; दोनों घटकों का योग मूल सदिश देता है।');
-  s.cap3=B('Move the components of A and B and observe the resultant in the coordinate plane.','A और B के घटक बदलें और निर्देशांक तल में परिणामी देखें।');
+  s.cap=B('Velocity is tangent to the circular path; centripetal acceleration points toward the centre.','वेग वृत्तीय पथ की स्पर्शरेखा पर होता है; अभिकेन्द्रीय त्वरण केंद्र की ओर होता है।');
+  s.cap3=B('The circular path lies in one plane; tangential velocity and inward centripetal acceleration are shown at the moving point.','वृत्तीय पथ एक तल में है; गतिमान बिंदु पर स्पर्शरेखीय वेग और अंदर की ओर अभिकेन्द्रीय त्वरण दिखाए गए हैं।');
  }else{
-  s.dg='vectorcomponents2d';s.d3='vectorops';
-  s.cap=B('Use the coordinate axes to identify vector direction and components.','सदिश की दिशा और घटक पहचानने के लिए निर्देशांक अक्षों का उपयोग करें।');
-  s.cap3=B('Explore the x and y components of vectors in the coordinate plane.','निर्देशांक तल में सदिशों के x और y घटकों को समझें।');
+  s.dg='vectorcomponents2d';
+  s.cap=B('Use the labelled axes to read vector direction and components.','सदिश की दिशा और घटक पढ़ने के लिए नामांकित अक्षों का उपयोग करें।');
  }
 });
 })();
