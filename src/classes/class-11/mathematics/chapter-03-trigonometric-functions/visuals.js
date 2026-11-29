@@ -81,3 +81,20 @@ ch.examples.slice(0,4).forEach(function(e,i){e.q.hi=old[i][0];e.a.hi=old[i][1]})
 
 /* Attach the chapter's interactive 3D model to every advanced subtopic. */
 (function(){var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='maths-trigonometric-functions';})[0];if(!ch)return;ch.sections.slice(-3).forEach(function(s){s.d3='math3unitcircle';s.cap3={en:'Interactive 3D unit-circle model for trigonometric functions',hi:'त्रिकोणमितीय फलनों का घूर्णनशील 3D एकक वृत्त मॉडल'};});})();
+
+
+/* Draw mathematically sampled curves; break at every trigonometric asymptote. */
+(function(){'use strict';var DG=window.VENU_DG,old=DG.math3_six_functions;
+DG.math3_six_functions=function(l){var h=l==='hi',names=['sin x','cos x','tan x','cot x','sec x','cosec x'],props=h?['प्रांत R · परिसर [−1,1] · आवर्त 2π','प्रांत R · परिसर [−1,1] · आवर्त 2π','x=π/2+kπ पर अपरिभाषित · आवर्त π','x=kπ पर अपरिभाषित · आवर्त π','परिसर (−∞,−1]∪[1,∞)','परिसर (−∞,−1]∪[1,∞)']:['Domain R · Range [−1,1] · Period 2π','Domain R · Range [−1,1] · Period 2π','Undefined at π/2+kπ · Period π','Undefined at kπ · Period π','Range (−∞,−1]∪[1,∞)','Range (−∞,−1]∪[1,∞)'];
+var f=[Math.sin,Math.cos,Math.tan,function(x){return 1/Math.tan(x)},function(x){return 1/Math.cos(x)},function(x){return 1/Math.sin(x)}];
+var out='<svg class="diagram2d" viewBox="0 0 720 390" role="img" aria-label="'+(h?'छह त्रिकोणमितीय फलनों के सही नाम सहित आलेख':'Accurately sampled graphs of all six trigonometric functions')+'"><rect x="8" y="8" width="704" height="374" rx="14" fill="#fff" stroke="#cbd5e1"/><text x="360" y="28" text-anchor="middle" font-size="19" font-weight="700">'+(h?'छह त्रिकोणमितीय फलनों के आलेख':'Graphs of the six trigonometric functions')+'</text>';
+for(var i=0;i<6;i++){var x=(i%2)*350+12,y=Math.floor(i/2)*112+45,w=336,hh=104,x0=x+168,y0=y+53,scale=25;
+out+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+hh+'" rx="8" fill="#f8fafc" stroke="#cbd5e1"/><text x="'+(x+10)+'" y="'+(y+18)+'" font-size="15" font-weight="700">'+names[i]+'</text><text x="'+(x+10)+'" y="'+(y+99)+'" font-size="10">'+props[i]+'</text><path d="M'+(x+20)+' '+y0+'H'+(x+w-12)+'M'+x0+' '+(y+25)+'V'+(y+82)+'" stroke="#64748b" stroke-width="1.1"/>';
+var d='',open=false;
+for(var j=0;j<=180;j++){var xx=-Math.PI+2*Math.PI*j/180,v=f[i](xx);if(!isFinite(v)||Math.abs(v)>1.35){open=false;continue;}var px=x+20+(w-32)*j/180,py=y0-v*scale;d+=(open?'L':'M')+px.toFixed(1)+' '+py.toFixed(1)+' ';open=true;}
+out+='<path d="'+d+'" fill="none" stroke="'+['#2563eb','#16a34a','#d97706','#9333ea','#0d9488','#db2777'][i]+'" stroke-width="2.4"/>';
+var singular=i===2?[x0-(w-32)/2,x0+(w-32)/2]:i===3||i===5?[x+20,x0,x+w-12]:i===4?[x0-(w-32)/2,x0+(w-32)/2]:[];
+singular.forEach(function(px){out+='<path d="M'+px+' '+(y+25)+'V'+(y+82)+'" stroke="#dc2626" stroke-dasharray="3 3" opacity=".75"/>'});
+}
+out+='<text x="360" y="382" text-anchor="middle" font-size="11">'+(h?'लाल खंडित रेखाएँ वे मान दिखाती हैं जहाँ फलन अपरिभाषित है।':'Red dashed lines mark values where the function is undefined.')+'</text></svg>';return out;};
+})();

@@ -48,3 +48,7 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
 
 /* Attach the chapter's interactive 3D model to every advanced subtopic. */
 (function(){var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='maths-relations-functions';})[0];if(!ch)return;ch.sections.slice(-3).forEach(function(s){s.d3='math2cartesian';s.cap3={en:'Interactive 3D coordinate model for advanced relations and functions',hi:'उन्नत संबंध एवं फलन का घूर्णनशील 3D निर्देशांक मॉडल'};});})();
+
+
+/* Final coordinate correction: y=x² has its vertex exactly at the origin. */
+(function(){var DG=window.VENU_DG;var old=DG.math2_graphs;DG.math2_graphs=function(l){var s=old(l);return s.replace('Q360 430 530 75','Q360 495 530 75')}})();
