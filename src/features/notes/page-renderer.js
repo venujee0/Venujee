@@ -13,7 +13,7 @@ function formatMathHTML(value){
   s=s.replace(/\\frac\s*\{([^{}]+)\}\s*\{([^{}]+)\}/g,function(_,n,d){
    return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
   });
-  s=s.replace(/(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)\s*\/\s*(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)/g,function(_,n,d){
+  s=s.replace(/(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)\s*\/\s*(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)(?!\s*\()/g,function(_,n,d){
    /* Keep standard physical units inline rather than stacking them as fractions. */
    if(/^(km|cm|mm|m|kg|g|mg|N|J|W|Pa|Hz|A|V|s|min|h|mol|rad)$/i.test(n) && /^(s|min|h|kg|mol|K)$/i.test(d))return n+'/'+d;
    return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
