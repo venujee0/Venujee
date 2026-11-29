@@ -40,6 +40,8 @@ var files=[
   "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/graph3d.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/vectorplane.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/vectorops.js",
+  "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/dotproduct3d.js",
+  "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/crossproduct3d.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/models-3d/circular3d.js",
   "src/classes/class-11/mathematics/chapter-01-sets/models-3d/setelem.js",
   "src/classes/class-11/mathematics/chapter-01-sets/models-3d/numsets.js",
