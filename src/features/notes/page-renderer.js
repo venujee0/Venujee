@@ -3,26 +3,25 @@ var CLS=ctx.CLS,SUBJ=ctx.SUBJ,U=ctx.U,MOTIF=ctx.MOTIF,BRAND=ctx.BRAND,lang=ctx.l
 function formatMathHTML(value){
  var source=String(value==null?'':value);
  if(lang==='hi'){
-  source=source.replace(/\\bO\\s*\\/\\s*H\\b/gi,'लंब/कर्ण').replace(/\\bA\\s*\\/\\s*H\\b/gi,'आधार/कर्ण').replace(/\\bO\\s*\\/\\s*A\\b/gi,'लंब/आधार');
-  source=source.replace(/\\bOpposite\\b/gi,'लंब').replace(/\\bAdjacent\\b/gi,'आधार').replace(/\\bHypotenuse\\b/gi,'कर्ण');
+  source=source.replace(/\bO\s*\/\s*H\b/gi,'लंब/कर्ण').replace(/\bA\s*\/\s*H\b/gi,'आधार/कर्ण').replace(/\bO\s*\/\s*A\b/gi,'लंब/आधार');
+  source=source.replace(/\bOpposite\b/gi,'लंब').replace(/\bAdjacent\b/gi,'आधार').replace(/\bHypotenuse\b/gi,'कर्ण');
  }
- /* Format only text nodes: never rewrite HTML tags, attributes, URLs or existing markup. */
+ /* Format only HTML text nodes: tags, attributes, links and existing markup stay intact. */
  return source.split(/(<\/?[A-Za-z][^>]*>)/g).map(function(part,index){
   if(index%2===1)return part;
   var s=part;
-  /* LaTeX fractions, including grouped numerator/denominator. */
-  s=s.replace(/\\\\frac\\s*\\{([^{}]+)\\}\\s*\\{([^{}]+)\\}/g,function(_,n,d){
+  s=s.replace(/\\frac\s*\{([^{}]+)\}\s*\{([^{}]+)\}/g,function(_,n,d){
    return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
   });
-  /* Common inline fractions such as p/q, (a+b)/(c+d), and 1/2. */
-  s=s.replace(/(\\([^()]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)\\s*\\/\\s*(\\([^()]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)/g,function(_,n,d){
+  s=s.replace(/(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)\s*\/\s*(\([^()]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)/g,function(_,n,d){
+   /* Keep standard physical units inline rather than stacking them as fractions. */
+   if(/^(km|cm|mm|m|kg|g|mg|N|J|W|Pa|Hz|A|V|s|min|h|mol|rad)$/i.test(n) && /^(s|min|h|kg|mol|K)$/i.test(d))return n+'/'+d;
    return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
   });
-  /* Convert plain-text indices and powers to typographic HTML. */
-  s=s.replace(/\\b([A-Za-z])_\\{([A-Za-z0-9]+)\\}/g,'$1<sub>$2</sub>');
-  s=s.replace(/\\b([A-Za-z])_([A-Za-z0-9]+)\\b/g,'$1<sub>$2</sub>');
-  s=s.replace(/\\b([A-Za-z0-9])\\^\\{([^{}]+)\\}/g,'$1<sup>$2</sup>');
-  s=s.replace(/\\b([A-Za-z0-9])\\^([0-9]+|[−-][0-9]+)\\b/g,'$1<sup>$2</sup>');
+  s=s.replace(/\b([A-Za-z])_\{([A-Za-z0-9]+)\}/g,'$1<sub>$2</sub>');
+  s=s.replace(/\b([A-Za-z])_([A-Za-z0-9]+)\b/g,'$1<sub>$2</sub>');
+  s=s.replace(/\b([A-Za-z0-9])\^\{([^{}]+)\}/g,'$1<sup>$2</sup>');
+  s=s.replace(/\b([A-Za-z0-9])\^([0-9]+|[−-][0-9]+)\b/g,'$1<sup>$2</sup>');
   return s;
  }).join('');
 }
