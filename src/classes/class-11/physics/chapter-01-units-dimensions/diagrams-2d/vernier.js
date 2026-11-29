@@ -1,7 +1,7 @@
 (function(){'use strict';var DG=window.VENU_DG;
 DG.vernier=function(l){
  var h=l==='hi',esc=window.VENU_RUNTIME.esc;
- var labels=h?['आंतरिक माप के छोटे जबड़े','बाहरी माप के बड़े जबड़े','मुख्य पैमाना (mm)','चल वर्नियर पैमाना','लॉक स्क्रू','गहराई छड़']:['Inside jaws','Outside jaws','Main scale (mm)','Sliding vernier scale','Lock screw','Depth rod'];
+ var labels=h?['आंतरिक माप के छोटे जबड़े','बाहरी माप के बड़े जबड़े','मुख्य पैमाना (cm)','चल वर्नियर पैमाना','लॉक स्क्रू','गहराई छड़']:['Inside jaws','Outside jaws','Main scale (mm)','Sliding vernier scale','Lock screw','Depth rod'];
  var main='',nums='',v='',vn='',x0=150,step=5,zero=x0+32.7*step;
  for(var i=0;i<=90;i++){var x=x0+i*step,major=i%10===0,mid=i%5===0;main+='<path d="M'+x+' 118v'+(major?25:mid?18:10)+'"/>';if(major)nums+='<text x="'+x+'" y="108" text-anchor="middle">'+(i/10)+'</text>';}
  for(var j=0;j<=10;j++){var x=zero+j*step*.9;v+='<path d="M'+x.toFixed(1)+' 183v'+(j===7?28:17)+'" stroke="'+(j===7?'#dc7a08':'#1d4ed8')+'" stroke-width="'+(j===7?3:1.5)+'"/>';if(j%2===0)vn+='<text x="'+x.toFixed(1)+'" y="222" text-anchor="middle">'+j+'</text>';}
