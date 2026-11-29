@@ -133,3 +133,12 @@ DG.math5_test_points=function(l){return oldt(l).replace('M100 80L260 300L660 300
  if(c.rev)c.rev.hi=tr(c.rev.hi);
  (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
 })();
+
+
+// Additional Hindi glossary coverage for headings, worked explanations and visual captions.
+(function(){var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-linear-inequalities';});if(!c)return;var pairs=[["worked example","हल किया हुआ उदाहरण"],["second worked example","दूसरा हल किया हुआ उदाहरण"],["common trap","सामान्य गलती"],["sign chart","चिह्न सारणी"],["critical points","निर्णायक बिंदु"],["parameter cases","प्राचल के विभिन्न मामले"],["feasibility","संगतता"],["feasible","संगत"],["common solution","साझा हल"],["test point","परीक्षण बिंदु"],["boundary line","सीमा रेखा"],["solid boundary","ठोस सीमा"],["dashed boundary","खंडित सीमा"],["strict inequality","सख्त असमिका"],["non-strict inequality","असख्त असमिका"],["unbounded region","असीमित क्षेत्र"],["empty solution set","रिक्त हल-समुच्चय"],["quadratic inequality","द्विघात असमिका"],["rational inequality","परिमेय असमिका"],["modulus inequality","मापांक असमिका"],["intersection point","प्रतिच्छेद बिंदु"],["vertices","शीर्ष"],["vertex","शीर्ष"],["system of inequalities","असमिकाओं का निकाय"],["parameter","प्राचल"],["overlap","साझा भाग"]];
+ function tr(v){if(typeof v!=='string')return v;pairs.forEach(function(p){var esc=p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&');v=v.replace(new RegExp('\\b'+esc+'\\b','gi'),p[1]);});return v;}
+ (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
+ (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
+ if(c.rev)c.rev.hi=tr(c.rev.hi);
+})();
