@@ -263,7 +263,8 @@ svg text{font-family:inherit}
 .d3bar{display:flex;align-items:center;gap:8px;padding:8px 10px;flex-wrap:wrap;border-top:1px solid var(--line)}
 .btn.sm{min-height:34px;padding:4px 12px;font-size:.85rem}
 .d3hint{color:var(--muted);font-size:.8rem;margin-left:auto}
-.d3pars{padding:2px 12px 10px;display:grid;gap:6px}
+.d3pars{padding:8px 12px 12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+.d3control{min-width:0;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
 .d3p{display:grid;grid-template-columns:minmax(70px,auto) 1fr 3.6em;gap:10px;align-items:center;font-size:.88rem}
 .d3p input{width:100%;accent-color:var(--accent)}
 .d3p output{font-variant-numeric:tabular-nums;color:var(--muted);text-align:right}
