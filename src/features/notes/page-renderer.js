@@ -2,13 +2,13 @@
 var CLS=ctx.CLS,SUBJ=ctx.SUBJ,U=ctx.U,MOTIF=ctx.MOTIF,BRAND=ctx.BRAND,lang=ctx.lang,t=ctx.t,esc=ctx.esc,diagram2D=ctx.diagram2D,DG=ctx.DG,isDone=ctx.isDone,numHref=ctx.numHref;
 function formatMathHTML(value){
  var s=String(value==null?'':value);
- /* Render common algebraic fractions vertically, not as inline a/b text. */
- s=s.replace(/(\\([^()<>]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻]*|[0-9]+)\\s*\\/\\s*(\\([^()<>]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻]*|[0-9]+)/g,function(_,n,d){
+ /* Common simple fractions are displayed as a stacked numerator and denominator. */
+ s=s.replace(/([A-Za-z0-9π√]+)\s*\/\s*([A-Za-z0-9π√]+)/g,function(_,n,d){
    return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
  });
- /* Turn common physics subscripts into real typographic subscripts. */
- s=s.replace(/\\b([xva])_([A-Za-z0-9]+)\\b/g,'$1<sub>$2</sub>');
- s=s.replace(/\\b([xva])([AB])\\b/g,'$1<sub>$2</sub>');
+ /* Convert plain-text vector/relative-motion indices into typographic subscripts. */
+ s=s.replace(/\b([xva])_([A-Za-z0-9]+)\b/g,'$1<sub>$2</sub>');
+ s=s.replace(/\b([xva])([AB])\b/g,'$1<sub>$2</sub>');
  return s;
 }
 function coverHTML(cls,lg,href,sub){
