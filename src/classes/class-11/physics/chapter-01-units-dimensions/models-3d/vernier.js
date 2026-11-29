@@ -51,7 +51,7 @@ D3.vernier={
   S.rod([beamEnd-0.12,0.08,-0.02],[beamEnd+0.42,0.08,-0.02],0.035,'muted');
   S.text([-1.65,1.03,0],T(l,'Inside jaws','आंतरिक जबड़े'),'muted',9,'center',true);
   S.text([-1.65,-1.25,0],T(l,'Outside jaws','बाहरी जबड़े'),'muted',9,'center',true);
-  S.text([0.15,0.60,0.23],T(l,'Main scale (mm)','मुख्य पैमाना (mm)'),'ink',9,'center',true);
+  S.text([0.15,0.60,0.23],T(l,'Main scale (cm)','मुख्य पैमाना (cm)'),'ink',9,'center',true);
   S.text([xm+0.48,-0.64,0.31],T(l,'Vernier scale','वर्नियर पैमाना'),'accent',8,'center',true);
   S.text([xm+0.82,-0.08,0],T(l,'Lock screw','लॉक स्क्रू'),'muted',8,'center',true);
   S.text([2.55,0.34,-0.18],T(l,'Depth rod','गहराई छड़'),'muted',8,'center',true);
