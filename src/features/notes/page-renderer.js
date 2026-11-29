@@ -65,7 +65,7 @@ function examplesBody(bk,p){
   return '<h2 class="ph">'+t(U.examples)+'</h2><div class="exs">'
     +p.items.map(function(it){
       return '<article class="ex"><div class="exh"><b>'+t(U.exWord)+' '+it.no+'</b><span class="pill">'+t(U[it.x.lv])+'</span></div>'
-        +'<div class="exq">'+formatMathHTML(t(it.x.q))+'</div><div class="sol-l">'+t(U.sol)+'</div><div class="exa">'+t(it.x.a)+'</div></article>';
+        +'<div class="exq">'+formatMathHTML(t(it.x.q))+'</div><div class="sol-l">'+t(U.sol)+'</div><div class="exa">'+formatMathHTML(t(it.x.a))+'</div></article>';
     }).join('')+'</div>';
 }
 
