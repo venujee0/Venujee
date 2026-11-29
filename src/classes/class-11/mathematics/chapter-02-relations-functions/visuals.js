@@ -195,7 +195,7 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
   step+='<text x="655" y="170" font-size="12">x</text><text x="387" y="48" font-size="12">y</text><text x="360" y="205" text-anchor="middle" font-size="12">'+(h?'हर अंतराल [n,n+1) में y=n; बायाँ सिरा शामिल, दायाँ बाहर':'On each [n,n+1), y=n; left endpoint closed, right endpoint open')+'</text></svg>';
   out+=step+'</div>';return out;
  };
- var extra=[['math2_equivalence','Equivalence-relation diagram','तुल्यता संबंध का आरेख'],['math2_bijection','Bijection and inverse mapping','द्विएकी एवं प्रतिलोम फलन का आरेख'],['math2_specialgraphs','Separate modulus, signum and greatest-integer graphs','मापांक, चिह्न और महत्तम पूर्णांक फलनों के अलग-अलग आलेख']];extra.forEach(function(v,i){var sec=ch.sections[12+i];if(sec){sec.dg=v[0];delete sec.d3;delete sec.cap3;sec.cap=B(v[1],v[2]);}});
+ var extra=[['math2_equivalence','Equivalence-relation diagram','तुल्यता संबंध का आरेख'],['math2_bijection','Bijection and inverse mapping','द्विएकी एवं प्रतिलोम फलन का आरेख'],['math2_specialgraphs','Separate modulus, signum and greatest-integer graphs','मापांक, चिह्न और महत्तम पूर्णांक फलनों के अलग-अलग आलेख']];extra.forEach(function(v,i){var sec=ch.sections[12+i];if(sec){sec.dg=v[0];delete sec.d3;delete sec.cap3;sec.cap={en:v[1],hi:v[2]};}});
 })();
 
 /* Final mathematical QA: correct square-root domain and render each real/special function separately. */
