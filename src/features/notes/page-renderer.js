@@ -10,7 +10,7 @@ function formatMathHTML(value){
  return source.split(/(<\/?[A-Za-z][^>]*>)/g).map(function(part,index){
   if(index%2===1)return part;
   var s=part;
-  s=s.replace(/(लंब|आधार)\\s*\\/\\s*(कर्ण|आधार)/g,function(_,n,d){
+  s=s.replace(/(लंब|आधार)\s*\/\s*(कर्ण|आधार)/g,function(_,n,d){
    return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
   });
   s=s.replace(/\\frac\s*\{([^{}]+)\}\s*\{([^{}]+)\}/g,function(_,n,d){
