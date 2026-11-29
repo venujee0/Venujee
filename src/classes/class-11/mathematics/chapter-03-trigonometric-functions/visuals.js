@@ -203,3 +203,24 @@ DG.math3_standard_values=function(lang){
  return out;
 };
 })();
+
+
+/* Replot all six functions over the requested full turn, 0 to 2π, with correct asymptotes. */
+(function(){'use strict';var DG=window.VENU_DG;
+var specs=[
+{name:'sin x',hi:'ज्या फलन',fn:Math.sin,period:'2π',range:'[−1,1]',domain:'सभी वास्तविक x',asym:[],scale:72},
+{name:'cos x',hi:'कोज्या फलन',fn:Math.cos,period:'2π',range:'[−1,1]',domain:'सभी वास्तविक x',asym:[],scale:72},
+{name:'tan x',hi:'स्पर्शज्या फलन',fn:Math.tan,period:'π',range:'सभी वास्तविक मान',domain:'x ≠ π/2 + kπ',asym:[Math.PI/2,3*Math.PI/2],scale:42},
+{name:'cot x',hi:'कोटिस्पर्शज्या फलन',fn:function(x){return 1/Math.tan(x)},period:'π',range:'सभी वास्तविक मान',domain:'x ≠ kπ',asym:[0,Math.PI,2*Math.PI],scale:42},
+{name:'sec x',hi:'छेदज्या फलन',fn:function(x){return 1/Math.cos(x)},period:'2π',range:'(−∞,−1]∪[1,∞)',domain:'x ≠ π/2 + kπ',asym:[Math.PI/2,3*Math.PI/2],scale:42},
+{name:'cosec x',hi:'कोटिछेदज्या फलन',fn:function(x){return 1/Math.sin(x)},period:'2π',range:'(−∞,−1]∪[1,∞)',domain:'x ≠ kπ',asym:[0,Math.PI,2*Math.PI],scale:42}
+];
+DG.math3_six_functions=function(lang){var h=lang==='hi',out='<div class="trig-graph-atlas">';
+specs.forEach(function(s){var left=82,right=680,mid=165,top=58,bottom=276,X=function(v){return left+v/(2*Math.PI)*(right-left)},Y=function(v){return mid-v*s.scale},max=s.scale===72?1.5:2.6;
+out+='<svg class="diagram2d" viewBox="0 0 720 320" role="img" aria-label="'+(h?s.hi+' का 0 से 2π तक आलेख':'Graph of '+s.name+' from 0 to 2π')+'"><rect x="6" y="6" width="708" height="308" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="29" text-anchor="middle" font-size="22" font-weight="700">'+(h?s.hi:s.name+' graph')+'</text><text x="360" y="48" text-anchor="middle" font-size="13">'+(h?'प्रांत: '+s.domain+' · परिसर: '+s.range+' · आवर्तकाल: '+s.period:'Domain: '+s.domain+' · Range: '+s.range+' · Period: '+s.period)+'</text><path d="M'+left+' '+mid+'H'+right+' M'+left+' '+top+'V'+bottom+'" stroke="#334155" stroke-width="2"/><text x="690" y="'+(mid+5)+'">y</text><text x="72" y="298">0</text>';
+[0,Math.PI/2,Math.PI,3*Math.PI/2,2*Math.PI].forEach(function(v,i){var xx=X(v),lab=['0','π/2','π','3π/2','2π'][i];out+='<path d="M'+xx+' '+(mid-5)+'v10" stroke="#334155"/><text x="'+xx+'" y="298" text-anchor="middle" font-size="14">'+lab+'</text>';});
+s.asym.forEach(function(v){var xx=X(v);out+='<path d="M'+xx+' '+top+'V'+bottom+'" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="7 5"/>';});
+var d='',open=false,N=1400;for(var j=0;j<=N;j++){var xx=2*Math.PI*j/N,v=s.fn(xx);if(!isFinite(v)||Math.abs(v)>max){open=false;continue;}var py=Y(v);if(py<top||py>bottom){open=false;continue;}d+=(open?'L':'M')+X(xx).toFixed(2)+' '+py.toFixed(2)+' ';open=true;}
+out+='<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/><text x="360" y="314" text-anchor="middle" font-size="12">'+(h?'लाल खंडित रेखाएँ ऊर्ध्वाधर अनंतस्पर्शी हैं।':'Red dashed lines are vertical asymptotes.')+'</text></svg>';});
+out+='</div>';return out;};DG.math3_sixgraphs=DG.math3_six_functions;
+})();
