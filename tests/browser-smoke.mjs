@@ -164,7 +164,7 @@ try {
       if (new Set(keys).size !== keys.length) throw new Error(id + ": repeated 2D diagram keys");
       for (const s of c.sections) {
         const en = window.VENU_DG[s.dg]("en"), hi = window.VENU_DG[s.dg]("hi");
-        if (!en.includes("<svg") || !hi.includes("<svg")) throw new Error(id + ": invalid bilingual SVG at " + s.h.en);
+        if (s.dg==="math3_standard_values" ? (!en.includes("<table") || !hi.includes("<table")) : (!en.includes("<svg") || !hi.includes("<svg"))) throw new Error(id + ": invalid bilingual diagram/table at " + s.h.en);
         if (!s.body || !s.body.en || !s.body.hi) throw new Error(id + ": missing bilingual explanation at " + s.h.en);
         if (s.d3) {
           const m = window.VENU_D3[s.d3];
