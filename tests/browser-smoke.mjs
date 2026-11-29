@@ -174,6 +174,7 @@ try {
         }
       }
       if (id !== "maths-sets" && (!c.formulas.length || c.examples.length < 4)) throw new Error(id + ": formula sheet or solved examples missing");
+      if (id !== "maths-sets" && c.sections.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
       result.push({id, topics:c.sections.length, diagrams:new Set(keys).size, models:c.sections.filter(s=>s.d3).length});
     }
     return result;
