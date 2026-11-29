@@ -2,6 +2,10 @@
 var CLS=ctx.CLS,SUBJ=ctx.SUBJ,U=ctx.U,MOTIF=ctx.MOTIF,BRAND=ctx.BRAND,lang=ctx.lang,t=ctx.t,esc=ctx.esc,diagram2D=ctx.diagram2D,DG=ctx.DG,isDone=ctx.isDone,numHref=ctx.numHref;
 function formatMathHTML(value){
  var s=String(value==null?'':value);
+ if(lang==='hi'){
+  s=s.replace(/\bO\s*\/\s*H\b/gi,'लंब/कर्ण').replace(/\bA\s*\/\s*H\b/gi,'आधार/कर्ण').replace(/\bO\s*\/\s*A\b/gi,'लंब/आधार');
+  s=s.replace(/\bOpposite\b/gi,'लंब').replace(/\bAdjacent\b/gi,'आधार').replace(/\bHypotenuse\b/gi,'कर्ण');
+ }
  /* Common algebraic fractions render as numerator over denominator. */
  s=s.replace(/([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))\s*\/\s*([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))/g,function(_,n,d){
    return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
