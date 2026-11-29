@@ -418,3 +418,12 @@ svg text{font-family:inherit}
 .math-table th,.math-table td{border:1px solid var(--line);padding:6px 8px;text-align:center}
 .math-table th{background:var(--soft);font-weight:700}
 .math-table td:first-child{font-weight:700}
+
+/* 3D model timeline: kept directly beneath the canvas and above playback controls. */
+.d3time{padding:8px 12px 5px;border-top:1px solid var(--line);background:var(--paper)}
+.d3time label{display:grid;grid-template-columns:auto minmax(0,1fr) 4.8em;align-items:center;gap:10px;font-size:.84rem;color:var(--muted)}
+.d3time input{width:100%;min-width:0;accent-color:var(--accent)}
+.d3time output{font-variant-numeric:tabular-nums;text-align:right;color:var(--ink);font-weight:600}
+.d3zoom{display:flex;align-items:center;gap:8px;padding:4px 12px 8px}
+.d3zoom input{flex:1;min-width:0;accent-color:var(--accent)}
+@media(max-width:420px){.d3time label{grid-template-columns:auto minmax(0,1fr) 4.2em;gap:6px;font-size:.78rem}.d3hint{width:100%;margin-left:0}}
