@@ -356,3 +356,10 @@ DG.math3_standard_values=function(lang){
  out+='<text x="'+(X(xm)+5)+'" y="'+(Y(5)-10)+'" font-size="12">max 5</text><text x="'+(X(xn)+5)+'" y="'+(Y(-5)+18)+'" font-size="12">min −5</text><text x="360" y="333" text-anchor="middle" font-size="12">'+(h?'परिसर [−5,5] · अधिकतम 5 · न्यूनतम −5':'Range [−5,5] · maximum 5 · minimum −5')+'</text></svg>';return out;};
 })();
 
+
+
+/* Final trig cleanup: keep the unit circle in 2D and use Hindi-only table headings in Hindi mode. */
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});
+ if(c)c.sections.forEach(function(sec){delete sec.d3;delete sec.cap3;});
+})();
