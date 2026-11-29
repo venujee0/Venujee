@@ -242,6 +242,11 @@ try {
     const advanced=c2.sections.find(s=>(s.h.en||"").includes("Piecewise"));
     if (!advanced || advanced.dg!=="math2_specialgraphs") throw new Error("Chapter 2 special graphs are not attached to the piecewise/special-functions topic");
 
+    const ratioDiagram=window.VENU_DG.math3_trigonometric_ratios("hi");
+    if (!ratioDiagram.includes("लंब") || !ratioDiagram.includes("कर्ण") || ratioDiagram.includes("O/H") || ratioDiagram.includes("Opposite")) throw new Error("Hindi right-triangle ratio diagram still contains English O/H labels");
+    const mathRenderer=window.VENU_PAGE_RENDERER({CLS:{},SUBJ:{},U:{formulaPage:"सूत्र"},MOTIF:{},BRAND:"VenuJEE",lang:"hi",t:v=>v&&typeof v==="object"?(v.hi||v.en):String(v),esc:String,diagram2D:()=>"",DG:window.VENU_DG,isDone:()=>false,numHref:()=>""});
+    const notation=mathRenderer.formulasBody({info:[{c:{formulas:[["भिन्न","p/q"],["वेग","V_AB"]]}}]},{ci:0});
+    if (!notation.includes('class="fr"') || !notation.includes("<sub>AB</sub>")) throw new Error("Fractions or subscripts are not being rendered consistently in formula pages");
     const valueTable=window.VENU_DG.math3_standard_values("hi");
     for (const label of ["ज्या","कोज्या","स्पर्शज्या","कोटिस्पर्शज्या","छेदज्या","कोटिछेदज्या","sin θ","cos θ","tan θ","cot θ","sec θ","cosec θ"]) {
       if (!valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
