@@ -28,3 +28,6 @@ ex.forEach(function(e){ch.examples.push({lv:e.lv,q:{en:e.q,hi:e.qh},a:{en:e.a,hi
 var old=[['(2+i)(3−i) सरल करो।','विस्तार: 6−2i+3i−i²। i²=−1, इसलिए उत्तर 7+i।'],['3−4i का मापांक निकालो।','|z|=√(3²+(−4)²)=√25=5।'],['(1+i)/(1−i) का भाग करो।','अंश और हर को (1+i) से गुणा करो। अंश 2i और हर 2 मिलता है। उत्तर i।'],['x²−4x+13=0 हल करो।','D=16−52=−36। इसलिए x=(4±6i)/2=2±3i।']];
 ch.examples.slice(0,4).forEach(function(e,i){e.q.hi=old[i][0];e.a.hi=old[i][1]});
 })();
+
+/* Attach the chapter's interactive 3D model to every advanced subtopic. */
+(function(){var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='maths-complex-numbers';})[0];if(!ch)return;ch.sections.slice(-3).forEach(function(s){s.d3='math4argand';s.cap3={en:'Interactive 3D Argand coordinate model for complex numbers',hi:'सम्मिश्र संख्या का घूर्णनशील 3D आर्गैंड निर्देशांक मॉडल'};});})();

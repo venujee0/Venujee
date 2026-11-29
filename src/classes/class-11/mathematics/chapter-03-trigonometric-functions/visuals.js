@@ -78,3 +78,6 @@ ex.forEach(function(e){ch.examples.push({lv:e.lv,q:{en:e.q,hi:e.qh},a:{en:e.a,hi
 var old=[['135° को रेडियन में बदलो।','135°×π/180°=3π/4 रेडियन।'],['sin150° और cos150° निकालो।','150° द्वितीय चतुर्थांश में है और संदर्भ कोण 30° है। इसलिए sin150°=1/2 तथा cos150°=−√3/2।'],['0≤x<2π में sinx=1/2 हल करो।','संदर्भ कोण π/6 है। ज्या प्रथम और द्वितीय चतुर्थांश में धनात्मक है, इसलिए x=π/6,5π/6।'],['sin75° का मान निकालो।','sin(45°+30°)=sin45°cos30°+cos45°sin30°=(√6+√2)/4।']];
 ch.examples.slice(0,4).forEach(function(e,i){e.q.hi=old[i][0];e.a.hi=old[i][1]});
 })();
+
+/* Attach the chapter's interactive 3D model to every advanced subtopic. */
+(function(){var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='maths-trigonometric-functions';})[0];if(!ch)return;ch.sections.slice(-3).forEach(function(s){s.d3='math3unitcircle';s.cap3={en:'Interactive 3D unit-circle model for trigonometric functions',hi:'त्रिकोणमितीय फलनों का घूर्णनशील 3D एकक वृत्त मॉडल'};});})();

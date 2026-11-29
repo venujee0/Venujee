@@ -46,3 +46,6 @@ ex.forEach(function(e){ch.examples.push({lv:e.lv,q:{en:e.q,hi:e.qh},a:{en:e.a,hi
 var old=[['5−2x<11 हल करो।','5 घटाने पर −2x<6। −2 से भाग देने पर चिह्न उलटेगा, इसलिए x>−3।'],['x≥−1 और x<4 को अंतराल रूप में लिखो।','दोनों शर्तों का साझा हल [−1,4) है।'],['x+y≤4 में कौन-सा पक्ष हल है?','सीमा x+y=4 है। (0,0) रखने पर 0≤4 सही है, इसलिए मूल बिंदु वाला पक्ष रंगो और सीमा शामिल करो।'],['x≥0, y≥0, x+y≤6 के संगत क्षेत्र के शीर्ष निकालो।','प्रथम चतुर्थांश में त्रिभुज बनता है। शीर्ष (0,0), (6,0), (0,6) हैं।']];
 ch.examples.slice(0,4).forEach(function(e,i){e.q.hi=old[i][0];e.a.hi=old[i][1]});
 })();
+
+/* Attach the chapter's interactive 3D model to every advanced subtopic. */
+(function(){var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='maths-linear-inequalities';})[0];if(!ch)return;ch.sections.slice(-3).forEach(function(s){s.d3='math5feasible';s.cap3={en:'Interactive 3D feasible-region model for inequalities',hi:'असमिकाओं के संगत क्षेत्र का घूर्णनशील 3D मॉडल'};});})();

@@ -45,3 +45,6 @@ ch.formulas.forEach(function(f,i){if(f[0]&&typeof f[0]==='object'&&fhi[i])f[0].h
 var old=[['{x : x ∈ N, x² < 40} को रोस्टर रूप में लिखो।','6²=36<40 और 7²=49>40, इसलिए उत्तर {1,2,3,4,5,6}।'],['A={1,2}, B={a,b,c}: A×B लिखो।','हर A-अवयव को B के हर अवयव से जोड़ो: {(1,a),(1,b),(1,c),(2,a),(2,b),(2,c)}। कुल 6 युग्म।'],['f(x)=x² और g(x)=x+2 के लिए f∘g निकालो।','पहले g लगाओ: x+2। फिर f(g(x))=(x+2)²=x²+4x+4।'],['क्या {(1,a),(1,b),(2,c)} फलन है?','नहीं। input 1 के दो अलग output a और b हैं। फलन हर input को ठीक एक output देता है।']];
 ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=old[i][1]}});
 })();
+
+/* Attach the chapter's interactive 3D model to every advanced subtopic. */
+(function(){var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='maths-relations-functions';})[0];if(!ch)return;ch.sections.slice(-3).forEach(function(s){s.d3='math2cartesian';s.cap3={en:'Interactive 3D coordinate model for advanced relations and functions',hi:'उन्नत संबंध एवं फलन का घूर्णनशील 3D निर्देशांक मॉडल'};});})();
