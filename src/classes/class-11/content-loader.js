@@ -354,6 +354,7 @@ var files=[
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/topics/20-20-circular-motion-vector-analysis.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/diagrams-2d/projectile2d.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/diagrams-2d/vector2d.js",
+  "src/classes/class-11/physics/chapter-03-motion-in-a-plane/deep-dive.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/supplement.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/visuals.js",
   "src/classes/class-11/content-extensions.js",
