@@ -369,3 +369,31 @@ DG.math3_standard_values=function(lang){
  var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});
  if(c)c.sections.forEach(function(sec){delete sec.d3;delete sec.cap3;});
 })();
+
+/* Final Hindi terminology cleanup for the complete trigonometry chapter. */
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});
+ if(!c)return;
+ var pairs=[
+  ['product-to-sum','गुणन से योग'],['sum-to-product','योग से गुणन'],['vertical asymptote','ऊर्ध्वाधर अनंतस्पर्शी'],
+  ['phase shift','कला-स्थानांतरण'],['reference angle','संदर्भ कोण'],['general solution','व्यापक हल'],
+  ['worked example','हल किया हुआ उदाहरण'],['unit circle','एकक वृत्त'],['half-sum','अर्ध-योग'],['half-difference','अर्ध-अंतर'],
+  ['cotangent','कोटिस्पर्शज्या'],['cosecant','कोटिछेदज्या'],['secant','छेदज्या'],['tangent','स्पर्शज्या'],
+  ['cosine','कोज्या'],['sine','ज्या'],['amplitude','आयाम'],['midline','मध्य रेखा'],['symmetry','सममिति'],
+  ['intercepts','अक्ष-प्रतिच्छेद'],['intercept','अक्ष-प्रतिच्छेद'],['periodicity','आवर्तिता'],['periodic','आवर्ती'],
+  ['domain','प्रांत'],['range','परिसर'],['period','आवर्तकाल'],['quadrant','चतुर्थांश'],['interval','अंतराल'],
+  ['radians','रेडियन'],['degrees','डिग्री'],['maximum','अधिकतम'],['minimum','न्यूनतम'],
+  ['transformation','रूपांतरण'],['transformations','रूपांतरण'],['verify','जाँचो'],['notes','नोट्स'],
+  ['graphs','आलेख'],['graph','आलेख']
+ ];
+ function tr(v){if(typeof v!=='string')return v;pairs.forEach(function(p){var esc=p[0].replace(/[.*+?^|[\]\\]/g,'\\$&');v=v.replace(new RegExp('\\b'+esc+'\\b','gi'),p[1]);});return v;}
+ c.sections.forEach(function(s){
+  if(s.h)s.h.hi=tr(s.h.hi);
+  if(s.body)s.body.hi=tr(s.body.hi);
+  if(s.cap)s.cap.hi=tr(s.cap.hi);
+  if(s.cap3)s.cap3.hi=tr(s.cap3.hi);
+ });
+ c.examples.forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
+ c.formulas.forEach(function(f){if(f[0]&&typeof f[0]==='object')f[0].hi=tr(f[0].hi);});
+ if(c.rev&&Array.isArray(c.rev.hi))c.rev.hi=c.rev.hi.map(tr);
+})();
