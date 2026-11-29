@@ -200,6 +200,7 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
 
 /* Final mathematical QA: correct square-root domain and render each real/special function separately. */
 (function(){
+ var B=function(en,hi){return {en:en,hi:hi};};
  var DG=window.VENU_DG,ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-relations-functions';});
  if(!ch)return;
  DG.math2_domainfunction=function(lang){
