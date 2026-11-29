@@ -7,7 +7,7 @@ function formatMathHTML(value){
   source=source.replace(/\bOpposite\b/gi,'लंब').replace(/\bAdjacent\b/gi,'आधार').replace(/\bHypotenuse\b/gi,'कर्ण');
  }
  /* Format only HTML text nodes: tags, attributes, links and existing markup stay intact. */
- return source.split(/(<\/?[A-Za-z][^>]*>)/g).map(function(part,index){
+ return source.split(/(<\/?[A-Za-z][A-Za-z0-9-]*(?:\s[^<>]*)?\/?>)/g).map(function(part,index){
   if(index%2===1)return part;
   var s=part;
   s=s.replace(/(लंब|आधार)\s*\/\s*(कर्ण|आधार)/g,function(_,n,d){
