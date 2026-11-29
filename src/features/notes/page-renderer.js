@@ -1,5 +1,16 @@
 (function(w){'use strict';w.VENU_PAGE_RENDERER=function(ctx){
 var CLS=ctx.CLS,SUBJ=ctx.SUBJ,U=ctx.U,MOTIF=ctx.MOTIF,BRAND=ctx.BRAND,lang=ctx.lang,t=ctx.t,esc=ctx.esc,diagram2D=ctx.diagram2D,DG=ctx.DG,isDone=ctx.isDone,numHref=ctx.numHref;
+function formatMathHTML(value){
+ var s=String(value==null?'':value);
+ /* Render common algebraic fractions vertically, not as inline a/b text. */
+ s=s.replace(/(\\([^()<>]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻]*|[0-9]+)\\s*\\/\\s*(\\([^()<>]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻]*|[0-9]+)/g,function(_,n,d){
+   return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
+ });
+ /* Turn common physics subscripts into real typographic subscripts. */
+ s=s.replace(/\\b([xva])_([A-Za-z0-9]+)\\b/g,'$1<sub>$2</sub>');
+ s=s.replace(/\\b([xva])([AB])\\b/g,'$1<sub>$2</sub>');
+ return s;
+}
 function coverHTML(cls,lg,href,sub){
   var k=CLS[cls];
   var mid=sub
@@ -55,14 +66,14 @@ function examplesBody(bk,p){
   return '<h2 class="ph">'+t(U.examples)+'</h2><div class="exs">'
     +p.items.map(function(it){
       return '<article class="ex"><div class="exh"><b>'+t(U.exWord)+' '+it.no+'</b><span class="pill">'+t(U[it.x.lv])+'</span></div>'
-        +'<div class="exq">'+t(it.x.q)+'</div><div class="sol-l">'+t(U.sol)+'</div><div class="exa">'+t(it.x.a)+'</div></article>';
+        +'<div class="exq">'+formatMathHTML(t(it.x.q))+'</div><div class="sol-l">'+t(U.sol)+'</div><div class="exa">'+t(it.x.a)+'</div></article>';
     }).join('')+'</div>';
 }
 
 function revisionBody(bk,p){
   var c=bk.info[p.ci].c;
   return '<h2 class="ph">'+t(U.notesWord)+'</h2><div class="good notes-only"><ul>'
-    +c.rev[lang].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>';
+    +c.rev[lang].map(function(x){return '<li>'+formatMathHTML(x)+'</li>'}).join('')+'</ul></div>';
 }
 
 function soonRow(no,title){return '<div class="tl soon"><span class="tn">'+no+'</span><span class="tx">'+title+'</span><span class="dots"></span><span class="pg">'+t(U.soon)+'</span></div>'}
