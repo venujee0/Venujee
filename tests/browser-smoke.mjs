@@ -280,6 +280,8 @@ try {
     for (const c of [c2,c3,c4,c5]) {
       if (c.examples.filter(e=>e.lv==="adv").length<3) throw new Error(c.id+": expected at least three JEE Advanced examples");
       if (!c.formulas.length || c.examples.length<4) throw new Error(c.id+": formula sheet or solved examples missing");
+      const advExamples=c.examples.filter(e=>e.lv==="adv");
+      if (advExamples.length<6 || advExamples.filter(e=>e.a&&e.a.hi&&e.a.hi.length>180).length<3) throw new Error(c.id+": detailed bilingual JEE Advanced solutions are incomplete");
     }
     return {chapter2SpecialGraphs:3,chapter3TrigGraphs:6,chapter4EqualScaleCircle:true,chapter5StrictBoundaryOpen:true};
   });
