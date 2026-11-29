@@ -12,6 +12,8 @@ function formatMathHTML(value){
    return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
  });
  /* Mathematical indices and powers use real subscript/superscript typography. */
+ s=s.replace(/\\vec\{([A-Za-z])\}_\{([A-Za-z0-9]+)\}/g,'$1⃗<sub>$2</sub>');
+ s=s.replace(/\b([A-Za-z])⃗_([A-Za-z0-9]+)\b/g,'$1⃗<sub>$2</sub>');
  s=s.replace(/\b([A-Za-z])_\{([A-Za-z0-9]+)\}/g,'$1<sub>$2</sub>');
  s=s.replace(/\b([A-Za-z])_([A-Za-z0-9]+)\b/g,'$1<sub>$2</sub>');
  s=s.replace(/\b([A-Za-z0-9])\^\{([^{}]+)\}/g,'$1<sup>$2</sup>');
