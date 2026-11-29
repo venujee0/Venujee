@@ -1,25 +1,32 @@
 (function(w){'use strict';w.VENU_PAGE_RENDERER=function(ctx){
 var CLS=ctx.CLS,SUBJ=ctx.SUBJ,U=ctx.U,MOTIF=ctx.MOTIF,BRAND=ctx.BRAND,lang=ctx.lang,t=ctx.t,esc=ctx.esc,diagram2D=ctx.diagram2D,DG=ctx.DG,isDone=ctx.isDone,numHref=ctx.numHref;
 function formatMathHTML(value){
- var s=String(value==null?'':value);
+ var source=String(value==null?'':value);
  if(lang==='hi'){
-  s=s.replace(/\bO\s*\/\s*H\b/gi,'लंब/कर्ण').replace(/\bA\s*\/\s*H\b/gi,'आधार/कर्ण').replace(/\bO\s*\/\s*A\b/gi,'लंब/आधार');
-  s=s.replace(/\bOpposite\b/gi,'लंब').replace(/\bAdjacent\b/gi,'आधार').replace(/\bHypotenuse\b/gi,'कर्ण');
+  source=source.replace(/\\bO\\s*\\/\\s*H\\b/gi,'लंब/कर्ण').replace(/\\bA\\s*\\/\\s*H\\b/gi,'आधार/कर्ण').replace(/\\bO\\s*\\/\\s*A\\b/gi,'लंब/आधार');
+  source=source.replace(/\\bOpposite\\b/gi,'लंब').replace(/\\bAdjacent\\b/gi,'आधार').replace(/\\bHypotenuse\\b/gi,'कर्ण');
  }
- /* LaTeX fractions and common algebraic fractions render vertically. */
- s=s.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g,function(_,n,d){return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';});
- s=s.replace(/([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))\s*\/\s*([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))/g,function(_,n,d){
-   return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
- });
- /* Mathematical indices and powers use real subscript/superscript typography. */
- s=s.replace(/\\vec\{([A-Za-z])\}_\{([A-Za-z0-9]+)\}/g,'$1⃗<sub>$2</sub>');
- s=s.replace(/\b([A-Za-z])⃗_([A-Za-z0-9]+)\b/g,'$1⃗<sub>$2</sub>');
- s=s.replace(/\b([A-Za-z])_\{([A-Za-z0-9]+)\}/g,'$1<sub>$2</sub>');
- s=s.replace(/\b([A-Za-z])_([A-Za-z0-9]+)\b/g,'$1<sub>$2</sub>');
- s=s.replace(/\b([A-Za-z0-9])\^\{([^{}]+)\}/g,'$1<sup>$2</sup>');
- s=s.replace(/\b([A-Za-z0-9])\^([0-9]+|[−-][0-9]+)\b/g,'$1<sup>$2</sup>');
- return s;
+ /* Format only text nodes: never rewrite HTML tags, attributes, URLs or existing markup. */
+ return source.split(/(<[^>]*>)/g).map(function(part,index){
+  if(index%2===1)return part;
+  var s=part;
+  /* LaTeX fractions, including grouped numerator/denominator. */
+  s=s.replace(/\\\\frac\\s*\\{([^{}]+)\\}\\s*\\{([^{}]+)\\}/g,function(_,n,d){
+   return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
+  });
+  /* Common inline fractions such as p/q, (a+b)/(c+d), and 1/2. */
+  s=s.replace(/(\\([^()]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)\\s*\\/\\s*(\\([^()]+\\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)/g,function(_,n,d){
+   return '<span class="fr" role="math" aria-label="'+n+' over '+d+'"><span>'+n+'</span><span>'+d+'</span></span>';
+  });
+  /* Convert plain-text indices and powers to typographic HTML. */
+  s=s.replace(/\\b([A-Za-z])_\\{([A-Za-z0-9]+)\\}/g,'$1<sub>$2</sub>');
+  s=s.replace(/\\b([A-Za-z])_([A-Za-z0-9]+)\\b/g,'$1<sub>$2</sub>');
+  s=s.replace(/\\b([A-Za-z0-9])\\^\\{([^{}]+)\\}/g,'$1<sup>$2</sup>');
+  s=s.replace(/\\b([A-Za-z0-9])\\^([0-9]+|[−-][0-9]+)\\b/g,'$1<sup>$2</sup>');
+  return s;
+ }).join('');
 }
+
 function coverHTML(cls,lg,href,sub){
   var k=CLS[cls];
   var mid=sub
