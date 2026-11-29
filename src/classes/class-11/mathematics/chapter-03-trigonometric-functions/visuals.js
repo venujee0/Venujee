@@ -358,6 +358,12 @@ DG.math3_standard_values=function(lang){
 
 
 
+/* Give the advanced six-graph topic its own registry key; it reuses the same six accurate plots. */
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';}),DG=window.VENU_DG;
+ DG.math3_sixgraphs_advanced=DG.math3_six_functions;
+ if(c&&c.sections[16]){c.sections[16].dg='math3_sixgraphs_advanced';delete c.sections[16].d3;delete c.sections[16].cap3;}
+})();
 /* Final trig cleanup: keep the unit circle in 2D and use Hindi-only table headings in Hindi mode. */
 (function(){
  var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});
