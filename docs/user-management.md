@@ -31,7 +31,7 @@ users/{firebaseUid}
   ├── pyqAttempts/{attemptId}
   └── classTestAttempts/{attemptId}
 
-feedback/{feedbackId}       # public read; authenticated user/guest create
+feedback/{feedbackId}       # public read; registered accounts only can create
 helpRequests/{requestId}    # owner + admin read
 reports/{reportId}          # owner + admin read
 ```
@@ -51,7 +51,7 @@ Session duration is an estimate of visible-page time, not a tamper-proof audit. 
 
 ## Before the site can use the new database structure
 
-1. In Firebase Console → Firestore Database → Rules, publish the repository's `firestore.rules` content.
+1. In Firebase Console → Firestore Database → Rules, publish the repository's `firestore.rules` content. The rules allow public comment reading but reject comment creation by Firebase anonymous (guest) accounts; registered email/Google accounts can post.
 2. In Authentication → Sign-in method, enable Google and Anonymous. Email/Password should remain enabled.
 3. Phone OTP code is present, but this project is on Spark. Firebase Phone Authentication SMS may require linking billing / Blaze; do not upgrade until you choose to pay for SMS.
 4. Verify that the existing admin UID document is still in `admins/{uid}` with `role: "admin"`.
