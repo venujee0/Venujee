@@ -36,6 +36,8 @@ try {
     }
     if (await page.locator("#venu-confirm").count()) await page.locator("#venu-confirm").click();
     await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
+    if (await page.locator("#venu-comment").isDisabled()) throw new Error("Registered account cannot access the comment form");
+    if (await page.locator("#venu-public-feedback button[type=submit]").isDisabled()) throw new Error("Registered account comment button is disabled");
     await page.locator('#app a[href="#c11"]').first().click();
     await page.locator('#app a.btn.pri[href="#b11-physics"]').waitFor({ state: "visible" });
     await page.locator('#app a.btn.pri[href="#b11-physics"]').click();
@@ -58,6 +60,16 @@ try {
   await page.locator("#venu-confirm").waitFor({ state: "visible", timeout: 15000 });
   await page.locator("#venu-confirm").click();
   await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
+  if (!(await page.locator("#venu-comment").isDisabled())) throw new Error("Guest can type a public comment");
+  if (!(await page.locator("#venu-public-feedback button[type=submit]").isDisabled())) throw new Error("Guest can submit a public comment");
+  const guestCommentNotice = await page.locator("#venu-feedback-status").innerText();
+  if (!/Only registered-account users can post comments|केवल पंजीकृत खाते/.test(guestCommentNotice)) throw new Error("Guest comment restriction notice is missing");
+  await page.locator("#venu-public-feedback").evaluate(form => {
+    form.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
+  });
+  if (!/Only registered-account users can post comments|केवल पंजीकृत खाते/.test(await page.locator("#venu-feedback-status").innerText())) {
+    throw new Error("Guest submission handler did not reject a comment");
+  }
 
   await page.waitForFunction(() => {
     const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
