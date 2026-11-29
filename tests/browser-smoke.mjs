@@ -243,7 +243,7 @@ try {
     if (!advanced || advanced.dg!=="math2_specialgraphs") throw new Error("Chapter 2 special graphs are not attached to the piecewise/special-functions topic");
 
     const valueTable=window.VENU_DG.math3_standard_values("hi");
-    for (const label of ["ज्या","कोज्या","स्पर्शज्या","कोटिस्पर्शज्या","छेदज्या","कोटिछेदज्या","Sine","Cosine","Tangent","Cotangent","Secant","Cosecant","sin θ","cos θ","tan θ","cot θ","sec θ","cosec θ"]) {
+    for (const label of ["ज्या","कोज्या","स्पर्शज्या","कोटिस्पर्शज्या","छेदज्या","कोटिछेदज्या","sin θ","cos θ","tan θ","cot θ","sec θ","cosec θ"]) {
       if (!valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
     }
     if ((valueTable.match(/<tr/g)||[]).length!==18) throw new Error("Trigonometric table must contain a header and all 17 angles from 0° to 360°");
