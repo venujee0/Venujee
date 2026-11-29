@@ -150,10 +150,10 @@ try {
   const mathsAudit = await page.evaluate(() => {
     const specs = [
       ["maths-sets",24],
-      ["maths-relations-functions",12],
-      ["maths-trigonometric-functions",16],
-      ["maths-complex-numbers",14],
-      ["maths-linear-inequalities",12]
+      ["maths-relations-functions",15],
+      ["maths-trigonometric-functions",19],
+      ["maths-complex-numbers",17],
+      ["maths-linear-inequalities",15]
     ];
     const result = [];
     for (const [id, expected] of specs) {
