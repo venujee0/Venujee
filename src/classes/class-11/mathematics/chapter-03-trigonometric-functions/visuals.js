@@ -193,7 +193,7 @@ var angles=[
 ['360°','2π','0','1','0','अपरिभाषित','1','अपरिभाषित']
 ];
 DG.math3_standard_values=function(lang){
- var h=lang==='hi',headers=h?['कोण','रेडियन','ज्या','कोज्या','स्पर्शज्या','कोटिस्पर्शज्या','छेदज्या','कोटिछेदज्या']:['Angle','Radians','sin θ','cos θ','tan θ','cot θ','sec θ','cosec θ'];
+ var h=lang==='hi',headers=h?['कोण','रेडियन','ज्या θ','कोज्या θ','स्पर्शज्या θ','कोटिस्पर्शज्या θ','छेदज्या θ','कोटिछेदज्या θ']:['Angle','Radians','sin θ','cos θ','tan θ','cot θ','sec θ','cosec θ'];
  var out='<svg class="diagram2d" viewBox="0 0 720 770" role="img" aria-label="'+(h?'0° से 360° तक छह त्रिकोणमितीय फलनों की मान तालिका':'Six trigonometric functions from 0 to 360 degrees')+'"><rect x="5" y="5" width="710" height="760" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="28" text-anchor="middle" font-size="19" font-weight="700">'+(h?'0° से 360° तक मानक कोणों की तालिका':'Standard-angle table from 0° to 360°')+'</text>';
  var widths=[62,74,78,78,86,100,78,100],xs=[10];for(var k=0;k<widths.length;k++)xs[k+1]=xs[k]+widths[k];
  out+='<rect x="10" y="42" width="700" height="34" fill="#dbeafe"/>';
