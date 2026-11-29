@@ -2,12 +2,12 @@
 var CLS=ctx.CLS,SUBJ=ctx.SUBJ,U=ctx.U,MOTIF=ctx.MOTIF,BRAND=ctx.BRAND,lang=ctx.lang,t=ctx.t,esc=ctx.esc,diagram2D=ctx.diagram2D,DG=ctx.DG,isDone=ctx.isDone,numHref=ctx.numHref;
 function formatMathHTML(value){
  var s=String(value==null?'':value);
- /* Common algebraic fractions render as numerator over denominator. */
- s=s.replace(/([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))\s*\/\s*([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))/g,function(_,n,d){
+ /* Parenthesised and simple algebraic fractions: numerator above denominator. */
+ s=s.replace(/(\([^()<>]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)\s*\/\s*(\([^()<>]+\)|[A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*)/g,function(_,n,d){
    return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
  });
- /* Explicit subscripts: relative positions, velocities, accelerations and voltage labels. */
  s=s.replace(/\b([A-Za-z])_([A-Za-z0-9]+)\b/g,'$1<sub>$2</sub>');
+ s=s.replace(/\b([A-Za-z0-9)])\^([0-9]+|[−-][0-9]+)\b/g,'$1<sup>$2</sup>');
  return s;
 }
 function coverHTML(cls,lg,href,sub){
