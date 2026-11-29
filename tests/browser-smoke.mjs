@@ -72,12 +72,14 @@ try {
     const report = [];
     for (const [id, prefix] of specs) {
       const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
-      if (!chapter || chapter.sections.length < 20) throw new Error(id + ": expected at least 20 topics, got " + (chapter && chapter.sections.length) + " [" + (chapter ? chapter.sections.map(x => x.h.en).join(" | ") : "missing") + "]");
-      if (chapter.sections.length !== 20) throw new Error(id + ": unexpected topic count " + chapter.sections.length + " [" + chapter.sections.map(x => x.h.en).join(" | ") + "]");
-      const diagramKeys = chapter.sections.map(x => x.dg);
-      const modelKeys = chapter.sections.map(x => x.d3);
-      if (new Set(diagramKeys).size !== expected || new Set(modelKeys).size !== expected) throw new Error(id + ": duplicate topic visual keys");
-      for (const section of chapter.sections) {
+      if (!chapter || chapter.sections.length < 20) throw new Error(id + ": expected at least 20 topics, got " + (chapter && chapter.sections.length));
+      const topics = chapter.sections.filter(x => !/practice exercise/i.test(x.h.en));
+      const exercises = chapter.sections.filter(x => /practice exercise/i.test(x.h.en));
+      if (topics.length !== 20) throw new Error(id + ": expected 20 content topics, got " + topics.length + " [" + chapter.sections.map(x => x.h.en).join(" | ") + "]");
+      const diagramKeys = topics.map(x => x.dg);
+      const modelKeys = topics.map(x => x.d3);
+      if (new Set(diagramKeys).size !== 20 || new Set(modelKeys).size !== 20) throw new Error(id + ": duplicate topic visual keys");
+      for (const section of topics) {
         if (!section.dg || !section.dg.startsWith(prefix) || typeof window.VENU_DG[section.dg] !== "function") throw new Error(id + ": missing 2D diagram for " + section.h.en);
         if (!section.d3 || !section.d3.startsWith(prefix) || !window.VENU_D3[section.d3]) throw new Error(id + ": missing 3D model for " + section.h.en);
         const svg = window.VENU_DG[section.dg]("en");
@@ -86,7 +88,8 @@ try {
         const S = new Proxy({}, { get: () => () => {} });
         model.frame(S, 1.25, Object.fromEntries((model.params || []).map(p => [p.k, p.val])), "en");
       }
-      report.push({ id, topics: chapter.sections.length, unique2D: new Set(diagramKeys).size, unique3D: new Set(modelKeys).size });
+      if (exercises.some(x => x.dg || x.d3)) throw new Error(id + ": practice exercise should not inherit a topic-specific visual");
+      report.push({ id, topics: topics.length, exercises: exercises.length, unique2D: new Set(diagramKeys).size, unique3D: new Set(modelKeys).size });
     }
     return report;
   });
