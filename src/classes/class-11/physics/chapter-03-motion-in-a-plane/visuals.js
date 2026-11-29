@@ -27,7 +27,7 @@ ch.sections.forEach(function(s){
  }else if(/uniform circular|circular motion/i.test(title)){
   s.dg='circular2d';s.d3='circular3d';
   s.cap=B('Velocity is tangent to the circle; centripetal acceleration points toward the centre.','वेग वृत्त की स्पर्शरेखा पर और अभिकेन्द्रीय त्वरण केंद्र की ओर होता है।');
-  s.cap3=B('The circular path lies in the x-z plane. Tangential velocity follows the path and centripetal acceleration points inward.','वृत्तीय पथ x-z तल में है। स्पर्शरेखीय वेग पथ के along और अभिकेन्द्रीय त्वरण अंदर की ओर है।');
+  s.cap3=B('The circular path lies in the x-z plane. Tangential velocity follows the tangent to the path and centripetal acceleration points inward.','वृत्तीय पथ x-z तल में है। स्पर्शरेखीय वेग पथ की स्पर्शरेखा की दिशा में और अभिकेन्द्रीय त्वरण केंद्र की ओर है।');
  }else if(/relative velocity/i.test(title)){
   s.dg='vector2d';s.d3='vectorops';
   s.cap=B('Resolve both velocities into components, then subtract vectorially to obtain relative velocity.','दोनों वेगों को घटकों में बाँटकर सदिश रूप से घटाएँ और सापेक्ष वेग पाएँ।');
