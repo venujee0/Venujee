@@ -287,3 +287,12 @@ out+='</div>';return out;};DG.math3_sixgraphs=DG.math3_six_functions;
  if(c.rev)c.rev.hi=tr(c.rev.hi);
  (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
 })();
+
+
+// Additional Hindi glossary coverage for headings, worked explanations and visual captions.
+(function(){var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});if(!c)return;var pairs=[["worked example","हल किया हुआ उदाहरण"],["second worked example","दूसरा हल किया हुआ उदाहरण"],["common mistake","सामान्य गलती"],["common trap","सामान्य गलती"],["quadrant signs","चतुर्थांशों में चिह्न"],["standard values","मानक मान"],["allied angles","संबद्ध कोण"],["sum and difference","योग और अंतर"],["multiple angle","बहुकोण"],["half angle","अर्धकोण"],["general solutions","व्यापक हल"],["trigonometric extrema","त्रिकोणमितीय अधिकतम-न्यूनतम"],["maximum and minimum","अधिकतम और न्यूनतम"],["amplitude","आयाम"],["periodicity","आवर्तिता"],["even and odd","सम और विषम"],["reference angle","संदर्भ कोण"],["quadrant","चतुर्थांश"],["undefined","अपरिभाषित"],["vertical asymptote","ऊर्ध्वाधर अनंतस्पर्शी"],["asymptote","अनंतस्पर्शी"],["domain restriction","प्रांत की शर्त"]];
+ function tr(v){if(typeof v!=='string')return v;pairs.forEach(function(p){var esc=p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&');v=v.replace(new RegExp('\\b'+esc+'\\b','gi'),p[1]);});return v;}
+ (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
+ (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
+ if(c.rev)c.rev.hi=tr(c.rev.hi);
+})();
