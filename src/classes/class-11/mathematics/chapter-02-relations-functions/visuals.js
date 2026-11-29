@@ -143,3 +143,22 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
  (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
  if(c.rev)c.rev.hi=tr(c.rev.hi);
 })();
+
+
+/* Final graph QA: accurate, separate modulus/signum/floor plots and corrected sqrt domain. */
+(function(){
+ var ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-relations-functions';}),DG=window.VENU_DG;if(!ch)return;
+ ch.sections.forEach(function(s){delete s.d3;delete s.cap3;});
+ var s=ch.sections[ch.sections.length-1];if(s){s.dg='math2_specialgraphs';s.cap={en:'Three separate, correctly plotted special-function graphs',hi:'तीन अलग और सही विशेष फलन आलेख'};}
+ function axes(title,hi,body,caption){return '<svg class="diagram2d" viewBox="0 0 720 260" role="img" aria-label="'+title+'"><rect x="8" y="5" width="704" height="250" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="360" y="25" text-anchor="middle" font-size="18" font-weight="700">'+(hi?title:caption)+'</text><path d="M70 130H660M360 205V42" stroke="#334155" stroke-width="2"/><text x="665" y="145">x</text><text x="372" y="48">y</text>'+body+'</svg>';}
+ DG.math2_specialgraphs=function(lang){
+  var h=lang==='hi',o='<div class="math-special-graphs">';
+  o+=axes(h?'मापांक फलन: y = |x|':'Modulus function: y = |x|',h,'<path d="M180 35L360 130L540 35" fill="none" stroke="#2563eb" stroke-width="4"/><circle cx="360" cy="130" r="5" fill="#d97706"/><text x="372" y="148" font-size="12">(0,0)</text><text x="360" y="232" text-anchor="middle" font-size="12">'+(h?'प्रांत R · परिसर [0,∞) · शीर्ष (0,0)':'Domain R · Range [0,∞) · Vertex (0,0)')+'</text>','');
+  o+=axes(h?'चिह्न फलन: y = sgn(x)':'Signum function: y = sgn(x)',h,'<path d="M100 175H360M360 85H620" fill="none" stroke="#16a34a" stroke-width="4"/><circle cx="360" cy="175" r="6" fill="#fff" stroke="#16a34a" stroke-width="2.5"/><circle cx="360" cy="85" r="6" fill="#fff" stroke="#16a34a" stroke-width="2.5"/><circle cx="360" cy="130" r="6" fill="#d97706"/><text x="340" y="190" font-size="12">−1</text><text x="340" y="77" font-size="12">1</text><text x="372" y="122" font-size="12">(0,0)</text><text x="360" y="232" text-anchor="middle" font-size="12">'+(h?'x<0 पर −1 · x=0 पर 0 · x>0 पर 1':'−1 for x<0 · 0 at x=0 · 1 for x>0')+'</text>','');
+  var st='';for(var n=-2;n<=2;n++){var x=190+n*85,y=130-n*23;st+='<path d="M'+x+' '+y+'H'+(x+85)+'" stroke="#0d9488" stroke-width="4"/><circle cx="'+x+'" cy="'+y+'" r="5" fill="#0d9488"/><circle cx="'+(x+85)+'" cy="'+y+'" r="5" fill="#fff" stroke="#0d9488" stroke-width="2"/><text x="'+(x+30)+'" y="'+(y-8)+'" font-size="11">'+n+'</text>';}
+  o+=axes(h?'महत्तम पूर्णांक फलन: y = ⌊x⌋':'Greatest-integer function: y = floor(x)',h,st+'<text x="360" y="232" text-anchor="middle" font-size="12">'+(h?'हर [n,n+1) पर मान n है; बायाँ सिरा बंद और दायाँ खुला':'Value n on [n,n+1); left endpoint closed, right endpoint open')+'</text>','');
+  return o+'</div>';
+ };
+ DG.math2_domainfunction=function(lang){var h=lang==='hi';return '<svg class="diagram2d" viewBox="0 0 720 350" role="img" aria-label="'+(h?'y=√(x−2) का प्रांत और परिसर':'Domain and range of y=sqrt(x−2)')+'"><rect x="8" y="8" width="704" height="334" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="30" text-anchor="middle" font-size="20">'+(h?'वर्गमूल फलन y = √(x−2)':'Square-root function y = √(x−2)')+'</text><path d="M90 270H650M180 300V55" stroke="#334155" stroke-width="2"/><path d="M380 270Q430 270 470 220T590 135" fill="none" stroke="#2563eb" stroke-width="4"/><circle cx="380" cy="270" r="6" fill="#d97706"/><path d="M380 270V285" stroke="#64748b" stroke-dasharray="4 4"/><text x="390" y="290" font-size="13">(2,0)</text><text x="500" y="125" font-size="15">y = √(x−2)</text><text x="360" y="325" text-anchor="middle" font-size="13">'+(h?'प्रांत x≥2 · परिसर y≥0':'Domain x≥2 · Range y≥0')+'</text></svg>'};
+})();
+
