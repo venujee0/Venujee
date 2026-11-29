@@ -250,7 +250,7 @@ out+='</div>';return out;};DG.math3_sixgraphs=DG.math3_six_functions;
    s.a.forEach(function(v){var xx=X(v);out+='<path d="M'+xx+' '+top+'V'+bottom+'" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5"/>';});
    out+='<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.4"/>';
    s.pts.forEach(function(pt){var xx=X(pt[0]),yy=Y(pt[1]);out+='<circle cx="'+xx+'" cy="'+yy+'" r="4.5" fill="#d97706"/><text x="'+(xx+5)+'" y="'+(yy-8)+'" font-size="11">('+(['0','π/2','π','3π/2','2π'][Math.round(pt[0]/(Math.PI/2))]||'')+','+pt[1]+')</text>';});
-   out+='<text x="682" y="'+(Y0+4)+'" font-size="12">'+(h?'x (रेडियन)':'x (radians)')+'</text><text x="'+(L+8)+'" y="'+(top-5)+'" font-size="12">y</text><text x="360" y="307" text-anchor="middle" font-size="11">'+(h?'लाल खंडित रेखाएँ अपरिभाषित बिंदुओं पर अनंतस्पर्शी हैं':'Red dashed lines mark vertical asymptotes')+'</text></svg>';
+   out+='<text x="665" y="'+(Y0+4)+'" text-anchor="end" font-size="12">'+(h?'x (रेडियन)':'x (radians)')+'</text><text x="'+(L+8)+'" y="'+(top-5)+'" font-size="12">y</text><text x="360" y="307" text-anchor="middle" font-size="11">'+(h?'लाल खंडित रेखाएँ अपरिभाषित बिंदुओं पर अनंतस्पर्शी हैं':'Red dashed lines mark vertical asymptotes')+'</text></svg>';
   });out+='</div>';return out;
  };
 })();
