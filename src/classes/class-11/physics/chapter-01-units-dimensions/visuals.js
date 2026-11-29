@@ -6,6 +6,13 @@ if(!chapter)return;
 var B=function(en,hi){return {en:en,hi:hi};};
 chapter.sections.forEach(function(s){
  var title=s.h&&s.h.en||'';
+ if(title.indexOf('1.2 SI system of units')===0){s.dg='siunits';}
+ else if(title.indexOf('1.2.1 Plane angle and solid angle')===0){s.dg='solidangle2d';}
+ else if(title.indexOf('1.3.1 How is a parsec defined?')===0){s.dg='parsec2d';}
+ else if(title.indexOf('1.4 Dimensions')===0){s.dg='physdims';}
+ else if(title.indexOf('1.8 Significant figures')===0){s.dg='physigfig';}
+ else if(title.indexOf('1.9 Errors in measurement')===0){s.dg='target2d';}
+ else if(title.indexOf('1.9.4 Picture: measuring g with a pendulum')===0){s.dg='pendulum2d';}
  if(title.indexOf('1.10 Vernier calipers')===0){
   s.dg='vernier';
   s.d3='vernier';
