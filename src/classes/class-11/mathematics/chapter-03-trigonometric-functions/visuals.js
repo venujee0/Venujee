@@ -168,3 +168,38 @@ if(ch){
  if(ch.formulas){var names=['डिग्री-रेडियन रूपांतरण','चाप की लंबाई','एकक वृत्त','पाइथागोरस सर्वसमिका','स्पर्शज्या सर्वसमिका','कोटिस्पर्शज्या सर्वसमिका','ज्या का योग सूत्र','कोज्या का योग सूत्र','द्विकोण सूत्र','आवर्तकाल'];ch.formulas.forEach(function(f,i){if(f[0]&&typeof f[0]==='object')f[0].hi=names[i]||f[0].hi;});}
 }
 })();
+
+
+/* Full-cycle trig atlas: graph x-axis is 0..2π and the value table covers 0°..360°. */
+(function(){
+'use strict';var DG=window.VENU_DG;
+var angles=[
+['0°','0','0','1','0','अपरिभाषित','1','अपरिभाषित'],
+['30°','π/6','1/2','√3/2','1/√3','√3','2/√3','2'],
+['45°','π/4','1/√2','1/√2','1','1','√2','√2'],
+['60°','π/3','√3/2','1/2','√3','1/√3','2','2/√3'],
+['90°','π/2','1','0','अपरिभाषित','0','अपरिभाषित','1'],
+['120°','2π/3','√3/2','−1/2','−√3','−1/√3','−2','2/√3'],
+['135°','3π/4','1/√2','−1/√2','−1','−1','−√2','√2'],
+['150°','5π/6','1/2','−√3/2','−1/√3','−√3','−2/√3','2'],
+['180°','π','0','−1','0','अपरिभाषित','−1','अपरिभाषित'],
+['210°','7π/6','−1/2','−√3/2','1/√3','√3','−2/√3','−2'],
+['225°','5π/4','−1/√2','−1/√2','1','1','−√2','−√2'],
+['240°','4π/3','−√3/2','−1/2','√3','1/√3','−2','−2/√3'],
+['270°','3π/2','−1','0','अपरिभाषित','0','अपरिभाषित','−1'],
+['300°','5π/3','−√3/2','1/2','−√3','−1/√3','2','−2/√3'],
+['315°','7π/4','−1/√2','1/√2','−1','−1','√2','−√2'],
+['330°','11π/6','−1/2','√3/2','−1/√3','−√3','2/√3','−2'],
+['360°','2π','0','1','0','अपरिभाषित','1','अपरिभाषित']
+];
+DG.math3_standard_values=function(lang){
+ var h=lang==='hi',headers=h?['कोण','रेडियन','ज्या','कोज्या','स्पर्शज्या','कोटिस्पर्शज्या','छेदज्या','कोटिछेदज्या']:['Angle','Radians','sin θ','cos θ','tan θ','cot θ','sec θ','cosec θ'];
+ var out='<svg class="diagram2d" viewBox="0 0 720 770" role="img" aria-label="'+(h?'0° से 360° तक छह त्रिकोणमितीय फलनों की मान तालिका':'Six trigonometric functions from 0 to 360 degrees')+'"><rect x="5" y="5" width="710" height="760" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="28" text-anchor="middle" font-size="19" font-weight="700">'+(h?'0° से 360° तक मानक कोणों की तालिका':'Standard-angle table from 0° to 360°')+'</text>';
+ var widths=[62,74,78,78,86,100,78,100],xs=[10];for(var k=0;k<widths.length;k++)xs[k+1]=xs[k]+widths[k];
+ out+='<rect x="10" y="42" width="700" height="34" fill="#dbeafe"/>';
+ headers.forEach(function(v,i){out+='<text x="'+(xs[i]+widths[i]/2)+'" y="64" text-anchor="middle" font-size="11" font-weight="700">'+v+'</text>';});
+ angles.forEach(function(row,r){var y=94+r*38;out+='<rect x="10" y="'+(y-22)+'" width="700" height="35" fill="'+(r%2?'#f8fafc':'#eff6ff')+'"/>';row.forEach(function(v,c){out+='<text x="'+(xs[c]+widths[c]/2)+'" y="'+y+'" text-anchor="middle" font-size="12"'+(c===0?' font-weight="700"':'')+'>'+v+'</text>';});});
+ out+='<text x="360" y="755" text-anchor="middle" font-size="11">'+(h?'अपरिभाषित मान वहाँ हैं जहाँ संबंधित हर शून्य होता है।':'Undefined values occur where the corresponding denominator is zero.')+'</text></svg>';
+ return out;
+};
+})();
