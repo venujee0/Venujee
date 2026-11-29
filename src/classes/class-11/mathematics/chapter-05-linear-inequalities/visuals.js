@@ -62,3 +62,11 @@ DG.math5_test_points=svg('Test-point method for x + y ≤ 4','x + y ≤ 4 के
 DG.math5_feasible_region=svg('Feasible region: x≥0, y≥0, x+y≤6, x≤4','संगत क्षेत्र: x≥0, y≥0, x+y≤6, x≤4',function(h){return '<path d="M100 300L260 300L260 220L100 60Z" fill="#bfdbfe" fill-opacity=".55" stroke="#2563eb" stroke-width="3"/><g fill="#0f172a" font-size="14"><text x="80" y="320">(0,0)</text><text x="265" y="320">(4,0)</text><text x="265" y="215">(4,2)</text><text x="65" y="58">(0,6)</text></g><text x="360" y="345" text-anchor="middle" font-size="13">'+(h?'चार शीर्ष: (0,0), (4,0), (4,2), (0,6)':'Four vertices: (0,0), (4,0), (4,2), (0,6)')+'</text>'});
 DG.math5_systems=svg('Common region of multiple inequalities','कई असमिकाओं का साझा क्षेत्र',function(h){return '<path d="M100 80L260 300" stroke="#2563eb" stroke-width="3"/><path d="M100 300L260 80" stroke="#16a34a" stroke-width="3"/><path d="M100 80L260 80" stroke="#d97706" stroke-width="3"/><path d="M145 190L180 140L215 190L180 240Z" fill="#fbbf24" fill-opacity=".5" stroke="#b45309" stroke-width="2"/><text x="360" y="345" text-anchor="middle" font-size="13">'+(h?'सभी असमिकाओं का साझा भाग ही हल है':'Only the common overlap satisfies every inequality')+'</text>'});
 })();
+
+
+/* Keep shaded half-planes consistent with the displayed boundary equations. */
+(function(){var DG=window.VENU_DG;var old2=DG.math5_two_variable,oldh=DG.math5_half_planes,oldt=DG.math5_test_points;
+DG.math5_two_variable=function(l){return old2(l).replace('M100 80L260 300L660 300L660 80Z','M100 80L260 300L100 300Z')};
+DG.math5_half_planes=function(l){return oldh(l).replace('M100 245L180 85L660 85L660 300L100 300Z','M100 245L180 85L660 85L660 48L100 48Z')};
+DG.math5_test_points=function(l){return oldt(l).replace('M100 80L260 300L660 300L660 80Z','M100 80L260 300L100 300Z')};
+})();
