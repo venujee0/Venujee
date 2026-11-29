@@ -265,6 +265,7 @@ var files=[
   "src/classes/class-11/physics/chapter-01-units-dimensions/photos/screw-gauge.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/photos/titration.js",
   "src/visuals/diagrams/flow.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/diagrams-2d/setdefinition.js",
   "src/classes/class-11/mathematics/chapter-01-sets/diagrams-2d/settypes.js",
   "src/classes/class-11/mathematics/chapter-01-sets/diagrams-2d/setlaws.js",
   "src/classes/class-11/mathematics/chapter-01-sets/diagrams-2d/setcardinality.js",
