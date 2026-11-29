@@ -357,6 +357,8 @@ var files=[
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/deep-dive.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/supplement.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/visuals.js",
+  "src/classes/class-11/physics/chapter-02-motion-straight-line/topic-visuals.js",
+  "src/classes/class-11/physics/chapter-03-motion-in-a-plane/topic-visuals.js",
   "src/classes/class-11/content-extensions.js",
   "app.js",
   "src/features/home/home.js",
