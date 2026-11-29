@@ -32,6 +32,7 @@ var files=[
   "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/motiontrack.js",
   "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/velocitytime.js",
   "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/freefall.js",
+  "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/graph3d.js",
   "src/classes/class-11/mathematics/chapter-01-sets/models-3d/setelem.js",
   "src/classes/class-11/mathematics/chapter-01-sets/models-3d/numsets.js",
   "src/classes/class-11/mathematics/chapter-01-sets/models-3d/powercube.js",
