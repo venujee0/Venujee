@@ -58,3 +58,17 @@ ch.examples.slice(0,4).forEach(function(e,i){e.q.hi=old[i][0];e.a.hi=old[i][1]})
  DG.math4_locus=function(lang){var h=lang==='hi';return '<svg class="diagram2d" viewBox="0 0 720 360" role="img" aria-label="'+(h?'|z−(2+i)|=2 का बिंदुपथ':'Locus |z−(2+i)|=2')+'"><rect x="8" y="8" width="704" height="344" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="29" text-anchor="middle" font-size="20">'+(h?'आर्गैंड तल में वृत्तीय बिंदुपथ':'Circular locus in the Argand plane')+'</text><path d="M65 190H665M360 320V48" stroke="#334155" stroke-width="2.2"/><path d="M400 185V195M440 185V195M480 185V195M355 150H365M355 110H365M355 70H365" stroke="#64748b"/><text x="400" y="210" font-size="11">1</text><text x="440" y="210" font-size="11">2</text><text x="480" y="210" font-size="11">3</text><text x="372" y="154" font-size="11">1</text><text x="372" y="114" font-size="11">2</text><text x="372" y="74" font-size="11">3</text><text x="670" y="205" font-size="13">'+(h?'वास्तविक अक्ष':'Real axis')+'</text><text x="372" y="50" font-size="13">'+(h?'काल्पनिक अक्ष':'Imaginary axis')+'</text><circle cx="440" cy="150" r="80" fill="#bfdbeb" fill-opacity=".18" stroke="#2563eb" stroke-width="3"/><circle cx="440" cy="150" r="5" fill="#0f172a"/><path d="M440 150H520" stroke="#d97706" stroke-width="3"/><text x="450" y="137" font-size="13">(2,1)</text><text x="480" y="142" font-size="13">r=2</text><text x="360" y="338" text-anchor="middle" font-size="13">'+(h?'केंद्र 2+i, त्रिज्या 2; दोनों अक्षों का पैमाना समान है':'Centre 2+i, radius 2; equal scale on both axes')+'</text></svg>'};
  DG.math4_squareroots=function(lang){var h=lang==='hi';return '<svg class="diagram2d" viewBox="0 0 720 360" role="img" aria-label="'+(h?'ऋणात्मक वास्तविक संख्या के वर्गमूल':'Square roots of a negative real number')+'"><rect x="8" y="8" width="704" height="344" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="28" text-anchor="middle" font-size="20">'+(h?'ऋणात्मक संख्या के दो वर्गमूल':'Two square roots of a negative number')+'</text><path d="M65 190H665M360 320V48" stroke="#334155" stroke-width="2"/><text x="670" y="205" font-size="13">'+(h?'वास्तविक':'Real')+'</text><text x="372" y="52" font-size="13">'+(h?'काल्पनिक':'Imaginary')+'</text><circle cx="360" cy="95" r="6" fill="#2563eb"/><circle cx="360" cy="285" r="6" fill="#d97706"/><path d="M360 95V285" stroke="#64748b" stroke-dasharray="5 4"/><text x="380" y="100" font-size="17">+i√a</text><text x="380" y="290" font-size="17">−i√a</text><text x="360" y="338" text-anchor="middle" font-size="13">'+(h?'यदि a>0, तो √(−a)=±i√a':'For a>0, the roots of −a are ±i√a')+'</text></svg>'};
 })();
+
+
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-complex-numbers';});if(!c)return;
+ var names=['मानक रूप','काल्पनिक इकाई','मापांक','संयुग्मी','ध्रुवीय रूप','द्विघात सूत्र','मूलों का योग और गुणनफल','संयुग्मी मूल'];
+ c.formulas.forEach(function(f,i){if(f[0]&&typeof f[0]==='object')f[0].hi=names[i]||f[0].hi;});
+ var map=[
+ ['Simplify (2+i)(3−i).','(2+i)(3−i) को सरल करो।','विस्तार करने पर 6−2i+3i−i² मिलता है। i²=−1 रखने पर उत्तर 7+i है।'],
+ ['Find |3−4i|.','|3−4i| निकालो।','|z|=√(3²+(−4)²)=√25=5।'],
+ ['Divide (1+i)/(1−i).','(1+i)/(1−i) का भाग करो।','अंश और हर को (1+i) से गुणा करो: (1+i)²/(1−i²)=2i/2=i।'],
+ ['Solve x²−4x+13=0.','x²−4x+13=0 हल करो।','D=16−52=−36। इसलिए x=(4±√−36)/2=(4±6i)/2=2±3i।']
+ ];
+ c.examples.forEach(function(e){map.forEach(function(m){if(e.q&&e.q.en===m[0]){e.q.hi=m[1];e.a.hi=m[2];}});});
+})();
