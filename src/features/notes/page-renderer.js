@@ -6,12 +6,16 @@ function formatMathHTML(value){
   s=s.replace(/\bO\s*\/\s*H\b/gi,'लंब/कर्ण').replace(/\bA\s*\/\s*H\b/gi,'आधार/कर्ण').replace(/\bO\s*\/\s*A\b/gi,'लंब/आधार');
   s=s.replace(/\bOpposite\b/gi,'लंब').replace(/\bAdjacent\b/gi,'आधार').replace(/\bHypotenuse\b/gi,'कर्ण');
  }
- /* Common algebraic fractions render as numerator over denominator. */
+ /* LaTeX fractions and common algebraic fractions render vertically. */
+ s=s.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g,function(_,n,d){return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';});
  s=s.replace(/([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))\s*\/\s*([A-Za-z0-9π√][A-Za-z0-9_π√²³⁻₀₁₂₃₄₅₆₇₈₉]*|\([^()<>]+\))/g,function(_,n,d){
    return '<span class="fr"><span>'+n+'</span><span>'+d+'</span></span>';
  });
- /* Explicit subscripts: relative positions, velocities, accelerations and voltage labels. */
+ /* Mathematical indices and powers use real subscript/superscript typography. */
+ s=s.replace(/\b([A-Za-z])_\{([A-Za-z0-9]+)\}/g,'$1<sub>$2</sub>');
  s=s.replace(/\b([A-Za-z])_([A-Za-z0-9]+)\b/g,'$1<sub>$2</sub>');
+ s=s.replace(/\b([A-Za-z0-9])\^\{([^{}]+)\}/g,'$1<sup>$2</sup>');
+ s=s.replace(/\b([A-Za-z0-9])\^([0-9]+|[−-][0-9]+)\b/g,'$1<sup>$2</sup>');
  return s;
 }
 function coverHTML(cls,lg,href,sub){
