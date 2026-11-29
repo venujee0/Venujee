@@ -95,7 +95,7 @@ var CHBY={};CH.forEach(function(c){CHBY[c.id]=c});
 
 
 /* ---------- NCERT 2023 chapter plan (Class 11) ---------- */
-var PLAN11={physics:[],chemistry:[],maths:[]};
+var PLAN11={physics:[],chemistry:[],maths:[['maths-relations-functions',B('Relations and Functions','संबंध एवं फलन')]]};
 var PLAN12={physics:[],chemistry:[],maths:[]};
 
 /* ---------- book model ---------- */
