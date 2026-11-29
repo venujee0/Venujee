@@ -47,7 +47,7 @@ function openerBody(bk,p){
 
 function conceptBody(bk,p){
   var c=bk.info[p.ci].c, s=c.sections[p.si], ownDiagram=!!(s.dg&&DG[s.dg]);
-  return '<h2 class="ph">'+t(s.h)+'</h2><div class="sec">'+t(s.body)
+  return '<h2 class="ph">'+t(s.h)+'</h2><div class="sec">'+formatMathHTML(t(s.body))
     +(ownDiagram?'<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+DG[s.dg](lang)+'<figcaption><b>'+t(U.fig)+' '+(p.fig2||p.fig)+'.</b> '+t(s.cap)+'</figcaption></figure>':(s.d3?'<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+diagram2D(s.d3,lang)+'</figure>':''))
     +(s.photo?'<figure class="realphoto"><img src="'+s.photo.url+'" alt="'+esc(t(s.photo.alt))+'" loading="lazy"><figcaption>'+t(s.photo.caption)+' · <a href="'+s.photo.source+'" target="_blank" rel="noopener">Image source / licence</a></figcaption></figure>':'')
     +(s.d3?'<figure class="fig3">'+window.d3HTML(s.d3)+'<figcaption><b>'+t(U.fig)+' '+(ownDiagram?(p.fig||p.fig2):p.fig)+'.</b> '+t(s.cap3||s.cap)+'</figcaption></figure>':'')
@@ -58,7 +58,7 @@ function conceptBody(bk,p){
 function formulasBody(bk,p){
   var c=bk.info[p.ci].c;
   return '<h2 class="ph">'+t(U.formulaPage)+'</h2><div class="fbox">'
-    +c.formulas.map(function(f){return '<div class="frow"><div class="fl">'+t(f[0])+'</div><div class="fx">'+f[1]+'</div></div>'}).join('')+'</div>';
+    +c.formulas.map(function(f){return '<div class="frow"><div class="fl">'+formatMathHTML(t(f[0]))+'</div><div class="fx">'+formatMathHTML(f[1])+'</div></div>'}).join('')+'</div>';
 }
 
 function examplesBody(bk,p){
