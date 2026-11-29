@@ -170,3 +170,30 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
  function panel(title,hi,fn,caption){var x0=360,y0=150,sx=90,sy=42,d='',pen=false;for(var i=0;i<=300;i++){var x=-3+6*i/300,y=fn(x);if(!isFinite(y)||Math.abs(y)>2.5){pen=false;continue;}d+=(pen?'L':'M')+(x0+sx*x).toFixed(1)+' '+(y0-sy*y).toFixed(1)+' ';pen=true;}return '<svg class="diagram2d" viewBox="0 0 720 220" role="img" aria-label="'+title+'"><rect x="8" y="5" width="704" height="210" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="360" y="25" text-anchor="middle" font-size="18" font-weight="700">'+(hi?caption:title)+'</text><path d="M80 '+y0+'H650M360 190V40" stroke="#334155" stroke-width="2"/><path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.5"/><text x="655" y="165">x</text><text x="372" y="45">y</text></svg>'}
  DG.math2_realgraphs=function(lang){var h=lang==='hi';return '<div class="real-function-graphs">'+panel('Quadratic function y = x²',h,function(x){return x*x},'द्विघात फलन y = x²')+panel('Modulus function y=|x|',h,function(x){return Math.abs(x)},'मापांक फलन y=|x|')+panel('Square-root function y=√x',h,function(x){return x<0?NaN:Math.sqrt(x)},'वर्गमूल फलन y=√x')+'</div>'};
 })();
+
+
+/* Final repair: keep this chapter's mapping and real-function visuals in 2D, with each special graph separately labelled. */
+(function(){
+ var ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-relations-functions';}),DG=window.VENU_DG;
+ if(!ch)return;
+ ch.sections.forEach(function(sec){delete sec.d3;delete sec.cap3;});
+ DG.math2_specialgraphs=function(lang){
+  var h=lang==='hi',out='<div class="special-function-graphs">';
+  function panel(title,fn,kind,caption,range){
+   var L=100,R=650,Y0=155,scaleX=72,scaleY=48,d='',pen=false;
+   for(var i=0;i<=600;i++){var x=-3+6*i/600,y=fn(x);if(!isFinite(y)||Math.abs(y)>2.6){pen=false;continue;}var px=L+(x+3)/6*(R-L),py=Y0-y*scaleY;d+=(pen?'L':'M')+px.toFixed(1)+' '+py.toFixed(1)+' ';pen=true;}
+   var axis='<path d="M'+L+' '+Y0+'H'+R+' M'+(L+(R-L)/2)+' 45V265" stroke="#334155" stroke-width="2"/>';
+   var xlabels=[-3,-2,-1,0,1,2,3].map(function(x){var px=L+(x+3)/6*(R-L);return '<path d="M'+px+' '+(Y0-4)+'v8" stroke="#64748b"/><text x="'+px+'" y="180" text-anchor="middle" font-size="11">'+x+'</text>';}).join('');
+   return '<svg class="diagram2d" viewBox="0 0 720 220" role="img" aria-label="'+title+'"><rect x="8" y="5" width="704" height="210" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="360" y="25" text-anchor="middle" font-size="18" font-weight="700">'+title+'</text>'+axis+'<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.5"/>'+xlabels+'<text x="655" y="150" font-size="12">x</text><text x="372" y="48" font-size="12">y</text><text x="360" y="205" text-anchor="middle" font-size="12">'+caption+' · '+range+'</text></svg>';
+  }
+  out+=panel(h?'मापांक फलन y = |x|':'Modulus function y = |x|',Math.abs,'v',h?'शीर्ष (0,0)':'Vertex (0,0)',h?'परिसर [0,∞)':'Range [0,∞)');
+  var sign=panel(h?'चिह्न फलन y = sgn(x)':'Signum function y = sgn(x)',function(x){return x<0?-1:1},'s',h?'x<0 पर −1, x>0 पर 1':'−1 for x<0, 1 for x>0',h?'x=0 पर मान 0':'Value at x=0 is 0');
+  sign=sign.replace('</svg>','<circle cx="375" cy="107" r="5" fill="#fff" stroke="#2563eb" stroke-width="2"/><circle cx="375" cy="203" r="5" fill="#fff" stroke="#2563eb" stroke-width="2"/><circle cx="375" cy="155" r="5" fill="#d97706"/></svg>');
+  out+=sign;
+  var step='<svg class="diagram2d" viewBox="0 0 720 220" role="img" aria-label="'+(h?'महत्तम पूर्णांक फलन y=[x]':'Greatest integer function y=[x]')+'"><rect x="8" y="5" width="704" height="210" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="360" y="25" text-anchor="middle" font-size="18" font-weight="700">'+(h?'महत्तम पूर्णांक फलन y = [x]':'Greatest integer function y = [x]')+'</text><path d="M100 155H650M375 45V190" stroke="#334155" stroke-width="2"/>';
+  for(var n=-3;n<=2;n++){var x1=375+n*82,x2=x1+82,y=155-n*27;step+='<path d="M'+x1+' '+y+'H'+x2+'" stroke="#2563eb" stroke-width="3"/><circle cx="'+x1+'" cy="'+y+'" r="5" fill="#2563eb"/><circle cx="'+x2+'" cy="'+y+'" r="5" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="'+(x1+41)+'" y="'+(y-8)+'" text-anchor="middle" font-size="11">'+n+'</text>';}
+  step+='<text x="655" y="170" font-size="12">x</text><text x="387" y="48" font-size="12">y</text><text x="360" y="205" text-anchor="middle" font-size="12">'+(h?'हर अंतराल [n,n+1) में y=n; बायाँ सिरा शामिल, दायाँ बाहर':'On each [n,n+1), y=n; left endpoint closed, right endpoint open')+'</text></svg>';
+  out+=step+'</div>';return out;
+ };
+ var adv=ch.sections[12];if(adv){adv.dg='math2_specialgraphs';adv.d3=null;adv.cap=B('Separate modulus, signum and greatest-integer graphs with endpoints and domains labelled.','मापांक, चिह्न और महत्तम पूर्णांक फलनों के अलग-अलग आलेख, सिरों और प्रांत सहित।');}
+})();
