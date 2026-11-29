@@ -241,6 +241,14 @@ try {
     if (!special.includes("चिह्न फलन") || !special.includes("महत्तम पूर्णांक फलन") || !special.includes("fill=\"#fff\"")) throw new Error("Chapter 2 signum/floor graph endpoints or Hindi labels missing");
     const advanced=c2.sections.find(s=>(s.h.en||"").includes("Piecewise"));
     if (!advanced || advanced.dg!=="math2_specialgraphs") throw new Error("Chapter 2 special graphs are not attached to the piecewise/special-functions topic");
+
+    const valueTable=window.VENU_DG.math3_standard_values("hi");
+    for (const label of ["ज्या","कोज्या","स्पर्शज्या","कोटिस्पर्शज्या","छेदज्या","कोटिछेदज्या","Sine","Cosine","Tangent","Cotangent","Secant","Cosecant","sin θ","cos θ","tan θ","cot θ","sec θ","cosec θ"]) {
+      if (!valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
+    }
+    if ((valueTable.match(/<tr/g)||[]).length!==18) throw new Error("Trigonometric table must contain a header and all 17 angles from 0° to 360°");
+    const tableHost=document.createElement("div");tableHost.innerHTML=valueTable;
+    if (tableHost.querySelectorAll("tbody tr").length!==17 || !tableHost.querySelector(".trig-values-scroll")) throw new Error("Full-cycle trig table is not rendered as a scrollable 17-row table");
     const trig=window.VENU_DG.math3_six_functions("hi");
     if ((trig.match(/<svg/g)||[]).length!==6 || !trig.includes("π/2") || !trig.includes("3π/2") || !trig.includes("stroke-dasharray=\"6 5\"")) throw new Error("Chapter 3 six-graph atlas is missing key angle ticks or asymptotes");
     const locus=window.VENU_DG.math4_locus("hi");
