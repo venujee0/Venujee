@@ -95,6 +95,31 @@ try {
   });
   if (registryCheck.length !== 2) throw new Error("Chapter visual registry check failed");
 
+  // Mount every topic's real canvas model in Chromium, not just syntax-check the frame functions.
+  const renderedModels = await page.evaluate(() => {
+    const audit = document.createElement("div");
+    audit.id = "venu-visual-audit";
+    audit.style.cssText = "position:fixed;left:-10000px;top:0;width:390px;display:block";
+    const sections = window.VENU_CHAPTERS_DATA.filter(c => ["physics-motion-straight-line", "physics-motion-in-a-plane"].includes(c.id)).flatMap(c => c.sections.filter(x => !/practice exercise/i.test(x.h.en)));
+    audit.innerHTML = sections.map(x => window.d3HTML(x.d3)).join("");
+    document.body.appendChild(audit);
+    window.mount3d(audit);
+    return audit.querySelectorAll("canvas.d3c").length;
+  });
+  if (renderedModels !== 40) throw new Error("Expected 40 real 3D canvases to mount, got " + renderedModels);
+  await page.waitForTimeout(700);
+  const paintedModels = await page.evaluate(() => {
+    const canvases = Array.from(document.querySelectorAll("#venu-visual-audit canvas.d3c"));
+    return canvases.filter(cv => {
+      if (!cv.width || !cv.height) return false;
+      const data = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
+      for (let i = 3; i < data.length; i += 4) if (data[i] > 0) return true;
+      return false;
+    }).length;
+  });
+  if (paintedModels !== 40) throw new Error("Only " + paintedModels + "/40 topic-specific 3D models actually painted to canvas");
+  await page.evaluate(() => document.getElementById("venu-visual-audit").remove());
+
   await page.goto(baseURL + "#b11-physics-toc", { waitUntil: "domcontentloaded" });
   await page.locator("#app a.tl").filter({ hasText: "Motion in a Straight Line" }).click();
   await page.locator('#app a.tl[href^="#b11-physics-p"]').filter({ hasText: "Motion and reference frame" }).click();
