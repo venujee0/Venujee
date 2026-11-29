@@ -122,3 +122,15 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
  ];
  c.examples.forEach(function(e){var q=e.q&&e.q.en;map.forEach(function(m){if(q===m[0]){e.q.hi=m[1];e.a.hi=m[2];}});});
 })();
+
+
+// Hindi-mode terminology pass for the user-facing chapter fields (mathematical notation is preserved).
+(function(){var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-relations-functions';});if(!c)return;
+ var pairs=[["equivalence relations","तुल्यता संबंध"],["equivalence relation","तुल्यता संबंध"],["equivalence classes","तुल्यता वर्ग"],["equivalence class","तुल्यता वर्ग"],["Cartesian product","कार्तीय गुणन"],["ordered pairs","क्रमित युग्म"],["ordered pair","क्रमित युग्म"],["greatest-integer function","महत्तम पूर्णांक फलन"],["greatest integer function","महत्तम पूर्णांक फलन"],["piecewise function","खंडशः फलन"],["piecewise","खंडशः"],["real-valued function","वास्तविक मान वाला फलन"],["one-to-one","एकैकी"],["one-one","एकैकी"],["injective","एकैकी"],["surjective","आच्छादक"],["bijective","द्विएकी"],["bijection","द्विएकी"],["signum","चिह्न फलन"],["greatest integer","महत्तम पूर्णांक"],["codomain","सह-प्रांत"],["domain","प्रांत"],["range","परिसर"],["function","फलन"],["functions","फलन"],["relation","संबंध"],["relations","संबंध"],["input","निवेश"],["output","प्रतिबिंब"],["inverse","प्रतिलोम"],["composition","संयोजन"],["increasing","वर्धमान"],["strictly","सख्ती से"],["counterexample","प्रतिउदाहरण"],["partition","विभाजन"],["modulo","मापांक से"],["graph","आलेख"],["example","उदाहरण"],["solution","हल"],["practice ladder","अभ्यास क्रम"],["practice","अभ्यास"],["interval","अंतराल"],["set","समुच्चय"],["image","प्रतिबिंब"],["real","वास्तविक"],["formula","सूत्र"],["algebra","बीजगणित"]];
+ function tr(v){if(typeof v!=='string')return v;pairs.forEach(function(p){var esc=p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&');v=v.replace(new RegExp('\\b'+esc+'\\b','gi'),p[1]);});return v;}
+ if(c.blurb)c.blurb.hi=tr(c.blurb.hi);
+ (c.formulas||[]).forEach(function(f){if(f[0]&&typeof f[0]==='object')f[0].hi=tr(f[0].hi);});
+ (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
+ if(c.rev)c.rev.hi=tr(c.rev.hi);
+ (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
+})();
