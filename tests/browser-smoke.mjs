@@ -196,6 +196,8 @@ try {
         const table = window.VENU_DG.math3_standard_values("hi");
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table.includes(label)) throw new Error("Standard-angle table missing " + label);
         if (c.sections.slice(-3).some(s => s.d3)) throw new Error("Unnecessary 3D models remain on abstract trigonometry topics");
+        const hindiTrigText=c.sections.map(s=>[s.h&&s.h.hi,s.body&&s.body.hi,s.cap&&s.cap.hi].join(" ")).join(" ");
+        if (/\\b(opposite|adjacent|hypotenuse|sine|cosine|tangent|cotangent|secant|cosecant|domain|range|periodicity|reference angle)\\b/i.test(hindiTrigText)) throw new Error("Hindi trigonometry content still contains English terminology");
       }
       result.push({id, topics:c.sections.length, diagrams:new Set(keys).size, models:c.sections.filter(s=>s.d3).length});
     }
