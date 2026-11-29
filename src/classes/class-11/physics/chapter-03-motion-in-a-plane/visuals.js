@@ -41,9 +41,9 @@ ch.sections.forEach(function(s){
   s.cap=B('Horizontal and vertical motions are independent; gravity changes only the vertical velocity.','क्षैतिज और ऊर्ध्वाधर गतियाँ स्वतंत्र हैं; गुरुत्व केवल ऊर्ध्वाधर वेग बदलता है।');
   s.cap3=B('The launch point is the origin; the trajectory stays in the vertical x-y plane.','प्रक्षेपण बिंदु मूल बिंदु है; पथ ऊर्ध्वाधर x-y तल में रहता है।');
  }else if(/horizontal projection/i.test(t)){
-  s.dg='projectile2d';s.d3='vectorplane';
+  s.dg='horizontalProjection2d';s.d3='horizontal3d';
   s.cap=B('A horizontally projected body has constant horizontal velocity and downward vertical acceleration g.','क्षैतिज रूप से प्रक्षेपित वस्तु का क्षैतिज वेग स्थिर और ऊर्ध्वाधर त्वरण g नीचे की ओर होता है।');
-  s.cap3=B('The launch point is at height h; the initial vertical velocity is zero and gravity acts downward.','प्रक्षेपण बिंदु h ऊँचाई पर है; प्रारंभिक ऊर्ध्वाधर वेग शून्य है और गुरुत्व नीचे की ओर लगता है।');
+  s.cap3=B('The object is launched horizontally from height h. Its initial vertical velocity is zero; gravity bends the path downward.','वस्तु को h ऊँचाई से क्षैतिज दिशा में छोड़ा जाता है। प्रारंभिक ऊर्ध्वाधर वेग शून्य है; गुरुत्व पथ को नीचे मोड़ता है।');
  }else if(/projectile/i.test(t)){
   s.dg='projectile2d';s.d3='vectorplane';
   s.cap=B('The projectile follows a parabola; horizontal velocity stays constant while vertical velocity changes by g.','प्रक्षेप्य परवलयाकार पथ पर चलता है; क्षैतिज वेग स्थिर रहता है और ऊर्ध्वाधर वेग g से बदलता है।');
