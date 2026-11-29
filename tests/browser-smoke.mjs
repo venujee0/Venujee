@@ -139,6 +139,74 @@ try {
   await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
 
+  // Audit all five Class 11 Mathematics chapters: unique 2D diagrams, bilingual topic content and real 3D models.
+  await page.waitForFunction(() => {
+    const ids = ["maths-sets","maths-relations-functions","maths-trigonometric-functions","maths-complex-numbers","maths-linear-inequalities"];
+    return ids.every(id => {
+      const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === id);
+      return c && c.sections.length > 0;
+    });
+  }, { timeout: 30000 });
+  const mathsAudit = await page.evaluate(() => {
+    const specs = [
+      ["maths-sets",23],
+      ["maths-relations-functions",12],
+      ["maths-trigonometric-functions",16],
+      ["maths-complex-numbers",14],
+      ["maths-linear-inequalities",12]
+    ];
+    const result = [];
+    for (const [id, expected] of specs) {
+      const c = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
+      if (!c || c.sections.length !== expected) throw new Error(id + ": expected " + expected + " topic sections, got " + (c && c.sections.length));
+      const keys = c.sections.map(s => s.dg);
+      if (keys.some(k => !k || typeof window.VENU_DG[k] !== "function")) throw new Error(id + ": a topic is missing its 2D diagram");
+      if (new Set(keys).size !== keys.length) throw new Error(id + ": repeated 2D diagram keys");
+      for (const s of c.sections) {
+        const en = window.VENU_DG[s.dg]("en"), hi = window.VENU_DG[s.dg]("hi");
+        if (!en.includes("<svg") || !hi.includes("<svg")) throw new Error(id + ": invalid bilingual SVG at " + s.h.en);
+        if (!s.body || !s.body.en || !s.body.hi) throw new Error(id + ": missing bilingual explanation at " + s.h.en);
+        if (s.d3) {
+          const m = window.VENU_D3[s.d3];
+          if (!m || typeof m.frame !== "function") throw new Error(id + ": missing 3D model at " + s.h.en);
+          const S = new Proxy({}, { get: () => () => {} });
+          m.frame(S, 1.25, Object.fromEntries((m.params || []).map(p => [p.k, p.val])), "en");
+        }
+      }
+      if (id !== "maths-sets" && (!c.formulas.length || c.examples.length < 4)) throw new Error(id + ": formula sheet or solved examples missing");
+      result.push({id, topics:c.sections.length, diagrams:new Set(keys).size, models:c.sections.filter(s=>s.d3).length});
+    }
+    return result;
+  });
+  const mathModels = await page.evaluate(() => {
+    const ids = ["maths-sets","maths-relations-functions","maths-trigonometric-functions","maths-complex-numbers","maths-linear-inequalities"];
+    const sections = ids.flatMap(id => window.VENU_CHAPTERS_DATA.find(c=>c.id===id).sections.filter(s=>s.d3));
+    const audit = document.createElement("div");
+    audit.id = "venu-maths-visual-audit";
+    audit.style.cssText = "position:fixed;left:-10000px;top:0;width:390px;display:block";
+    audit.innerHTML = sections.map(s => window.d3HTML(s.d3)).join("");
+    document.body.appendChild(audit);
+    window.mount3d(audit);
+    return {expected:sections.length, mounted:audit.querySelectorAll("canvas.d3c").length};
+  });
+  if (mathModels.mounted !== mathModels.expected || mathModels.expected < 12) throw new Error("Maths 3D models failed to mount: " + JSON.stringify(mathModels));
+  await page.waitForTimeout(700);
+  const paintedMathModels = await page.evaluate(() => {
+    const canvases = Array.from(document.querySelectorAll("#venu-maths-visual-audit canvas.d3c"));
+    return canvases.filter(cv => {
+      if (!cv.width || !cv.height) return false;
+      const data = cv.getContext("2d").getImageData(0,0,cv.width,cv.height).data;
+      for (let i=3;i<data.length;i+=4) if (data[i]>0) return true;
+      return false;
+    }).length;
+  });
+  if (paintedMathModels !== mathModels.expected) throw new Error("Only "+paintedMathModels+"/"+mathModels.expected+" Maths 3D models painted");
+  await page.evaluate(() => document.getElementById("venu-maths-visual-audit").remove());
+  await page.goto(baseURL + "#b11-maths-toc", { waitUntil: "domcontentloaded" });
+  for (const title of ["Sets","Relations and Functions","Trigonometric Functions","Complex Numbers","Linear Inequalities"]) {
+    await page.locator("#app .tl-list").getByText(title,{exact:false}).first().waitFor({state:"visible",timeout:15000});
+  }
+
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
     (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));
