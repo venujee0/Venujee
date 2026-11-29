@@ -7,6 +7,7 @@ var files=[
   "src/classes/class-11/physics/chapter-02-motion-straight-line/index.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/index.js",
   "src/classes/class-11/mathematics/chapter-01-sets/index.js",
+  "src/classes/class-11/mathematics/chapter-03-trigonometric-functions/visuals.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/visuals.js",
   "src/classes/class-11/mathematics/chapter-03-trigonometric-functions/index.js",
   "src/classes/class-11/mathematics/chapter-04-complex-numbers-quadratic-equations/index.js",
