@@ -338,7 +338,7 @@ DG.math3_standard_values=function(lang){
  var out='<div class="trig-values-scroll" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch"><table style="border-collapse:collapse;min-width:900px;width:100%;font-size:13px;text-align:center"><thead><tr style="background:#dbeafe">';
  headers.forEach(function(v){out+='<th style="padding:9px 7px;border:1px solid #cbd5e1;white-space:nowrap"><span style="display:block;font-weight:700">'+v[0]+'</span><span style="display:block;font-size:11px;font-weight:400">'+v[1]+'</span>'+(v[2]?'<span style="display:block;font-weight:700">'+v[2]+'</span>':'')+'</th>';});
  out+='</tr></thead><tbody>';
- rows.forEach(function(row,r){out+='<tr style="background:'+(r%2?'#f8fafc':'#eff6ff')+'">';row.forEach(function(v){out+='<td style="padding:7px 6px;border:1px solid #cbd5e1;white-space:nowrap">'+v+'</td>';});out+='</tr>';});
+ rows.forEach(function(row,r){out+='<tr style="background:'+(r%2?'#f8fafc':'#eff6ff')+'">';row.forEach(function(v){var m=String(v).match(/^(.+?)\/(.+)$/);var cell=m?'<span class="fr"><span>'+m[1]+'</span><span>'+m[2]+'</span></span>':v;out+='<td style="padding:7px 6px;border:1px solid #cbd5e1;white-space:nowrap">'+cell+'</td>';});out+='</tr>';});
  out+='</tbody></table></div><p style="font-size:12px;text-align:center">'+(h?'अपरिभाषित मान वहाँ हैं जहाँ संबंधित हर शून्य होता है। मोबाइल पर पूरी सारणी देखने के लिए दाएँ-बाएँ खिसकाएँ।':'Undefined values occur where the corresponding denominator is zero. Scroll horizontally to view all columns on mobile.')+'</p>';
  return out;
 };
