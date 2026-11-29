@@ -20,6 +20,7 @@ D3.screw={en:'Micrometer screw gauge',hi:'माइक्रोमीटर स�
   S.rod([anvil,-0.29,0],[anvil,0.29,0],0.08,'gold');
   S.rod([anvil+0.02,0,0],[face-0.03,0,0],0.13,'chem');
   S.rod([face,0,0],[0.92,0,0],0.13,'ink');
+  S.ring([0.16,0,0],0.19,'yz','muted',2);S.rod([0.16,0.17,0],[0.16,0.46,0],0.045,'muted');S.ball([0.16,0.49,0],0.075,'gold');
   /* Fine helical-thread cues on the spindle and a separate locking collar. */
   for(i=0;i<8;i++){var tx=face+0.07+i*0.075;S.ring([tx,0,0],0.083,'yz','muted',1.15,false,28)}
   S.rod([0.42,-0.17,0],[0.42,0.17,0],0.045,'muted');
@@ -32,11 +33,12 @@ D3.screw={en:'Micrometer screw gauge',hi:'माइक्रोमीटर स�
   S.rod([1.12,0,0],[1.92,0,0],0.43,'hi');S.ring([1.54,0,0],0.46,'yz','ink',2);
   /* Knurled grip grooves run around the thimble body, not along the sleeve. */
   for(i=0;i<32;i++){var ka=i/32*6.283185307179586,yy=0.405*Math.cos(ka),zz=0.405*Math.sin(ka);S.line([1.18,yy,zz],[1.88,yy,zz],'muted',0.8)}
-  for(i=0;i<50;i++){var a=ang+i/50*6.2832;S.line([1.54,0.46*Math.cos(a),0.46*Math.sin(a)],[1.54,0.35*Math.cos(a),0.35*Math.sin(a)],i%5===0?'gold':'ink',i%5===0?2:0.85)}
+  for(i=0;i<50;i++){var a=ang+i/50*6.2832;S.line([1.54,0.46*Math.cos(a),0.46*Math.sin(a)],[1.54,0.35*Math.cos(a),0.35*Math.sin(a)],i%5===0?'gold':'ink',i%5===0?2:0.85);if(i%10===0)S.text([1.54,0.54*Math.cos(a),0.54*Math.sin(a)],String(i),'ink',7,'center',true)}
   S.rod([1.9,0,0],[2.24,0,0],0.23,'muted');S.ring([2.2,0,0],0.25,'yz','muted',2);
   S.text([-1.18,0.55,0],T(l,'Anvil','एनविल'),'ink',9,'center',true);
   S.text([-0.28,0.47,0],T(l,'Object / wire','वस्तु / तार'),'chem',9,'center',true);
   S.text([0.08,-0.34,0],T(l,'Spindle','स्पिंडल'),'ink',9,'center',true);
+  S.text([0.12,0.68,0],T(l,'Lock','लॉक'),'muted',8,'center',true);
   S.text([0.82,0.55,0],T(l,'Sleeve / main scale','स्लीव / मुख्य पैमाना'),'muted',9,'center',true);
   S.text([1.54,-0.68,0],T(l,'Thimble / circular scale','थिम्बल / वृत्ताकार पैमाना'),'ink',8,'center',true);
   S.text([2.18,-0.4,0],T(l,'Ratchet','रैचेट'),'muted',9,'center',true);
