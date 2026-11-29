@@ -134,3 +134,12 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
  if(c.rev)c.rev.hi=tr(c.rev.hi);
  (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
 })();
+
+
+// Additional Hindi glossary coverage for headings, worked explanations and visual captions.
+(function(){var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-relations-functions';});if(!c)return;var pairs=[["how to test it","जाँचने की विधि"],["fast tests","त्वरित जाँच"],["worked example","हल किया हुआ उदाहरण"],["second worked example","दूसरा हल किया हुआ उदाहरण"],["jee checks","JEE में ध्यान देने योग्य बातें"],["common trap","सामान्य गलती"],["definition","परिभाषा"],["reflexive","परावर्ती"],["symmetric","सममित"],["transitive","संक्रामक"],["antisymmetric","प्रतिसममित"],["equivalence class","तुल्यता वर्ग"],["horizontal-line test","क्षैतिज रेखा परीक्षण"],["vertical-line test","ऊर्ध्वाधर रेखा परीक्षण"],["exactly one","ठीक एक"],["distinct inputs","अलग-अलग निवेश"],["arbitrary","मनमाना"],["codomain","सह-प्रांत"],["image","प्रतिबिंब"],["preimage","पूर्व-प्रतिबिंब"],["composite function","संयुक्त फलन"],["composition","संयोजन"],["domain restriction","प्रांत प्रतिबंध"],["range restriction","परिसर प्रतिबंध"]];
+ function tr(v){if(typeof v!=='string')return v;pairs.forEach(function(p){var esc=p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&');v=v.replace(new RegExp('\\b'+esc+'\\b','gi'),p[1]);});return v;}
+ (c.sections||[]).forEach(function(s){if(s.h)s.h.hi=tr(s.h.hi);if(s.body)s.body.hi=tr(s.body.hi);if(s.cap)s.cap.hi=tr(s.cap.hi);if(s.cap3)s.cap3.hi=tr(s.cap3.hi);});
+ (c.examples||[]).forEach(function(e){if(e.q)e.q.hi=tr(e.q.hi);if(e.a)e.a.hi=tr(e.a.hi);});
+ if(c.rev)c.rev.hi=tr(c.rev.hi);
+})();
