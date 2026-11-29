@@ -95,7 +95,7 @@ var CHBY={};CH.forEach(function(c){CHBY[c.id]=c});
 
 
 /* ---------- NCERT 2023 chapter plan (Class 11) ---------- */
-var PLAN11={physics:[],chemistry:[],maths:[['maths-relations-functions',B('Relations and Functions','संबंध एवं फलन')]]};
+var PLAN11={physics:[],chemistry:[],maths:[["sets","Sets","समुच्चय"],["relations-functions","Relations and Functions","संबंध एवं फलन"],["trigonometric-functions","Trigonometric Functions","त्रिकोणमितीय फलन"],["complex-numbers","Complex Numbers and Quadratic Equations","सम्मिश्र संख्याएँ एवं द्विघातीय समीकरण"],["linear-inequalities","Linear Inequalities","रैखिक असमिकाएँ"]].map(function(p){return [p[0],B(p[1],p[2])];})};
 var PLAN12={physics:[],chemistry:[],maths:[]};
 
 /* ---------- book model ---------- */
