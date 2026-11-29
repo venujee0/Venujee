@@ -59,15 +59,21 @@ try {
   await page.locator("#venu-confirm").click();
   await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
 
+  await page.waitForFunction(() => {
+    const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
+    const p = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-in-a-plane");
+    return c && p && c.sections.length >= 20 && p.sections.length >= 20;
+  }, { timeout: 20000 });
   const registryCheck = await page.evaluate(() => {
     const specs = [
-      ["physics-motion-straight-line", 20, "c2_"],
-      ["physics-motion-in-a-plane", 20, "c3_"]
+      ["physics-motion-straight-line", "c2_"],
+      ["physics-motion-in-a-plane", "c3_"]
     ];
     const report = [];
-    for (const [id, expected, prefix] of specs) {
+    for (const [id, prefix] of specs) {
       const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
-      if (!chapter || chapter.sections.length !== expected) throw new Error(id + ": expected " + expected + " topics");
+      if (!chapter || chapter.sections.length < 20) throw new Error(id + ": expected at least 20 topics, got " + (chapter && chapter.sections.length) + " [" + (chapter ? chapter.sections.map(x => x.h.en).join(" | ") : "missing") + "]");
+      if (chapter.sections.length !== 20) throw new Error(id + ": unexpected topic count " + chapter.sections.length + " [" + chapter.sections.map(x => x.h.en).join(" | ") + "]");
       const diagramKeys = chapter.sections.map(x => x.dg);
       const modelKeys = chapter.sections.map(x => x.d3);
       if (new Set(diagramKeys).size !== expected || new Set(modelKeys).size !== expected) throw new Error(id + ": duplicate topic visual keys");
