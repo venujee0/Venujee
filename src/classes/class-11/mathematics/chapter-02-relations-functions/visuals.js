@@ -110,3 +110,15 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
  };
  if(adv){adv.dg='math2_specialgraphs';adv.cap={en:'Three separate plots: modulus, signum and greatest-integer functions, with correct jump endpoints.',hi:'तीन अलग आलेख: मापांक, चिह्न और महत्तम पूर्णांक फलन; छलाँग के खुले-बंद सिरों सहित।'};}
 })();
+
+
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-relations-functions';});if(!c)return;
+ var map=[
+ ['f(x)=√(x−3): find domain and range.','f(x)=√(x−3) का प्रांत और परिसर निकालो।','x−3≥0 होना चाहिए, इसलिए x≥3। वर्गमूल का मान गैर-ऋणात्मक होता है और हर y≥0 प्राप्त होता है। अतः प्रांत [3,∞) और परिसर [0,∞) है।'],
+ ['A={1,2}, B={a,b,c}: write A×B.','A={1,2}, B={a,b,c} के लिए A×B लिखो।','A के प्रत्येक अवयव को B के प्रत्येक अवयव के साथ जोड़ो: {(1,a),(1,b),(1,c),(2,a),(2,b),(2,c)}। कुल 2×3=6 क्रमित युग्म हैं।'],
+ ['f(x)=x², g(x)=x+2: find f∘g.','f(x)=x² और g(x)=x+2 के लिए f∘g निकालो।','पहले g लगाओ: g(x)=x+2। फिर f(g(x))=(x+2)²=x²+4x+4।'],
+ ['Is {(1,a),(1,b),(2,c)} a function?','क्या {(1,a),(1,b),(2,c)} एक फलन है?','नहीं। एक ही निवेश 1 के दो अलग प्रतिबिंब a और b हैं। फलन में प्रत्येक निवेश का ठीक एक प्रतिबिंब होना चाहिए।']
+ ];
+ c.examples.forEach(function(e){var q=e.q&&e.q.en;map.forEach(function(m){if(q===m[0]){e.q.hi=m[1];e.a.hi=m[2];}});});
+})();
