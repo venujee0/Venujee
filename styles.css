@@ -411,3 +411,10 @@ svg text{font-family:inherit}
 @media(max-width:480px){.admin-stats-row{grid-template-columns:repeat(3,minmax(0,1fr))}.admin-detail-grid{grid-template-columns:1fr}.admin-user-row{align-items:flex-start}}
 
 .langbar{position:relative;z-index:10;background:var(--bg);border-bottom:1px solid var(--edge)}.langbar .in{display:flex;align-items:center;justify-content:flex-end;min-height:42px}.auth-credit{margin-top:24px;padding-top:16px;border-top:1px solid var(--edge);text-align:center;font-weight:600;color:var(--muted)}
+
+/* Responsive exact-value tables used in mathematics notes. */
+.math-table-wrap{max-width:100%;overflow-x:auto;margin:10px 0 16px;-webkit-overflow-scrolling:touch}
+.math-table{border-collapse:collapse;min-width:680px;width:100%;font-size:.78rem;line-height:1.45;white-space:nowrap;background:var(--paper);color:var(--ink)}
+.math-table th,.math-table td{border:1px solid var(--line);padding:6px 8px;text-align:center}
+.math-table th{background:var(--soft);font-weight:700}
+.math-table td:first-child{font-weight:700}
