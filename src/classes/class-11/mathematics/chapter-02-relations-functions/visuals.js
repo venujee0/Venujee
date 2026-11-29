@@ -89,3 +89,24 @@ ch.examples.slice(0,4).forEach(function(e,i){if(old[i]){e.q.hi=old[i][0];e.a.hi=
  ];
  advQs.forEach(function(e){ch.examples.push({lv:e.lv,q:{en:e.q,hi:e.qh},a:{en:e.a,hi:e.ah}})});
 })();
+
+
+// Final QA repair: wire the Advanced topic and draw the three discontinuous/special graphs correctly.
+(function(){
+ var ch=window.VENU_CHAPTERS_DATA.find(function(c){return c.id==='maths-relations-functions';});
+ if(!ch)return;
+ ch.sections.forEach(function(s){delete s.d3;delete s.cap3;});
+ var adv=ch.sections[ch.sections.length-1],DG=window.VENU_DG;
+ DG.math2_specialgraphs=function(lang){
+  var h=lang==='hi',out='<div class="math-special-graphs">';
+  function panel(title,sub,curve){
+   out+='<svg class="diagram2d" viewBox="0 0 720 245" role="img" aria-label="'+title+'"><rect x="8" y="5" width="704" height="235" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="360" y="27" text-anchor="middle" font-size="19" font-weight="700">'+title+'</text><path d="M80 125H650M360 210V42" stroke="#334155" stroke-width="2"/><path d="M650 125l-9 -5v10zM360 42l-5 9h10z" fill="#334155"/><text x="657" y="143" font-size="13">x</text><text x="372" y="48" font-size="13">y</text>'+curve+'<text x="360" y="225" text-anchor="middle" font-size="13">'+sub+'</text></svg>';
+  }
+  panel(h?'मापांक फलन: y = |x|':'Modulus function: y = |x|',h?'प्रांत: R · परिसर: [0,∞) · शीर्ष: (0,0)':'Domain: R · Range: [0,∞) · Vertex: (0,0)','<path d="M190 35L360 125L530 35" fill="none" stroke="#2563eb" stroke-width="4"/><circle cx="360" cy="125" r="5" fill="#d97706"/><text x="370" y="145" font-size="13">(0,0)</text>');
+  panel(h?'चिह्न फलन: y = sgn(x)':'Signum function: y = sgn(x)',h?'x<0 पर −1, x=0 पर 0, x>0 पर 1':'−1 for x<0, 0 at x=0, 1 for x>0','<path d="M100 175H360M360 75H620" fill="none" stroke="#2563eb" stroke-width="4"/><circle cx="360" cy="175" r="6" fill="#fff" stroke="#2563eb" stroke-width="3"/><circle cx="360" cy="75" r="6" fill="#fff" stroke="#2563eb" stroke-width="3"/><circle cx="360" cy="125" r="6" fill="#d97706"/><text x="335" y="190" font-size="13">−1</text><text x="335" y="68" font-size="13">1</text><text x="370" y="118" font-size="13">(0,0)</text>');
+  var steps='';for(var n=-2;n<=2;n++){var x1=360+n*85,x2=x1+85,y=125-n*30;steps+='<path d="M'+x1+' '+y+'H'+x2+'" stroke="#0d9488" stroke-width="4"/><circle cx="'+x1+'" cy="'+y+'" r="5" fill="#0d9488"/><circle cx="'+x2+'" cy="'+y+'" r="5" fill="#fff" stroke="#0d9488" stroke-width="2"/>';}
+  panel(h?'महत्तम पूर्णांक फलन: y = ⌊x⌋':'Greatest integer function: y = floor(x)',h?'प्रत्येक [n,n+1) पर मान n है':'Value is n on each interval [n,n+1)',steps);
+  out+='</div>';return out;
+ };
+ if(adv){adv.dg='math2_specialgraphs';adv.cap={en:'Three separate plots: modulus, signum and greatest-integer functions, with correct jump endpoints.',hi:'तीन अलग आलेख: मापांक, चिह्न और महत्तम पूर्णांक फलन; छलाँग के खुले-बंद सिरों सहित।'};}
+})();
