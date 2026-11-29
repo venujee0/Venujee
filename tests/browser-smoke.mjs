@@ -264,6 +264,10 @@ try {
     if (!half.includes('M100 260L200 60') || !half.includes('stroke-dasharray="8 5"')) throw new Error("Chapter 5 y>2x+1 boundary is not plotted at the correct intercepts");
     const twoVar=window.VENU_DG.math5_two_variable("hi");
     if (!twoVar.includes('M100 110L300 310L100 310Z')) throw new Error("Chapter 5 y≤4−x shaded half-plane is incorrect");
+    const systems=window.VENU_DG.math5_systemcases("hi");
+    if ((systems.match(/<svg/g)||[]).length!==2 || !systems.includes("x+y≤7") || !systems.includes("k<3")) throw new Error("Chapter 5 system/parameter diagrams are missing the worked constraints");
+    const rational=window.VENU_DG.math5_nonlinear("hi");
+    if (!rational.includes("x−1") || !rational.includes("x+2") || !rational.includes("−2 शामिल नहीं")) throw new Error("Chapter 5 rational sign chart is missing its numerator/denominator or endpoint rules");
     const regions=window.VENU_DG.math5_regions("hi");
     if (!regions.includes("stroke-dasharray=\"7 5\"") || (regions.match(/fill=\"#fff\"/g)||[]).length<2) throw new Error("Chapter 5 strict inequality boundary must be dashed with open endpoints");
     for (const c of [c2,c3,c4,c5]) {
