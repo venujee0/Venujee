@@ -253,6 +253,15 @@ try {
     if ((trig.match(/<svg/g)||[]).length!==6 || !trig.includes("π/2") || !trig.includes("3π/2") || !trig.includes("stroke-dasharray=\"6 5\"")) throw new Error("Chapter 3 six-graph atlas is missing key angle ticks or asymptotes");
     const locus=window.VENU_DG.math4_locus("hi");
     if (!locus.includes('r="80"') || !locus.includes("दोनों अक्षों का पैमाना समान")) throw new Error("Chapter 4 locus circle is not drawn to equal scale");
+
+    if (c3.sections[7]?.dg!=="math3_standard_values" || c3.sections[8]?.dg!=="math3_six_functions") throw new Error("Chapter 3 full-angle table and six-function graphs are not attached to their intended topics");
+    if ([c2,c3,c4,c5].some(c=>c.sections.some(s=>s.d3))) throw new Error("An abstract 2D maths topic still has an unnecessary 3D model");
+    const elementary=window.VENU_DG.math2_realgraphs("hi");
+    if ((elementary.match(/<svg/g)||[]).length!==3 || !elementary.includes("y=√x")) throw new Error("Chapter 2 elementary function plots are missing");
+    const half=window.VENU_DG.math5_half_planes("hi");
+    if (!half.includes('M100 260L200 60') || !half.includes('stroke-dasharray="8 5"')) throw new Error("Chapter 5 y>2x+1 boundary is not plotted at the correct intercepts");
+    const twoVar=window.VENU_DG.math5_two_variable("hi");
+    if (!twoVar.includes('M100 110L300 310L100 310Z')) throw new Error("Chapter 5 y≤4−x shaded half-plane is incorrect");
     const regions=window.VENU_DG.math5_regions("hi");
     if (!regions.includes("stroke-dasharray=\"7 5\"") || (regions.match(/fill=\"#fff\"/g)||[]).length<2) throw new Error("Chapter 5 strict inequality boundary must be dashed with open endpoints");
     for (const c of [c2,c3,c4,c5]) {
