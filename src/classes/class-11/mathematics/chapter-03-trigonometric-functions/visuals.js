@@ -98,3 +98,73 @@ singular.forEach(function(px){out+='<path d="M'+px+' '+(y+25)+'V'+(y+82)+'" stro
 }
 out+='<text x="360" y="382" text-anchor="middle" font-size="11">'+(h?'लाल खंडित रेखाएँ वे मान दिखाती हैं जहाँ फलन अपरिभाषित है।':'Red dashed lines mark values where the function is undefined.')+'</text></svg>';return out;};
 })();
+
+
+/* Final verified graph atlas: six separate full-size plots and a complete value table. */
+(function(){
+'use strict';
+var DG=window.VENU_DG;
+var specs=[
+ {key:'sin',name:'sin x',hi:'ज्या फलन',fn:Math.sin,period:'2π',range:'[−1, 1]',domain:'सभी वास्तविक x',asym:[],scale:72},
+ {key:'cos',name:'cos x',hi:'कोज्या फलन',fn:Math.cos,period:'2π',range:'[−1, 1]',domain:'सभी वास्तविक x',asym:[],scale:72},
+ {key:'tan',name:'tan x',hi:'स्पर्शज्या फलन',fn:Math.tan,period:'π',range:'सभी वास्तविक मान',domain:'x ≠ π/2 + kπ',asym:[-Math.PI/2,Math.PI/2],scale:42},
+ {key:'cot',name:'cot x',hi:'कोटिस्पर्शज्या फलन',fn:function(x){return 1/Math.tan(x)},period:'π',range:'सभी वास्तविक मान',domain:'x ≠ kπ',asym:[-Math.PI,0,Math.PI],scale:42},
+ {key:'sec',name:'sec x',hi:'छेदज्या फलन',fn:function(x){return 1/Math.cos(x)},period:'2π',range:'(−∞,−1] ∪ [1,∞)',domain:'x ≠ π/2 + kπ',asym:[-Math.PI/2,Math.PI/2],scale:42},
+ {key:'cosec',name:'cosec x',hi:'कोटिछेदज्या फलन',fn:function(x){return 1/Math.sin(x)},period:'2π',range:'(−∞,−1] ∪ [1,∞)',domain:'x ≠ kπ',asym:[-Math.PI,0,Math.PI],scale:42}
+];
+function oneGraph(s,h){
+ var top=8, left=88, right=680, mid=166, plotTop=54, plotBottom=278, maxY=s.scale===72?1.5:2.65;
+ var X=function(v){return left+(v+Math.PI)/(2*Math.PI)*(right-left)};
+ var Y=function(v){return mid-v*s.scale};
+ var out='<svg class="diagram2d" viewBox="0 0 720 320" role="img" aria-label="'+(h?s.hi+' का बड़ा आलेख':'Large graph of '+s.name)+'"><rect x="6" y="6" width="708" height="308" rx="12" fill="#fff" stroke="#cbd5e1"/>';
+ out+='<text x="360" y="30" text-anchor="middle" font-size="22" font-weight="700">'+(h?s.hi:s.name+' graph')+'</text>';
+ out+='<text x="360" y="48" text-anchor="middle" font-size="13">'+(h?'प्रांत: '+s.domain+' · परिसर: '+s.range+' · आवर्तकाल: '+s.period:'Domain: '+s.domain+' · Range: '+s.range+' · Period: '+s.period)+'</text>';
+ out+='<path d="M'+left+' '+mid+'H'+right+' M390 '+plotTop+'V'+plotBottom+'" stroke="#334155" stroke-width="2"/>';
+ out+='<text x="690" y="'+(mid+5)+'" font-size="14">x</text><text x="398" y="58" font-size="14">y</text>';
+ [-Math.PI,-Math.PI/2,0,Math.PI/2,Math.PI].forEach(function(v,i){var xx=X(v),lab=['−π','−π/2','0','π/2','π'][i];out+='<path d="M'+xx+' '+(mid-5)+'v10" stroke="#334155"/><text x="'+xx+'" y="298" text-anchor="middle" font-size="14">'+lab+'</text>';});
+ if(s.scale===72){[-1,1].forEach(function(v){out+='<path d="M'+(left-5)+' '+Y(v)+'H'+(right+2)+'" stroke="#cbd5e1" stroke-dasharray="4 4"/><text x="72" y="'+(Y(v)+5)+'" text-anchor="end" font-size="13">'+v+'</text>';});}
+ else {[-2, -1, 1, 2].forEach(function(v){out+='<path d="M'+(left-4)+' '+Y(v)+'H'+(right+2)+'" stroke="#e2e8f0" stroke-dasharray="3 5"/><text x="72" y="'+(Y(v)+4)+'" text-anchor="end" font-size="12">'+v+'</text>';});}
+ s.asym.forEach(function(v){var xx=X(v);out+='<path d="M'+xx+' '+plotTop+'V'+plotBottom+'" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="7 5"/>';});
+ var d='',open=false,N=1200;
+ for(var j=0;j<=N;j++){var xx=-Math.PI+2*Math.PI*j/N,v=s.fn(xx);if(!isFinite(v)||Math.abs(v)>maxY){open=false;continue;}var px=X(xx),py=Y(v);if(py<plotTop||py>plotBottom){open=false;continue;}d+=(open?'L':'M')+px.toFixed(2)+' '+py.toFixed(2)+' ';open=true;}
+ out+='<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>';
+ out+='<text x="360" y="313" text-anchor="middle" font-size="12">'+(h?'लाल खंडित रेखा: अपरिभाषित बिंदु':'Red dashed lines: vertical asymptotes')+'</text></svg>';
+ return out;
+}
+DG.math3_six_functions=function(l){
+ var h=l==='hi',out='<div class="trig-graph-atlas">';
+ specs.forEach(function(s){out+=oneGraph(s,h);});
+ out+='</div>';return out;
+};
+DG.math3_sixgraphs=DG.math3_six_functions;
+DG.math3_standard_values=function(l){
+ var h=l==='hi',rows=[
+ ['sin θ','ज्या θ',['0','1/2','1/√2','√3/2','1']],
+ ['cos θ','कोज्या θ',['1','√3/2','1/√2','1/2','0']],
+ ['tan θ','स्पर्शज्या θ',['0','1/√3','1','√3','अपरिभाषित']],
+ ['cot θ','कोटिस्पर्शज्या θ',['अपरिभाषित','√3','1','1/√3','0']],
+ ['sec θ','छेदज्या θ',['1','2/√3','√2','2','अपरिभाषित']],
+ ['cosec θ','कोटिछेदज्या θ',['अपरिभाषित','2','√2','2/√3','1']]
+ ];
+ var angles=['0°','30°','45°','60°','90°'],radians=['0','π/6','π/4','π/3','π/2'];
+ var x0=150, col=108, y0=105, rh=36;
+ var out='<svg class="diagram2d" viewBox="0 0 720 390" role="img" aria-label="'+(h?'छहों त्रिकोणमितीय फलनों की मानक कोण तालिका':'Standard-angle values of all six trigonometric functions')+'"><rect x="8" y="8" width="704" height="374" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="360" y="35" text-anchor="middle" font-size="20" font-weight="700">'+(h?'छहों त्रिकोणमितीय फलनों के मान':'Values of all six trigonometric functions')+'</text>';
+ out+='<text x="26" y="82" font-size="14" font-weight="700">'+(h?'कोण':'Angle')+'</text><text x="26" y="101" font-size="12">'+(h?'रेडियन':'Radians')+'</text>';
+ angles.forEach(function(a,i){var x=x0+i*col;out+='<text x="'+x+'" y="80" text-anchor="middle" font-size="15" font-weight="700">'+a+'</text><text x="'+x+'" y="99" text-anchor="middle" font-size="12">'+radians[i]+'</text>';});
+ rows.forEach(function(r,j){var y=y0+j*rh;out+='<rect x="18" y="'+(y-20)+'" width="684" height="34" rx="5" fill="'+(j%2?'#f8fafc':'#eff6ff')+'"/><text x="28" y="'+y+'" font-size="14" font-weight="700">'+(h?r[1]:r[0])+'</text>';r[2].forEach(function(v,i){out+='<text x="'+(x0+i*col)+'" y="'+y+'" text-anchor="middle" font-size="14">'+v+'</text>';});});
+ out+='<text x="360" y="355" text-anchor="middle" font-size="12">'+(h?'अपरिभाषित का अर्थ है कि उस कोण पर हर शून्य हो जाता है।':'Undefined means the denominator is zero at that angle.')+'</text></svg>';
+ return out;
+};
+var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='maths-trigonometric-functions';})[0];
+if(ch){
+ ch.sections.forEach(function(s){if(s.d3==='math3unitcircle'){delete s.d3;delete s.cap3;}});
+ ch.sections[5].d3='math3unitcircle';
+ ch.sections[5].cap3={en:'Two-dimensional unit circle with an angle slider; the coordinates show cosine and sine.',hi:'कोण बदलने वाला द्विविमीय एकक वृत्त; निर्देशांक cosine और sine के मान दिखाते हैं।'};
+ var replacements=[
+ [/Core idea:/g,'मुख्य विचार:'],[/Second worked example — build confidence/g,'दूसरा हल किया हुआ उदाहरण — अभ्यास बढ़ाओ'],[/Practice ladder:/g,'अभ्यास क्रम:'],[/Foundation/g,'आधारभूत स्तर'],[/verify/g,'जाँचो'],[/sine/g,'ज्या'],[/cosine/g,'कोज्या'],[/tangent/g,'स्पर्शज्या'],[/Domain/g,'प्रांत'],[/Range/g,'परिसर'],[/Period/g,'आवर्तकाल'],[/Undefined/g,'अपरिभाषित'],[/reference angle/g,'संदर्भ कोण'],[/quadrant/g,'चतुर्थांश'],[/Amplitude/g,'आयाम'],[/vertical shift/g,'ऊर्ध्व विस्थापन'],[/Maximum/g,'अधिकतम'],[/minimum/g,'न्यूनतम'],[/cm/g,'सेमी']];
+ ch.sections.forEach(function(s){
+  if(s.body&&s.body.hi){replacements.forEach(function(pair){s.body.hi=s.body.hi.replace(pair[0],pair[1]);});}
+ });
+ if(ch.formulas){var names=['डिग्री-रेडियन रूपांतरण','चाप की लंबाई','एकक वृत्त','पाइथागोरस सर्वसमिका','स्पर्शज्या सर्वसमिका','कोटिस्पर्शज्या सर्वसमिका','ज्या का योग सूत्र','कोज्या का योग सूत्र','द्विकोण सूत्र','आवर्तकाल'];ch.formulas.forEach(function(f,i){if(f[0]&&typeof f[0]==='object')f[0].hi=names[i]||f[0].hi;});}
+}
+})();
