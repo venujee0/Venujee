@@ -292,7 +292,7 @@ try {
       if (new Set(keys).size !== keys.length) throw new Error(id + ": repeated 2D diagram keys");
       for (const s of topics) {
         const en = window.VENU_DG[s.dg]("en"), hi = window.VENU_DG[s.dg]("hi");
-        if (s.dg==="math3_standard_values" ? (!en.includes("<table") || !hi.includes("<table")) : (!en.includes("<svg") || !hi.includes("<svg"))) throw new Error(id + ": invalid bilingual diagram/table at " + s.h.en);
+        if (!en.includes("<svg") || !hi.includes("<svg")) throw new Error(id + ": invalid bilingual diagram/table at " + s.h.en);
         if (!s.body || !s.body.en || !s.body.hi) throw new Error(id + ": missing bilingual explanation at " + s.h.en);
         if (s.d3) {
           const m = window.VENU_D3[s.d3];
@@ -394,7 +394,7 @@ try {
     const locus=window.VENU_DG.math4_locus("hi");
     if (!locus.includes('r="80"') || !locus.includes("दोनों अक्षों का पैमाना समान")) throw new Error("Chapter 4 locus circle is not drawn to equal scale");
 
-    if (c3.sections[7]?.dg!=="math3_standard_values" || c3.sections[8]?.dg!=="math3_six_functions") throw new Error("Chapter 3 full-angle table and six-function graphs are not attached to their intended topics");
+    if (c3.sections[7]?.dg!=="math3_standard_values_visual" || c3.sections[8]?.dg!=="math3_six_functions") throw new Error("Chapter 3 full-angle table and six-function graphs are not attached to their intended topics");
     const trig3dTopics=c3.sections.filter(s=>s.d3==='trigCircleWave');
     if(trig3dTopics.length!==2 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("The unit-circle 3D model must be attached only to its matching trigonometry topics");
     if ([c2,c3,c4,c5].some(c=>c.sections.some(s=>s.d3 && !(c.id==='maths-trigonometric-functions' && s.d3==='trigCircleWave')))) throw new Error("An abstract 2D maths topic still has an unnecessary 3D model");
