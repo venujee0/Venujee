@@ -85,3 +85,25 @@ Added and verified 31 chapter-owned folder README files:
 Verification: recursive Git tree confirms all 31 expected README paths exist after commit `0ebba488a1887499415689254ff00b3bb01f6c30`.
 
 These are **folder scaffolds only**. No empty placeholder topic content was fabricated, and no existing chapter content was moved or overwritten. Point 2 is not complete yet: the remaining Class 11 syllabus chapter folders still need to be reconciled against the current NCERT/JEE syllabus, then created with their topic inventories and chapter-owned material directories. Do not proceed to Point 3 until that reconciliation and structure pass is complete.
+
+## Point 2 — Class 11 chapter-wise folder structure (verified)
+
+Completed the Class 11 chapter folder structure on `main` in commit `b4f7302bdadbb1bb2424665c0f4bc6ed84f8ce18`.
+
+### Chapter coverage recorded in subject syllabus maps
+- Physics: 14 chapter folders.
+- Chemistry: 9 chapter folders.
+- Mathematics: 14 chapter folders.
+- Total: 37 chapter folders.
+
+Added chapter boundary READMEs and standard chapter-owned directories for `topics/`, `examples/`, `formulas/`, `exercises/`, `diagrams-2d/`, `models-3d/`, `photos/`, and `assets/` where missing. Three subject-level `SYLLABUS-MAP.md` files record the Class XI sequence and relevant scope notes.
+
+### Verification
+A fresh, non-truncated recursive Git tree scan after the commit confirmed:
+- All three subject syllabus maps exist.
+- All 37 expected chapter README files exist.
+- All 296 required chapter subfolder README markers exist (37 chapters × 8 folders).
+- Missing required folder markers: 0.
+
+### Scope and limitations
+This completes **Point 2: chapter-wise file/folder organization scaffold**. It does not mean that all 37 chapters have complete topic notes, worked examples, formula sets, exercises, diagrams, photographs, or cinematic-realistic 3D models. Existing chapter files were not bulk-moved or overwritten. Class 12 and Mock Test content were not edited. The chapter sequence should be reconciled against the exact applicable CBSE/NCERT session and separately against the JEE syllabus during the content audit; formative-only Chemistry topics remain labelled as such in the Chemistry map.
