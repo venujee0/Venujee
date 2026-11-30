@@ -101,6 +101,7 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
   const topics = (ch.sections || []).filter(isTopic);
   const keys = topics.map((s)=>s.dg).filter(Boolean);
   const unique = new Set(keys);
+  if (unique.size !== keys.length) missingVisuals.push(ch.ord + ": duplicate 2D diagram keys across numbered topics");
   const scenes = (ch.sections || []).filter((s)=>s.d3);
   for (const s of topics) {
     const heading = (s.h && s.h.en) || "(no English heading)";
