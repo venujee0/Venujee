@@ -14,7 +14,12 @@ if not os.path.isfile(src) or os.path.getsize(src) < 1024:
 bpy.ops.wm.read_factory_settings(use_empty=True)
 fbx_op = bpy.ops.import_scene.fbx
 fbx_props = {p.identifier for p in fbx_op.get_rna_type().properties}
+print("Blender FBX importer properties:", sorted(fbx_props))
 fbx_kwargs = {"filepath": src}
+if "directory" in fbx_props:
+    fbx_kwargs["directory"] = os.path.dirname(src) + os.sep
+if "files" in fbx_props:
+    fbx_kwargs["files"] = [{"name": os.path.basename(src)}]
 if "use_anim" in fbx_props:
     fbx_kwargs["use_anim"] = True
 if "automatic_bone_orientation" in fbx_props:
