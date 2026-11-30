@@ -360,7 +360,7 @@ var D3R=window.VENU_D3R;
         function moveJoy(ev){var r=joyBase.getBoundingClientRect(),dy=Math.max(-r.height*.34,Math.min(r.height*.34,ev.clientY-(r.top+r.height/2))),norm=-dy/(r.height*.34);m.drive.joystick=Math.max(-1,Math.min(1,norm));joyKnob.style.transform='translate(-50%,'+(-norm*34)+'px)';if(joyStatus)joyStatus.textContent=Math.abs(norm)<.08?'Stopping':(norm<0?'Turned around · moving backward':(Math.abs(norm)>.55?'Running':'Walking'));}
         joyBase.addEventListener('pointerdown',function(ev){if(m.object!=='man')return;if(m.drive.mode!=='manual')setDriveMode('manual');joyPointer=ev.pointerId;joyBase.setPointerCapture(ev.pointerId);moveJoy(ev);});
         joyBase.addEventListener('pointermove',function(ev){if(ev.pointerId===joyPointer)moveJoy(ev);});
-        function releaseJoy(ev){if(joyPointer!==null&&(!ev||ev.pointerId===joyPointer)){joyPointer=null;m.drive.joystick=0;joyKnob.style.transform='translate(-50%, -50%)';if(joyStatus)joyStatus.textContent='Releasing · slowing to stop';}}
+        function releaseJoy(ev){if(joyPointer!==null&&(!ev||ev.pointerId===joyPointer)){joyPointer=null;m.drive.joystick=0;m.drive.speed=0;m.drive.acceleration=0;joyKnob.style.transform='translate(-50%, -50%)';if(joyStatus)joyStatus.textContent='Stopped';if(window.VENU_WEBGL_MODELS&&window.VENU_WEBGL_MODELS.setMotion)window.VENU_WEBGL_MODELS.setMotion(m.el,m.drive.displacement,0,0);updateDriveUI(m);}}
         joyBase.addEventListener('pointerup',releaseJoy);joyBase.addEventListener('pointercancel',releaseJoy);joyBase.addEventListener('lostpointercapture',releaseJoy);
       }
       var unavailable=el.querySelector('[data-drive-unavailable]');if(unavailable)unavailable.style.display='none';updateDriveUI(m);
