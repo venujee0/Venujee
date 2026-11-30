@@ -565,6 +565,9 @@
       if (state.objectKey === key && state.model) return true;
       if (state.objectKey === key && state.loadPromise) return await state.loadPromise;
       state.objectKey = key;
+      delete container.dataset.modelError;
+      state.wheelNodes = [];
+      state.rigBones = [];
       state.modelState = 'loading';
       state.statusNode.hidden = false;
       state.statusNode.textContent = 'Loading realistic 3D model…';
@@ -696,6 +699,6 @@
     setMotion: setMotion,
     rescan: () => scan(document),
     isReady: key => !!assetFor(key),
-    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, wheelAngles: state.wheelNodes.map(({ node }) => node.rotation.x), motionDistance: state.motionDistance, roadSegmentCenters: state.environment ? state.environment.segments.map(segment => segment.position.z) : [], animationClips: state.animationClips.length, rigBones: (state.rigBones || []).length, activeClip: state.activeClipName, vegetation: state.vegetationStatus || { grass: false, broadleafTrees: false, coniferTrees: false } } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
+    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, error: container.dataset.modelError || '', wheelNodes: state.wheelNodes.length, wheelAngles: state.wheelNodes.map(({ node }) => node.rotation.x), motionDistance: state.motionDistance, roadSegmentCenters: state.environment ? state.environment.segments.map(segment => segment.position.z) : [], animationClips: state.animationClips.length, rigBones: (state.rigBones || []).length, activeClip: state.activeClipName, vegetation: state.vegetationStatus || { grass: false, broadleafTrees: false, coniferTrees: false } } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
   };
 })();
