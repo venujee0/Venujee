@@ -43,3 +43,35 @@ The Physics, Chemistry, and Mathematics directories currently contain organizati
 - Do not alter Class 12 content during this Class 11 migration.
 - Do not alter Mock Test or PYQ flows.
 - Do not mark placeholder geometry, unverified assets, or empty chapter scaffolds as complete.
+
+## Point 1 — Class 11 structural inventory (verified against Git tree)
+
+Audit commit/tree: `cf14f147d22e945c70046fb2f7cab73fa5b48f86`.
+
+The recursive Git tree contains 510 Class 11 paths. The ordered content loader references 435 unique JavaScript files, and **all 435 referenced paths exist in the Git tree**. There are no missing loader-referenced JavaScript files. One additional JavaScript file is the loader itself; the remaining paths include subject/chapter documentation.
+
+### Subject and chapter inventory
+
+| Subject / chapter | Files | Topics | Examples | Formulas | Exercises | 3D modules | 2D diagrams | Photos |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Physics — Units & Dimensions | 118 | 41 | 32 | 9 | 2 | 12 | 8 | 3 |
+| Physics — Motion in a Straight Line | 69 | 20 | 20 | 8 | 1 | 6 | 4 | 0 |
+| Physics — Motion in a Plane | 38 | 20 | 0 | 0 | 0 | 7 | 2 | 0 |
+| Chemistry — Mole Concept | 114 | 29 | 34 | 17 | 2 | 13 | 7 | 2 |
+| Maths — Sets | 88 | 24 | 26 | 9 | 2 | 10 | 5 | 1 |
+| Maths — Relations & Functions | 17 | 13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Maths — Trigonometric Functions | 21 | 17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Maths — Complex Numbers & Quadratic Equations | 19 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Maths — Linear Inequalities | 17 | 13 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Counts are file-path counts by folder, not a judgment that every topic has complete or correct content. The existing chapter-01, chapter-02 and chapter-03 Physics; chapter-01 Chemistry; and chapter-01 through chapter-05 Maths folders are present.
+
+### Findings and hand-off to Point 2
+
+- Physics chapter 3 has topic and visual folders, but no separate examples/formulas/exercises files in its chapter folder.
+- Maths chapters 2–5 currently contain topic files only; separate examples, formulas, exercises, diagrams, model, photo, and asset folders are absent.
+- Physics chapter 1 and Chemistry chapter 1 and Maths chapter 1 have the broadest visible folder coverage.
+- All registered loader script paths exist; this confirms path integrity, not runtime correctness or visual quality.
+- Existing procedural Canvas 3D modules are not photorealistic assets. Motion GLB catalog entries remain `asset-pending`; they must not be represented as integrated cinematic models.
+
+**Point 1 result:** structural inventory and loader-path integrity check completed. Content correctness, topic-by-topic visual adequacy, and browser behavior remain for the later testing point. Proceed to Point 2 only after preserving this inventory as the baseline.
