@@ -50,6 +50,8 @@ var files=[
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/10-am-gm-inequality.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/11-special-sums.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/12-advanced-patterns.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/13-recurrence-and-fibonacci.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/14-growth-decay-applications.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/visuals.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/examples/examples.js",
@@ -513,7 +515,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=33';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=34';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
