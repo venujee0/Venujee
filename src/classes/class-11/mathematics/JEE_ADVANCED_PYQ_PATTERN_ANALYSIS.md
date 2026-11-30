@@ -122,3 +122,94 @@ Every worked solution must include:
 - Parabola chapter-wise question list and topic tags: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/parabola/
 - Ellipse chapter-wise question list and topic tags: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/ellipse
 - Hyperbola chapter-wise question list and topic tags: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/hyperbola
+
+
+## Remaining Class XI chapter pattern analysis
+
+### Sets and Relations
+
+The chapter-wise index lists 7 questions (2010–2026); 29% are tagged tough. Six of the seven are tagged under relation/set counting and one under Venn diagrams. Recent structures include counting equivalence relations/partitions, counting reflexive-symmetric relations with a prescribed number of ordered pairs, unordered disjoint subset pairs and multi-set counting.
+
+**Training patterns:** equivalence classes as partitions; relation properties translated into independent choices; inclusion-exclusion; unordered pairs versus ordered pairs; counting relations with fixed diagonal/off-diagonal constraints. Do not spend the advanced set only on elementary Venn arithmetic.
+
+### Functions (Relations and Functions chapter)
+
+The index lists 23 questions (2007–2026), with 48% tagged tough. Mapping/type-of-function problems account for 35%; number-of-solutions and functional equations account for 17% each. Recent examples involve function families on integer/real domains, compositions, injectivity/surjectivity, parameter restrictions and functional equations.
+
+**Training patterns:** domain/codomain/range distinctions; image and preimage counting; composite functions and inverse conditions; piecewise functions and monotonicity; functional equations using substitutions, symmetry and special values; number of roots through continuity/graph structure.
+
+### Trigonometric Functions
+
+The index separates Trigonometric Equations (25 questions; 24% tagged tough) from Ratios & Identities (9 questions; 33% tagged tough). In equations, 68% of tagged questions concern solving trigonometric equations; inequalities and basic forms make up the remainder. In ratios/identities, trigonometric series, basic identities and transformation/multiple-angle formulas appear prominently.
+
+**Training patterns:** solve on a specified interval without losing periodic branches; convert equations to polynomial/trigonometric forms; count roots through graphs and monotonic intervals; inverse-trigonometric principal values; parameterized identities; finite trigonometric sums and transformation identities. The unit-circle visual should link angle, signs, coordinates and periodic graphs.
+
+### Complex Numbers
+
+The index lists 39 questions (2006–2025), with 41% tagged tough. Conjugate/modulus/argument (26%), algebra (23%) and complex-plane geometry (21%) are the largest groups. Recent structures include principal argument, roots of unity, locus, polar/Euler form and nonlinear equations involving z and its conjugate.
+
+**Training patterns:** geometric locus in the Argand plane; modulus inequalities and equality cases; principal-argument branch control; roots of unity and rotations; convert algebraic constraints into circles/lines; exploit z and conjugate equations jointly; count intersections of loci.
+
+### Linear Inequalities
+
+The chapter-wise JEE Advanced index does not provide a stable, separate Class XI Linear Inequalities bucket. Inequality reasoning is embedded in optimization, sequences/series, algebra and coordinate-geometry questions. The VenuJEE bank should therefore teach the full Class XI syllabus while using advanced extensions such as AM–GM, Cauchy–Schwarz, rearrangement, convexity and parameter feasibility only where appropriate to the student's syllabus stage.
+
+**Training patterns:** sign charts and interval unions; absolute-value cases; simultaneous inequalities and feasible regions; parameter ranges; equality conditions in inequalities; minimum/maximum arguments with domain restrictions. Never label a general olympiad inequality as an official JEE Advanced PYQ unless verified.
+
+### Permutations and Combinations
+
+The index lists 30 questions (2006–2026), with 37% tagged tough. Arrangement under constraints is half the tagged bank; combinations account for 13%, and selection of one or more items for 10%. Recent structures include distributing identical objects, forming numbers with digit restrictions, dividing people into unequal teams and arrangements with forbidden adjacencies.
+
+**Training patterns:** gap method and block method; identical versus distinct objects; restricted distributions; inclusion-exclusion for forbidden positions; circular arrangements; complementary counting; bijections and double counting. Each problem must state whether objects/recipients are distinct and whether empty groups are allowed.
+
+### Binomial Theorem
+
+The index lists 10 questions (2010–2025), with 30% tagged tough. Terms/coefficient extraction accounts for 60%; sums of series and products of coefficients account for 20% each. Recent examples require coefficient comparison, selecting the greatest term or connecting binomial coefficients with sums.
+
+**Training patterns:** general term with index bounds; central/greatest term; coefficient ratios; parameter recovery from consecutive coefficients; coefficient extraction from products; sums involving binomial coefficients; identities proved by coefficient comparison. Include parity and zero-coefficient cases.
+
+### Sequences and Series
+
+The index lists 32 questions (2006–2025), with 28% tagged tough. AP accounts for 31%, mixed AP/GP 19%, and summation 16%; means, HP and inequalities also appear. Recent patterns combine recurrence-defined sequences, sums, products, logarithms of GP terms and integer constraints.
+
+**Training patterns:** convert recurrence to a known sequence; AP/GP cross-constraints; telescoping and partial fractions; finite/infinite sums with convergence conditions; sums of powers; AM–GM optimization; integer/positivity constraints. Avoid merely asking for nth terms with changed constants.
+
+### Three-Dimensional Geometry
+
+The index lists 39 questions (2006–2026), with 13% tagged tough. Plane in space accounts for 46%, line in space 26%, and line-plane combinations 26%. Recent questions combine a line contained in one plane and perpendicular to another, feet of perpendiculars, intersection lines and distance constraints.
+
+**Training patterns:** vector/normal form of planes; intersection of two planes; line through a point parallel to an intersection line; foot of perpendicular to a line/plane; angle and distance between lines/planes; coplanarity and skew-line conditions. This chapter genuinely benefits from interactive 3D axes, planes and shortest-distance models.
+
+### Limits and Derivatives
+
+The Limits index lists 31 questions (2006–2025), with 19% tagged tough. Algebraic/rational limits account for 39%, miscellaneous limits 26%, and exponential/logarithmic limits 13%; trigonometric and inverse-trigonometric limits are also recurring. Differentiation and tangent-slope questions should be cross-checked against the separate Differentiation topic index.
+
+**Training patterns:** indeterminate forms handled by factorization, rationalization or standard limits; parameter-defined limits; squeeze arguments; piecewise continuity; derivative from first principles; tangent slope and normal; derivative-based root counts only when the required calculus is in scope. Check one-sided limits and domain restrictions.
+
+### Statistics
+
+The index lists only 4 questions (2023–2026), with 25% tagged tough. Measures of dispersion account for 75% and mean 25%. Recent problems involve modifying observations, frequency tables and mean/variance constraints.
+
+**Training patterns:** update mean/variance after adding or removing observations; frequency-weighted moments; transformation of data; recover unknown entries from mean and variance; compare variance under shifts/scaling. Since the PYQ sample is small, teach the complete syllabus rather than overfit to four questions.
+
+### Probability
+
+The index lists 55 questions (2006–2026), with 29% tagged tough. Conditional probability and the multiplication theorem account for 42%, classical probability 22%, and Bayes' theorem 15%. Independent events are noted as a source of tough questions; recent problems include repeated trials, games, selection without replacement and multi-stage box selection.
+
+**Training patterns:** conditional sample spaces; multiplication rule and dependence; independence versus mutual exclusivity; Bayes with multiple sources; repeated trials and stopping times; combinatorial probability; random variables/distributions only where included in the syllabus. Explain why outcomes are equally likely before counting.
+
+## Source list for the extended analysis
+
+- Functions: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/functions
+- Permutation Combination: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/permutation-combination
+- Three Dimensional Geometry: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/three-dimensional-geometry
+- Trigonometric Equations: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/trigonometric-equations
+- Trigonometric Ratios & Identities: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/trigonometric-ratios-identities
+- Limits: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/limits
+- Statistics: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/statistics
+- Sets and Relations: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/sets-and-relations
+- Binomial Theorem: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/binomial-theorem
+- Sequences and Series: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/sequences-and-series
+- Probability: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/probability
+- Complex Numbers: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/complex-number
+- Overall chapter index and year-wise coverage: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/
