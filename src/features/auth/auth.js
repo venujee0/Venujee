@@ -53,6 +53,7 @@ function enter(u){
   }
   w.VENU_PROFILE=profile;
   if(guest&&/^(mock|mock-|mock\\d|t(11|12)|pyq|instructions)/.test(location.hash.replace(/^#/,''))){logout(tr('Sign in with your account to access Mock Tests and PYQs.','मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें।'));return;}
+  if(data.startSession)data.startSession(u,getLoginMethod(u)).catch(function(e){console.warn('Session tracking unavailable',e);});
   renderHeader();
   var view='';try{view=sessionStorage.getItem('venu.view')||'';}catch(e){}
   if(location.hash==='#login'||location.hash===''||location.hash==='#profile'||location.hash==='#confirmation'){location.hash='home';}
@@ -79,7 +80,7 @@ function confirmationView(isGuest){
   var m=getLoginMethod(u);
   var save=isGuest?Promise.resolve().then(function(){try{sessionStorage.setItem('venu.guestProfile',JSON.stringify({name:profile.name,class:Number(profile.class),confirmed:true}));}catch(e){} }):(data.saveProfile?data.saveProfile(u,profile,m):userRef(u).set({name:profile.name,nameLower:profile.name.toLowerCase(),class:Number(profile.class),confirmed:true,loginMethod:m,updatedAt:w.firebase.firestore.FieldValue.serverTimestamp()},{merge:true}));
   var b=d.getElementById('venu-confirm');b.disabled=true;
-  save.then(function(){profile.confirmed=true;w.VENU_PROFILE=profile;try{sessionStorage.removeItem('venu.profileDraft');}catch(e){}if(!isGuest&&data.startSession)return data.startSession(u,m);}).then(function(){w.VENU_AUTH_LOCKED=false;authScreen='';w.VENU_AUTH_SCREEN='';location.hash='home';renderHeader();if(w.VENU_DATA)w.VENU_DATA.recordEvent('visit',{route:'home'});}).catch(function(x){b.disabled=false;msg('venu-auth-message',friendly(x),true);});
+  save.then(function(){profile.confirmed=true;w.VENU_PROFILE=profile;try{sessionStorage.removeItem('venu.profileDraft');}catch(e){}if(data.startSession)return data.startSession(u,m);}).then(function(){w.VENU_AUTH_LOCKED=false;authScreen='';w.VENU_AUTH_SCREEN='';location.hash='home';renderHeader();if(w.VENU_DATA)w.VENU_DATA.recordEvent('visit',{route:'home'});}).catch(function(x){b.disabled=false;msg('venu-auth-message',friendly(x),true);});
  };
 }
 function dashboard(u){
