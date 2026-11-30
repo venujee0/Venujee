@@ -517,6 +517,8 @@ var files=[
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/09-hyperbola-properties.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/10-conic-identification.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/11-conic-advanced.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/12-circle-line-intersection.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/13-conic-tangent-parametric.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/visuals.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/examples/examples.js",
@@ -532,6 +534,9 @@ var files=[
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/09-angle-lines-3d.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/10-line-space.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/11-jee-spatial.js",
+  "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/12-line-equation-space.js",
+  "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/13-skew-lines.js",
+  "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/14-planes-and-angles.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/visuals.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/examples/examples.js",
@@ -548,6 +553,10 @@ var files=[
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/10-trig-derivatives.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/11-product-quotient-chain.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/12-applications-derivative.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/13-continuity.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/14-lhopital.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/15-higher-derivatives.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/16-advanced-derivatives.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/visuals.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/examples/examples.js",
@@ -564,6 +573,9 @@ var files=[
   "src/classes/class-11/mathematics/chapter-13-statistics/topics/10-graphs-statistics.js",
   "src/classes/class-11/mathematics/chapter-13-statistics/topics/11-cumulative-frequency.js",
   "src/classes/class-11/mathematics/chapter-13-statistics/topics/12-statistics-advanced.js",
+  "src/classes/class-11/mathematics/chapter-13-statistics/topics/13-central-tendency.js",
+  "src/classes/class-11/mathematics/chapter-13-statistics/topics/14-random-variable.js",
+  "src/classes/class-11/mathematics/chapter-13-statistics/topics/15-same-mean-variance.js",
   "src/classes/class-11/mathematics/chapter-13-statistics/visuals.js",
   "src/classes/class-11/mathematics/chapter-13-statistics/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-13-statistics/examples/examples.js",
@@ -580,6 +592,11 @@ var files=[
   "src/classes/class-11/mathematics/chapter-14-probability/topics/10-counting-probability.js",
   "src/classes/class-11/mathematics/chapter-14-probability/topics/11-independence-extension.js",
   "src/classes/class-11/mathematics/chapter-14-probability/topics/12-probability-advanced.js",
+  "src/classes/class-11/mathematics/chapter-14-probability/topics/13-conditional-probability.js",
+  "src/classes/class-11/mathematics/chapter-14-probability/topics/14-multiplication-rule.js",
+  "src/classes/class-11/mathematics/chapter-14-probability/topics/15-total-probability.js",
+  "src/classes/class-11/mathematics/chapter-14-probability/topics/16-bayes-theorem.js",
+  "src/classes/class-11/mathematics/chapter-14-probability/topics/17-random-variable.js",
   "src/classes/class-11/mathematics/chapter-14-probability/visuals.js",
   "src/classes/class-11/mathematics/chapter-14-probability/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-14-probability/examples/examples.js",
@@ -609,7 +626,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=36';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=37';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
