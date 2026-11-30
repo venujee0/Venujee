@@ -73,6 +73,7 @@ External diagrams were used as reference material, not copied into the site.
 - Added responsive tab styling for mobile screens.
 - Reworked the topic visual atlas so it selects a diagram family using the topic heading and chapter context. Unmatched topics no longer receive a generic, potentially unrelated graph. This avoids false visual matches; a full review of every real topic heading is still needed to identify any relevant topics that need an additional specific visual.
 - Trigonometric fallback graphs now use sampled sine/cosine curves and split tangent branches at the vertical asymptotes, with radian/π labels.
+- Chapter 11 3D activation now attaches only the matching registered model (coordinate space, direction vector, section formula, skew-line distance, or plane). Unmatched/review topics no longer receive the same generic 3D scene. The six registered model IDs were checked against the model registry.
 
 ### Follow-up validation performed
 - Parsed the modified JavaScript modules successfully.
