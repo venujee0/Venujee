@@ -45,4 +45,36 @@ put('maths-statistics',[
 put('maths-probability',[
 ['Classical probability','शास्त्रीय प्रायिकता','P(A)=n(A)/n(S)'],['Complement','पूरक घटना','P(Aᶜ)=1−P(A)'],['Addition theorem','योग प्रमेय','P(A∪B)=P(A)+P(B)−P(A∩B)'],['Conditional probability','सशर्त प्रायिकता','P(A|B)=P(A∩B)/P(B), P(B)>0'],['Multiplication rule','गुणन नियम','P(A∩B)=P(A)P(B|A)'],['Total probability','कुल प्रायिकता','P(B)=ΣP(B|Aᵢ)P(Aᵢ)'],['Bayes theorem','बेयज़ प्रमेय','P(Aᵢ|B)=P(B|Aᵢ)P(Aᵢ)/ΣⱼP(B|Aⱼ)P(Aⱼ)']
 ]);
+
+put('maths-sets',[
+['Logical conjunction','तार्किक संयोजन','p∧q is true only when both p and q are true'],['Implication','निहितार्थ','p⇒q ≡ ¬p∨q'],['Contrapositive','प्रतिपक्ष','p⇒q ≡ ¬q⇒¬p']
+]);
+put('maths-relations-functions',[
+['Signum function','चिह्न फलन','sgn(x)=−1 (x<0), 0 (x=0), 1 (x>0)'],['Greatest integer function','महत्तम पूर्णांक फलन','[x]=n for n≤x<n+1']
+]);
+put('maths-trigonometric-functions',[
+['Half-angle sine','अर्ध-कोण ज्या','sin²(x/2)=(1−cos x)/2'],['Half-angle cosine','अर्ध-कोण कोज्या','cos²(x/2)=(1+cos x)/2'],['Half-angle tangent','अर्ध-कोण स्पर्शज्या','tan(x/2)=sin x/(1+cos x)=(1−cos x)/sin x']
+]);
+put('maths-complex-numbers',[
+['Cube roots of unity','एकता के घनमूल','1, ω, ω²; ω³=1; 1+ω+ω²=0'],['Square root method','वर्गमूल विधि','(u+iv)²=a+ib ⇒ u²−v²=a, 2uv=b']
+]);
+put('maths-linear-inequalities',[
+['Rational inequality sign chart','परिमेय असमिका चिह्न-सारणी','R(x)=f(x)/g(x); solve by intervals; g(x)=0 is excluded']
+]);
+put('maths-sequences-series',[
+['Sum of first n natural numbers','पहली n प्राकृतिक संख्याओं का योग','Σk=n(n+1)/2'],['Sum of squares','वर्गों का योग','Σk²=n(n+1)(2n+1)/6'],['Sum of cubes','घनों का योग','Σk³=[n(n+1)/2]²']
+]);
+put('maths-straight-lines',[
+['Family through intersection','प्रतिच्छेद से गुजरने वाली रेखाओं का परिवार','L₁+λL₂=0'],['Distance between parallel lines','समांतर रेखाओं के बीच दूरी','d=|C₁−C₂|/√(A²+B²)'],['Shift of origin','मूलबिंदु का स्थानांतरण','X=x−h; Y=y−k']
+]);
+put('maths-conic-sections',[
+['Circle general form','वृत्त का सामान्य रूप','x²+y²+2gx+2fy+c=0; centre (−g,−f); r=√(g²+f²−c)'],['Circle parametric point','वृत्त का प्राचलिक बिंदु','(h+r cosθ,k+r sinθ)'],['Focal property of ellipse','दीर्घवृत्त का नाभीय गुण','SP+SP′=2a'],['Focal property of hyperbola','अतिपरवलय का नाभीय गुण','|SP−SP′|=2a']
+]);
+put('maths-statistics',[
+['Combined mean','संयुक्त माध्य','x̄=(n₁x̄₁+n₂x̄₂)/(n₁+n₂)'],['Combined variance','संयुक्त प्रसरण','σ²=[n₁(σ₁²+(x̄₁−x̄)²)+n₂(σ₂²+(x̄₂−x̄)²)]/(n₁+n₂)'],['Karl Pearson correlation','कार्ल पियर्सन सहसंबंध','r=Cov(X,Y)/(σₓσᵧ), −1≤r≤1'],['Simple aggregate price index','सरल समष्टि मूल्य सूचकांक','(Σp₁/Σp₀)×100'],['Moving average','चल औसत','Average of each consecutive window'],['Grouped first quartile','वर्गीकृत आँकड़ों का प्रथम चतुर्थक','Q₁=l+[(N/4−cf)/f]h'],['Grouped third quartile','वर्गीकृत आँकड़ों का तृतीय चतुर्थक','Q₃=l+[(3N/4−cf)/f]h']
+]);
+put('maths-probability',[
+['Probability axioms','प्रायिकता के अभिगृहीत','P(A)≥0; P(S)=1; disjoint events add']
+]);
+
 })();
