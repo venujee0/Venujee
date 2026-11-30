@@ -1,7 +1,9 @@
 # Class 11 Mathematics — Chapter 10
 
-**Content pack added:** 11 topic modules; 12 formula entries; 8 worked examples; 12 practice questions with answers; 5 dedicated 2D SVG diagrams. Covers conics/eccentricity, circles, parabolas, ellipses and hyperbolas, including foci, directrices, axes, latus rectum and asymptotes.
+**Content pack:** 13 topic modules; 17 formula entries; 8 worked examples; 14 bilingual practice questions with answers; 5 topic-specific 2D diagrams. Includes conic classification/eccentricity, circles, line-circle intersections, parabolas, ellipses and hyperbolas, plus JEE Advanced parametric points, tangents and normals. CBSE 2026–27 core covers standard equations and simple properties; advanced material is clearly beyond the CBSE core.
 
-**Structure:** topic modules, formulas, worked examples, exercises and topic-specific diagrams are kept in this chapter folder and registered in the Class 11 content loader.
+**Structure:** Topic modules, formula bank, worked examples, exercises and labelled diagrams are stored separately in this chapter folder and registered in the Class 11 content loader.
 
-**Scope note:** JEE-style questions in this pack are original practice questions unless explicitly identified as official previous-year questions. Verify the final exam mapping against the latest official syllabus before marking syllabus coverage complete. Browser rendering and mobile visual QA are still required before academic sign-off.
+**Syllabus mapping:** The chapter distinguishes CBSE 2026–27 summative topics, CBSE formative-only topics and JEE Main/Advanced extensions. JEE-style practice questions here are original practice patterns, not year-labelled official previous-year questions.
+
+**QA status:** Repository syntax and build checks are still required; this README does not claim completed browser or mobile visual testing.
