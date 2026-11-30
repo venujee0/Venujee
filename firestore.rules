@@ -68,6 +68,31 @@ service cloud.firestore {
       allow update, delete: if isAdmin();
     }
 
+    // Anonymous guests may write only their own anonymous session metrics.
+    // They cannot create student profiles, learning attempts, or public comments.
+    match /guestSessions/{sessionId} {
+      allow create: if signedIn() && isGuest()
+        && request.resource.data.keys().hasAll(['uid','method','startedAt','lastSeenAt','active','durationSeconds','createdAt'])
+        && request.resource.data.keys().hasOnly(['uid','method','startedAt','lastSeenAt','active','durationSeconds','createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.method == 'guest'
+        && request.resource.data.startedAt == request.time
+        && request.resource.data.lastSeenAt == request.time
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.active == true
+        && request.resource.data.durationSeconds == 0;
+      allow read: if isAdmin() || (signedIn() && isGuest() && resource.data.uid == request.auth.uid);
+      allow update: if signedIn() && isGuest()
+        && resource.data.uid == request.auth.uid
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['lastSeenAt','active','durationSeconds','endedAt'])
+        && request.resource.data.lastSeenAt == request.time
+        && request.resource.data.active is bool
+        && request.resource.data.durationSeconds is number
+        && request.resource.data.durationSeconds >= resource.data.durationSeconds;
+      allow delete: if isAdmin();
+    }
+
     match /helpRequests/{requestId} {
       allow create: if signedIn()
         && request.resource.data.keys().hasAll(['uid','name','class','message','createdAt'])
