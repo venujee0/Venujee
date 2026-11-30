@@ -9,7 +9,7 @@ D3.trigCircleWave={
  h:0.82,
  view:{yaw:-0.55,pitch:0.48,zoom:1.05},
  frame:function(S,t,P,l){
-  var phase=2*Math.PI*((t%1+1)%1),cx=-2.0,r=1.15;
+  var phase=2*Math.PI*((t%1+1)%1),cx=-2.0,r=1.0;
   S.ring([cx,0,0],r,'xy','accent',2.6);
   S.arrow([cx-1.55,0,0],[cx+1.55,0,0],'muted',1.2);
   S.arrow([cx,-1.55,0],[cx,1.55,0],'muted',1.2);
@@ -20,7 +20,7 @@ D3.trigCircleWave={
   S.ball(point,0.09,'gold');
   S.ball([px,0,0],0.065,'chem');
   S.text([cx-0.05,1.55,0],'sin θ = y','chem',11,'center',true);
-  S.text([cx+1.55,-0.08,0],'cos θ = x','accent',11,'left',true);
+  S.text([cx+1.55,-0.08,0],'cos θ = x − x₀','accent',11,'left',true);
   var sine=[],cosine=[];
   for(var i=0;i<=120;i++){
    var a=4*Math.PI*i/120,x=0.45*a;
