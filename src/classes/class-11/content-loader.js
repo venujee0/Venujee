@@ -519,6 +519,12 @@ var files=[
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/11-conic-advanced.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/12-circle-line-intersection.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/13-conic-tangent-parametric.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/14-circle-tangent-chord-contact.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/15-radical-axis-coaxal-circles.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/16-parabola-focal-chords-tangent-normal.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/17-ellipse-tangent-normal.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/18-hyperbola-tangent-asymptotes.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/19-degenerate-conics-general-equation.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/visuals.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/examples/examples.js",
@@ -636,7 +642,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=63';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=64';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
