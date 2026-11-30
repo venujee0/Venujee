@@ -97,6 +97,16 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
     const model = D3[s.d3];
     const validModel = typeof model === "function" || (model && typeof model.frame === "function");
     if (!validModel) missing3d.push(ch.ord + ": " + ((s.h&&s.h.en)||"") + " [d3=" + s.d3 + "]");
+    else if (model && typeof model.frame === "function") {
+      try {
+        const S = new Proxy({}, { get: () => () => {} });
+        const params = Object.fromEntries((model.params || []).map(p => [p.k, p.val]));
+        model.frame(S, 1.25, params, "en");
+        model.frame(S, 1.25, params, "hi");
+      } catch (error) {
+        missing3d.push(ch.ord + ": " + ((s.h&&s.h.en)||"") + " [frame error: " + error.message + "]");
+      }
+    }
   }
   chapterSummary.push({
     chapter:ch.ord,
