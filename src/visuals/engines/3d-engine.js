@@ -43,12 +43,26 @@ var D3R=window.VENU_D3R;
       return {ctx:ac,low:low,mid:mid,high:high,pulse:pulse,body:body,rasp:rasp,master:master,raspGain:raspGain,noiseGain:noiseGain};
     }catch(e){return null;}
   }
+  function updateDriveUI(m){
+    if(!m.drive||!m.el)return;
+    var root=m.el,d=m.drive;
+    function put(key,value){var node=root.querySelector('[data-drive="'+key+'"]');if(node)node.textContent=value;}
+    put('speed',Math.abs(d.speed).toFixed(1)+' m/s  ·  '+(Math.abs(d.speed)*3.6).toFixed(1)+' km/h');
+    put('velocity',(d.speed>0?'+':'')+d.speed.toFixed(1)+' m/s');
+    put('acceleration',(d.acceleration>0?'+':'')+d.acceleration.toFixed(2)+' m/s²');
+    put('displacement',(d.displacement>0?'+':'')+d.displacement.toFixed(2)+' m');
+    put('distance',d.distance.toFixed(2)+' m');
+    put('time',d.elapsed.toFixed(2)+' s');
+    var gear=root.querySelector('[data-drive-gear]');if(gear)gear.textContent=d.reverse?'R':(Math.abs(d.speed)<0.08?'N':'D');
+    var status=root.querySelector('[data-drive-status]');if(status)status.textContent=d.brake?'Braking':(d.reverse?'Reverse':(d.throttle?'Accelerating':'Coasting'));
+  }
   function updateEngineAudio(m){
     var a=m.audio;if(!a)return;
     var bike=m.object==='bike',car=m.object==='car',audible=m.soundOn&&(bike||car);
-    var moving=m.play&&m.t>(m.P.rest||0);
+    var manual=m.drive&&m.drive.mode==='manual';
+    var moving=manual?Math.abs(m.drive.speed)>0.08:(m.play&&m.t>(m.P.rest||0));
     var duration=m.def.duration||m.P.T||10,span=Math.max(0.1,duration-(m.P.rest||0));
-    var progress=moving?Math.max(0,Math.min(1,(m.t-(m.P.rest||0))/span)):0;
+    var progress=manual?Math.min(1,Math.abs(m.drive.speed)/35):(moving?Math.max(0,Math.min(1,(m.t-(m.P.rest||0))/span)):0);
     var idle=bike?22:38,rev=idle+progress*(bike?29:52);
     try{
       var now=a.ctx.currentTime;
@@ -185,7 +199,7 @@ var D3R=window.VENU_D3R;
       for(var gx=-11;gx<=11;gx+=1.05){[-4,-3.1,3.1,4].forEach(function(gz){S.line([gx,-1.26,gz],[gx+.08,-1.13,gz+.04],'#4b8f42',1);});}
       for(var tx=-10;tx<=10;tx+=3.35){[-3.25,3.25].forEach(function(tz){S.rod([tx,-1.22,tz],[tx,-.38,tz],.095,'#76502f');S.sphere([tx,-.12,tz],.66,'#287a42');S.sphere([tx-.28,.12,tz+.08],.43,'#3b9650');S.sphere([tx+.28,.06,tz-.08],.45,'#348b48');});}
       S.sphere([-8,1.7,-6.4],2.1,'#8dbd79');S.sphere([-4,1.55,-6.8],1.65,'#9bc985');S.sphere([6,1.65,-6.5],2,'#8dbd79');S.sphere([9,1.8,-6.8],1.55,'#9bc985');
-      var obj=m.object||'car',rest=m.P.rest||0,dur=m.def.duration||8,moveT=Math.max(0,m.t-rest),span=Math.max(.1,dur-rest),ox=-5+10*Math.min(1,moveT/span),gait=Math.sin(m.t*8);
+      var obj=m.object||'car',rest=m.P.rest||0,dur=m.def.duration||8,moveT=Math.max(0,m.t-rest),span=Math.max(.1,dur-rest),ox=m.drive&&m.drive.mode==='manual'?m.drive.sceneX:-5+10*Math.min(1,moveT/span),gait=Math.sin((m.drive&&m.drive.mode==='manual'?m.drive.elapsed:m.t)*8);
       S.sceneObject=true;
       function spokes(wx,wy,wz,R,phase){
         for(var wi=0;wi<8;wi++){var wa=wi*Math.PI/4+phase;S.line([wx,wy,wz],[wx,wy+Math.cos(wa)*R,wz+Math.sin(wa)*R],'#aeb8c2',1.05);}
@@ -223,6 +237,13 @@ var D3R=window.VENU_D3R;
         S.rod([ox-.04,-.46,.1],[ox+.46,-.37,.12],.055,'#303d4b');S.rod([ox+.46,-.37,.12],[ox+.66,-.35,.08],.045,'#303d4b');
         S.rod([ox-.06,-.46,-.1],[ox+.46,-.37,-.12],.055,'#303d4b');
       }
+      if(m.drive&&m.drive.mode==='manual'&&obj!=='man'){
+        var vv=m.drive.speed,aa=m.drive.acceleration,base=[ox,.28,.72];
+        if(Math.abs(vv)>.08)S.arrow(base,[ox+(vv>0?1:-1)*Math.min(1.35,.45+Math.abs(vv)*.035),.28,.72],'good',4);
+        if(Math.abs(aa)>.08)S.arrow([ox,.72,.72],[ox+(aa>0?1:-1)*Math.min(1.1,.35+Math.abs(aa)*.08),.72,.72],'gold',3);
+        S.text([ox,.55,1.05],'v  '+vv.toFixed(1)+' m/s','good',9,'center',true);
+        S.text([ox,.93,1.05],'a  '+aa.toFixed(1)+' m/s²','gold',9,'center',true);
+      }
       S.hud(.5,.90,obj==='man'?(m.l==='hi'?'आदमी की गति':'Person motion'):obj==='bike'?(m.l==='hi'?'कॉन्टिनेंटल GT 650':'Continental GT 650'):(m.l==='hi'?'मसल कार':'Mustang GT'),'ink',12,'center',true);
     }
     if(!def.houseScene)def.frame(S,m.t,m.P,m.l);
@@ -240,7 +261,18 @@ var D3R=window.VENU_D3R;
     D3R.mounts=D3R.mounts.filter(function(m){return m.cv.isConnected});
     D3R.mounts.forEach(function(m){
       size(m);
-      if(m.play){m.t+=dt;var dur=m.def.duration||m.P.T||10;if(m.t>dur)m.t=0;var tr=m.cv.parentNode.querySelector('[data-d3-time]'),to=m.cv.parentNode.querySelector('[data-d3-time-label]');if(tr)tr.value=String(m.t);if(to)to.textContent=m.t.toFixed(2)+' s';}
+      if(m.def.objectPicker&&m.drive&&m.drive.mode==='manual'){
+        var d=m.drive,old=d.speed,acc=0;d.elapsed+=dt;
+        if(d.brake){acc=old===0?0:-Math.sign(old)*7.5;}
+        else if(d.reverse){acc=-2.4;}
+        else if(d.throttle){acc=3.2;}
+        else if(Math.abs(old)>0.001){acc=-Math.sign(old)*0.22;}
+        d.speed=Math.max(-8,Math.min(35,old+acc*dt));
+        if(d.brake&&Math.abs(old)<0.18)d.speed=0;
+        d.acceleration=dt>0?(d.speed-old)/dt:0;
+        var step=(old+d.speed)*0.5*dt;d.displacement+=step;d.distance+=Math.abs(step);
+        d.sceneX=Math.max(-10,Math.min(10,-5+d.displacement*.42));m.t=d.elapsed;updateDriveUI(m);
+      }else if(m.play){m.t+=dt;var dur=m.def.duration||m.P.T||10;if(m.t>dur)m.t=0;var tr=m.cv.parentNode.querySelector('[data-d3-time]'),to=m.cv.parentNode.querySelector('[data-d3-time-label]');if(tr)tr.value=String(m.t);if(to)to.textContent=m.t.toFixed(2)+' s';}
       if(m.def.spin&&!m.drag&&m.play)m.yaw+=dt*0.3;
       updateEngineAudio(m);
       render(m);
@@ -256,8 +288,9 @@ var D3R=window.VENU_D3R;
     var pars=(d.params||[]).map(function(p){
       return '<div class="d3control"><label class="d3p"><span>'+(rt.lang==='hi'?p.hi:p.en)+'</span><input type="range" data-k="'+p.k+'" min="'+p.min+'" max="'+p.max+'" step="'+(p.step||1)+'" value="'+p.val+'"><output>'+p.val+(p.unit||'')+'</output></label><div class="d3stepper" aria-label="'+(rt.lang==='hi'?'एक-एक चरण में मान बदलें':'Adjust by one step')+'"><button type="button" data-d3step="-1" data-k="'+p.k+'" aria-label="'+(rt.lang==='hi'?'एक चरण घटाएँ':'Decrease one step')+'">−</button><span>'+(rt.lang==='hi'?'एक चरण':'1 step')+'</span><button type="button" data-d3step="1" data-k="'+p.k+'" aria-label="'+(rt.lang==='hi'?'एक चरण बढ़ाएँ':'Increase one step')+'">+</button></div></div>';
     }).join('');
-    return '<div class="d3" data-d3="'+name+'"><canvas class="d3c" role="img" aria-label="'+rt.esc(rt.lang==='hi'?(d.hi||name):(d.en||name))+'"></canvas>'+(d.objectPicker?'<div class="d3object"><b>'+(rt.lang==='hi'?'3D वस्तु चुनें':'Choose 3D object')+'</b><div class="d3object-options"><button type="button" data-object="car" aria-pressed="true">🚗 '+(rt.lang==='hi'?'कार':'Car')+'</button><button type="button" data-object="man" aria-pressed="false">🚶 '+(rt.lang==='hi'?'आदमी':'Man')+'</button><button type="button" data-object="bike" aria-pressed="false">🏍️ '+(rt.lang==='hi'?'बाइक':'Bike')+'</button></div></div>':'')
-      +(d.objectPicker?'<div class="d3sound"><button type="button" class="btn sm" data-d3-sound aria-pressed="false">'+(rt.lang==='hi'?'🔇 ध्वनि बंद':'🔇 Sound Off')+'</button><span class="d3hint">'+(rt.lang==='hi'?'इंजन की ध्वनि':'Engine sound')+'</span></div>':'')+'<div class="d3time"><label><span>'+(rt.lang==='hi'?'समय':'Time')+'</span><input type="range" data-d3-time min="0" max="'+timelineMax+'" step="0.01" value="0" aria-label="'+(rt.lang==='hi'?'समय आगे-पीछे करें':'Scrub animation time')+'"><output data-d3-time-label>0.00 s</output></label></div>'
+    return '<div class="d3" data-d3="'+name+'" data-drive-mode="auto"><canvas class="d3c" role="img" aria-label="'+rt.esc(rt.lang==='hi'?(d.hi||name):(d.en||name))+'"></canvas>'+(d.objectPicker?'<div class="d3object"><b>'+(rt.lang==='hi'?'3D वस्तु चुनें':'Choose 3D object')+'</b><div class="d3object-options"><button type="button" data-object="car" aria-pressed="true">🚗 '+(rt.lang==='hi'?'कार':'Car')+'</button><button type="button" data-object="man" aria-pressed="false">🚶 '+(rt.lang==='hi'?'आदमी':'Man')+'</button><button type="button" data-object="bike" aria-pressed="false">🏍️ '+(rt.lang==='hi'?'बाइक':'Bike')+'</button></div></div>':'')
+      +(d.objectPicker?'<div class="d3sound"><button type="button" class="btn sm" data-d3-sound aria-pressed="false">'+(rt.lang==='hi'?'🔇 ध्वनि बंद':'🔇 Sound Off')+'</button><span class="d3hint">'+(rt.lang==='hi'?'इंजन की ध्वनि':'Engine sound')+'</span></div>':'')
+      +(d.objectPicker?'<section class="d3drive"><div class="d3drive-mode"><b>'+(rt.lang==='hi'?'ड्राइव मोड':'Driving mode')+'</b><div><button type="button" class="btn sm" data-drive-mode="auto" aria-pressed="true">'+(rt.lang==='hi'?'स्वचालित':'Automatic')+'</button><button type="button" class="btn sm" data-drive-mode="manual" aria-pressed="false">'+(rt.lang==='hi'?'मैनुअल':'Manual / Self')+'</button></div></div><div class="d3drive-ui" data-drive-controls><div class="d3drive-readings"><div><small>'+(rt.lang==='hi'?'गियर':'Gear')+'</small><strong data-drive-gear>N</strong><small data-drive-status>Coasting</small></div><div><small>'+(rt.lang==='hi'?'चाल':'Speed')+'</small><strong data-drive="speed">0.0 m/s</strong></div><div><small>'+(rt.lang==='hi'?'वेग':'Velocity')+'</small><strong data-drive="velocity">0.0 m/s</strong></div><div><small>'+(rt.lang==='hi'?'त्वरण':'Acceleration')+'</small><strong data-drive="acceleration">0.00 m/s²</strong></div><div><small>'+(rt.lang==='hi'?'विस्थापन':'Displacement')+'</small><strong data-drive="displacement">0.00 m</strong></div><div><small>'+(rt.lang==='hi'?'दूरी':'Distance')+'</small><strong data-drive="distance">0.00 m</strong></div><div><small>'+(rt.lang==='hi'?'समय':'Time')+'</small><strong data-drive="time">0.00 s</strong></div></div><div class="d3drive-pedals"><button type="button" data-drive-hold="reverse" class="d3pedal d3reverse">↶ '+(rt.lang==='hi'?'रिवर्स':'Reverse')+'</button><button type="button" data-drive-hold="brake" class="d3pedal d3brake">▣ '+(rt.lang==='hi'?'ब्रेक':'Brake')+'</button><button type="button" data-drive-hold="throttle" class="d3pedal d3accelerator">▲ '+(rt.lang==='hi'?'एक्सीलेरेटर दबाकर रखें':'Hold to accelerate')+'</button></div><p class="d3drive-note">'+(rt.lang==='hi'?'गति बढ़ाने के लिए एक्सीलेरेटर दबाएँ; रोकने के लिए ब्रेक दबाएँ; पीछे जाने के लिए रिवर्स दबाकर रखें।':'Hold accelerator to speed up, brake to slow/stop, or reverse to move backward.')+'</p></div><p class="d3drive-unavailable" data-drive-unavailable>'+(rt.lang==='hi'?'मैनुअल ड्राइविंग के लिए कार या बाइक चुनें।':'Choose Car or Bike to use manual driving.')+'</p></section>':'')+'<div class="d3time"><label><span>'+(rt.lang==='hi'?'समय':'Time')+'</span><input type="range" data-d3-time min="0" max="'+timelineMax+'" step="0.01" value="0" aria-label="'+(rt.lang==='hi'?'समय आगे-पीछे करें':'Scrub animation time')+'"><output data-d3-time-label>0.00 s</output></label></div>'
       +'<div class="d3bar"><button type="button" class="btn sm" data-d3a="play">'+rt.t(rt.U.pauseW)+'</button><button type="button" class="btn sm" data-d3a="reset">'+rt.t(rt.U.resetW)+'</button><span class="d3hint">'+rt.t(rt.U.dragHint)+'</span></div>'+'<div class="d3camera" role="group" aria-label="'+(rt.lang==='hi'?'कैमरा दृश्य':'Camera views')+'"><button type="button" class="btn sm" data-d3a="front" aria-label="'+(rt.lang==='hi'?'सामने का दृश्य':'Front view')+'">'+(rt.lang==='hi'?'सामने':'Front')+'</button><button type="button" class="btn sm" data-d3a="side" aria-label="'+(rt.lang==='hi'?'बगल का दृश्य':'Side view')+'">'+(rt.lang==='hi'?'बगल':'Side')+'</button><button type="button" class="btn sm" data-d3a="center" aria-label="'+(rt.lang==='hi'?'केंद्रित दृश्य':'Centered view')+'">'+(rt.lang==='hi'?'केंद्र':'Center')+'</button></div>'+'<div class="d3zoom" role="group" aria-label="'+(rt.lang==='hi'?'3D ज़ूम नियंत्रण':'3D zoom controls')+'"><button type="button" class="btn sm" data-zoom-out aria-label="'+(rt.lang==='hi'?'ज़ूम कम करें':'Zoom out')+'">−</button><input type="range" data-zoom-range min="0.2" max="8" step="0.1" value="'+(d.view&&d.view.zoom||1)+'" aria-label="'+(rt.lang==='hi'?'ज़ूम स्तर':'Zoom level')+'"><button type="button" class="btn sm" data-zoom-in aria-label="'+(rt.lang==='hi'?'ज़ूम बढ़ाएँ':'Zoom in')+'">+</button><output data-zoom-label>'+(d.view&&d.view.zoom||1).toFixed(1)+'×</output></div>'
       +(pars?'<div class="d3pars">'+pars+'</div>':'')+'</div>';
   };
@@ -269,7 +302,7 @@ var D3R=window.VENU_D3R;
       var def=window.VENU_D3[el.getAttribute('data-d3')];if(!def)return;
       var cv=el.querySelector('canvas'),v=def.view||{yaw:-0.6,pitch:0.32,zoom:1};
       if(cv)cv.style.display='block';
-      var m={cv:cv,ctx:cv.getContext('2d'),def:def,w:0,h:0,dpr:1,yaw:v.yaw,pitch:v.pitch,zoom:v.zoom||1,panX:0,panY:0,t:0,play:!rt.reduce,drag:false,P:{},l:rt.lang,object:'car',soundOn:false,audio:null};
+      var m={cv:cv,ctx:cv.getContext('2d'),def:def,el:el,w:0,h:0,dpr:1,yaw:v.yaw,pitch:v.pitch,zoom:v.zoom||1,panX:0,panY:0,t:0,play:!rt.reduce,drag:false,P:{},l:rt.lang,object:'car',soundOn:false,audio:null,drive:{mode:'auto',throttle:false,brake:false,reverse:false,speed:0,acceleration:0,distance:0,displacement:0,elapsed:0,sceneX:-5}};
       (def.params||[]).forEach(function(p){m.P[p.k]=p.val});
       var pb=el.querySelector('[data-d3a="play"]');
       function pl(){pb.textContent=m.play?rt.t(rt.U.pauseW):rt.t(rt.U.playW)}
@@ -283,11 +316,30 @@ var D3R=window.VENU_D3R;
       el.querySelector('[data-d3a="front"]').addEventListener('click',function(){camera(0,0.16,'front')});
       el.querySelector('[data-d3a="side"]').addEventListener('click',function(){camera(Math.PI/2,0.16,'side')});
       el.querySelector('[data-d3a="center"]').addEventListener('click',function(){camera(v.yaw,v.pitch,'center')});
-      function zoomUI(){var zr=el.querySelector('[data-zoom-range]'),zo=el.querySelector('[data-zoom-label]');if(zr)zr.value=String(m.zoom);if(zo)zo.textContent=m.zoom.toFixed(1)+'×';}function timeUI(){var tr=el.querySelector('[data-d3-time]'),to=el.querySelector('[data-d3-time-label]');if(tr)tr.value=String(Math.min(+tr.max,m.t));if(to)to.textContent=m.t.toFixed(2)+' s';}function setZoom(z,ax,ay){var old=m.zoom,n=Math.max(0.2,Math.min(8,z));if(ax!==undefined&&ay!==undefined&&old!==n){var r=n/old;m.panX+=(ax-m.w/2-m.panX)*(1-r);m.panY+=(m.h/2+m.panY-ay)*(r-1);}m.zoom=n;zoomUI();if(!m.play)render(m);}el.querySelector('[data-zoom-in]').addEventListener('click',function(){setZoom(m.zoom+0.1)});el.querySelector('[data-zoom-out]').addEventListener('click',function(){setZoom(m.zoom-0.1)});el.querySelector('[data-zoom-range]').addEventListener('input',function(e){setZoom(+e.target.value)});el.querySelector('[data-d3-time]').addEventListener('input',function(e){m.t=+e.target.value;m.play=false;pl();timeUI();render(m)});el.querySelector('[data-d3a="reset"]').addEventListener('click',function(){m.yaw=v.yaw;m.pitch=v.pitch;m.panX=0;m.panY=0;m.t=0;updateEngineAudio(m);el.setAttribute('data-camera-view','center');setZoom(v.zoom||1);timeUI()});
+      function zoomUI(){var zr=el.querySelector('[data-zoom-range]'),zo=el.querySelector('[data-zoom-label]');if(zr)zr.value=String(m.zoom);if(zo)zo.textContent=m.zoom.toFixed(1)+'×';}function timeUI(){var tr=el.querySelector('[data-d3-time]'),to=el.querySelector('[data-d3-time-label]');if(tr)tr.value=String(Math.min(+tr.max,m.t));if(to)to.textContent=m.t.toFixed(2)+' s';}function setZoom(z,ax,ay){var old=m.zoom,n=Math.max(0.2,Math.min(8,z));if(ax!==undefined&&ay!==undefined&&old!==n){var r=n/old;m.panX+=(ax-m.w/2-m.panX)*(1-r);m.panY+=(m.h/2+m.panY-ay)*(r-1);}m.zoom=n;zoomUI();if(!m.play)render(m);}el.querySelector('[data-zoom-in]').addEventListener('click',function(){setZoom(m.zoom+0.1)});el.querySelector('[data-zoom-out]').addEventListener('click',function(){setZoom(m.zoom-0.1)});el.querySelector('[data-zoom-range]').addEventListener('input',function(e){setZoom(+e.target.value)});el.querySelector('[data-d3-time]').addEventListener('input',function(e){m.t=+e.target.value;m.play=false;pl();timeUI();render(m)});el.querySelector('[data-d3a="reset"]').addEventListener('click',function(){m.yaw=v.yaw;m.pitch=v.pitch;m.panX=0;m.panY=0;m.t=0;m.drive.speed=0;m.drive.acceleration=0;m.drive.distance=0;m.drive.displacement=0;m.drive.elapsed=0;m.drive.sceneX=-5;m.drive.throttle=false;m.drive.brake=false;m.drive.reverse=false;updateDriveUI(m);updateEngineAudio(m);el.setAttribute('data-camera-view','center');setZoom(v.zoom||1);timeUI()});
       var inp=el.querySelectorAll('input[type=range][data-k]');
       for(var j=0;j<inp.length;j++){(function(r){r.addEventListener('input',function(){m.P[r.getAttribute('data-k')]=+r.value;if(r.getAttribute('data-k')==='T'){var tr=el.querySelector('[data-d3-time]');if(tr){tr.max=String(m.def.duration||m.P.T||10);if(m.t>+tr.max)m.t=+tr.max;timeUI();}}var o=r.parentNode.querySelector('output');var pp=def.params.filter(function(q){return q.k===r.getAttribute('data-k')})[0];if(o)o.textContent=r.value+((pp&&pp.unit)||'');if(!m.play)render(m)})})(inp[j])}
       el.querySelectorAll('[data-d3step]').forEach(function(btn){btn.addEventListener('click',function(){var key=btn.getAttribute('data-k'),dir=+btn.getAttribute('data-d3step'),r=el.querySelector('input[data-k="'+key+'"]');if(!r)return;var step=+(r.step||1),min=+(r.min||0),max=+(r.max||100),next=Math.max(min,Math.min(max,+(r.value)+dir*step));r.value=String(+next.toFixed(8));r.dispatchEvent(new Event('input',{bubbles:true}));});});
-      el.querySelectorAll('[data-object]').forEach(function(btn){btn.addEventListener('click',function(){m.object=btn.getAttribute('data-object');updateEngineAudio(m);el.querySelectorAll('[data-object]').forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))});render(m);});});
+      el.querySelectorAll('[data-object]').forEach(function(btn){btn.addEventListener('click',function(){m.object=btn.getAttribute('data-object');updateEngineAudio(m);el.querySelectorAll('[data-object]').forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))});var unavailable=el.querySelector('[data-drive-unavailable]');if(unavailable)unavailable.style.display=m.object==='man'?'block':'none';updateDriveUI(m);render(m);});});
+      function setDriveMode(mode){
+        m.drive.mode=mode;m.drive.throttle=false;m.drive.brake=false;m.drive.reverse=false;
+        el.setAttribute('data-drive-mode',mode);
+        el.querySelectorAll('button[data-drive-mode]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-drive-mode')===mode))});
+        if(mode==='auto'){m.play=!rt.reduce;m.t=0;pl();timeUI();}
+        else{m.play=false;pl();updateDriveUI(m);}
+        var unavailable=el.querySelector('[data-drive-unavailable]');if(unavailable)unavailable.style.display=(mode==='manual'&&m.object==='man')?'block':'none';
+        updateEngineAudio(m);render(m);
+      }
+      el.querySelectorAll('button[data-drive-mode]').forEach(function(btn){btn.addEventListener('click',function(){setDriveMode(btn.getAttribute('data-drive-mode'));});});
+      el.querySelectorAll('[data-drive-hold]').forEach(function(btn){
+        var key=btn.getAttribute('data-drive-hold');
+        function down(e){e.preventDefault();if(m.drive.mode!=='manual'||m.object==='man')return;try{btn.setPointerCapture(e.pointerId)}catch(x){}m.drive[key]=true;btn.setAttribute('aria-pressed','true');}
+        function up(){m.drive[key]=false;btn.setAttribute('aria-pressed','false');}
+        btn.addEventListener('pointerdown',down);btn.addEventListener('pointerup',up);btn.addEventListener('pointercancel',up);btn.addEventListener('lostpointercapture',up);btn.addEventListener('pointerleave',function(e){if(e.buttons===0)up();});
+        btn.addEventListener('keydown',function(e){if(e.code==='Space'||e.code==='Enter'){e.preventDefault();m.drive[key]=true;btn.setAttribute('aria-pressed','true');}});
+        btn.addEventListener('keyup',up);btn.addEventListener('blur',up);
+      });
+      var unavailable=el.querySelector('[data-drive-unavailable]');if(unavailable)unavailable.style.display='none';updateDriveUI(m);
       var ptrs={},pd=0;
       cv.addEventListener('pointerdown',function(e){try{cv.setPointerCapture(e.pointerId)}catch(x){}ptrs[e.pointerId]=[e.clientX,e.clientY];m.drag=true;pd=0});
       cv.addEventListener('pointermove',function(e){
