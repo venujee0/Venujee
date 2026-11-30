@@ -1,3 +1,3 @@
-# Interactive and cinematic-realistic models
+# 3D visualization decision
 
-Use accurate interactive models only where they aid learning. Photoreal scenes require licensed assets, PBR materials, plausible lighting, optimized textures, verified mesh/node names and mobile testing. Canvas primitives are not cinematic realism.
+Binomial theorem is an algebraic coefficient and term structure. Pascal's triangle, term-index maps and coefficient symmetry are represented more accurately as 2D mathematical diagrams. No decorative 3D model is added where it would not teach additional mathematics.

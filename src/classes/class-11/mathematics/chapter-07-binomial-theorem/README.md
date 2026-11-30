@@ -1,5 +1,3 @@
-# Chapter workspace
+# Chapter 7 — Binomial Theorem
 
-This directory is the independent content boundary for this Class 11 chapter. Keep its topic notes, examples, formulas, exercises, 2D diagrams, 3D models, reference photographs and supporting assets inside this directory. Use the chapter title and number from the parent subject syllabus map. Separate NCERT/Board, JEE Main and JEE Advanced coverage explicitly.
-
-**Status:** folder structure only. This README does not mean chapter content or visuals are complete. Each topic must pass content accuracy, solution verification, asset licensing and mobile visual testing before being marked complete.
+Ten separate bilingual topic modules cover the positive-integral-index theorem, Pascal coefficients, coefficient properties, general term, middle terms, specified coefficients, constant terms, greatest terms, coefficient sums and exam applications. Includes worked examples, formulas, practice and 2D concept diagrams. CBSE 2026–27 lists general and middle term as formative-only; these are retained for entrance-exam preparation.

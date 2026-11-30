@@ -23,6 +23,20 @@ var files=[
   "src/classes/class-11/mathematics/chapter-06-permutations-and-combinations/topics/complete-topic-pack.js",
   "src/classes/class-11/mathematics/chapter-06-permutations-and-combinations/visuals.js",
   "src/classes/class-11/mathematics/chapter-07-binomial-theorem/index.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/01-binomial-theorem.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/02-pascal-triangle.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/03-coefficient-properties.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/04-general-term.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/05-middle-term.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/06-specific-coefficient.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/07-constant-term.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/08-greatest-term.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/09-coefficient-sums.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/10-jee-advanced-patterns.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/visuals.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/formulas/formulas.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/examples/examples.js",
+  "src/classes/class-11/mathematics/chapter-07-binomial-theorem/exercises/practice.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/index.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/index.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/index.js",
@@ -483,7 +497,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=31';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=32';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
