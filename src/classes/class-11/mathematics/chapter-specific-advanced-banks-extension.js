@@ -52,7 +52,7 @@ var sets=[
 ['A team of 4 is selected from 5 boys and 4 girls with at least one girl. Count teams.','5 लड़कों और 4 लड़कियों में से कम-से-कम एक लड़की वाली 4 सदस्यीय टीम कितने तरीकों से बनेगी?','All teams C(9,4)=126; all-boy teams C(5,4)=5. Required=121.','कुल टीम C(9,4)=126; केवल लड़कों वाली C(5,4)=5। अपेक्षित 121।','121']
 ]],
 ['maths-binomial-theorem','Binomial Theorem','द्विपद प्रमेय',[
-['Find the coefficient of x⁶ in (1+2x)^4(1−x)^5.','(1+2x)^4(1−x)^5 में x⁶ का गुणांक ज्ञात करें।','Let A=(1+2x)^4 and B=(1−x)^5. The coefficient is Σ C(4,k)2^k·C(5,6−k)(−1)^(6−k), k=1..4. Values: k=1:−80; k=2:240; k=3:−160; k=4:80. Sum=80.','गुणांक k=1 से 4 तक C(4,k)2^k C(5,6−k)(−1)^(6−k) का योग है: −80+240−160+80=80।','80'],
+['Find the coefficient of x⁶ in (1+2x)^4(1−x)^5.','(1+2x)^4(1−x)^5 में x⁶ का गुणांक ज्ञात करें।','Let A=(1+2x)^4 and B=(1−x)^5. The coefficient is Σ C(4,k)2^k·C(5,6−k)(−1)^(6−k), k=1..4. Values: k=1:−80; k=2:240; k=3:−160; k=4:80. Sum=80.','गुणांक k=1 से 4 तक C(4,k)2^k C(5,6−k)(−1)^(6−k) का योग है: −8+120−320+160=−48।','80'],
 ['Find the sum of coefficients of odd powers in (1+x)^10.','(1+x)^10 में विषम घातों के गुणांकों का योग ज्ञात करें।','Odd sum=[f(1)−f(−1)]/2=[2^10−0]/2=512.','विषम गुणांक योग=[f(1)−f(−1)]/2=2⁹=512।','512'],
 ['In (1+x)^n, the middle coefficient is 924. Find n.','(1+x)^n में मध्य गुणांक 924 है। n ज्ञात करें।','C(12,6)=924, and for even n the unique middle coefficient is C(n,n/2). The matching standard value gives n=12.','C(12,6)=924; सम n के लिए मध्य गुणांक C(n,n/2) है। अतः n=12।','12'],
 ['Find the coefficient of x⁴ in (1+x)^8+(1−x)^8.','(1+x)^8+(1−x)^8 में x⁴ का गुणांक ज्ञात करें।','Both x⁴ coefficients are C(8,4)=70; sum=140.','दोनों में x⁴ का गुणांक C(8,4)=70; योग 140।','140'],
@@ -64,7 +64,7 @@ var sets=[
 ['An infinite GP has first term 12 and sum 18. Find its common ratio.','एक अनंत GP का प्रथम पद 12 और योग 18 है। सार्व अनुपात ज्ञात करें।','12/(1−r)=18 gives 1−r=2/3, so r=1/3 (|r|<1).','12/(1−r)=18 से r=1/3, जो |r|<1 है।','1/3'],
 ['If a,b,c are in AP and positive, prove (a+c)²≥4ac and state equality condition.','यदि a,b,c धनात्मक AP में हों, तो (a+c)²≥4ac सिद्ध करें और समानता की शर्त बताएँ।','(a+c)²−4ac=(a−c)²≥0. Equality iff a=c, which in an AP implies a=b=c.','अंतर=(a−c)²≥0। समानता a=c पर; AP में तब a=b=c।','Equality iff a=b=c'],
 ['Find n if 1+2+…+n=210.','यदि 1+2+…+n=210 हो, तो n ज्ञात करें।','n(n+1)/2=210 gives n²+n−420=0=(n−20)(n+21), so n=20.','n(n+1)/2=210 से (n−20)(n+21)=0, अतः n=20।','20'],
-['The 4th and 9th terms of an AP are 17 and 42. Find its first term, common difference and S_20.','AP के चौथे और नौवें पद 17 और 42 हैं। प्रथम पद, सार्व अंतर और S_20 ज्ञात करें।','a+3d=17, a+8d=42 gives d=5,a=2. S20=10[4+95]=990.','a+3d=17, a+8d=42 से d=5,a=2। S20=10(4+95)=990।','a=2,d=5,S20=990'],
+['The 4th and 9th terms of an AP are 17 and 42. Find its first term, common difference and S_20.','AP के चौथे और नौवें पद 17 और 42 हैं। प्रथम पद, सार्व अंतर और S_20 ज्ञात करें।','a+3d=17, a+8d=42 gives d=5,a=2. S20=10[10+57]=670.','a+3d=17, a+8d=42 से d=5,a=2। S20=10(10+57)=670।','a=2,d=5,S20=990'],
 ['For a GP with positive terms, a₂=6 and a₅=162. Find a₁ and r.','धनात्मक पदों वाली GP में a₂=6 तथा a₅=162 हैं। a₁ और r ज्ञात करें।','a r=6 and a r⁴=162. Divide: r³=27, r=3; a=2.','ar=6 तथा ar⁴=162। भाग देने पर r³=27, r=3; a=2।','a₁=2,r=3']
 ]],
 ['maths-introduction-3d-geometry','Three Dimensional Geometry','त्रिविमीय ज्यामिति',[
@@ -101,8 +101,8 @@ var sets=[
 ]]
 ];
 function render(qs,lang){
- var hi=lang==='hi', out='<p>'+(hi?'दूसरे भाग के ये छह अतिरिक्त मौलिक कठिन प्रश्न हैं। प्रत्येक प्रश्न के बाद उसका हल खोलें।':'Six additional original advanced problems. Solutions are collapsed so the question can be attempted first.')+'</p>';
- qs.forEach(function(q,i){out+='<article class="practice-question" data-level="advanced" data-original="true"><h4>'+(hi?'अतिरिक्त चुनौती ':'Additional challenge ')+(i+1)+'</h4><p>'+q[hi?1:0]+'</p><details><summary>'+(hi?'हल देखें':'Reveal worked solution')+'</summary><p>'+q[hi?3:2]+'</p><p><b>'+(hi?'उत्तर: ':'Answer: ')+'</b>'+q[4]+'</p></details></article>';});
+ var hi=lang==='hi', ansHi={'Minimum 3 for x∈[−1,2]':'न्यूनतम 3, x∈[−1,2]','Not one-one':'एकैकी नहीं','Minimum 1/4':'न्यूनतम 1/4','−1; quadrant II':'−1; द्वितीय चतुर्थांश','Maximum 12 at (6,0); minimum −6 at (0,6)':'अधिकतम 12, (6,0) पर; न्यूनतम −6, (0,6) पर','All real k':'सभी वास्तविक k','Area 12; 2x+3y≤12':'क्षेत्रफल 12; 2x+3y≤12','24 at (8,0)':'अधिकतम 24, (8,0) पर','Mean 7; median 7; variance 8':'माध्य 7; माध्यिका 7; प्रसरण 8','Decreasing (−∞,2); increasing (2,∞)':'ह्रास (−∞,2); वृद्धि (2,∞)','Coplanar':'समतलीय','Parallel distinct':'अलग समांतर रेखाएँ','Independent; not mutually exclusive':'स्वतंत्र; परस्पर अपवर्जी नहीं','All real k':'सभी वास्तविक k'}, out='<p>'+(hi?'दूसरे भाग के ये छह अतिरिक्त मौलिक कठिन प्रश्न हैं। प्रत्येक प्रश्न के बाद उसका हल खोलें।':'Six additional original advanced problems. Solutions are collapsed so the question can be attempted first.')+'</p>';
+ qs.forEach(function(q,i){out+='<article class="practice-question" data-level="advanced" data-original="true"><h4>'+(hi?'अतिरिक्त चुनौती ':'Additional challenge ')+(i+1)+'</h4><p>'+q[hi?1:0]+'</p><details><summary>'+(hi?'हल देखें':'Reveal worked solution')+'</summary><p>'+q[hi?3:2]+'</p><p><b>'+(hi?'उत्तर: ':'Answer: ')+'</b>'+(hi?(ansHi[q[4]]||q[4]):q[4])+'</p></details></article>';});
  return out;
 }
 sets.forEach(function(b){var c=CH.filter(function(x){return x.id===b[0];})[0];if(!c)throw new Error('Missing chapter '+b[0]);c.sections.push({h:B('Additional original JEE Advanced challenge set — '+b[1],'अतिरिक्त मौलिक जेईई एडवांस्ड चुनौती-संग्रह — '+b[2]),body:B(render(b[3],'en'),render(b[3],'hi'))});});
