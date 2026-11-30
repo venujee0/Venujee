@@ -200,7 +200,7 @@ This correction supersedes any stronger completion claim in the preceding follow
 ### Conic and visual scope
 - Chapter 10 contains 19 separately loaded topic sections, including circle tangent/chord-of-contact, radical axis/coaxal circles, parabola focal chords/tangent-normal, ellipse tangent-normal, hyperbola tangent/asymptotes and degenerate conics.
 - Five conic 3D scene types are registered: comparative double-cone overview, circle section, ellipse section, parabola section and hyperbola section. They are attached to related conic topics; the 2D topic diagrams remain separately mapped.
-- The last completed source-level Maths audit measured 14 chapters, 242 numbered topic sections, 319 sections overall, 331 diagram registry keys and 34 3D model registry keys. It reported no missing topic diagram renderers, invalid SVG outputs, missing bilingual topic headings or invalid assigned 3D model references. This is a registry/render-function audit, not a human review of every diagram's mathematical accuracy or a device screenshot review.
+- The last completed source-level Maths audit measured 14 chapters, 242 numbered topic sections, 343 sections overall, 345 diagram registry keys and 34 3D model registry keys. It reported no missing topic diagram renderers, invalid SVG outputs, missing bilingual topic headings or invalid assigned 3D model references. This is a registry/render-function audit, not a human review of every diagram's mathematical accuracy or a device screenshot review.
 - The trig standard-angle table now names all six functions in both languages, includes Hindi names with the angle symbol θ and English names with their standard abbreviations. The browser test now locates the table by its actual body content rather than relying on a brittle section-title match.
 
 ### Validation boundary
@@ -225,3 +225,11 @@ This correction supersedes any stronger completion claim in the preceding follow
 ### PYQ reference boundary
 - The official JEE Advanced archive provides past papers from 2007–2025. The 2026 official syllabus and question-paper brochure specify the mathematical scope and emphasize comprehension, reasoning and analytical ability. The authored VenuJEE challenge questions remain original practice; they are not official PYQs.
 - The shared 40-question generated concept drills are still parameterized and must not be described as a high-difficulty, individually authored bank. The separately authored 10-question challenge sets are structurally more varied, but a full independent solution audit of all 140 questions and a fresh live browser/Android review remain outstanding.
+
+## Latest verified run — 30 Nov 2026
+- Browser smoke test: **PASS**. The run verified the bilingual standard-angle table, 10 authored challenge questions per chapter (140 total), topic-matched trig 3D assignment, targeted Maths diagrams, and successful mounting/painting of the new Maths 3D scenes.
+- Maths source audit: **PASS**. 323 Maths files loaded; 14 chapters; 343 sections; 242 numbered topics; 345 diagram registry keys; 34 model registry keys.
+- Audit error arrays were empty: missing topic visuals, invalid SVGs, missing bilingual topic content and invalid/missing assigned 3D model references all reported []. Every assigned model frame was invoked in both English and Hindi during the source audit.
+- Chapter 10: 19 numbered topics and 19 unique 2D diagram keys; 17 topic sections have a relevant conic 3D assignment. Chapter 11: 14 numbered topics, 14 unique 2D keys and 14 3D assignments. Chapter 1 has 9 3D assignments; Chapter 3 has one numbered-topic 3D assignment (the browser content check also verifies the matching unit-circle/graph section assignments).
+- The separate Physics motion regression remains **FAIL** at tests/motion-kinematics.mjs:14: actual wheel-node count 0 versus the test's expected 4. Physics motion assets were not changed in this Maths pass. This does not invalidate the passing Maths browser and visual audits.
+- Android-device manual review is still outstanding; browser smoke and source-level SVG/model-frame checks are not a substitute for a final physical-device visual pass.
