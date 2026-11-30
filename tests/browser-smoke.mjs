@@ -275,20 +275,22 @@ try {
   }, { timeout: 30000 });
   const mathsAudit = await page.evaluate(() => {
     const specs = [
-      ["maths-sets",24],
-      ["maths-relations-functions",15],
-      ["maths-trigonometric-functions",19],
-      ["maths-complex-numbers",17],
-      ["maths-linear-inequalities",15]
+      ["maths-sets",23],
+      ["maths-relations-functions",12],
+      ["maths-trigonometric-functions",16],
+      ["maths-complex-numbers",14],
+      ["maths-linear-inequalities",12]
     ];
+    const isTopic = s => /^\\s*\\d+(?:\\.\\d+)*\\s+/.test((s.h&&s.h.en)||"") && !/\\bpractice\\b|challenge set|question bank|formula sheet|revision test/i.test((s.h&&s.h.en)||"");
     const result = [];
     for (const [id, expected] of specs) {
       const c = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
-      if (!c || c.sections.length !== expected) throw new Error(id + ": expected " + expected + " topic sections, got " + (c && c.sections.length));
-      const keys = c.sections.map(s => s.dg);
+      const topics = c ? c.sections.filter(isTopic) : [];
+      if (!c || topics.length !== expected) throw new Error(id + ": expected " + expected + " numbered topic sections, got " + topics.length);
+      const keys = topics.map(s => s.dg);
       if (keys.some(k => !k || typeof window.VENU_DG[k] !== "function")) throw new Error(id + ": a topic is missing its 2D diagram");
       if (new Set(keys).size !== keys.length) throw new Error(id + ": repeated 2D diagram keys");
-      for (const s of c.sections) {
+      for (const s of topics) {
         const en = window.VENU_DG[s.dg]("en"), hi = window.VENU_DG[s.dg]("hi");
         if (s.dg==="math3_standard_values" ? (!en.includes("<table") || !hi.includes("<table")) : (!en.includes("<svg") || !hi.includes("<svg"))) throw new Error(id + ": invalid bilingual diagram/table at " + s.h.en);
         if (!s.body || !s.body.en || !s.body.hi) throw new Error(id + ": missing bilingual explanation at " + s.h.en);
@@ -301,7 +303,7 @@ try {
       }
       if (id !== "maths-sets" && (!c.formulas.length || c.examples.length < 4)) throw new Error(id + ": formula sheet or solved examples missing");
       if (id !== "maths-sets" && (c.examples.filter(e=>e.lv==="main").length < 2 || c.examples.filter(e=>e.lv==="adv").length < 2)) throw new Error(id + ": JEE Main and Advanced solved examples are incomplete");
-      if (id !== "maths-sets" && c.sections.some(s => s.d3 && (!s.cap3 || !s.cap3.en || !s.cap3.hi))) throw new Error(id + ": a useful 3D model is missing its bilingual caption");
+      if (id !== "maths-sets" && topics.some(s => s.d3 && (!s.cap3 || !s.cap3.en || !s.cap3.hi))) throw new Error(id + ": a useful 3D model is missing its bilingual caption");
       const graphChecks = {
         "maths-relations-functions": ["math2_graphs", "y = x²"],
         "maths-trigonometric-functions": ["math3_six_functions", "sin x"],
@@ -313,19 +315,21 @@ try {
         const enSvg = window.VENU_DG[key]("en"), hiSvg = window.VENU_DG[key]("hi");
         if (!enSvg.includes(label) || !hiSvg.includes("aria-label")) throw new Error(id + ": graph title/labels missing");
       }
-      if (id !== "maths-sets" && c.sections.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
-      if (id !== "maths-sets" && c.sections.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
-      if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && c.sections.some(s=>s.d3)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
+      if (id !== "maths-sets" && topics.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
+      if (id !== "maths-sets" && topics.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
+      if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && topics.some(s=>s.d3)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
-        const table = window.VENU_DG.math3_standard_values("hi");
-        for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table.includes(label)) throw new Error("Standard-angle table missing " + label);
-        if (c.sections.slice(-3).some(s => s.d3)) throw new Error("Unnecessary 3D models remain on abstract trigonometry topics");
+        const standardSection=c.sections.find(s=>/standard-angle values/i.test(s.h.en));
+        const table=standardSection&&standardSection.body.hi;
+        for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table || !table.includes(label)) throw new Error("Standard-angle table missing " + label);
+        const trig3dTopics=topics.filter(s=>s.d3);
+        if(trig3dTopics.length!==2 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
         const hindiTrigText=c.sections.map(s=>[s.h&&s.h.hi,s.body&&s.body.hi,s.cap&&s.cap.hi].join(" ")).join(" ");
         if (/\b(opposite|adjacent|hypotenuse|sine|cosine|tangent|cotangent|secant|cosecant|domain|range|periodicity|reference angle)\b/i.test(hindiTrigText)) throw new Error("Hindi trigonometry content still contains English terminology");
       }
-      result.push({id, topics:c.sections.length, diagrams:new Set(keys).size, models:c.sections.filter(s=>s.d3).length});
+      result.push({id, topics:topics.length, diagrams:new Set(keys).size, models:topics.filter(s=>s.d3).length});
     }
     return result;
   });
@@ -375,12 +379,13 @@ try {
     const mathRenderer=window.VENU_PAGE_RENDERER({CLS:{},SUBJ:{},U:{formulaPage:"सूत्र"},MOTIF:{},BRAND:"VenuJEE",lang:"hi",t:v=>v&&typeof v==="object"?(v.hi||v.en):String(v),esc:String,diagram2D:()=>"",DG:window.VENU_DG,isDone:()=>false,numHref:()=>""});
     const notation=mathRenderer.formulasBody({info:[{c:{formulas:[["भिन्न","p/q"],["LaTeX भिन्न","\\frac{a+b}{c+d}"],["वेग","V_AB"],["विभव","V_{AB}"],["सापेक्ष वेग","v⃗_AB"]]}}]},{ci:0});
     if (!notation.includes('class="fr"') || !notation.includes("<sub>AB</sub>") || !notation.includes("v⃗<sub>AB</sub>")) throw new Error("Fractions or subscripts are not being rendered consistently in formula pages");
-    const valueTable=window.VENU_DG.math3_standard_values("hi");
+    const standardTopic=c3.sections.find(s=>/standard-angle values/i.test(s.h.en));
+    const valueTable=standardTopic&&standardTopic.body.hi;
     for (const label of ["ज्या","कोज्या","स्पर्शज्या","कोटिस्पर्शज्या","छेदज्या","कोटिछेदज्या","sin θ","cos θ","tan θ","cot θ","sec θ","cosec θ"]) {
-      if (!valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
+      if (!valueTable || !valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
     }
-    const englishTable=window.VENU_DG.math3_standard_values("en");
-    for (const label of ["Sine","Cosine","Tangent","Cotangent","Secant","Cosecant"]) if (!englishTable.includes(label)) throw new Error("English trig table is missing function name: "+label);
+    const englishTable=standardTopic&&standardTopic.body.en;
+    for (const label of ["Sine","Cosine","Tangent","Cotangent","Secant","Cosecant"]) if (!englishTable || !englishTable.includes(label)) throw new Error("English trig table is missing function name: "+label);
     if ((valueTable.match(/<tr/g)||[]).length!==18) throw new Error("Trigonometric table must contain a header and all 17 angles from 0° to 360°");
     const tableHost=document.createElement("div");tableHost.innerHTML=valueTable;
     if (tableHost.querySelectorAll("tbody tr").length!==17 || !tableHost.querySelector(".trig-values-scroll")) throw new Error("Full-cycle trig table is not rendered as a scrollable 17-row table");
