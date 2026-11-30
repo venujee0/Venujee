@@ -33,16 +33,15 @@
         clips:['idle','walk','run','grasp'],defaultClip:'idle',status:'ready'
       },
       bike:{
-        id:'tevy-cruiser-motorcycle',
+        id:'cc0-cafe-racer',
         label:{en:'Bike',hi:'बाइक'},
-        asset:'https://tevy.dev/models/cruiser-motorcycle/v1/lod0.glb',
-        sourceUrl:'https://tevy.dev/models/cruiser-motorcycle',
-        downloadUrl:'https://tevy.dev/models/cruiser-motorcycle/v1/lod0.glb',
+        asset:'https://cdn.3dassets.dev/assets/15429/v1/model.glb',
+        sourceUrl:'https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-cafe-racer-26dfbfc9',
+        downloadUrl:'https://cdn.3dassets.dev/assets/15429/v1/model.glb',
         license:'CC0-1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',
-        sourceDescription:'Detailed rider-free motorcycle model with separate front and rear wheel pivots, fork and kickstand. This is a generic cruiser, not an exact licensed Royal Enfield Continental GT 650 replica.',
-        scale:1,displayHeight:2.1,wheelRadius:0.33,
-        wheelNodes:['wheel_F','wheel_R'],steerNodes:['fork'],
-        clips:[],defaultClip:'',status:'ready'
+        sourceDescription:'Rider-free cafe-racer motorcycle with named wheel, handlebar and side-stand pivots and three supplied clips. Its cafe-racer silhouette is the closest available free visual match to the requested GT 650 style, but it is not an exact Royal Enfield replica.',
+        scale:1,displayHeight:2.1,wheelRadius:0.32,
+        wheelNodes:[],steerNodes:[],clips:['wheel-roll','steer','side-stand-up'],defaultClip:'',playAnimations:false,status:'ready'
       }
     },
     quality:{textures:'PBR KTX2',geometry:'Meshopt',targetTextureMax:2048,preferDraco:false,shadows:true,mobileLod:true}
