@@ -210,8 +210,13 @@ try {
     if (!rect) throw new Error("Driving pedal is not visible");
     await page.mouse.move(rect.x + rect.width / 2, rect.y + rect.height / 2);
     await page.mouse.down();
-    await page.waitForTimeout(durationMs);
+    await page.waitForTimeout(Math.min(150, durationMs));
+    const pressedWhileHeld = await button.getAttribute("aria-pressed");
+    const speedWhileHeld = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
+    await page.waitForTimeout(Math.max(0, durationMs - 150));
     await page.mouse.up();
+    if (pressedWhileHeld !== "true") throw new Error("Pedal pointerdown did not latch while held: " + pressedWhileHeld);
+    if (!(speedWhileHeld > 0)) throw new Error("Pedal did not accelerate while pointer was held: " + speedWhileHeld);
   }
   const accelerator = driveCard.locator('[data-drive-hold="throttle"]');
   await holdRealPedal(accelerator, 700);
