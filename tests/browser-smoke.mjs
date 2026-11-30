@@ -321,7 +321,7 @@ try {
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
-        const standardSection=c.sections.find(s=>s.dg==="math3_standard_values_visual");
+        const standardSection=c.sections[7];
         const table=standardSection&&standardSection.body.hi;
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table || !table.includes(label)) throw new Error("Standard-angle table missing " + label);
         const trig3dTopics=topics.filter(s=>s.d3);
@@ -379,7 +379,7 @@ try {
     const mathRenderer=window.VENU_PAGE_RENDERER({CLS:{},SUBJ:{},U:{formulaPage:"सूत्र"},MOTIF:{},BRAND:"VenuJEE",lang:"hi",t:v=>v&&typeof v==="object"?(v.hi||v.en):String(v),esc:String,diagram2D:()=>"",DG:window.VENU_DG,isDone:()=>false,numHref:()=>""});
     const notation=mathRenderer.formulasBody({info:[{c:{formulas:[["भिन्न","p/q"],["LaTeX भिन्न","\\frac{a+b}{c+d}"],["वेग","V_AB"],["विभव","V_{AB}"],["सापेक्ष वेग","v⃗_AB"]]}}]},{ci:0});
     if (!notation.includes('class="fr"') || !notation.includes("<sub>AB</sub>") || !notation.includes("v⃗<sub>AB</sub>")) throw new Error("Fractions or subscripts are not being rendered consistently in formula pages");
-    const standardTopic=c3.sections.find(s=>s.dg==="math3_standard_values_visual");
+    const standardTopic=c3.sections[7];
     const valueTable=standardTopic&&standardTopic.body.hi;
     for (const label of ["ज्या","कोज्या","स्पर्शज्या","कोटिस्पर्शज्या","छेदज्या","कोटिछेदज्या","sin θ","cos θ","tan θ","cot θ","sec θ","cosec θ"]) {
       if (!valueTable || !valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
