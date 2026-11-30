@@ -185,7 +185,10 @@
     const wheels = [];
     root.traverse(node => {
       const name = String(node.name || '').toLowerCase();
-      if (wanted.has(name) || (key === 'car' && /^wheel[_-](fl|fr|rl|rr)$/.test(name)) || (key === 'bike' && /^(front|rear)[_-]wheel$/.test(name))) {
+      const wheelLike = /(wheel|tire|tyre)/i.test(name) && !/(wheelbase|wheelarch|wheelhouse)/i.test(name);
+      if (wanted.has(name) ||
+          (key === 'car' && (/^wheel[_-](fl|fr|rl|rr)$/.test(name) || wheelLike)) ||
+          (key === 'bike' && (/^(front|rear)[_-]wheel$/.test(name) || wheelLike))) {
         wheels.push({ node, radius: Math.max(0.01, Number(item.wheelRadius) || 0.32) });
       }
       if (!node.isMesh) return;
