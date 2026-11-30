@@ -29,14 +29,15 @@ assert.ok(car.speed >= 0, "braking must stop forward motion without accidentally
 assert.ok(car.distance >= Math.abs(car.displacement), "total distance cannot be smaller than displacement magnitude");
 
 const reverse = fresh();
-reverse.reverse = true;
+reverse.gear = "R";
+reverse.throttle = true;
 for (let i = 0; i < 20; i++) stepDrive(reverse, 0.05);
-assert.ok(reverse.speed < 0, "reverse gear must produce negative velocity");
-assert.ok(reverse.displacement < 0, "reverse motion must produce negative displacement");
+assert.ok(reverse.speed < 0, "accelerator in Reverse gear must produce negative velocity");
+assert.ok(reverse.displacement < 0, "Reverse gear must produce negative displacement");
 assert.ok(reverse.distance > 0, "reverse motion still increases total distance");
 
 const brakingReverse = reverse.speed;
-reverse.reverse = false;
+reverse.throttle = false;
 reverse.brake = true;
 stepDrive(reverse, 0.05);
 assert.ok(reverse.speed > brakingReverse, "brake must oppose reverse velocity too");
