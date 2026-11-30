@@ -143,6 +143,14 @@ try {
   await page.locator("#app .fig3 [data-zoom-in]").click();
   const zoomAfter = await page.locator("#app .fig3 [data-zoom-label]").innerText();
   if (zoomBefore === zoomAfter) throw new Error("Chapter 2 3D zoom control did not respond");
+  const cameraButtons = page.locator("#app .fig3 .d3camera button[data-d3a]");
+  if (await cameraButtons.count() !== 3) throw new Error("Front, side and center camera controls are missing");
+  await page.locator('#app .fig3 [data-d3a="front"]').click();
+  if (await page.locator("#app .fig3 .d3").getAttribute("data-camera-view") !== "front") throw new Error("Front camera view did not respond");
+  await page.locator('#app .fig3 [data-d3a="side"]').click();
+  if (await page.locator("#app .fig3 .d3").getAttribute("data-camera-view") !== "side") throw new Error("Side camera view did not respond");
+  await page.locator('#app .fig3 [data-d3a="center"]').click();
+  if (await page.locator("#app .fig3 .d3").getAttribute("data-camera-view") !== "center") throw new Error("Center camera view did not respond");
 
   const piecewiseAudit = await page.evaluate(() => {
     const en = window.VENU_DG.c2_positionTime("en");
