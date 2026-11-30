@@ -121,7 +121,7 @@
     scene.add(fill);
     addEnvironment(scene);
 
-    const state = { host, originalCanvas, scene, camera, renderer, controls, model: null, mixer: null, clock: new THREE.Clock(), objectKey: null };
+    const state = { host, originalCanvas, scene, camera, renderer, controls, model: null, mixer: null, clock: new THREE.Clock(), objectKey: null, wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
     mounted.set(container, state);
     active.add(state);
 
@@ -178,6 +178,34 @@
     state.renderer.setSize(width, height, false);
   }
 
+
+  function configureModel(root, item, key) {
+    const wanted = new Set((item.wheelNodes || []).map(n => String(n).toLowerCase()));
+    const wheels = [];
+    root.traverse(node => {
+      const name = String(node.name || '').toLowerCase();
+      if (wanted.has(name) || (key === 'car' && /^wheel[_-](fl|fr|rl|rr)$/.test(name)) || (key === 'bike' && /^(front|rear)[_-]wheel$/.test(name))) {
+        wheels.push({ node, radius: Math.max(0.01, Number(item.wheelRadius) || 0.32) });
+      }
+      if (!node.isMesh) return;
+      const mats = Array.isArray(node.material) ? node.material : [node.material];
+      if (key === 'car' && /(body|paint|chassis|shell)/i.test(name)) {
+        mats.forEach(mat => {
+          if (mat && mat.color) { mat.color.set('#090b0f'); mat.metalness = Math.max(Number(mat.metalness) || 0, 0.72); mat.roughness = Math.min(Number(mat.roughness) || 0.5, 0.28); mat.needsUpdate = true; }
+        });
+      }
+    });
+    return wheels;
+  }
+
+  function setMotion(container, distance, speed) {
+    const state = mounted.get(container);
+    if (!state) return false;
+    state.motionDistance = Number.isFinite(Number(distance)) ? Number(distance) : state.motionDistance;
+    state.motionSpeed = Number.isFinite(Number(speed)) ? Number(speed) : state.motionSpeed;
+    return true;
+  }
+
   function startLoop() {
     if (raf) return;
     const frame = () => {
@@ -193,6 +221,13 @@
         }
         const delta = Math.min(state.clock.getDelta(), 0.05);
         if (state.mixer && !reducedMotion) state.mixer.update(delta);
+        if (state.wheelNodes.length && !reducedMotion) {
+          const angle = state.motionDistance / Math.max(0.01, state.wheelRadius || 0.32);
+          state.wheelNodes.forEach(({ node, radius }) => {
+            const axis = state.objectKey === 'bike' ? 'x' : 'x';
+            node.rotation[axis] = angle;
+          });
+        }
         state.controls.update();
         state.renderer.render(state.scene, state.camera);
       }
@@ -219,6 +254,10 @@
         disposeObject(state.model);
       }
       state.model = gltf.scene;
+      state.wheelNodes = configureModel(state.model, item, key);
+      state.wheelRadius = Math.max(0.01, Number(item.wheelRadius) || 0.32);
+      state.motionDistance = 0;
+      state.motionSpeed = 0;
       state.scene.add(state.model);
       fitModel(state, state.model, item);
       if (state.mixer) state.mixer.stopAllAction();
@@ -273,6 +312,7 @@
   window.VENU_WEBGL_MODELS = {
     version: 'three-r170',
     load: loadModel,
+    setMotion: setMotion,
     rescan: () => scan(document),
     isReady: key => !!assetFor(key)
   };
