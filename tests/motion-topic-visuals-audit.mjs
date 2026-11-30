@@ -20,6 +20,8 @@ for (const key of keys) {
   const draw2d = sandbox.window.VENU_DG["c2_"+key];
   assert.equal(typeof draw2d, "function", "Missing 2D diagram "+key);
   assert.match(draw2d("en"), /<svg[\s>]/, "2D diagram did not render "+key);
+  assert.match(draw2d("hi"), /<svg[\s>]/, "Hindi 2D diagram did not render "+key);
+  assert.notEqual(draw2d("en"), draw2d("hi"), "Bilingual SVG labels missing for "+key);
   const model = sandbox.window.VENU_D3["c2_"+key];
   assert.ok(model && typeof model.frame === "function", "Missing 3D model "+key);
   const params = Object.fromEntries((model.params||[]).map(x=>[x.k,x.val]));
