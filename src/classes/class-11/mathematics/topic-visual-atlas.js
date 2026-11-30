@@ -69,6 +69,10 @@ function choose(ch,title,index){
   return null;
  }
  if(ch===3){
+  if(/sine.*cosine|cosine.*sine|sin.*cos/.test(t)){
+   var sd='',cd='';for(var gi=0;gi<=100;gi++){var ga=2*Math.PI*gi/100,gx=70+550*gi/100;sd+=(gi?'L':'M')+gx.toFixed(2)+' '+(170-110*Math.sin(ga)).toFixed(2);cd+=(gi?'L':'M')+gx.toFixed(2)+' '+(170-110*Math.cos(ga)).toFixed(2);}
+   return axes()+'<path d="'+sd+'" fill="none" stroke="#2563eb" stroke-width="3"/><path d="'+cd+'" fill="none" stroke="#059669" stroke-width="3"/><g font-size="14" text-anchor="middle"><text x="70" y="195">0</text><text x="207.5" y="195">π/2</text><text x="345" y="195">π</text><text x="482.5" y="195">3π/2</text><text x="620" y="195">2π</text></g><text x="565" y="50">sin x</text><text x="565" y="285">cos x</text>';
+  }
   if(/unit circle|radian|angle|rotation/.test(t))return unitCircle();
   if(/tangent|cotangent|\btan\b|\bcot\b/.test(t))return curve('tan');
   if(/cosine|\bcos\b/.test(t))return curve('cosine');
