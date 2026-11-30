@@ -1,12 +1,15 @@
 # Selected Man in Hoodie Character
 
-Selected concept: the first free Man in Hoodie option chosen by the user. Do not silently substitute a different character. Before importing, verify the exact creator, source page, direct GLB URL, file integrity, rig, idle/walk/run clips, and CC BY 4.0 attribution text.
+Selected concept: the first free Man in Hoodie option chosen by the user.
 
-Required optimized GLB deliverables:
-- Complete front/back/left/right/top/underside geometry, not a photo plane
-- Humanoid skeleton with foot-ground contact and clean deformation weights
-- Idle, walk and run clips with natural arm swing, stride, torso movement and body lean
-- Separate animation control driven by simulation time and speed
-- Mobile-friendly geometry and texture sizes
+Candidate source: https://vinish.dev/free-3d-models/casual-people
+Candidate: “Man in Hoodie”, 1.2 MB, 16,328 triangles, 1.33 × 0.36 × 1.80 m. The source listing describes a grey hoodie, charcoal joggers and white trainers, with Idle, Walk and Run clips.
+License: CC BY 4.0. Required credit: "Man in Hoodie" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. Include the attribution in the site's credits/about page if the model is used.
 
-Asset status: pending. No model file has been downloaded or committed yet. The previously discussed candidate must be re-verified before use and credited as required by its license.
+Required deliverables:
+- Inspect rig, root orientation and animation clip names
+- Preserve full body and cloth details; no photo-plane shortcuts
+- Drive walk/run from simulation speed and time, with foot-ground contact
+- Optimize textures and geometry for mobile
+
+Asset status: source and license identified; GLB has not yet been downloaded, inspected, or committed. Do not mark ready until those steps pass.
