@@ -17,7 +17,7 @@ assert.equal("riderAsset" in catalog.models.bike, false, "Bike catalog must not 
 assert.match(catalog.models.bike.sourceDescription, /rider-free/i);
 assert.equal(catalog.models.bike.playAnimations, false, "Bike wheel rotation must be driven by distance, not a looping wheel clip");
 assert.match(catalog.models.car.asset, /tevy\.dev\/models\/muscle-car\/v1\/lod0\.glb/);
-assert.match(catalog.models.bike.asset, /tevy\.dev\/models\/cruiser-motorcycle\/v1\/lod0\.glb/);
+assert.match(catalog.models.bike.asset, /cdn\.3dassets\.dev\/assets\/15429\/v1\/model\.glb/);
 assert.equal(catalog.models.car.license, "CC0-1.0");
 assert.equal(catalog.models.bike.license, "CC0-1.0");
 
