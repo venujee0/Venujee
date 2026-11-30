@@ -28,11 +28,11 @@ var c10=chapter('maths-conic-sections');
 if(c10){
  c10.sections.forEach(function(s){
   var h=((s.h&&s.h.en)||'').toLowerCase();
-  if(/conics and eccentricity|identify conics|mixed conic/.test(h))s.d3='conicsections';
-  else if(/circle: centre.radius|general circle equation|intersection of a line and a circle/.test(h))s.d3='conicCircle';
-  else if(/parabola: focus|translated and vertical parabolas/.test(h))s.d3='conicParabola';
-  else if(/ellipse: standard|ellipse: foci/.test(h))s.d3='conicEllipse';
-  else if(/hyperbola: standard|hyperbola: foci/.test(h))s.d3='conicHyperbola';
+  if(/conics and eccentricity|identify conics|mixed conic|degenerate conics/.test(h))s.d3='conicsections';
+  else if(/circle: centre.radius|general circle equation|intersection of a line and a circle|circle: tangent|radical axis/.test(h))s.d3='conicCircle';
+  else if(/parabola: focus|translated and vertical parabolas|parabola: focal chords/.test(h))s.d3='conicParabola';
+  else if(/ellipse: standard|ellipse: foci|ellipse: parametric/.test(h))s.d3='conicEllipse';
+  else if(/hyperbola: standard|hyperbola: foci|hyperbola: tangent/.test(h))s.d3='conicHyperbola';
  });
 }
 })();
