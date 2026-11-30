@@ -384,7 +384,9 @@ try {
     if (!locus.includes('r="80"') || !locus.includes("दोनों अक्षों का पैमाना समान")) throw new Error("Chapter 4 locus circle is not drawn to equal scale");
 
     if (c3.sections[7]?.dg!=="math3_standard_values" || c3.sections[8]?.dg!=="math3_six_functions") throw new Error("Chapter 3 full-angle table and six-function graphs are not attached to their intended topics");
-    if ([c2,c3,c4,c5].some(c=>c.sections.some(s=>s.d3))) throw new Error("An abstract 2D maths topic still has an unnecessary 3D model");
+    const trig3dTopics=c3.sections.filter(s=>s.d3==='trigCircleWave');
+    if(trig3dTopics.length!==2 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("The unit-circle 3D model must be attached only to its matching trigonometry topics");
+    if ([c2,c3,c4,c5].some(c=>c.sections.some(s=>s.d3 && !(c.id==='maths-trigonometric-functions' && s.d3==='trigCircleWave')))) throw new Error("An abstract 2D maths topic still has an unnecessary 3D model");
     const elementary=window.VENU_DG.math2_realgraphs("hi");
     if ((elementary.match(/<svg/g)||[]).length!==3 || !elementary.includes("y=√x")) throw new Error("Chapter 2 elementary function plots are missing");
     const half=window.VENU_DG.math5_half_planes("hi");
@@ -405,7 +407,32 @@ try {
     }
     return {chapter2SpecialGraphs:3,chapter3TrigGraphs:6,chapter4EqualScaleCircle:true,chapter5StrictBoundaryOpen:true};
   });
+
   console.log("PASS: targeted Maths diagram checks " + JSON.stringify(repairedMaths));
+
+  const newMath3d = ["trigCircleWave","conicOverview","conicCircle","conicEllipse","conicParabola","conicHyperbola"];
+  const mountedMath3d = await page.evaluate((ids) => {
+    const audit=document.createElement("div");
+    audit.id="venu-math-3d-audit";
+    audit.style.cssText="position:fixed;left:-10000px;top:0;width:390px;display:block";
+    audit.innerHTML=ids.map(id=>window.d3HTML(id)).join("");
+    document.body.appendChild(audit);
+    window.mount3d(audit);
+    return audit.querySelectorAll("canvas.d3c").length;
+  },newMath3d);
+  if(mountedMath3d!==newMath3d.length)throw new Error("Expected all new trigonometry/conic 3D models to mount, got "+mountedMath3d+"/"+newMath3d.length);
+  await page.waitForTimeout(700);
+  const paintedMath3d=await page.evaluate(()=>{
+    return Array.from(document.querySelectorAll("#venu-math-3d-audit canvas.d3c")).filter(cv=>{
+      if(!cv.width||!cv.height)return false;
+      const data=cv.getContext("2d").getImageData(0,0,cv.width,cv.height).data;
+      for(let i=3;i<data.length;i+=4)if(data[i]>0)return true;
+      return false;
+    }).length;
+  });
+  if(paintedMath3d!==newMath3d.length)throw new Error("Only "+paintedMath3d+"/"+newMath3d.length+" new Maths 3D models painted to canvas");
+  await page.evaluate(()=>document.getElementById("venu-math-3d-audit").remove());
+  console.log("PASS: all new Maths 3D scenes mounted and painted");
 
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
