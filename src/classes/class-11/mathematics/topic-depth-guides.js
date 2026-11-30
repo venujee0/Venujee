@@ -40,7 +40,7 @@ CH.forEach(function(ch){
  var n=Number(ch.ord),r=rules[n]||base;
  (ch.sections||[]).forEach(function(s){
   var title=(s.h&&s.h.en)||'';
-  if(!/^\s*\d+(?:\.\d+)?\s+/.test(title))return;
+  if(!/^\s*\d+(?:\.\d+)*\s+/.test(title))return;
   if(s._depthGuideAdded)return;
   var x=extra(n,title.toLowerCase());
   var enSteps=(x?[x[0]]:[]).concat(base.map(function(v){return v[0];}));
