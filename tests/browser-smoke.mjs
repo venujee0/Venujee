@@ -267,12 +267,17 @@ try {
 
   // Audit all five Class 11 Mathematics chapters: unique 2D diagrams, bilingual topic content and real 3D models.
   await page.waitForFunction(() => {
-    const ids = ["maths-sets","maths-relations-functions","maths-trigonometric-functions","maths-complex-numbers","maths-linear-inequalities"];
-    return ids.every(id => {
-      const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === id);
-      return c && c.sections.length > 0;
+    const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
+    if (maths.length !== 14) return false;
+    const trig = maths.find(c => c.ord === 3);
+    if (!trig || !trig.sections.some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll"))) return false;
+    return maths.every(c => {
+      const titles = (c.sections || []).map(s => (s.h && s.h.en) || "");
+      const primary = titles.some(h => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set/i.test(h));
+      const secondary = c.ord === 9 || c.ord === 10 || titles.some(h => /Additional original JEE Advanced challenge set/i.test(h));
+      return primary && secondary;
     });
-  }, { timeout: 30000 });
+  }, { timeout: 60000 });
   const mathsAudit = await page.evaluate(() => {
     const specs = [
       ["maths-sets",23],
