@@ -79,19 +79,19 @@ try {
   }, null, { timeout: 20000 });
   const registryCheck = await page.evaluate(() => {
     const specs = [
-      ["physics-motion-straight-line", "c2_"],
-      ["physics-motion-in-a-plane", "c3_"]
+      ["physics-motion-straight-line", "c2_", 21],
+      ["physics-motion-in-a-plane", "c3_", 20]
     ];
     const report = [];
-    for (const [id, prefix] of specs) {
+    for (const [id, prefix, expectedTopics] of specs) {
       const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
       if (!chapter || chapter.sections.length < 20) throw new Error(id + ": expected at least 20 topics, got " + (chapter && chapter.sections.length));
       const topics = chapter.sections.filter(x => !/practice exercise/i.test(x.h.en));
       const exercises = chapter.sections.filter(x => /practice exercise/i.test(x.h.en));
-      if (topics.length !== 20) throw new Error(id + ": expected 20 content topics, got " + topics.length + " [" + chapter.sections.map(x => x.h.en).join(" | ") + "]");
+      if (topics.length !== expectedTopics) throw new Error(id + ": expected " + expectedTopics + " content topics, got " + topics.length + " [" + chapter.sections.map(x => x.h.en).join(" | ") + "]");
       const diagramKeys = topics.map(x => x.dg);
       const modelKeys = topics.map(x => x.d3);
-      if (new Set(diagramKeys).size !== 20 || new Set(modelKeys).size !== 20) throw new Error(id + ": duplicate topic visual keys");
+      if (new Set(diagramKeys).size !== expectedTopics || new Set(modelKeys).size !== expectedTopics) throw new Error(id + ": duplicate topic visual keys");
       for (const section of topics) {
         if (!section.dg || !section.dg.startsWith(prefix) || typeof window.VENU_DG[section.dg] !== "function") throw new Error(id + ": missing 2D diagram for " + section.h.en + " [dg=" + section.dg + ", registry=" + typeof window.VENU_DG[section.dg] + ", piecewise=" + typeof window.VENU_DG.c2_piecewise + "]");
         if (!section.d3 || !section.d3.startsWith(prefix) || !window.VENU_D3[section.d3]) throw new Error(id + ": missing 3D model for " + section.h.en);
