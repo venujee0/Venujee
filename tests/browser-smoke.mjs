@@ -379,7 +379,8 @@ try {
     const rows = window.VENU_CHAPTERS_DATA.filter(c => c.cls === 11 && c.subject === "maths").sort((a,b)=>a.ord-b.ord).map(c => {
       const sections=(c.sections||[]).filter(s => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set|Additional original JEE Advanced challenge set/i.test(JSON.stringify(s)));
       const html=JSON.stringify(sections);
-      const count=(html.match(/class=\\"practice-question\\" data-level=\\"advanced\\"/g)||[]).length;
+      const bilingualCount=(html.match(/class=\\"practice-question\\" data-level=\\"advanced\\"/g)||[]).length;
+      const count=bilingualCount/2;
       const expected=10;
       if(count!==expected) throw new Error("Chapter "+c.ord+" authored challenge count "+count+", expected "+expected);
       if((html.match(/<details>/g)||[]).length<count) throw new Error("Chapter "+c.ord+" challenge hints/solutions are not collapsed");
