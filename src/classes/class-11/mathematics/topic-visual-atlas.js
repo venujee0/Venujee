@@ -50,6 +50,7 @@ function authoredKey(ch,t){
   if(/standard sets/.test(t))return 'math1_number_sets';
   if(/ways of writing|roster|set.builder/.test(t))return 'math1_roster';
   if(/types of sets/.test(t))return 'math1_types';
+  if(/quick visual proof/.test(t))return 'math1_power_tree';
   if(/subsets/.test(t)&&/counting|power set/.test(t))return 'math1_power_set';
   if(/subsets/.test(t))return 'math1_subsets';
   if(/interval/.test(t))return 'math1_intervals';
