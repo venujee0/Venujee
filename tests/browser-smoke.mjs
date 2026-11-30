@@ -204,24 +204,27 @@ try {
   if (await pedalRow.count() !== 1 || await pedalRow.locator('[data-drive-hold="throttle"]').count() !== 1 || await pedalRow.locator('[data-drive-hold="brake"]').count() !== 1) throw new Error("Accelerator and brake pedals must sit directly under the 3D scene");
   const gearBox = driveCard.locator('.d3gearbox');
   if (await gearBox.locator('[data-drive-gear="F"]').count() !== 1 || await gearBox.locator('[data-drive-gear="R"]').count() !== 1) throw new Error("Separate F/R gear selector is missing");
+  async function holdRealPedal(button, durationMs) {
+    await button.scrollIntoViewIfNeeded();
+    const rect = await button.boundingBox();
+    if (!rect) throw new Error("Driving pedal is not visible");
+    await page.mouse.move(rect.x + rect.width / 2, rect.y + rect.height / 2);
+    await page.mouse.down();
+    await page.waitForTimeout(durationMs);
+    await page.mouse.up();
+  }
   const accelerator = driveCard.locator('[data-drive-hold="throttle"]');
-  await accelerator.dispatchEvent("pointerdown", { pointerId: 7, pointerType: "mouse", isPrimary: true, buttons: 1 });
-  await page.waitForTimeout(700);
-  await accelerator.dispatchEvent("pointerup", { pointerId: 7, pointerType: "mouse", isPrimary: true, buttons: 0 });
+  await holdRealPedal(accelerator, 700);
   const forwardSpeed = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
   if (!(forwardSpeed > 0.5)) throw new Error("Manual accelerator did not increase speed: " + forwardSpeed);
   await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.wheelAngles && s.wheelAngles.some(a => Math.abs(a) > 0.1); }, null, { timeout: 8000 });
   const brake = driveCard.locator('[data-drive-hold="brake"]');
-  await brake.dispatchEvent("pointerdown", { pointerId: 8, pointerType: "mouse", isPrimary: true, buttons: 1 });
-  await page.waitForTimeout(450);
-  await brake.dispatchEvent("pointerup", { pointerId: 8, pointerType: "mouse", isPrimary: true, buttons: 0 });
+  await holdRealPedal(brake, 450);
   const brakedSpeed = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
   if (!(brakedSpeed < forwardSpeed)) throw new Error("Manual brake did not reduce speed");
   await gearBox.locator('[data-drive-gear="R"]').click();
   if (await gearBox.locator('[data-drive-gear="R"]').getAttribute("aria-pressed") !== "true") throw new Error("Reverse gear did not latch as selected");
-  await accelerator.dispatchEvent("pointerdown", { pointerId: 9, pointerType: "mouse", isPrimary: true, buttons: 1 });
-  await page.waitForTimeout(2200);
-  await accelerator.dispatchEvent("pointerup", { pointerId: 9, pointerType: "mouse", isPrimary: true, buttons: 0 });
+  await holdRealPedal(accelerator, 2200);
   const reverseVelocity = Number.parseFloat(await driveCard.locator('[data-drive="velocity"]').innerText());
   if (!(reverseVelocity < 0)) throw new Error("Reverse gear did not produce negative velocity");
   for (const key of ["speed", "velocity", "acceleration", "displacement", "distance", "time"]) {
