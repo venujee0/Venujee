@@ -18,7 +18,7 @@ function curve(kind){
  }
 
  if(kind==='tan'){
-  var paths=[];for(var seg=0;seg<4;seg++){var lo=seg*Math.PI/2+0.035,hi=(seg+1)*Math.PI/2-0.035,td='';for(var ti=0;ti<=35;ti++){var th=lo+(hi-lo)*ti/35,tx=70+550*th/(2*Math.PI),ty=170-72*Math.tan(th);ty=Math.max(35,Math.min(305,ty));td+=(ti?'L':'M')+tx.toFixed(2)+' '+ty.toFixed(2);}paths.push('<path d="'+td+'" fill="none" stroke="#d97706" stroke-width="3"/>');}
+  var paths=[],segments=[[0.035,Math.PI/2-0.035],[Math.PI/2+0.035,3*Math.PI/2-0.035],[3*Math.PI/2+0.035,2*Math.PI-0.035]];for(var seg=0;seg<segments.length;seg++){var lo=segments[seg][0],hi=segments[seg][1],td='';for(var ti=0;ti<=55;ti++){var th=lo+(hi-lo)*ti/55,tx=70+550*th/(2*Math.PI),ty=170-72*Math.tan(th);ty=Math.max(35,Math.min(305,ty));td+=(ti?'L':'M')+tx.toFixed(2)+' '+ty.toFixed(2);}paths.push('<path d="'+td+'" fill="none" stroke="#d97706" stroke-width="3"/>');}
   return a+paths.join('')+'<path d="M207.5 30V305M482.5 30V305" stroke="#dc2626" stroke-dasharray="6 5"/><g font-size="14" text-anchor="middle"><text x="207.5" y="25">π/2</text><text x="482.5" y="25">3π/2</text><text x="620" y="195">2π</text></g><text x="560" y="55">tan x</text>';
  }
  if(kind==='exp')return a+'<path d="M100 285Q220 280 300 235T560 45" fill="none" stroke="#2563eb" stroke-width="4"/><text x="520" y="35">aˣ</text>';
