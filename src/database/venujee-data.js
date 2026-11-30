@@ -29,13 +29,13 @@ function saveProfile(user,profile,method){
  return ref.set(data,{merge:true}).then(function(){return activity(uid,'profile_confirmed',{class:data.class,loginMethod:data.loginMethod});});
 }
 function startSession(user,method){
- if(!user)return Promise.resolve(null);
+ if(!user||user.isAnonymous)return Promise.resolve(null);
  endSession();
- var uid=user.uid,isGuest=!!user.isAnonymous,ref=isGuest?db.collection('guestSessions').doc():userRef(uid).collection('sessions').doc();
- active={uid:uid,ref:ref,started:Date.now(),lastWrite:0,ended:false,method:isGuest?'guest':(method||'unknown')};
+ var uid=user.uid, ref=userRef(uid).collection('sessions').doc();
+ active={uid:uid,ref:ref,started:Date.now(),lastWrite:0,ended:false,method:method||'unknown'};
  visibleSince=d.visibilityState==='hidden'?0:Date.now();elapsed=0;
- var first=ref.set({uid:uid,method:active.method,startedAt:stamp(),lastSeenAt:stamp(),active:true,durationSeconds:0,createdAt:stamp()});
- if(!isGuest)activity(uid,'login',{method:active.method});
+ var first=ref.set({method:active.method,startedAt:stamp(),lastSeenAt:stamp(),active:true,durationSeconds:0,createdAt:stamp()});
+ activity(uid,'login',{method:active.method});
  function write(isEnd){
   if(!active||active.ended)return Promise.resolve();
   if(visibleSince){elapsed+=Math.max(0,Math.floor((Date.now()-visibleSince)/1000));visibleSince=isEnd?0:(d.visibilityState==='hidden'?0:Date.now());}
