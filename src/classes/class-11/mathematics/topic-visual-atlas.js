@@ -415,12 +415,17 @@ CH.forEach(function(ch){
  (ch.sections||[]).forEach(function(s){if(s.dg&&DG[s.dg])keyCounts[s.dg]=(keyCounts[s.dg]||0)+1;});
  (ch.sections||[]).forEach(function(s,i){
   var heading=(s.h&&s.h.en)||'';
-  if(!/^\s*\d+(?:\.\d+)*\s+/.test(heading))return;
+  var numbered=/^\s*\d+(?:\.\d+)*\s+/.test(heading);
   var exact=authoredKey(n,heading);
+  var duplicate=s.dg&&DG[s.dg]&&keyCounts[s.dg]>1;
+  var body=null;
+  if(!numbered&&!exact){
+   body=topicSpecific(n,heading,i)||choose(n,heading,i);
+   if(!body)return;
+  }
   if(exact&&DG[exact]){s.dg=exact;return;}
   if(s.dg&&DG[s.dg]&&keyCounts[s.dg]===1)return;
-  var duplicate=s.dg&&DG[s.dg]&&keyCounts[s.dg]>1;
-  var body=(duplicate||!s.dg||!DG[s.dg])?topicSpecific(n,heading,i):null;
+  if(!body)body=(duplicate||!s.dg||!DG[s.dg])?topicSpecific(n,heading,i):null;
   if(!body)body=choose(n,heading,i);
   if(!body&&s.dg&&DG[s.dg])return;
   if(!body)return;
