@@ -187,3 +187,24 @@ This correction supersedes any stronger completion claim in the preceding follow
 
 
 - Added a topic-matched 3D trigonometry scene for the Unit Circle and Trigonometric Graphs topics. It connects rotation on the unit circle with the sine and cosine traces. The Chapter 3 README now documents its scope and pending mobile/browser QA.
+
+## Final follow-up work — 30 Nov 2026
+
+### JEE Advanced pattern study and original question bank
+- Used the official JEE Advanced archive as the primary paper source and the official JEE Advanced syllabus to scope coordinate geometry, conics and related Class XI concepts.
+- The existing pattern-analysis note records recurring structures for Straight Lines, Circle, Parabola, Ellipse and Hyperbola: locus and distance constraints, line families/concurrency, tangent and chord-of-contact conditions, radical axes/coaxal circles, focal chords, normals, common tangents, eccentricity/focus constraints, and parameter/discriminant cases.
+- Added **10 individually authored JEE Advanced-inspired questions in each of the 14 Class XI Mathematics chapters (140 total)**. The new questions use different mathematical structures rather than changing only numerical values. Each question has a bilingual statement and a separately collapsed worked solution; most also have a collapsed hint. These are original practice questions, not official PYQs.
+- Chapters 9 and 10 retain their separate 10-question challenge sets. Chapters 1–8 and 11–14 now receive a first set of four and a second set of six individually authored challenge questions.
+- The earlier 40-item per-chapter generated sets remain available only as **concept drills / generated variants**. They are explicitly not labelled as the final JEE Advanced bank; the advanced challenge sets are separate.
+
+### Conic and visual scope
+- Chapter 10 contains 19 separately loaded topic sections, including circle tangent/chord-of-contact, radical axis/coaxal circles, parabola focal chords/tangent-normal, ellipse tangent-normal, hyperbola tangent/asymptotes and degenerate conics.
+- Five conic 3D scene types are registered: comparative double-cone overview, circle section, ellipse section, parabola section and hyperbola section. They are attached to related conic topics; the 2D topic diagrams remain separately mapped.
+- The last completed source-level Maths audit measured 14 chapters, 242 numbered topic sections, 319 sections overall, 331 diagram registry keys and 34 3D model registry keys. It reported no missing topic diagram renderers, invalid SVG outputs, missing bilingual topic headings or invalid assigned 3D model references. This is a registry/render-function audit, not a human review of every diagram's mathematical accuracy or a device screenshot review.
+- The trig standard-angle table now names all six functions in both languages, includes Hindi names with the angle symbol θ and English names with their standard abbreviations. The browser test now locates the table by its actual body content rather than relying on a brittle section-title match.
+
+### Validation boundary
+- The browser smoke test has been updated to check all 14 chapter challenge sets (10 authored questions per chapter), collapsed solutions, the trig table and the expected trigonometry 3D assignment count. Its latest run must be checked before claiming it passes.
+- Physical Android testing and a full human topic-by-topic visual review remain outstanding.
+- The separate Physics motion regression is intentionally untouched. Its last recorded failure is tests/motion-kinematics.mjs:14 (catalog wheel-node count 0 where that legacy test expects 4); it is not a Maths failure and this Maths work does not claim to fix it.
+- Class XII content, Mock Test/PYQ content and Physics motion assets were not changed by this Maths update.
