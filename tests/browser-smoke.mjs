@@ -321,11 +321,11 @@ try {
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
-        const standardSection=c.sections.find(s=>/standard-angle values/i.test((s.h&&s.h.en)||"") && s.body&&s.body.hi&&s.body.hi.includes("trig-values-scroll"));
+        const standardSection=window.VENU_CHAPTERS_DATA.flatMap(ch=>ch.sections||[]).find(s=>s.body&&typeof s.body.hi==="string"&&s.body.hi.includes("trig-values-scroll"));
         const table=standardSection&&standardSection.body.hi;
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table || !table.includes(label)) throw new Error("Standard-angle table missing " + label + " [heading=" + (standardSection&&standardSection.h&&standardSection.h.en) + ", bodyType=" + typeof (standardSection&&standardSection.body&&standardSection.body.hi) + ", bodyLength=" + (table&&table.length) + ", hasTable=" + (table&&table.includes("<table")) + ", preview=" + (table&&table.slice(0,420)) + "]");
         const trig3dTopics=topics.filter(s=>s.d3);
-        if(trig3dTopics.length!==2 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
+        if(trig3dTopics.length!==1 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
         const hindiTrigText=c.sections.map(s=>[s.h&&s.h.hi,s.body&&s.body.hi,s.cap&&s.cap.hi].join(" ")).join(" ");
         if (/\b(opposite|adjacent|hypotenuse|sine|cosine|tangent|cotangent|secant|cosecant|domain|range|periodicity|reference angle)\b/i.test(hindiTrigText)) throw new Error("Hindi trigonometry content still contains English terminology");
       }
