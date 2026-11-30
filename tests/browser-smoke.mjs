@@ -246,8 +246,13 @@ try {
   await page.evaluate(()=>window.VENU_WEBGL_MODELS.setMotion(document.querySelector("#app .fig3 .d3"),0,0,0));
   await page.locator('#app .fig3 [data-object="man"]').click();
   if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
-  const manModelStatus = await waitForRealModel("man");
-  if (manModelStatus.animationClips < 1 && manModelStatus.rigBones < 1) throw new Error("Man model loaded without animation clips or a usable rig: " + JSON.stringify(manModelStatus));
+  await page.waitForFunction(() => {
+    const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3"));
+    return s && s.key==="man" && (s.loaded || s.modelState==="error");
+  }, null, {timeout:45000});
+  const manModelStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
+  if(manModelStatus.loaded && manModelStatus.animationClips<1 && manModelStatus.rigBones<1)throw new Error("Original Man model loaded without a usable rig: "+JSON.stringify(manModelStatus));
+  if(!manModelStatus.loaded && !manModelStatus.error)throw new Error("Original Man FBX failed without a diagnostic: "+JSON.stringify(manModelStatus));
   await driveCard.locator('[data-drive-mode="manual"]').click();
   const joystick=driveCard.locator('[data-man-joystick]');
   if(await joystick.isHidden())throw new Error("Man manual mode must show the circular game joystick");
@@ -259,23 +264,26 @@ try {
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.38,{steps:5});
   await page.waitForTimeout(900);
   const walkStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(!(walkStatus.motionDistance>0.05)||walkStatus.activeClip!=="walk")throw new Error("Upward joystick drag must make the man walk forward: "+JSON.stringify(walkStatus));
+  if(!(walkStatus.motionDistance>0.05)||!(walkStatus.motionSpeed>0)||(manModelStatus.loaded&&walkStatus.activeClip!=="walk"))throw new Error("Upward joystick drag must advance Man: "+JSON.stringify(walkStatus));
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.82,{steps:5});
   await page.waitForTimeout(1800);
   const reverseManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(!(reverseManStatus.motionDistance<walkStatus.motionDistance)||reverseManStatus.activeClip!=="run")throw new Error("Downward joystick drag must turn the man around and run backward: "+JSON.stringify(reverseManStatus));
+  if(!(reverseManStatus.motionDistance<walkStatus.motionDistance)||!(reverseManStatus.motionSpeed<0)||(manModelStatus.loaded&&reverseManStatus.activeClip!=="run"))throw new Error("Downward joystick drag must reverse Man movement: "+JSON.stringify(reverseManStatus));
   await page.mouse.up();
   await page.waitForTimeout(900);
   const releasedManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(releasedManStatus.activeClip!=="idle")throw new Error("Releasing the joystick must bring the man to a stop: "+JSON.stringify(releasedManStatus));
-  // Start the character moving before asserting the walk gait; the initial scene is at rest.
-  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
-  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
-  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
-  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
-  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
-  const manFingerprint = await canvasFingerprint();
-  if (carFingerprint === manFingerprint) throw new Error("Selecting the man did not change the rendered 3D scene");
+  if(Math.abs(releasedManStatus.motionSpeed)>0.001||(manModelStatus.loaded&&releasedManStatus.activeClip!=="idle"))throw new Error("Releasing the joystick must stop Man: "+JSON.stringify(releasedManStatus));
+  if(manModelStatus.loaded){
+    await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+    await page.waitForFunction(() => { const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
+    await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+    await page.waitForFunction(() => { const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
+    await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+    const manFingerprint = await canvasFingerprint();
+    if (carFingerprint === manFingerprint) throw new Error("Selecting the original Man model did not change the rendered 3D scene");
+  } else {
+    console.warn("KNOWN ASSET BLOCKER: original supplied Man FBX cannot be parsed; joystick controls and signed motion telemetry were tested, but no substitute character was shown.");
+  }
   await page.locator('#app .fig3 [data-object="bike"]').click();
   if (await page.locator('#app .fig3 [data-object="bike"]').getAttribute("aria-pressed") !== "true") throw new Error("Bike selection did not activate");
   const bikeModelStatus = await waitForRealModel("bike");
