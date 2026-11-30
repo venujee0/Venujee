@@ -208,3 +208,20 @@ This correction supersedes any stronger completion claim in the preceding follow
 - Physical Android testing and a full human topic-by-topic visual review remain outstanding.
 - The separate Physics motion regression is intentionally untouched. Its last recorded failure is tests/motion-kinematics.mjs:14 (catalog wheel-node count 0 where that legacy test expects 4); it is not a Maths failure and this Maths work does not claim to fix it.
 - Class XII content, Mock Test/PYQ content and Physics motion assets were not changed by this Maths update.
+
+
+## VenuJEE (24) continuation — 30 Nov 2026
+
+### Rechecked validation findings
+- Re-read the latest available Actions log (run `46439956712`). The source-level Maths visual audit completed successfully: 14 chapters, 242 numbered topic sections, 319 total sections, 331 diagram registry keys and 34 3D model registry keys. The per-chapter audit reported no missing diagram renderers, invalid SVGs, missing bilingual topic bodies or invalid assigned 3D references. This remains a registry/render-function audit, not manual academic approval of every graphic.
+- The browser smoke test failed before completing its Maths checks because its trig-table assertion searched for a nested `body.hi` property even though the selected content may be represented as a different nested string shape. Updated the test to recursively locate the bilingual table HTML. Also corrected a stale expectation of two Chapter 3 3D assignments; the actual visual audit reports one topic assignment. Commit: `2860399e423aedf9bfe87a248e7d10a669713bd2`. This fix has not yet been verified by a fresh browser workflow run.
+- The separate Physics regression still fails at `tests/motion-kinematics.mjs:14` (bike wheel-node count 0 vs expected 4). No Physics motion model or sound asset was changed.
+
+### Academic corrections made
+- Independently recalculated the complex-plane Apollonius locus challenge in the shared original bank. Correct result is `3(x+2)^2+3(y−1)^2=8`, centre `(−2,1)`, radius `√(8/3)`; the previous radius 2 was wrong.
+- Re-solved the absolute-value inequality `|2x−3|+|x+1|≤8` by intervals. Correct solution is `[−2,10/3]`; the earlier solution omitted the valid interval ([−2,−1)).
+- Corrected both English and Hindi derivations and the final answer in `chapter-specific-advanced-banks.js`. Commit: `b610c1ac93171066cfba11def52551e89f053931`.
+
+### PYQ reference boundary
+- The official JEE Advanced archive provides past papers from 2007–2025. The 2026 official syllabus and question-paper brochure specify the mathematical scope and emphasize comprehension, reasoning and analytical ability. The authored VenuJEE challenge questions remain original practice; they are not official PYQs.
+- The shared 40-question generated concept drills are still parameterized and must not be described as a high-difficulty, individually authored bank. The separately authored 10-question challenge sets are structurally more varied, but a full independent solution audit of all 140 questions and a fresh live browser/Android review remain outstanding.
