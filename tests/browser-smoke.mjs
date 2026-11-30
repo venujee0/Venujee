@@ -210,14 +210,16 @@ try {
     await button.scrollIntoViewIfNeeded();
     const rect = await button.boundingBox();
     if (!rect) throw new Error("Driving pedal is not visible");
-    await page.mouse.move(rect.x + rect.width / 2, rect.y + rect.height / 2);
+    const point={x:rect.x+rect.width/2,y:rect.y+rect.height/2};
+    const hit=await page.evaluate(({x,y})=>{let el=document.elementFromPoint(x,y),chain=[];for(let n=el;n&&n!==document.body;n=n.parentElement){const s=getComputedStyle(n);chain.push({tag:n.tagName,cls:typeof n.className==="string"?n.className:"",text:(n.innerText||"").slice(0,50),pointerEvents:s.pointerEvents,display:s.display});}return chain;},point);
+    await page.mouse.move(point.x,point.y);
     await page.mouse.down();
     await page.waitForTimeout(Math.min(150, durationMs));
     const pressedWhileHeld = await button.getAttribute("aria-pressed");
     const speedWhileHeld = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
     await page.waitForTimeout(Math.max(0, durationMs - 150));
     await page.mouse.up();
-    if (pressedWhileHeld !== "true") throw new Error("Pedal pointerdown did not latch while held: " + pressedWhileHeld);
+    if (pressedWhileHeld !== "true") throw new Error("Pedal pointerdown did not latch while held: " + pressedWhileHeld + "; hit target=" + JSON.stringify(hit) + "; rect=" + JSON.stringify(rect));
     if (!(speedWhileHeld > 0)) throw new Error("Pedal did not accelerate while pointer was held: " + speedWhileHeld);
   }
   const accelerator = driveCard.locator('[data-drive-hold="throttle"]');
