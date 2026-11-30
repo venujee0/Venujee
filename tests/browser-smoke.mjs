@@ -192,9 +192,9 @@ try {
   if(!visualOrder.legacyCanvasHidden||!visualOrder.hostVisible||!visualOrder.driveBeforePicker)throw new Error("Real-world 3D layout must hide the duplicate canvas and place driving controls immediately below the WebGL viewer: "+JSON.stringify(visualOrder));
   const pedalPlacement = await page.evaluate(() => {
     const d=document.querySelector("#app .fig3 .d3"), host=d&&d.querySelector(".d3-webgl-host"), drive=d&&d.querySelector(".d3drive"), row=d&&d.querySelector(".d3pedal-row");
-    return {hostNextIsDrive:!!host&&host.nextElementSibling===drive, pedalsVisible:!!row&&getComputedStyle(row).display!=="none"&&row.getBoundingClientRect().height>0};
+    const ui=d&&d.querySelector(".d3drive-ui"),mode=d&&d.querySelector(".d3drive-mode"); return {hostNextIsDrive:!!host&&host.nextElementSibling===drive, pedalsVisible:!!row&&getComputedStyle(row).display!=="none"&&row.getBoundingClientRect().height>0, pedalsFirst:!!ui&&!!mode&&Number(getComputedStyle(ui).order)<Number(getComputedStyle(mode).order)};
   });
-  if(!pedalPlacement.hostNextIsDrive||!pedalPlacement.pedalsVisible)throw new Error("Accelerator/brake pedals must be visible immediately below the actual 3D model: "+JSON.stringify(pedalPlacement));
+  if(!pedalPlacement.hostNextIsDrive||!pedalPlacement.pedalsVisible||!pedalPlacement.pedalsFirst)throw new Error("Accelerator/brake pedals must be visible immediately below the actual 3D model: "+JSON.stringify(pedalPlacement));
   // Manual driving mode: accelerator, brake and reverse must update signed kinematics.
   const driveCard = page.locator("#app .fig3 .d3").first();
   await driveCard.locator('[data-drive-mode="manual"]').click();
