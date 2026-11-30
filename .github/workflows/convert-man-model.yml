@@ -1,0 +1,29 @@
+name: Convert original Man FBX with Blender
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/convert-man-model.yml"
+      - "scripts/convert-man-fbx.py"
+      - "src/visuals/models-3d/physics/motion-objects/assets/man-base-character-rigged.fbx"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  convert-man:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+      - name: Import the exact supplied FBX and export its rigged GLB
+        run: blender --background --factory-startup --python scripts/convert-man-fbx.py
+      - name: Commit converted original model and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/visuals/models-3d/physics/motion-objects/assets/man-base-character-rigged.glb src/visuals/models-3d/physics/motion-objects/shared/model-manifest.js
+          git commit -m "Convert original Man FBX to browser-ready rigged GLB"
+          git push
