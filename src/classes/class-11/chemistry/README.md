@@ -1,3 +1,3 @@
-# chemistry
+# Class 11 Chemistry
 
-This directory is part of the Venujee modular architecture. Keep only the files and resources belonging to this scope here. Content migration into this directory is performed in verified, incremental steps.
+Every chemistry chapter owns its notes, topic files, examples, formulas, exercises, 2D diagrams, 3D molecule/experiment models, photographs, and supporting assets. Use one file per topic and one visual module per topic that needs a model. Molecular structures, bonding, orbitals, apparatus, and reaction mechanisms must use scientifically appropriate geometry and labels. Existing Mole Concept content remains in place.
