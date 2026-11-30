@@ -59,7 +59,7 @@ CH.forEach(function(ch){
  var n=Number(ch.ord),count=0;
  (ch.sections||[]).forEach(function(s,i){
   var heading=(s.h&&s.h.en)||'';
-  if(!/^\s*\d+(?:\.\d+)?\s+/.test(heading))return;
+  if(!/^\s*\d+(?:\.\d+)*\s+/.test(heading))return;
   if(s.dg&&DG[s.dg])return;
   var key='topic_auto_'+n+'_'+i;
   DG[key]=svg(heading,(s.h&&s.h.hi)||heading,choose(n,heading,i));
