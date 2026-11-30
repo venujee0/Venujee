@@ -19,6 +19,16 @@ function add(id,title,hiTitle,groups){
    htmlHi+='<article class="practice-question" data-level="'+(gi===3?'advanced':gi===2?'main':'foundation')+'"><h4>प्रश्न '+n+' · '+labelHi+'</h4><p>'+d.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+d.formulaHi+'</p><ol>'+d.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+d.answerHi+'</p></details></article>';
   }
  });
+ /* Add a separate 10-question advanced challenge set (Q41–Q50). These are
+    fresh parameterized variants of the chapter's hardest original problem patterns. */
+ var challengeEn='<h3>Additional JEE Advanced-style challenge set</h3><p>These are 10 extra original problems, separate from Q1–Q40. Use a complete derivation and check the final result.</p>';
+ var challengeHi='<h3>अतिरिक्त जेईई एडवांस्ड-शैली चुनौती प्रश्न</h3><p>ये प्रश्न 1–40 से अलग 10 अतिरिक्त मौलिक प्रश्न हैं। पूरा हल लिखें और अंतिम उत्तर की जाँच करें।</p>';
+ for(var ci=1;ci<=10;ci++){
+  var cd=groups[3](ci+10), cn=40+ci;
+  challengeEn+='<article class="practice-question" data-level="advanced"><h4>Q'+cn+' · JEE Advanced challenge</h4><p>'+cd.en+'</p><details><summary>Show step-by-step solution</summary><p><b>Concept / formula:</b> '+cd.formulaEn+'</p><ol>'+cd.stepsEn.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>Answer:</b> '+cd.answerEn+'</p></details></article>';
+  challengeHi+='<article class="practice-question" data-level="advanced"><h4>प्रश्न '+cn+' · जेईई एडवांस्ड चुनौती</h4><p>'+cd.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+cd.formulaHi+'</p><ol>'+cd.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+cd.answerHi+'</p></details></article>';
+ }
+ ch.sections.push({h:B('Additional 10 hardest challenge questions — '+title,'अतिरिक्त 10 कठिन चुनौती प्रश्न — '+hiTitle),body:B(challengeEn,challengeHi)});
  ch.sections.push({h:B('Complete 40-question practice bank — '+title,'40 प्रश्नों का संपूर्ण अभ्यास-संग्रह — '+hiTitle),body:B(htmlEn,htmlHi)});
 }
 add('maths-sets','Sets','समुच्चय',[
