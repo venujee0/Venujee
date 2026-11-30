@@ -110,6 +110,46 @@ var D3R=window.VENU_D3R;
       S.text([L+0.12,0,0],lb[0],'muted',12,'center',true);S.text([0,L+0.12,0],lb[1],'muted',12,'center',true);S.text([0,0,L+0.12],lb[2],'muted',12,'center',true);
     };
     S.W=W;S.H=H;
+    if(def.roadScene){
+      S.floor([[-8,-1.28,-5],[8,-1.28,-5],[8,-1.28,5],[-8,-1.28,5]],'#65a94d',1,'#4d8b3d');
+      S.floor([[-8,-1.24,-1.45],[8,-1.24,-1.45],[8,-1.24,1.45],[-8,-1.24,1.45]],'#343b43',1,'#252b31');
+      for(var rx=-7.5;rx<8;rx+=1.8)S.line([rx,-1.22,0],[rx+0.9,-1.22,0],'#f8fafc',2.1);
+      S.line([-8,-1.22,-1.25],[8,-1.22,-1.25],'#f8fafc',1.2);
+      S.line([-8,-1.22,1.25],[8,-1.22,1.25],'#f8fafc',1.2);
+      for(var tx=-7;tx<=7;tx+=3.5){S.rod([tx,-1.2,-3.1],[tx,-0.25,-3.1],0.09,'#76502f');S.sphere([tx,-0.05,-3.1],0.72,'#31834a');S.sphere([tx-0.35,0.2,-3.2],0.48,'#459b54');}
+      var ox=Math.max(-5,Math.min(5,-5+m.t*1.15)),obj=m.object||'car';
+      if(obj==='car'){
+        S.shadow([ox,-1.12,0],0.95,-1.2);
+        S.box([ox, -0.66,0],[1.9,.48,.88],'#d92732');
+        S.box([ox-.12,-.28,0],[.95,.36,.72],'#bddeef');
+        S.box([ox+.12,-.48,0],[1.35,.12,.9],'#e83b43');
+        [-.62,.62].forEach(function(dx){[-.48,.48].forEach(function(dz){S.sphere([ox+dx,-1.0,dz],.23,'#20252b');S.sphere([ox+dx,-1.0,dz+.015],.105,'#aab4bf');});});
+        S.box([ox+.94,-.62,0],[.08,.12,.72],'#f4d35e');
+      }else if(obj==='man'){
+        S.shadow([ox,-1.12,0],.34,-1.2);
+        S.sphere([ox,-.12,0],.22,'#d6a078');
+        S.box([ox,-.58,0],[.36,.68,.24],'#2563a6');
+        S.rod([ox-.13,-.38,0],[ox-.34,-.78,.03],.075,'#d6a078');
+        S.rod([ox+.13,-.38,0],[ox+.34,-.72,-.03],.075,'#d6a078');
+        S.rod([ox-.1,-.9,0],[ox-.2,-1.18,.02],.09,'#26364b');
+        S.rod([ox+.1,-.9,0],[ox+.24,-1.18,-.02],.09,'#26364b');
+        S.rod([ox-.2,-1.18,.02],[ox-.34,-1.2,.02],.07,'#222831');
+        S.rod([ox+.24,-1.18,-.02],[ox+.38,-1.2,-.02],.07,'#222831');
+      }else if(obj==='bike'){
+        S.shadow([ox,-1.12,0],.82,-1.2);
+        S.ring([ox-.58,-.96,0],.42,'xy','#20252b',4,false,32);
+        S.ring([ox+.62,-.96,0],.42,'xy','#20252b',4,false,32);
+        S.rod([ox-.58,-.96,0],[ox,-.52,0],.055,'#e04b35');
+        S.rod([ox,-.52,0],[ox+.62,-.96,0],.055,'#e04b35');
+        S.rod([ox-.58,-.96,0],[ox+.62,-.96,0],.045,'#e04b35');
+        S.rod([ox,-.52,0],[ox+.05,-.96,0],.045,'#e04b35');
+        S.rod([ox-.1,-.55,0],[ox+.28,-.55,0],.08,'#252b31');
+        S.rod([ox+.62,-.96,0],[ox+.75,-.43,0],.045,'#9ca3af');
+        S.rod([ox+.75,-.43,0],[ox+.95,-.43,0],.045,'#252b31');
+      }
+      S.arrow([-5,-1.05,1.8],[5,-1.05,1.8],'good',2.4);
+      S.text([0,-.88,2.05],obj==='man'?(m.l==='hi'?'आदमी की गति':'Person motion'):obj==='bike'?(m.l==='hi'?'बाइक की गति':'Bike motion'):(m.l==='hi'?'कार की गति':'Car motion'),'ink',11,'center',true);
+    }
     def.frame(S,m.t,m.P,m.l);
     items.sort(function(a,b){return a.z-b.z});
     for(var i=0;i<items.length;i++){ctx.save();items[i].f();ctx.restore()}
@@ -140,7 +180,7 @@ var D3R=window.VENU_D3R;
     var pars=(d.params||[]).map(function(p){
       return '<div class="d3control"><label class="d3p"><span>'+(rt.lang==='hi'?p.hi:p.en)+'</span><input type="range" data-k="'+p.k+'" min="'+p.min+'" max="'+p.max+'" step="'+(p.step||1)+'" value="'+p.val+'"><output>'+p.val+(p.unit||'')+'</output></label><div class="d3stepper" aria-label="'+(rt.lang==='hi'?'एक-एक चरण में मान बदलें':'Adjust by one step')+'"><button type="button" data-d3step="-1" data-k="'+p.k+'" aria-label="'+(rt.lang==='hi'?'एक चरण घटाएँ':'Decrease one step')+'">−</button><span>'+(rt.lang==='hi'?'एक चरण':'1 step')+'</span><button type="button" data-d3step="1" data-k="'+p.k+'" aria-label="'+(rt.lang==='hi'?'एक चरण बढ़ाएँ':'Increase one step')+'">+</button></div></div>';
     }).join('');
-    return '<div class="d3" data-d3="'+name+'"><canvas class="d3c" role="img" aria-label="'+rt.esc(rt.lang==='hi'?(d.hi||name):(d.en||name))+'"></canvas>'
+    return '<div class="d3" data-d3="'+name+'"><canvas class="d3c" role="img" aria-label="'+rt.esc(rt.lang==='hi'?(d.hi||name):(d.en||name))+'"></canvas>'+(d.objectPicker?'<div class="d3object"><b>'+(rt.lang==='hi'?'3D वस्तु चुनें':'Choose 3D object')+'</b><div class="d3object-options"><button type="button" data-object="car" aria-pressed="true">🚗 '+(rt.lang==='hi'?'कार':'Car')+'</button><button type="button" data-object="man" aria-pressed="false">🚶 '+(rt.lang==='hi'?'आदमी':'Man')+'</button><button type="button" data-object="bike" aria-pressed="false">🏍️ '+(rt.lang==='hi'?'बाइक':'Bike')+'</button></div></div>':'')
       +'<div class="d3time"><label><span>'+(rt.lang==='hi'?'समय':'Time')+'</span><input type="range" data-d3-time min="0" max="'+timelineMax+'" step="0.01" value="0" aria-label="'+(rt.lang==='hi'?'समय आगे-पीछे करें':'Scrub animation time')+'"><output data-d3-time-label>0.00 s</output></label></div>'
       +'<div class="d3bar"><button type="button" class="btn sm" data-d3a="play">'+rt.t(rt.U.pauseW)+'</button><button type="button" class="btn sm" data-d3a="reset">'+rt.t(rt.U.resetW)+'</button><span class="d3hint">'+rt.t(rt.U.dragHint)+'</span></div>'+'<div class="d3camera" role="group" aria-label="'+(rt.lang==='hi'?'कैमरा दृश्य':'Camera views')+'"><button type="button" class="btn sm" data-d3a="front" aria-label="'+(rt.lang==='hi'?'सामने का दृश्य':'Front view')+'">'+(rt.lang==='hi'?'सामने':'Front')+'</button><button type="button" class="btn sm" data-d3a="side" aria-label="'+(rt.lang==='hi'?'बगल का दृश्य':'Side view')+'">'+(rt.lang==='hi'?'बगल':'Side')+'</button><button type="button" class="btn sm" data-d3a="center" aria-label="'+(rt.lang==='hi'?'केंद्रित दृश्य':'Centered view')+'">'+(rt.lang==='hi'?'केंद्र':'Center')+'</button></div>'+'<div class="d3zoom" role="group" aria-label="'+(rt.lang==='hi'?'3D ज़ूम नियंत्रण':'3D zoom controls')+'"><button type="button" class="btn sm" data-zoom-out aria-label="'+(rt.lang==='hi'?'ज़ूम कम करें':'Zoom out')+'">−</button><input type="range" data-zoom-range min="0.2" max="8" step="0.1" value="'+(d.view&&d.view.zoom||1)+'" aria-label="'+(rt.lang==='hi'?'ज़ूम स्तर':'Zoom level')+'"><button type="button" class="btn sm" data-zoom-in aria-label="'+(rt.lang==='hi'?'ज़ूम बढ़ाएँ':'Zoom in')+'">+</button><output data-zoom-label>'+(d.view&&d.view.zoom||1).toFixed(1)+'×</output></div>'
       +(pars?'<div class="d3pars">'+pars+'</div>':'')+'</div>';
@@ -152,7 +192,7 @@ var D3R=window.VENU_D3R;
     for(var i=0;i<nodes.length;i++){(function(el){
       var def=window.VENU_D3[el.getAttribute('data-d3')];if(!def)return;
       var cv=el.querySelector('canvas'),v=def.view||{yaw:-0.6,pitch:0.32,zoom:1};
-      var m={cv:cv,ctx:cv.getContext('2d'),def:def,w:0,h:0,dpr:1,yaw:v.yaw,pitch:v.pitch,zoom:v.zoom||1,panX:0,panY:0,t:0,play:!rt.reduce,drag:false,P:{},l:lang};
+      var m={cv:cv,ctx:cv.getContext('2d'),def:def,w:0,h:0,dpr:1,yaw:v.yaw,pitch:v.pitch,zoom:v.zoom||1,panX:0,panY:0,t:0,play:!rt.reduce,drag:false,P:{},l:rt.lang,object:'car'};
       (def.params||[]).forEach(function(p){m.P[p.k]=p.val});
       var pb=el.querySelector('[data-d3a="play"]');
       function pl(){pb.textContent=m.play?rt.t(rt.U.pauseW):rt.t(rt.U.playW)}
@@ -164,9 +204,10 @@ var D3R=window.VENU_D3R;
       el.querySelector('[data-d3a="side"]').addEventListener('click',function(){camera(Math.PI/2,0.16,'side')});
       el.querySelector('[data-d3a="center"]').addEventListener('click',function(){camera(v.yaw,v.pitch,'center')});
       function zoomUI(){var zr=el.querySelector('[data-zoom-range]'),zo=el.querySelector('[data-zoom-label]');if(zr)zr.value=String(m.zoom);if(zo)zo.textContent=m.zoom.toFixed(1)+'×';}function timeUI(){var tr=el.querySelector('[data-d3-time]'),to=el.querySelector('[data-d3-time-label]');if(tr)tr.value=String(Math.min(+tr.max,m.t));if(to)to.textContent=m.t.toFixed(2)+' s';}function setZoom(z,ax,ay){var old=m.zoom,n=Math.max(0.2,Math.min(8,z));if(ax!==undefined&&ay!==undefined&&old!==n){var r=n/old;m.panX+=(ax-m.w/2-m.panX)*(1-r);m.panY+=(m.h/2+m.panY-ay)*(r-1);}m.zoom=n;zoomUI();if(!m.play)render(m);}el.querySelector('[data-zoom-in]').addEventListener('click',function(){setZoom(m.zoom+0.1)});el.querySelector('[data-zoom-out]').addEventListener('click',function(){setZoom(m.zoom-0.1)});el.querySelector('[data-zoom-range]').addEventListener('input',function(e){setZoom(+e.target.value)});el.querySelector('[data-d3-time]').addEventListener('input',function(e){m.t=+e.target.value;m.play=false;pl();timeUI();render(m)});el.querySelector('[data-d3a="reset"]').addEventListener('click',function(){m.yaw=v.yaw;m.pitch=v.pitch;m.panX=0;m.panY=0;m.t=0;el.setAttribute('data-camera-view','center');setZoom(v.zoom||1);timeUI()});
-      var inp=el.querySelectorAll('input[type=range]');
-      for(var j=0;j<inp.length;j++){(function(r){r.addEventListener('input',function(){m.P[r.getAttribute('data-k')]=+r.value;if(r.getAttribute('data-k')==='T'){var tr=el.querySelector('[data-d3-time]');if(tr){tr.max=String(m.def.duration||m.P.T||10);if(m.t>+tr.max)m.t=+tr.max;timeUI();}}var o=r.parentNode.querySelector('output');var pp=def.params.filter(function(q){return q.k===r.getAttribute('data-k')})[0];o.textContent=r.value+(pp.unit||'');if(!m.play)render(m)})})(inp[j])}
+      var inp=el.querySelectorAll('input[type=range][data-k]');
+      for(var j=0;j<inp.length;j++){(function(r){r.addEventListener('input',function(){m.P[r.getAttribute('data-k')]=+r.value;if(r.getAttribute('data-k')==='T'){var tr=el.querySelector('[data-d3-time]');if(tr){tr.max=String(m.def.duration||m.P.T||10);if(m.t>+tr.max)m.t=+tr.max;timeUI();}}var o=r.parentNode.querySelector('output');var pp=def.params.filter(function(q){return q.k===r.getAttribute('data-k')})[0];if(o)o.textContent=r.value+((pp&&pp.unit)||'');if(!m.play)render(m)})})(inp[j])}
       el.querySelectorAll('[data-d3step]').forEach(function(btn){btn.addEventListener('click',function(){var key=btn.getAttribute('data-k'),dir=+btn.getAttribute('data-d3step'),r=el.querySelector('input[data-k="'+key+'"]');if(!r)return;var step=+(r.step||1),min=+(r.min||0),max=+(r.max||100),next=Math.max(min,Math.min(max,+(r.value)+dir*step));r.value=String(+next.toFixed(8));r.dispatchEvent(new Event('input',{bubbles:true}));});});
+      el.querySelectorAll('[data-object]').forEach(function(btn){btn.addEventListener('click',function(){m.object=btn.getAttribute('data-object');el.querySelectorAll('[data-object]').forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))});render(m);});});
       var ptrs={},pd=0;
       cv.addEventListener('pointerdown',function(e){try{cv.setPointerCapture(e.pointerId)}catch(x){}ptrs[e.pointerId]=[e.clientX,e.clientY];m.drag=true;pd=0});
       cv.addEventListener('pointermove',function(e){
