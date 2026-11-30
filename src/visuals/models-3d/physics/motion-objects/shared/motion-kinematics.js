@@ -26,8 +26,7 @@
     var old=finite(d.speed),acc=0;
     d.elapsed=finite(d.elapsed)+dt;
     if(d.brake){acc=old===0?0:-Math.sign(old)*7.5;}
-    else if(d.reverse){acc=-2.4;}
-    else if(d.throttle){acc=3.2;}
+    else if(d.throttle){acc=d.gear==='R'?-2.4:3.2;}
     else if(Math.abs(old)>0.001){acc=-Math.sign(old)*0.22;}
     d.speed=clamp(old+acc*dt,-8,35);
     if(d.brake&&old*d.speed<=0)d.speed=0;

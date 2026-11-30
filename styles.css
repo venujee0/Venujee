@@ -482,8 +482,7 @@ svg text{font-family:inherit}
 .d3drive-mode>b{font-size:.92rem;color:var(--ink)}
 .d3drive-mode>div{display:flex;gap:7px;flex-wrap:wrap}
 .d3drive-mode button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
-.d3drive-ui{display:none}
-.d3[data-drive-mode="manual"] .d3drive-ui{display:block}
+.d3drive-ui{display:block}
 .d3[data-drive-mode="manual"] .d3time{display:none}
 .d3[data-drive-mode="manual"] .d3bar [data-d3a="play"]{display:none}
 .d3drive-readings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -524,3 +523,15 @@ svg text{font-family:inherit}
 .d3gearbox .d3pedal{min-height:64px;font-size:.9rem}
 .d3gearbox .d3pedal[aria-pressed="true"]{outline:3px solid color-mix(in srgb,var(--accent) 35%,transparent)}
 @media(max-width:420px){.d3instrument-grid strong{font-size:.8rem}.d3gearbox .d3pedal{font-size:.8rem;min-height:58px}}
+
+/* Keep the driving pedals immediately below the 3D motion viewport. */
+.d3drive{gap:10px}
+.d3pedal-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.d3pedal-row .d3pedal{min-height:66px}
+.d3pedal-row .d3accelerator{grid-column:auto}
+.d3gear-select{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.d3gear-select button{min-height:54px;border:1px solid var(--line);border-radius:11px;font-weight:850;background:var(--paper);color:var(--ink)}
+.d3gear-select button[data-drive-gear="F"][aria-pressed="true"]{background:#d9f2e2;border-color:#7dbd91;color:#14532d;box-shadow:inset 0 0 0 2px #7dbd91}
+.d3gear-select button[data-drive-gear="R"][aria-pressed="true"]{background:#e2eaf5;border-color:#9db4d1;color:#1e3a5f;box-shadow:inset 0 0 0 2px #9db4d1}
+.d3[data-drive-mode="auto"] .d3pedal-row .d3pedal,.d3[data-drive-mode="auto"] .d3gear-select button{opacity:.96}
+@media(max-width:420px){.d3pedal-row .d3pedal{font-size:.78rem;min-height:60px}.d3gear-select button{font-size:.82rem}}

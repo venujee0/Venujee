@@ -39,3 +39,11 @@ assert.equal(k.gait(4).clip, "run");
 assert.equal(k.poseAtTime([{t:0,x:0},{t:10,x:20}], 5).x, 10);
 assert.equal(k.poseAtTime([{t:0,x:0},{t:10,x:20}], 20).x, 20);
 console.log("Rider-free motion model catalog, real GLB decoder wiring and deterministic kinematics tests passed.");
+
+const forwardDrive = { gear: "F", throttle: true, brake: false, speed: 0, distance: 0, displacement: 0, elapsed: 0 };
+for (let i = 0; i < 20; i++) k.stepDrive(forwardDrive, 0.05);
+assert.ok(forwardDrive.speed > 0, "Accelerator in F gear must move forward");
+const reverseDrive = { gear: "R", throttle: true, brake: false, speed: 0, distance: 0, displacement: 0, elapsed: 0 };
+for (let i = 0; i < 20; i++) k.stepDrive(reverseDrive, 0.05);
+assert.ok(reverseDrive.speed < 0, "Accelerator in R gear must move backward");
+assert.ok(reverseDrive.displacement < 0, "Reverse gear must produce negative displacement");
