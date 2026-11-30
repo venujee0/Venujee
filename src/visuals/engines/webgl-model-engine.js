@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  let THREE = null, GLTFLoader = null, OrbitControls = null, imports = null;
+  let THREE = null, GLTFLoader = null, OrbitControls = null, KTX2Loader = null, MeshoptDecoder = null, imports = null;
   const mounted = new WeakMap();
   const active = new Set();
   let raf = 0;
@@ -20,11 +20,15 @@
       imports = Promise.all([
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js'),
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js')
-      ]).then(([three, loader, controls]) => {
+        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js'),
+        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.js'),
+        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/meshopt_decoder.module.js')
+      ]).then(([three, loader, controls, ktx2, meshopt]) => {
         THREE = three;
         GLTFLoader = loader.GLTFLoader;
         OrbitControls = controls.OrbitControls;
+        KTX2Loader = ktx2.KTX2Loader;
+        MeshoptDecoder = meshopt.MeshoptDecoder;
       }).catch(error => {
         imports = null;
         throw error;
@@ -79,7 +83,7 @@
     const host = document.createElement('div');
     host.className = 'd3-webgl-host';
     host.setAttribute('aria-label', 'Interactive 3D model. Drag to rotate and pinch to zoom.');
-    host.style.cssText = 'width:100%;height:clamp(240px,62vw,430px);position:relative;overflow:hidden;border-radius:12px;touch-action:pan-y;background:linear-gradient(#dce9ef,#f4f6f4 72%);display:none';
+    host.style.cssText = 'width:100%;height:clamp(240px,62vw,430px);position:relative;overflow:hidden;border-radius:12px;touch-action:pan-y;background:linear-gradient(#dce9ef,#f4f6f4 72%);display:block';
     originalCanvas.insertAdjacentElement('afterend', host);
 
     const scene = new THREE.Scene();
@@ -97,6 +101,12 @@
     renderer.domElement.style.cssText = 'width:100%;height:100%;display:block;outline:none';
     renderer.domElement.setAttribute('aria-label', '3D model. Drag to rotate; pinch or scroll to zoom.');
     host.appendChild(renderer.domElement);
+    const statusNode = document.createElement('div');
+    statusNode.className = 'd3-webgl-status';
+    statusNode.textContent = 'Loading realistic 3D model…';
+    statusNode.style.cssText = 'position:absolute;inset:0;display:grid;place-items:center;padding:18px;text-align:center;background:rgba(248,250,252,.86);color:#172033;font:600 14px system-ui;z-index:2';
+    host.appendChild(statusNode);
+    originalCanvas.style.display = 'none';
 
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
@@ -122,7 +132,7 @@
     scene.add(fill);
     addEnvironment(scene);
 
-    const state = { host, originalCanvas, scene, camera, renderer, controls, model: null, mixer: null, clock: new THREE.Clock(), objectKey: null, wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
+    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
     mounted.set(container, state);
     active.add(state);
 
@@ -202,11 +212,25 @@
     return wheels;
   }
 
+  function setCharacterGait(state, speed) {
+    if (!state || state.objectKey !== 'man' || !state.mixer || !state.animationClips.length) return;
+    const gait = Math.abs(speed) < 0.15 ? 'idle' : Math.abs(speed) > 2.7 ? 'run' : 'walk';
+    if (state.activeClipName === gait) return;
+    const clip = state.animationClips.find(item => new RegExp(gait, 'i').test(item.name || '')) || state.animationClips[0];
+    if (!clip) return;
+    const next = state.mixer.clipAction(clip);
+    next.reset().setEffectiveTimeScale(gait === 'run' ? 1.12 : 1).fadeIn(0.18).play();
+    if (state.activeAction && state.activeAction !== next) state.activeAction.fadeOut(0.18);
+    state.activeAction = next;
+    state.activeClipName = gait;
+  }
+
   function setMotion(container, distance, speed, acceleration) {
     const state = mounted.get(container);
     if (!state) return false;
     state.motionDistance = Number.isFinite(Number(distance)) ? Number(distance) : state.motionDistance;
     state.motionSpeed = Number.isFinite(Number(speed)) ? Number(speed) : state.motionSpeed;
+    setCharacterGait(state, state.motionSpeed);
     state.motionAcceleration = Number.isFinite(Number(acceleration)) ? Number(acceleration) : 0;
     if (state.model && state.motionOrigin) {
       const nextZ = state.motionOrigin.z + state.motionDistance * 0.18;
@@ -284,47 +308,80 @@
   async function loadModel(container, key) {
     const item = assetFor(key);
     if (!item) return false;
+    let state = null;
     try {
       await ensureThree();
-      const state = createMount(container);
-      if (!state || state.objectKey === key) return !!state;
+      state = createMount(container);
+      if (!state) return false;
+      if (state.objectKey === key && state.model) return true;
+      if (state.objectKey === key && state.loadPromise) return await state.loadPromise;
       state.objectKey = key;
-      const gltf = await new GLTFLoader().loadAsync(item.asset);
-      if (!container.isConnected || state.objectKey !== key) {
-        disposeObject(gltf.scene);
-        return false;
-      }
+      state.modelState = 'loading';
+      state.statusNode.hidden = false;
+      state.statusNode.textContent = 'Loading realistic 3D model…';
+      state.host.style.display = 'block';
+      state.originalCanvas.style.display = 'none';
       if (state.model) {
         state.scene.remove(state.model);
         disposeObject(state.model);
+        state.model = null;
       }
-      state.model = gltf.scene;
-      state.wheelNodes = configureModel(state.model, item, key);
-      state.wheelRadius = Math.max(0.01, Number(item.wheelRadius) || 0.32);
-      state.motionDistance = 0;
-      state.motionSpeed = 0;
-      state.scene.add(state.model);
-      fitModel(state, state.model, item);
-      state.motionOrigin = state.model.position.clone();
-      state.motionOriginRotationY = state.model.rotation.y;
       if (state.mixer) state.mixer.stopAllAction();
       state.mixer = null;
-      if (gltf.animations && gltf.animations.length) {
-        state.mixer = new THREE.AnimationMixer(state.model);
-        const clip = THREE.AnimationClip.findByName(gltf.animations, item.defaultClip || '') || gltf.animations[0];
-        state.mixer.clipAction(clip).play();
-      }
-      state.host.style.display = 'block';
-      state.originalCanvas.style.display = 'none';
-      resizeState(state);
-      startLoop();
-      return true;
+      state.animationClips = [];
+      state.activeAction = null;
+      state.activeClipName = '';
+      const task = (async () => {
+        const loader = new GLTFLoader();
+        const ktx2 = new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(state.renderer);
+        loader.setKTX2Loader(ktx2);
+        loader.setMeshoptDecoder(MeshoptDecoder);
+        const gltf = await loader.loadAsync(item.asset);
+        if (!container.isConnected || state.objectKey !== key) {
+          disposeObject(gltf.scene);
+          return false;
+        }
+        state.model = gltf.scene;
+        state.wheelNodes = configureModel(state.model, item, key);
+        state.wheelRadius = Math.max(0.01, Number(item.wheelRadius) || 0.32);
+        state.motionDistance = 0;
+        state.motionSpeed = 0;
+        state.scene.add(state.model);
+        fitModel(state, state.model, item);
+        state.motionOrigin = state.model.position.clone();
+        state.motionOriginRotationY = state.model.rotation.y;
+        state.animationClips = gltf.animations || [];
+        if (state.animationClips.length) {
+          state.mixer = new THREE.AnimationMixer(state.model);
+          const preferred = item.defaultClip || (key === 'man' ? 'idle' : '');
+          const clip = state.animationClips.find(a => new RegExp(preferred, 'i').test(a.name || '')) || state.animationClips[0];
+          const action = state.mixer.clipAction(clip);
+          action.play();
+          state.activeAction = action;
+          state.activeClipName = /run/i.test(clip.name || '') ? 'run' : (/walk/i.test(clip.name || '') ? 'walk' : 'idle');
+        }
+        state.modelState = 'loaded';
+        state.statusNode.hidden = true;
+        state.statusNode.textContent = '';
+        state.host.dataset.modelState = 'loaded';
+        resizeState(state);
+        startLoop();
+        return true;
+      })();
+      state.loadPromise = task;
+      const loaded = await task;
+      state.loadPromise = null;
+      return loaded;
     } catch (error) {
-      console.warn('[VenuJEE 3D] GLB load failed; chapter canvas fallback retained:', key, error);
-      const state = mounted.get(container);
+      console.warn('[VenuJEE 3D] Realistic GLB load failed:', key, error);
       if (state) {
-        state.host.style.display = 'none';
-        state.originalCanvas.style.display = '';
+        state.loadPromise = null;
+        state.modelState = 'error';
+        state.host.dataset.modelState = 'error';
+        state.statusNode.hidden = false;
+        state.statusNode.textContent = '3D model could not load. Check the connection and tap the object again to retry.';
+        state.host.style.display = 'block';
+        state.originalCanvas.style.display = 'none';
       }
       return false;
     }
@@ -361,6 +418,7 @@
     load: loadModel,
     setMotion: setMotion,
     rescan: () => scan(document),
-    isReady: key => !!assetFor(key)
+    isReady: key => !!assetFor(key),
+    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length } : null; }
   };
 })();
