@@ -9,13 +9,13 @@ function add(id,title,hiTitle,groups){
  if(!ch)throw new Error('Missing chapter for enhanced practice: '+id);
  var htmlEn='<p><b>How to use this bank:</b> First identify the concept, then write the applicable formula, substitute values, show the calculation and check the answer. Questions 31–40 are mixed concept drills. These generated drills repeat a small number of templates; use the separate original challenge set for advanced practice.</p>';
  var htmlHi='<p><b>इस अभ्यास-संग्रह का उपयोग:</b> पहले अवधारणा पहचानें, फिर सही सूत्र लिखें, मान रखें, गणना के चरण दिखाएँ और उत्तर की जाँच करें। प्रश्न 31–40 मिश्रित अवधारणा-अभ्यास हैं। इन अभ्यासों में कुछ प्रश्न-ढाँचे दोहराए जाते हैं; कठिन अभ्यास के लिए अलग मौलिक चुनौती-संग्रह देखें।</p>';
- var labels=[['NCERT','एनसीईआरटी'],['CBSE / ISC','सीबीएसई / आईएससी'],['JEE Main','जेईई मेन'],['Mixed practice','मिश्रित अभ्यास']];
+ var labels=[['NCERT','एनसीईआरटी'],['CBSE / ISC','सीबीएसई / आईएससी'],['JEE Main','जेईई मेन'],['Mixed concept practice','मिश्रित अवधारणा अभ्यास']];
  groups.forEach(function(g,gi){
   for(var i=1;i<=10;i++){
    var n=(gi*10)+i, d=g(i);
    var label=labels[gi][0],labelHi=labels[gi][1];
    htmlEn+='<article class="practice-question" data-level="'+(gi===3?'mixed':gi===2?'main':'foundation')+'"><h4>Q'+n+' · '+label+'</h4><p>'+d.en+'</p><details><summary>Show step-by-step solution</summary><p><b>Concept / formula:</b> '+d.formulaEn+'</p><ol>'+d.stepsEn.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>Answer:</b> '+d.answerEn+'</p></details></article>';
-   htmlHi+='<article class="practice-question" data-level="'+(gi===3?'advanced':gi===2?'main':'foundation')+'"><h4>प्रश्न '+n+' · '+labelHi+'</h4><p>'+d.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+d.formulaHi+'</p><ol>'+d.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+d.answerHi+'</p></details></article>';
+   htmlHi+='<article class="practice-question" data-level="'+(gi===3?'mixed':gi===2?'main':'foundation')+'"><h4>प्रश्न '+n+' · '+labelHi+'</h4><p>'+d.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+d.formulaHi+'</p><ol>'+d.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+d.answerHi+'</p></details></article>';
   }
  });
  ch.sections.push({h:B('40-question concept-drill set (generated variants) — '+title,'40 प्रश्नों का अवधारणा-अभ्यास (उत्पन्न रूपांतर) — '+hiTitle),body:B(htmlEn,htmlHi)});
