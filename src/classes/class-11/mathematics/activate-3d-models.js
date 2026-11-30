@@ -6,11 +6,12 @@ function chapter(id){return CH.filter(function(c){return c.id===id;})[0];}
 var c3=chapter('maths-introduction-3d-geometry');
 if(c3){
  c3.sections.forEach(function(s){
-  var h=(s.h&&s.h.en)||'';
-  if(/direction|cosine|ratio|angle between/.test(h))s.d3='spacevector';
+  var h=((s.h&&s.h.en)||'').toLowerCase();
+  if(/coordinate|octant|projection/.test(h))s.d3='spacecoordinates';
+  else if(/direction|cosine|ratio|angle between/.test(h))s.d3='spacevector';
   else if(/skew|plane|line in space|line equation/.test(h))s.d3=/plane/.test(h)?'plane3d':'skewlines';
   else if(/section|midpoint|centroid|distance/.test(h))s.d3='section3d';
-  else if(/coordinate|octant|projection/.test(h))s.d3='spacecoordinates';
+  else s.d3='spacecoordinates';
  });
 }
 var c10=chapter('maths-conic-sections');
