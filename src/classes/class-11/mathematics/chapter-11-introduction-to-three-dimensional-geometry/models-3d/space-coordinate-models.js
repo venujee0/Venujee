@@ -23,7 +23,7 @@ D3.spacecoordinates={
   S.text([0,0,2.28],'Z','gold',15,'center',true);
   S.text([0,0,0],'O','ink',13,'left',true);
   /* Coordinate planes are translucent parallelograms. */
-  S.path([[-2,-2,0],[2,-2,0],[2,2,0],[-2,2,0]],'hi',1.1,true,true);
+  S.path([[-2,-2,0],[2,-2,0],[2,2,0],[-2,2,0]],'muted',1.1,true,true);
   S.path([[0,-2,-1.7],[0,2,-1.7],[0,2,1.7],[0,-2,1.7]],'muted',1.1,true,true);
   S.path([[-2,0,-1.7],[2,0,-1.7],[2,0,1.7],[-2,0,1.7]],'muted',1.1,true,true);
   /* Point P and its perpendicular projections onto coordinate planes. */
@@ -59,10 +59,11 @@ D3.conicsections={
    S.path([[0,0,0],[x*1.12,y*1.12,1.8]],'muted',1.2,false,false);
    S.path([[0,0,0],[x*1.12,y*1.12,-1.8]],'muted',1.2,false,false);
   }
-  /* An oblique plane intersects one nappe in an ellipse-like closed section. */
-  S.path([[-1.25,-0.8,0.65],[1.25,-0.8,1.35],[1.25,0.8,1.35],[-1.25,0.8,0.65]],'gold',1.8,true,true);
+  /* A horizontal plane cuts the cone in a true circle. */
+  S.path([[-0.8,-0.8,0.65],[0.8,-0.8,0.65],[0.8,0.8,0.65],[-0.8,0.8,0.65]],'gold',1.2,true,true);
+  S.ring([0,0,0.65],0.403,'xy','gold',2.8);
   S.text([0,0,2.05],'Double cone','ink',13,'center',true);
-  S.hud(0.5,0.92,l==='hi'?'तल का कोण बदलने पर परिच्छेद बदलता है':'Changing plane angle changes the section','accent',12,'center',true);
+  S.hud(0.5,0.92,l==='hi'?'क्षैतिज तल से वृत्तीय परिच्छेद बनता है':'Horizontal plane gives a circle section','accent',12,'center',true);
  }
 };
 })();
