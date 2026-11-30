@@ -233,3 +233,35 @@ This correction supersedes any stronger completion claim in the preceding follow
 - Chapter 10: 19 numbered topics and 19 unique 2D diagram keys; 17 topic sections have a relevant conic 3D assignment. Chapter 11: 14 numbered topics, 14 unique 2D keys and 14 3D assignments. Chapter 1 has 9 3D assignments; Chapter 3 has one numbered-topic 3D assignment (the browser content check also verifies the matching unit-circle/graph section assignments).
 - The separate Physics motion regression remains **FAIL** at tests/motion-kinematics.mjs:14: actual wheel-node count 0 versus the test's expected 4. Physics motion assets were not changed in this Maths pass. This does not invalidate the passing Maths browser and visual audits.
 - Android-device manual review is still outstanding; browser smoke and source-level SVG/model-frame checks are not a substitute for a final physical-device visual pass.
+
+## VenuJEE (24) final continuation — coordinate-geometry and question-bank closeout
+
+### Official syllabus coverage
+- Cross-checked the published JEE Advanced 2026 Mathematics syllabus. It explicitly lists triangle centroid/orthocentre/incentre/circumcentre; circle tangents, normals and chords; parametric circle equations; circle-circle and circle-line intersections; circles through common points; standard conics with foci/directrices/eccentricity and tangent/normal; and locus problems.
+- Added three bilingual topic modules to close concrete coordinate-geometry gaps:
+  - Chapter 9.13: centroid, orthocentre, circumcentre, incentre and Euler line.
+  - Chapter 10.20: parametric circle, tangent and normal.
+  - Chapter 10.21: intersections of two circles, radical axis and circle family through common points.
+- Each new topic has its own 2D SVG. These are planar topics; no decorative 3D model was added.
+- Chapter 9 now has 13 numbered topics and 13 unique 2D topic keys. Chapter 10 now has 21 numbered topics and 21 unique 2D topic keys.
+
+### Latest source-level audit
+- 326 Mathematics source modules loaded in the audit.
+- 14 chapters, 346 total content sections and **245 numbered topic sections**.
+- 348 registered 2D diagram keys and 34 registered 3D model keys.
+- All 245 numbered topics have a diagram key unique within their chapter; chapter summaries report unique 2D keys equal to numbered topic counts.
+- Audit arrays for missing visuals, invalid SVG output, missing bilingual content and invalid assigned 3D references were empty.
+- This verifies registry resolution and SVG generation in a controlled runtime, not manual visual approval of every label/diagram or Android device rendering.
+
+### Question-bank audit
+- **144 original bilingual JEE Advanced-inspired challenge questions** are now registered: 10 in each of 12 chapters and 12 each in Straight Lines and Conic Sections.
+- Automated content audit passed: English/Hindi counts match, every question has a prompt and collapsed worked solution, and no exact duplicate English prompts were found.
+- The 40 generated questions per chapter (560 total) remain concept/foundation drills, not 560 independently authored Advanced problems. They are now collapsed by default, and the final group is labelled “mixed concept practice” in both languages rather than being mislabelled as Advanced.
+- The original challenge sets are the primary advanced practice path. The generated drills are retained as optional repetition practice; they are not counted as original Advanced questions.
+
+### Browser and remaining QA
+- Browser smoke test passed in the latest completed validation before the final test-only diagnostic additions. It verified the login screen, protected Mock Test route, targeted Maths diagrams, trig table, new geometry topic diagrams and bilingual Maths 3D mounting/painting.
+- The full source-level Maths visual audit and original bilingual question-bank audit also passed.
+- The separate Physics motion regression still fails at `tests/motion-kinematics.mjs:14`: the legacy check sees 0 bike wheel nodes where it expects 4. This is a Physics 3D model/catalog issue and is intentionally deferred to the next 3D phase; no Physics motion assets were edited here.
+- Physical Android testing and a manual topic-by-topic academic review remain outstanding. Do not interpret source-level tests as completion of those manual checks.
+- Class XII and Mock Test/PYQ website content remain untouched.
