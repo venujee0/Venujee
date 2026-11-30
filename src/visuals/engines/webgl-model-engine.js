@@ -198,11 +198,12 @@
     return wheels;
   }
 
-  function setMotion(container, distance, speed) {
+  function setMotion(container, distance, speed, acceleration) {
     const state = mounted.get(container);
     if (!state) return false;
     state.motionDistance = Number.isFinite(Number(distance)) ? Number(distance) : state.motionDistance;
     state.motionSpeed = Number.isFinite(Number(speed)) ? Number(speed) : state.motionSpeed;
+    state.motionAcceleration = Number.isFinite(Number(acceleration)) ? Number(acceleration) : 0;
     if (state.model && state.motionOrigin) {
       const nextZ = state.motionOrigin.z + state.motionDistance * 0.18;
       const deltaZ = nextZ - state.model.position.z;
@@ -211,6 +212,37 @@
       state.camera.position.z += deltaZ;
       state.controls.target.z += deltaZ;
       state.model.rotation.y = state.motionOriginRotationY + (state.motionSpeed < -0.05 ? Math.PI : 0);
+      if (!state.motionArrows) {
+        const origin = new THREE.Vector3(state.motionOrigin.x, state.motionOrigin.y + 0.25, state.motionOrigin.z);
+        state.motionArrows = {
+          displacement: new THREE.ArrowHelper(new THREE.Vector3(0, 0, 1), origin, 0.01, 0x60a5fa, 0.22, 0.13),
+          velocity: new THREE.ArrowHelper(new THREE.Vector3(0, 0, 1), new THREE.Vector3(), 0.01, 0x22c55e, 0.22, 0.13),
+          acceleration: new THREE.ArrowHelper(new THREE.Vector3(0, 0, 1), new THREE.Vector3(), 0.01, 0xf59e0b, 0.22, 0.13)
+        };
+        state.scene.add(state.motionArrows.displacement, state.motionArrows.velocity, state.motionArrows.acceleration);
+      }
+      const delta = new THREE.Vector3(0, 0, state.motionDistance * 0.18);
+      const displacementLength = delta.length();
+      if (displacementLength > 0.01) {
+        state.motionArrows.displacement.visible = true;
+        state.motionArrows.displacement.position.copy(state.motionOrigin).add(new THREE.Vector3(0, 0.25, 0));
+        state.motionArrows.displacement.setDirection(delta.normalize());
+        state.motionArrows.displacement.setLength(displacementLength, 0.22, 0.13);
+      } else state.motionArrows.displacement.visible = false;
+      const velocity = state.motionArrows.velocity;
+      velocity.position.copy(state.model.position).add(new THREE.Vector3(0, 1.05, 0));
+      velocity.visible = Math.abs(state.motionSpeed) > 0.05;
+      if (velocity.visible) {
+        velocity.setDirection(new THREE.Vector3(0, 0, state.motionSpeed < 0 ? -1 : 1));
+        velocity.setLength(Math.min(2.2, 0.35 + Math.abs(state.motionSpeed) * 0.07), 0.22, 0.13);
+      }
+      const accel = state.motionArrows.acceleration;
+      accel.position.copy(state.model.position).add(new THREE.Vector3(0, 1.55, 0));
+      accel.visible = Math.abs(state.motionAcceleration) > 0.05;
+      if (accel.visible) {
+        accel.setDirection(new THREE.Vector3(0, 0, state.motionAcceleration < 0 ? -1 : 1));
+        accel.setLength(Math.min(1.6, 0.3 + Math.abs(state.motionAcceleration) * 0.08), 0.2, 0.12);
+      }
     }
     return true;
   }
