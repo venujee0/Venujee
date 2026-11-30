@@ -260,8 +260,8 @@ This correction supersedes any stronger completion claim in the preceding follow
 - The original challenge sets are the primary advanced practice path. The generated drills are retained as optional repetition practice; they are not counted as original Advanced questions.
 
 ### Browser and remaining QA
-- Browser smoke test passed in the latest completed validation before the final test-only diagnostic additions. It verified the login screen, protected Mock Test route, targeted Maths diagrams, trig table, new geometry topic diagrams and bilingual Maths 3D mounting/painting.
-- The full source-level Maths visual audit and original bilingual question-bank audit also passed.
+- Latest completed validation run `46455095086`: browser smoke test **PASS**, Maths topic-visual audit **PASS**, and original bilingual question-bank audit **PASS**. Browser checks verified the login screen, protected Mock Test route, targeted Maths diagrams, trig table, new geometry topic diagrams and bilingual Maths 3D mounting/painting.
+- The source audit verified 245/245 numbered topics with unique 2D diagram keys, no missing visuals/invalid SVGs/missing bilingual content/invalid assigned 3D references; the question-bank audit verified 144 original bilingual challenge prompts with zero exact duplicates and correctly collapsed/misclassification-free 40-question concept drills in every chapter.
 - The separate Physics motion regression still fails at `tests/motion-kinematics.mjs:14`: the legacy check sees 0 bike wheel nodes where it expects 4. This is a Physics 3D model/catalog issue and is intentionally deferred to the next 3D phase; no Physics motion assets were edited here.
 - Physical Android testing and a manual topic-by-topic academic review remain outstanding. Do not interpret source-level tests as completion of those manual checks.
 - Class XII and Mock Test/PYQ website content remain untouched.
