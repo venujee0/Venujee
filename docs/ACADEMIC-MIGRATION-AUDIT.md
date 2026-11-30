@@ -107,3 +107,26 @@ A fresh, non-truncated recursive Git tree scan after the commit confirmed:
 
 ### Scope and limitations
 This completes **Point 2: chapter-wise file/folder organization scaffold**. It does not mean that all 37 chapters have complete topic notes, worked examples, formula sets, exercises, diagrams, photographs, or cinematic-realistic 3D models. Existing chapter files were not bulk-moved or overwritten. Class 12 and Mock Test content were not edited. The chapter sequence should be reconciled against the exact applicable CBSE/NCERT session and separately against the JEE syllabus during the content audit; formative-only Chemistry topics remain labelled as such in the Chemistry map.
+
+## Point 3 — Cinematic-realism asset/runtime work (partial; NOT complete)
+
+Commits during this pass:
+- `e49e1a1b07788511e32a884f7adfb73131a47651`: corrected the motion asset manifest with source/license metadata and an explicit generic-muscle-car description; no official Mustang/GT650 brand/model claim.
+- `2676fe8b27cd660ef37d6100c266c6f6ca4da0dd`: added GLB material configuration (black body paint for appropriately named car meshes), wheel-pivot discovery, and a deterministic distance-to-wheel-angle API in the WebGL viewer.
+- `5353f3d272d23201531af5ee98720fc21d303784`: retained conventional bike wheel pivot candidates for the viewer.
+
+The Three.js viewer already supports GLB loading, camera orbit/zoom, shadows, PBR-compatible GLTF materials and the roadside ground/road scene. The model manifest still reports car, man and bike as `asset-pending`. No verified GLB binary has been downloaded, committed, or successfully loaded in a browser in this pass. Exact wheel node names, rider attachment, character walk/run clips, environment mesh, and uploaded exhaust audio integration are not verified. The wheel hook is not yet connected to the chapter simulation timeline. Therefore **Point 3 is NOT complete** and no claim of cinematic model integration is made.
+
+## Point 4 — Chemistry and Mathematics visuals audit (partial; NOT complete)
+
+A recursive source-tree scan counted:
+- Chemistry: 9 chapter directories, 28 topic JS files, 12 existing model JS files and 6 2D diagram JS files. These visual modules are concentrated in Mole Concept (chapter 1); chapters 2–9 currently have no topic JS/model/diagram modules.
+- Mathematics: 14 chapter directories, 81 topic JS files, 9 existing model JS files and 4 2D diagram JS files. The 3D modules are in Sets (chapter 1); chapters 2–5 have chapter-specific `visuals.js` files with 2D diagram registrations, while chapters 6–14 have no topic/model/diagram JS modules in the current tree.
+
+Existing maths visual registries include 2D topic diagrams for Relations & Functions, Trigonometric Functions, Complex Numbers, and Linear Inequalities. The Trigonometry visual script explicitly removes its 3D assignments for the full chapter (except a later cleanup sequence also removes all `d3` references), so it should not be counted as a completed 3D model set. Abstract mathematical concepts should receive accurate interactive mathematical models where useful, not forced photorealistic scenes.
+
+The content loader currently registers the existing Chemistry chapter-1 and Maths chapter-1 model files, plus the Maths chapter-2–5 visual scripts. No new Chemistry or Maths 3D visual content was invented in this pass. **Point 4 is NOT complete.** Remaining work is a topic-by-topic syllabus mapping, visual specification, implementation, and browser verification across the intended chapters.
+
+## Validation additions
+
+The JS syntax workflow now also checks `src/visuals/engines/webgl-model-engine.js` (commit `e29a8eecd9282fe9d035d19b5d984d53da6016aa`). Syntax inclusion is not a successful test result; CI/browser run status must be checked separately.
