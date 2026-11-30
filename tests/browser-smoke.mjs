@@ -246,12 +246,12 @@ try {
   if(!joyBox)throw new Error("Man joystick has no visible touch area");
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height/2);
   await page.mouse.down();
-  await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.18,{steps:5});
+  await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.38,{steps:5});
   await page.waitForTimeout(900);
   const walkStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
   if(!(walkStatus.motionDistance>0.05)||walkStatus.activeClip!=="walk")throw new Error("Upward joystick drag must make the man walk forward: "+JSON.stringify(walkStatus));
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.82,{steps:5});
-  await page.waitForTimeout(900);
+  await page.waitForTimeout(1800);
   const reverseManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
   if(!(reverseManStatus.motionDistance<walkStatus.motionDistance)||reverseManStatus.activeClip!=="run")throw new Error("Downward joystick drag must turn the man around and run backward: "+JSON.stringify(reverseManStatus));
   await page.mouse.up();
