@@ -77,6 +77,52 @@
     return { world, segments, length };
   }
 
+  function addSky(scene) {
+    const sky = new THREE.Group();
+    const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1, transparent: true, opacity: 0.94 });
+    const cloudGeo = new THREE.SphereGeometry(1, 16, 12);
+    const clouds = [];
+    for (let i = 0; i < 7; i++) {
+      const cloud = new THREE.Group();
+      const puffCount = 4 + (i % 3);
+      for (let p = 0; p < puffCount; p++) {
+        const puff = new THREE.Mesh(cloudGeo, cloudMat);
+        puff.scale.set(1.35 + (p % 2) * 0.35, 0.58 + (p % 3) * 0.08, 0.72);
+        puff.position.set((p - (puffCount - 1) / 2) * 0.78, Math.sin(p * 1.7) * 0.16, Math.cos(p * 1.3) * 0.12);
+        cloud.add(puff);
+      }
+      cloud.position.set(-24 + i * 8, 8.5 + (i % 3) * 1.15, -34 - (i % 2) * 12);
+      cloud.scale.setScalar(0.85 + (i % 3) * 0.18);
+      cloud.userData.baseX = cloud.position.x;
+      cloud.userData.drift = 0.45 + (i % 4) * 0.11;
+      sky.add(cloud);
+      clouds.push(cloud);
+    }
+    const sun = new THREE.Mesh(
+      new THREE.SphereGeometry(1.65, 32, 24),
+      new THREE.MeshBasicMaterial({ color: 0xffd45e })
+    );
+    sun.position.set(-18, 15, -48);
+    sky.add(sun);
+    const halo = new THREE.Mesh(
+      new THREE.SphereGeometry(2.35, 32, 24),
+      new THREE.MeshBasicMaterial({ color: 0xffd45e, transparent: true, opacity: 0.16, depthWrite: false })
+    );
+    halo.position.copy(sun.position);
+    sky.add(halo);
+    scene.add(sky);
+    return { group: sky, clouds, sun, time: 0 };
+  }
+
+  function updateSky(sky, delta) {
+    if (!sky) return;
+    sky.time += delta;
+    sky.clouds.forEach(cloud => {
+      cloud.position.x += cloud.userData.drift * delta;
+      if (cloud.position.x > 30) cloud.position.x = -30;
+    });
+  }
+
   function disposeObject(root) {
     if (!root) return;
     root.traverse(node => {
@@ -150,8 +196,9 @@
     fill.position.set(7, 5, -6);
     scene.add(fill);
     const environment = addEnvironment(scene);
+    const sky = addSky(scene);
 
-    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, environment, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
+    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, environment, sky, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
     container.dataset.modelState = 'loading';
     mounted.set(container, state);
     active.add(state);
@@ -237,11 +284,11 @@
   function setCharacterGait(state, speed) {
     if (!state || state.objectKey !== 'man' || !state.mixer || !state.animationClips.length) return;
     const gait = Math.abs(speed) < 0.15 ? 'idle' : Math.abs(speed) > 2.7 ? 'run' : 'walk';
-    if (state.activeClipName === gait) return;
+    if (state.activeClipName === gait) { if (state.activeAction) state.activeAction.setEffectiveTimeScale(gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35))); return; }
     const clip = state.animationClips.find(item => new RegExp(gait, 'i').test(item.name || '')) || state.animationClips[0];
     if (!clip) return;
     const next = state.mixer.clipAction(clip);
-    next.reset().setEffectiveTimeScale(gait === 'run' ? 1.12 : 1).fadeIn(0.18).play();
+    next.reset().setEffectiveTimeScale(gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35)).fadeIn(0.18).play();
     if (state.activeAction && state.activeAction !== next) state.activeAction.fadeOut(0.18);
     state.activeAction = next;
     state.activeClipName = gait;
@@ -319,6 +366,7 @@
         }
         const delta = Math.min(state.clock.getDelta(), 0.05);
         if (state.mixer && !reducedMotion) state.mixer.update(delta);
+        if (!reducedMotion) updateSky(state.sky, delta);
         if (state.wheelNodes.length && !reducedMotion) {
           const angle = state.motionDistance / Math.max(0.01, state.wheelRadius || 0.32);
           state.wheelNodes.forEach(({ node, radius }) => {
