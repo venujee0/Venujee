@@ -266,12 +266,21 @@ try {
   console.log("PASS: additional science chapter visual audit " + JSON.stringify(scienceVisualAudit));
 
   // Audit all five Class 11 Mathematics chapters: unique 2D diagrams, bilingual topic content and real 3D models.
-  await page.waitForFunction(() => {
-    const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
-    if (maths.length !== 14) return false;
-    const trig = maths.find(c => c.ord === 3);
-    return !!(trig && trig.sections.some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll")));
-  }, null, { timeout: 60000 });
+  try {
+    await page.waitForFunction(() => {
+      const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
+      if (maths.length !== 14) return false;
+      const trig = maths.find(c => c.ord === 3);
+      return !!(trig && trig.sections.some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll")));
+    }, null, { timeout: 60000 });
+  } catch (error) {
+    const state = await page.evaluate(() => ({
+      maths: (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths").map(c => ({id:c.id,ord:c.ord,sections:(c.sections||[]).length,hasTrigTable:(c.sections||[]).some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll"))})),
+      startup: document.querySelector(".startup-count")?.textContent || null,
+      appText: (document.getElementById("app")?.innerText || "").slice(0,500)
+    }));
+    throw new Error("Class XI Maths readiness timed out: " + JSON.stringify(state) + "; page errors: " + errors.slice(-8).join(" | "));
+  }
   // Wait separately for the later-loaded challenge-bank modules; the content loader is sequential.
   await page.waitForFunction(() => {
     const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
