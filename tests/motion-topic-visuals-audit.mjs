@@ -39,9 +39,9 @@ for (const file of topicFiles) {
   const full = base+"topics/"+file;
   assert.ok(fs.existsSync(full), "Missing topic content file "+file);
   assert.ok(loader.includes(full), "Topic is not loaded by content-loader: "+file);
-  assert.match(fs.readFileSync(full,"utf8"),/ch\\.sections\\.push/,"Topic has no chapter section: "+file);
+  assert.ok(fs.readFileSync(full,"utf8").includes("ch.sections.push"),"Topic has no chapter section: "+file);
 }
 const topicSource = fs.readFileSync(base+"topics/13a-acceleration-time-graph.js","utf8");
-assert.match(topicSource,/2\\.13 Acceleration-time graph/);
-assert.match(topicSource,/Δv = ∫ a\\(t\\) dt/);
+assert.ok(topicSource.includes("2.13 Acceleration-time graph"));
+assert.ok(topicSource.includes("Δv = ∫ a(t) dt"));
 console.log("Motion topic visual audit passed: "+keys.length+" 2D/3D visual pairs and "+topicFiles.length+" loaded topic sections.");
