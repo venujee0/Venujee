@@ -73,6 +73,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-09-straight-lines/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/examples/examples.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/exercises/practice.js",
+  "src/classes/class-11/mathematics/chapter-09-straight-lines/exercises/jee-advanced-challenge.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/index.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/index.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/index.js",
@@ -529,6 +530,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-10-conic-sections/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/examples/examples.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/exercises/practice.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/exercises/jee-advanced-challenge.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/01-space-coordinates.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/02-octants.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/03-coordinate-planes.js",
@@ -642,7 +644,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=64';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=65';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
