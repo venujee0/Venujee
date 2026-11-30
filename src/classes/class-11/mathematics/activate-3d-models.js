@@ -17,7 +17,7 @@ if(c3){
   else if(/direction cosines/.test(h))s.d3='directioncosines3d';
   else if(/angle between two directions/.test(h))s.d3='angle3d';
   else if(/line segment|collinearity/.test(h))s.d3='collinear3d';
-  else if(/jee mixed 3d/.test(h))s.d3='spacecoordinates';
+  else if(/jee mixed 3d/.test(h))s.d3='mixedspace3d';
   else if(/equation of a line in three dimensions/.test(h))s.d3='lineequation3d';
   else if(/skew lines|shortest distance|common perpendicular/.test(h))s.d3='skewlines';
   else if(/planes, point.plane|normal vector/.test(h))s.d3='plane3d';
