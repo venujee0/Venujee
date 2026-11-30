@@ -73,6 +73,9 @@ function authoredKey(ch,t){
   if(/disjoint|overlapping|equivalent/.test(t))return 'math1_disjoint';
  }
  if(ch===2){
+  if(/equivalence relations/.test(t))return 'math2_equivalence';
+  if(/one.one|onto|bijection|inverse functions/.test(t))return 'math2_bijection';
+  if(/piecewise|modulus|signum|greatest.integer/.test(t))return 'math2_specialgraphs';
   if(/ordered pairs/.test(t))return 'math2_ordered';
   if(/cartesian product/.test(t)&&/number of elements/.test(t))return 'math2_count';
   if(/cartesian product/.test(t))return 'math2_cartesian';
@@ -88,6 +91,9 @@ function authoredKey(ch,t){
   if(/functions/.test(t))return 'math2_function';
  }
  if(ch===3){
+  if(/general solutions of trigonometric equations/.test(t))return 'math3_general_solutions';
+  if(/product.to.sum|sum.to.product|trigonometric extrema/.test(t))return 'math3_productsum';
+  if(/graphs of all six trigonometric functions/.test(t))return null;
   if(/angles and rotation/.test(t))return 'math3_angles_and_rotation';
   if(/degree measure/.test(t))return 'math3_degree_measure';
   if(/radian measure/.test(t))return 'math3_radian_measure';
@@ -107,6 +113,9 @@ function authoredKey(ch,t){
   if(/trigonometric graphs and identities/.test(t))return null;
  }
  if(ch===4){
+  if(/argument, principal argument|polar operations/.test(t))return 'math4_argument';
+  if(/complex.plane geometry|loci|modulus inequalities/.test(t))return 'math4_locus';
+  if(/square roots of complex numbers|quadratic.root analysis/.test(t))return 'math4_squareroots';
   if(/imaginary unit/.test(t))return 'math4_imaginary_unit';
   if(/complex numbers in/.test(t))return 'math4_complex_form';
   if(/equality of complex/.test(t))return 'math4_equality';
@@ -124,6 +133,9 @@ function authoredKey(ch,t){
   if(/advanced complex/.test(t))return 'math4_locus';
  }
  if(ch===5){
+  if(/quadratic, rational and modulus inequalities/.test(t))return 'math5_nonlinear';
+  if(/systems of inequalities, intersections/.test(t))return 'math5_systemcases';
+  if(/unbounded regions, empty sets/.test(t))return 'math5_regions';
   if(/meaning and symbols/.test(t))return 'math5_meaning';
   if(/properties of inequalities/.test(t))return 'math5_properties';
   if(/one variable/.test(t))return 'math5_one_variable';
@@ -190,8 +202,8 @@ function topicSpecific(ch,t,index){
   if(/growth, decay/.test(t))return '<path d="M75 275H610M90 290V35" stroke="#334155" stroke-width="2"/><path d="M110 255Q250 245 330 200T570 45" stroke="#2563eb" stroke-width="4" fill="none"/><path d="M110 55Q250 65 330 115T570 255" stroke="#dc2626" stroke-width="4" fill="none"/><text x="520" y="35">growth</text><text x="520" y="285">decay</text>';
  }
  if(ch===9){
-  if(/distance, section and midpoint formula/.test(t))return '<path d="M90 250L590 70" stroke="#2563eb" stroke-width="4"/><circle cx="90" cy="250" r="7" fill="#16a34a"/><circle cx="340" cy="160" r="9" fill="#dc2626"/><circle cx="590" cy="70" r="7" fill="#16a34a"/><path d="M90 250L590 70" stroke="#059669" stroke-dasharray="5 5" stroke-width="2"/><text x="80" y="280">A</text><text x="340" y="135" text-anchor="middle">M</text><text x="595" y="65">B</text><text x="340" y="310" text-anchor="middle">Midpoint M divides AB in 1:1</text>';
-  if(/distance of a point from a line|point.line distance/.test(t))return '<path d="M90 90L570 250" stroke="#2563eb" stroke-width="4"/><circle cx="350" cy="75" r="8" fill="#dc2626"/><path d="M350 75L390 190" stroke="#16a34a" stroke-width="3"/><path d="M374 184L390 190L395 174" fill="none" stroke="#16a34a" stroke-width="2"/><text x="340" y="300" text-anchor="middle">Shortest distance is perpendicular</text>';
+  if(/distance, section and midpoint/.test(t))return '<path d="M90 250L590 70" stroke="#2563eb" stroke-width="4"/><circle cx="90" cy="250" r="7" fill="#16a34a"/><circle cx="340" cy="160" r="9" fill="#dc2626"/><circle cx="590" cy="70" r="7" fill="#16a34a"/><path d="M90 250L590 70" stroke="#059669" stroke-dasharray="5 5" stroke-width="2"/><text x="80" y="280">A</text><text x="340" y="135" text-anchor="middle">M</text><text x="595" y="65">B</text><text x="340" y="310" text-anchor="middle">Midpoint M divides AB in 1:1</text>';
+  if(/point.line and parallel.line distances|distance of a point from a line|point.line distance/.test(t))return '<path d="M90 90L570 250" stroke="#2563eb" stroke-width="4"/><circle cx="350" cy="75" r="8" fill="#dc2626"/><path d="M350 75L390 190" stroke="#16a34a" stroke-width="3"/><path d="M374 184L390 190L395 174" fill="none" stroke="#16a34a" stroke-width="2"/><text x="340" y="300" text-anchor="middle">Shortest distance is perpendicular</text>';
   if(/foot and reflection/.test(t))return '<path d="M80 265L570 65" stroke="#2563eb" stroke-width="4"/><circle cx="350" cy="55" r="8" fill="#dc2626"/><path d="M350 55L390 140L430 225" stroke="#16a34a" stroke-width="3"/><circle cx="390" cy="140" r="7" fill="#16a34a"/><circle cx="430" cy="225" r="7" fill="#d97706"/><text x="340" y="310" text-anchor="middle">Perpendicular foot H; reflection H is midpoint of PP′</text>';
   if(/jee advanced.*patterns/.test(t))return panel('Combine slope, distance and concurrency','Check each condition independently');
  }
@@ -307,6 +319,7 @@ function choose(ch,title,index){
   return null;
  }
  if(ch===3){
+  if(/graphs of all six trigonometric functions/.test(t))return '<g><rect x="35" y="35" width="190" height="115" rx="8" fill="#eff6ff" stroke="#2563eb"/><rect x="245" y="35" width="190" height="115" rx="8" fill="#eff6ff" stroke="#059669"/><rect x="455" y="35" width="190" height="115" rx="8" fill="#fff7ed" stroke="#d97706"/><rect x="35" y="175" width="190" height="115" rx="8" fill="#eff6ff" stroke="#2563eb"/><rect x="245" y="175" width="190" height="115" rx="8" fill="#eff6ff" stroke="#059669"/><rect x="455" y="175" width="190" height="115" rx="8" fill="#fff7ed" stroke="#d97706"/><g font-size="18" text-anchor="middle"><text x="130" y="60">sin x</text><text x="340" y="60">cos x</text><text x="550" y="60">tan x</text><text x="130" y="200">cot x</text><text x="340" y="200">sec x</text><text x="550" y="200">cosec x</text></g><path d="M55 110Q130 35 205 110M265 110Q340 35 415 110M475 115Q500 115 515 90T550 75T585 50" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M55 250Q130 175 205 250M265 250Q340 175 415 250M475 250Q510 225 550 210T625 185" fill="none" stroke="#059669" stroke-width="2.5"/><text x="340" y="320" text-anchor="middle">Compare shape · domain · range · period</text></g>';
   if(/trigonometric graphs and identities/.test(t)){
    var gd1='',gd2='';for(var gi2=0;gi2<=100;gi2++){var ga2=2*Math.PI*gi2/100,gx2=70+550*gi2/100;gd1+=(gi2?'L':'M')+gx2.toFixed(2)+' '+(170-85*Math.sin(ga2)).toFixed(2);gd2+=(gi2?'L':'M')+gx2.toFixed(2)+' '+(170-85*Math.cos(ga2)).toFixed(2);}
    return axes()+'<path d="'+gd1+'" fill="none" stroke="#2563eb" stroke-width="3"/><path d="'+gd2+'" fill="none" stroke="#059669" stroke-width="3"/><path d="M207.5 30V305M482.5 30V305" stroke="#dc2626" stroke-dasharray="5 5"/><text x="555" y="50">sin x</text><text x="555" y="285">cos x</text><text x="340" y="325" text-anchor="middle">sin²x + cos²x = 1</text>';
