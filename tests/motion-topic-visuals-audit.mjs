@@ -12,6 +12,9 @@ const keys = [
 const sandbox = { window: { VENU_DG: {}, VENU_D3: {} } };
 vm.runInNewContext(fs.readFileSync(base+"topic-visuals.js","utf8"), sandbox, {filename:"topic-visuals.js"});
 const registered = Array.from(sandbox.window.VENU_MOTION_TOPIC_VISUALS);
+assert.equal(sandbox.window.VENU_D3.c2_referenceFrame.objectPicker, true, "Reference-frame visual must keep manual vehicle selector");
+assert.equal(sandbox.window.VENU_D3.c2_referenceFrame.roadScene, true, "Reference-frame visual must keep roadside scene");
+assert.equal(sandbox.window.VENU_D3.c2_freeFall.houseScene, true, "Free-fall visual must keep house scene");
 for (const key of keys) {
   assert.ok(registered.includes(key), "Missing registered topic "+key);
   const draw2d = sandbox.window.VENU_DG["c2_"+key];
@@ -23,6 +26,7 @@ for (const key of keys) {
   const noop = ()=>{};
   const S = {grid:noop,axes:noop,line:noop,ball:noop,arrow:noop,text:noop,hud:noop,path:noop,box:noop};
   model.frame(S, 1.25, params, "en");
+  model.frame(S, 1.25, params, "hi");
 }
 const topicFiles = [
  "01-reference-frame.js","02-distance-displacement.js","03-average-speed-velocity.js",
