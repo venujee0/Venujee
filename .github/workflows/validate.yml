@@ -35,6 +35,8 @@ jobs:
           done
           node tests/browser-smoke.mjs
       - name: Audit actual Class XI Mathematics topic visuals
+        if: always()
         run: node tests/math-topic-visual-audit.mjs
       - name: Run Physics motion kinematics regression
+        if: always()
         run: node tests/motion-kinematics.mjs
