@@ -270,7 +270,7 @@ var D3R=window.VENU_D3R;
           else if(d.reverse){acc=-2.4;}
           else if(d.throttle){acc=3.2;}
           else if(Math.abs(old)>0.001){acc=-Math.sign(old)*0.22;}
-          d.speed=Math.max(-8,Math.min(35,old+acc*dt));if(d.brake&&Math.abs(old)<0.18)d.speed=0;
+          d.speed=Math.max(-8,Math.min(35,old+acc*dt));if(d.brake&&old*d.speed<=0)d.speed=0;
           d.acceleration=dt>0?(d.speed-old)/dt:0;var step=(old+d.speed)*0.5*dt;
           d.displacement+=step;d.distance+=Math.abs(step);d.sceneX=Math.max(-10,Math.min(10,-5+d.displacement*.42));
         }
