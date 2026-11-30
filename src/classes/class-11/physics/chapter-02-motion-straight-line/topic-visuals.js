@@ -87,16 +87,16 @@ D3.c2_commonErrors=model("errors","Common errors and strategy — 3D interactive
   [/position.time graphs/i,'positionTime',6],
   [/velocity.time graphs/i,'velocityTime',7],
   [/equations of uniformly accelerated motion|kinematic equations/i,'kinematicEquations',8],
-  [/free fall|vertical throw/i,'freeFall',10],
-  [/relative motion cases/i,'relativeCases',16],
+  [/free fall/i,'freeFall',10],
+  [/vertical throw from a height|vertical motion from a height/i,'verticalHeight',15],
+  [/relative motion: meeting|relative motion cases/i,'relativeCases',16],
   [/relative motion/i,'relativeMotion',11],
-  [/average speed cases/i,'averageCases',12],
-  [/slope and area/i,'slopeArea',13],
-  [/derivation.*kinematic|three equations/i,'derivation',14],
-  [/vertical motion from a height/i,'verticalHeight',15],
+  [/average speed: equal distances|average speed cases/i,'averageCases',12],
+  [/graphs: slope, area|slope and area/i,'slopeArea',13],
+  [/derivation of equations from the v.t graph|derivation.*kinematic|three equations/i,'derivation',14],
   [/piecewise motion/i,'piecewise',17],
   [/stopping distance|reaction time|braking distance/i,'stopping',18],
-  [/common errors|graph interpretations/i,'commonErrors',19]
+  [/common mistakes|common errors|graph interpretations/i,'commonErrors',19]
  ];
  c.sections.forEach(function(s){
   var h=(s.h&&s.h.en)||'';
