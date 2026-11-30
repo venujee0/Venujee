@@ -207,7 +207,8 @@ try {
   const gearBox = driveCard.locator('.d3gearbox');
   if (await gearBox.locator('[data-drive-gear="F"]').count() !== 1 || await gearBox.locator('[data-drive-gear="R"]').count() !== 1) throw new Error("Separate F/R gear selector is missing");
   async function holdRealPedal(button, durationMs) {
-    await button.scrollIntoViewIfNeeded();
+    await button.evaluate(el => el.scrollIntoView({block:'center',inline:'center'}));
+    await page.waitForTimeout(80);
     const rect = await button.boundingBox();
     if (!rect) throw new Error("Driving pedal is not visible");
     const point={x:rect.x+rect.width/2,y:rect.y+rect.height/2};
