@@ -14,13 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install Blender
+      - name: Install Blender 4.2 LTS
         run: |
-          sudo apt-get update
-          sudo apt-get install -y blender python3-numpy
+          curl --fail --location https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          tar -xJf /tmp/blender.tar.xz -C /tmp
       - name: Import the exact supplied FBX and export its rigged GLB
         run: |
-          blender --background --factory-startup --python scripts/convert-man-fbx.py
+          /tmp/blender-4.2.5-linux-x64/blender --background --factory-startup --python scripts/convert-man-fbx.py
           test -s src/visuals/models-3d/physics/motion-objects/assets/man-base-character-rigged.glb
       - name: Commit converted original model and manifest
         run: |
