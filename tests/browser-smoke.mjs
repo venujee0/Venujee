@@ -339,7 +339,7 @@ try {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
         const standardSection=window.VENU_CHAPTERS_DATA.flatMap(ch=>ch.sections||[]).find(s=>JSON.stringify(s).includes("trig-values-scroll"));
-        const table=standardSection&&JSON.stringify(standardSection);
+        const table=standardSection&&standardSection.body&&standardSection.body.hi;
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table || !table.includes(label)) throw new Error("Standard-angle table missing " + label + " [heading=" + (standardSection&&standardSection.h&&standardSection.h.en) + ", bodyType=" + typeof (standardSection&&standardSection.body&&standardSection.body.hi) + ", bodyLength=" + (table&&table.length) + ", hasTable=" + (table&&table.includes("<table")) + ", preview=" + (table&&table.slice(0,420)) + "]");
         const trig3dTopics=topics.filter(s=>s.d3);
         if(trig3dTopics.length!==1 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
