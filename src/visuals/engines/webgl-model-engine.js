@@ -203,6 +203,15 @@
     if (!state) return false;
     state.motionDistance = Number.isFinite(Number(distance)) ? Number(distance) : state.motionDistance;
     state.motionSpeed = Number.isFinite(Number(speed)) ? Number(speed) : state.motionSpeed;
+    if (state.model && state.motionOrigin) {
+      const nextZ = state.motionOrigin.z + state.motionDistance * 0.18;
+      const deltaZ = nextZ - state.model.position.z;
+      state.model.position.z = nextZ;
+      // Keep the selected vehicle framed while it travels down the straight road.
+      state.camera.position.z += deltaZ;
+      state.controls.target.z += deltaZ;
+      state.model.rotation.y = state.motionOriginRotationY + (state.motionSpeed < -0.05 ? Math.PI : 0);
+    }
     return true;
   }
 
@@ -260,6 +269,8 @@
       state.motionSpeed = 0;
       state.scene.add(state.model);
       fitModel(state, state.model, item);
+      state.motionOrigin = state.model.position.clone();
+      state.motionOriginRotationY = state.model.rotation.y;
       if (state.mixer) state.mixer.stopAllAction();
       state.mixer = null;
       if (gltf.animations && gltf.animations.length) {
