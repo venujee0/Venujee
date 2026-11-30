@@ -54,10 +54,11 @@ function choose(ch,title,index){
   if(/interval|number line|real line/.test(t))return numberLine()+'<path d="M200 170H500" stroke="#2563eb" stroke-width="7"/><circle cx="200" cy="170" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/><circle cx="500" cy="170" r="7" fill="#2563eb"/>';
   if(/venn|union|intersection|complement|difference|de morgan/.test(t))return venn();
   if(/subset|power set/.test(t))return tree();
-  if(/element|roster|set.builder|cardinality/.test(t))return '<rect x="100" y="70" width="480" height="210" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/><g fill="#dbeafe" stroke="#2563eb"><circle cx="210" cy="150" r="35"/><circle cx="340" cy="150" r="35"/><circle cx="470" cy="150" r="35"/></g><g font-size="22" text-anchor="middle"><text x="210" y="158">a</text><text x="340" y="158">b</text><text x="470" y="158">c</text></g><text x="340" y="245" text-anchor="middle">A = {a, b, c}</text>';
+  if(/element|roster|set.builder|cardinality|what is a set|set definition|set notation/.test(t))return '<rect x="100" y="70" width="480" height="210" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/><g fill="#dbeafe" stroke="#2563eb"><circle cx="210" cy="150" r="35"/><circle cx="340" cy="150" r="35"/><circle cx="470" cy="150" r="35"/></g><g font-size="22" text-anchor="middle"><text x="210" y="158">a</text><text x="340" y="158">b</text><text x="470" y="158">c</text></g><text x="340" y="245" text-anchor="middle">A = {a, b, c}</text>';
   return null;
  }
  if(ch===2){
+  if(/ordered pair|cartesian product/.test(t))return axes()+'<path d="M340 170L470 85M470 85V170H340" fill="none" stroke="#059669" stroke-width="3"/><circle cx="470" cy="85" r="7" fill="#dc2626"/><text x="485" y="80">P(a,b)</text><text x="405" y="190">a</text><text x="350" y="125">b</text>';
   if(/mapping|domain|codomain|range|relation/.test(t))return mapping();
   if(/logarith/.test(t))return curve('log');
   if(/exponential/.test(t))return curve('exp');
@@ -82,7 +83,7 @@ function choose(ch,title,index){
   return null;
  }
  if(ch===4){
-  if(/argand|complex plane|modulus|conjugate|polar form|cube roots|roots of unity/.test(t))return argand();
+  if(/argand|complex plane|imaginary unit|complex number|modulus|conjugate|polar form|cube roots|roots of unity/.test(t))return argand();
   if(/quadratic|root|discriminant|fundamental theorem/.test(t))return curve('parabola')+'<text x="340" y="320" text-anchor="middle">Real roots = x-axis intersections</text>';
   if(/locus|triangle inequality|geometry/.test(t))return unitCircle();
   return null;
