@@ -75,3 +75,13 @@ Counts are file-path counts by folder, not a judgment that every topic has compl
 - Existing procedural Canvas 3D modules are not photorealistic assets. Motion GLB catalog entries remain `asset-pending`; they must not be represented as integrated cinematic models.
 
 **Point 1 result:** structural inventory and loader-path integrity check completed. Content correctness, topic-by-topic visual adequacy, and browser behavior remain for the later testing point. Proceed to Point 2 only after preserving this inventory as the baseline.
+
+## Point 2 — Existing Class 11 chapter folder gaps (partial structural pass)
+
+Added and verified 31 chapter-owned folder README files:
+- Maths chapters 2–5: examples, formulas, exercises, 2D diagrams, 3D visuals, photos, and assets folders.
+- Physics chapter 3: examples, formulas, and exercises folders.
+
+Verification: recursive Git tree confirms all 31 expected README paths exist after commit `0ebba488a1887499415689254ff00b3bb01f6c30`.
+
+These are **folder scaffolds only**. No empty placeholder topic content was fabricated, and no existing chapter content was moved or overwritten. Point 2 is not complete yet: the remaining Class 11 syllabus chapter folders still need to be reconciled against the current NCERT/JEE syllabus, then created with their topic inventories and chapter-owned material directories. Do not proceed to Point 3 until that reconciliation and structure pass is complete.
