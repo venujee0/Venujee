@@ -53,8 +53,8 @@ var D3R=window.VENU_D3R;
     put('displacement',(d.displacement>0?'+':'')+d.displacement.toFixed(2)+' m');
     put('distance',d.distance.toFixed(2)+' m');
     put('time',d.elapsed.toFixed(2)+' s');
-    var gear=root.querySelector('[data-drive-gear]');if(gear)gear.textContent=d.reverse?'R':(Math.abs(d.speed)<0.08?'N':'D');
-    var status=root.querySelector('[data-drive-status]');if(status)status.textContent=m.l==='hi'?(d.brake?'ब्रेक लग रहा है':(d.reverse?'रिवर्स':(d.throttle?'गति बढ़ रही है':'चलना बंद / मुक्त'))):(d.brake?'Braking':(d.reverse?'Reverse':(d.throttle?'Accelerating':'Coasting')));
+    var inReverse=d.reverse||d.speed<-.08;var gear=root.querySelector('[data-drive-gear]');if(gear)gear.textContent=inReverse?'R':(Math.abs(d.speed)<0.08?'N':'D');
+    var status=root.querySelector('[data-drive-status]');if(status)status.textContent=m.l==='hi'?(d.brake?'ब्रेक लग रहा है':(inReverse?'रिवर्स':(d.throttle?'गति बढ़ रही है':'मुक्त गति'))):(d.brake?'Braking':(inReverse?'Reverse':(d.throttle?'Accelerating':'Coasting')));
   }
   function updateEngineAudio(m){
     var a=m.audio;if(!a)return;
