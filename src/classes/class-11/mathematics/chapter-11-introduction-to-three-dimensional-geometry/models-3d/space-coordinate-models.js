@@ -135,6 +135,13 @@ D3.collinear3d={en:'Collinear points on a line in space',hi:'अंतरिक�
  var A=[-1.8,-1.2,-0.9],B=[1.8,1.2,1.35],M=[0,0,0.225];S.path([A,B],'accent',3,false,false);S.ball(A,0.13,'chem');S.ball(M,0.14,'gold');S.ball(B,0.13,'chem');S.text([-2,-1.35,-0.95],'A','chem',13,'left',true);S.text([0.1,0.15,0.35],'P','gold',13,'left',true);S.text([2,1.3,1.45],'B','chem',13,'left',true);
  S.hud(0.5,0.92,l==='hi'?'तीनों बिंदु एक ही सीधी रेखा पर हैं':'All three points lie on the same straight line','accent',12,'center',true);
 }};
+D3.mixedspace3d={en:'Mixed 3D coordinate geometry: point, line and plane',hi:'मिश्रित त्रिविमीय निर्देशांक ज्यामिति: बिंदु, रेखा और तल',h:0.74,view:{yaw:-0.52,pitch:0.4,zoom:1.08},frame:function(S,t,P,l){
+ S.poly([[-1.5,-1.2,0],[1.5,-1.2,0],[1.5,1.2,0],[-1.5,1.2,0]],'muted',0.12,'muted');
+ S.arrow([-1.8,-0.8,-0.6],[1.7,1.2,1.4],'accent',2.7);S.ball([0.8,0.55,0.65],0.14,'gold');
+ S.path([[-1.3,1.4,-0.8],[1.3,1.4,1.2]],'chem',2.4,false,false);
+ S.text([0.95,0.65,0.8],'P','gold',13,'left',true);S.text([1.8,1.25,1.5],'line','accent',12,'left',true);S.text([0,1.55,0.1],'plane','chem',12,'left',true);
+ S.hud(0.5,0.92,l==='hi'?'बिंदु, रेखा और तल की शर्तें एक साथ जाँचें':'Combine point, line and plane constraints','accent',12,'center',true);
+}};
 D3.lineequation3d={en:'Vector equation of a line in 3D',hi:'त्रिविमीय रेखा का सदिश समीकरण',h:0.72,view:{yaw:-0.5,pitch:0.4,zoom:1.08},frame:function(S,t,P,l){
  var A=[-1.5,-0.8,-0.6],B=[1.7,1.2,1.4],D=[1,0.62,0.62];S.arrow(A,B,'accent',2.8);S.ball(A,0.13,'gold');S.ball(B,0.13,'gold');S.arrow(A,[A[0]+D[0],A[1]+D[1],A[2]+D[2]],'chem',2.4);S.text([-1.8,-1,-0.7],'a','gold',13,'left',true);S.text([1.9,1.3,1.5],'r=a+λd','accent',13,'left',true);S.hud(0.5,0.92,l==='hi'?'स्थिर बिंदु और दिशा सदिश से रेखा बनती है':'A fixed point and direction vector define the line','accent',12,'center',true);
 }};
