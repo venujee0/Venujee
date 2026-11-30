@@ -218,10 +218,11 @@ try {
     await page.waitForTimeout(Math.min(150, durationMs));
     const pressedWhileHeld = await button.getAttribute("aria-pressed");
     const speedWhileHeld = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
+    const internalDriveState=await driveCard.evaluate(el=>{const m=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el);return m?{mode:m.drive.mode,object:m.object,throttle:m.drive.throttle,brake:m.drive.brake,speed:m.drive.speed,mounts:window.VENU_D3R.mounts.length}:null;});
     await page.waitForTimeout(Math.max(0, durationMs - 150));
     await page.mouse.up();
     if (pressedWhileHeld !== "true") throw new Error("Pedal pointerdown did not latch while held: " + pressedWhileHeld + "; hit target=" + JSON.stringify(hit) + "; rect=" + JSON.stringify(rect));
-    if (!(speedWhileHeld > 0)) throw new Error("Pedal did not accelerate while pointer was held: " + speedWhileHeld);
+    if (!(speedWhileHeld > 0)) throw new Error("Pedal did not accelerate while pointer was held: " + speedWhileHeld + "; internal=" + JSON.stringify(internalDriveState));
   }
   const accelerator = driveCard.locator('[data-drive-hold="throttle"]');
   await holdRealPedal(accelerator, 700);
