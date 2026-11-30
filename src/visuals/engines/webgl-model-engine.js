@@ -264,6 +264,24 @@
     statusNode.textContent = 'Loading realistic 3D model…';
     statusNode.style.cssText = 'position:absolute;inset:0;display:grid;place-items:center;padding:18px;text-align:center;background:rgba(248,250,252,.86);color:#172033;font:600 14px system-ui;z-index:2';
     host.appendChild(statusNode);
+
+    // Keep a readable key beside the in-scene arrows so each vector is identifiable.
+    const arrowLegend = document.createElement('div');
+    arrowLegend.className = 'd3-motion-arrow-legend';
+    const hindi = !!(window.VENU_RUNTIME && window.VENU_RUNTIME.lang === 'hi');
+    [
+      { color: '#60a5fa', label: hindi ? 'विस्थापन' : 'Displacement' },
+      { color: '#22c55e', label: hindi ? 'वेग' : 'Velocity' },
+      { color: '#f59e0b', label: hindi ? 'त्वरण' : 'Acceleration' }
+    ].forEach(item => {
+      const entry = document.createElement('span');
+      const swatch = document.createElement('i');
+      swatch.style.background = item.color;
+      entry.appendChild(swatch);
+      entry.appendChild(document.createTextNode(item.label));
+      arrowLegend.appendChild(entry);
+    });
+    host.appendChild(arrowLegend);
     originalCanvas.style.setProperty('display', 'none', 'important');
     originalCanvas.style.setProperty('height', '0', 'important');
     originalCanvas.style.setProperty('visibility', 'hidden', 'important');
@@ -368,11 +386,7 @@
       }
       if (!node.isMesh) return;
       const mats = Array.isArray(node.material) ? node.material : [node.material];
-      if (key === 'car' && /(body|paint|chassis|shell)/i.test(name)) {
-        mats.forEach(mat => {
-          if (mat && mat.color) { mat.color.set('#090b0f'); mat.metalness = Math.max(Number(mat.metalness) || 0, 0.72); mat.roughness = Math.min(Number(mat.roughness) || 0.5, 0.28); mat.needsUpdate = true; }
-        });
-      }
+      // Preserve the selected GLB's authored paint/material colors.
     });
     return wheels;
   }
@@ -403,7 +417,9 @@
       // behind it so the road appears endless in both forward and reverse.
       const travel = state.motionDistance * 0.18;
       const { segments, length } = state.environment;
-      const offset = -travel;
+      // Move the actual model through world space and let the camera follow it.
+      // Road segments are recycled around the model, not scrolled underneath a frozen car.
+      const offset = travel;
       const base = Math.floor(offset / length) * length;
       segments.forEach((segment, index) => {
         let z = base + (index - 1) * length;
@@ -411,8 +427,13 @@
         while (z - offset > length) z -= length * 3;
         segment.position.z = z;
       });
-      state.model.position.copy(state.motionOrigin);
-      state.model.rotation.y = state.motionOriginRotationY + (state.motionSpeed < -0.05 ? Math.PI : 0);
+      const nextPosition = state.motionOrigin.clone().add(new THREE.Vector3(0, 0, travel));
+      const followDelta = nextPosition.clone().sub(state.model.position);
+      state.model.position.copy(nextPosition);
+      state.camera.position.add(followDelta);
+      state.controls.target.add(followDelta);
+      // Reverse changes velocity direction, not the vehicle's facing direction.
+      state.model.rotation.y = state.motionOriginRotationY;
       if (!state.motionArrows) {
         const origin = new THREE.Vector3(state.motionOrigin.x, state.motionOrigin.y + 0.25, state.motionOrigin.z);
         state.motionArrows = {
