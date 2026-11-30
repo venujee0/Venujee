@@ -487,7 +487,7 @@
       state.camera.position.add(followDelta);
       state.controls.target.add(followDelta);
       // Reverse changes velocity direction, not the vehicle's facing direction.
-      state.model.rotation.y = state.motionOriginRotationY;
+      state.model.rotation.y = state.motionOriginRotationY + (state.objectKey === 'man' && state.motionSpeed < -0.12 ? Math.PI : 0);
       if (!state.motionArrows) {
         const origin = new THREE.Vector3(state.motionOrigin.x, state.motionOrigin.y + 0.25, state.motionOrigin.z);
         state.motionArrows = {
