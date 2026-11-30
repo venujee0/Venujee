@@ -238,6 +238,26 @@ try {
   if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
   const manModelStatus = await waitForRealModel("man");
   if (manModelStatus.animationClips < 1 && manModelStatus.rigBones < 1) throw new Error("Man model loaded without animation clips or a usable rig: " + JSON.stringify(manModelStatus));
+  await driveCard.locator('[data-drive-mode="manual"]').click();
+  const joystick=driveCard.locator('[data-man-joystick]');
+  if(await joystick.isHidden())throw new Error("Man manual mode must show the circular game joystick");
+  const joyBase=joystick.locator('[data-joy-base]');
+  const joyBox=await joyBase.boundingBox();
+  if(!joyBox)throw new Error("Man joystick has no visible touch area");
+  await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height/2);
+  await page.mouse.down();
+  await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.18,{steps:5});
+  await page.waitForTimeout(900);
+  const walkStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
+  if(!(walkStatus.motionDistance>0.05)||walkStatus.activeClip!=="walk")throw new Error("Upward joystick drag must make the man walk forward: "+JSON.stringify(walkStatus));
+  await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.82,{steps:5});
+  await page.waitForTimeout(900);
+  const reverseManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
+  if(!(reverseManStatus.motionDistance<walkStatus.motionDistance)||reverseManStatus.activeClip!=="run")throw new Error("Downward joystick drag must turn the man around and run backward: "+JSON.stringify(reverseManStatus));
+  await page.mouse.up();
+  await page.waitForTimeout(900);
+  const releasedManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
+  if(releasedManStatus.activeClip!=="idle")throw new Error("Releasing the joystick must bring the man to a stop: "+JSON.stringify(releasedManStatus));
   // Start the character moving before asserting the walk gait; the initial scene is at rest.
   await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
   await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
