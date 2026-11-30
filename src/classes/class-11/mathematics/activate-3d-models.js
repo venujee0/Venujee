@@ -24,6 +24,13 @@ if(c3){
   /* No generic 3D fallback: every assigned scene matches the topic geometry. */
  });
 }
+var cTrig=chapter('maths-trigonometric-functions');
+if(cTrig){
+ cTrig.sections.forEach(function(s){
+  var h=((s.h&&s.h.en)||'').toLowerCase();
+  if(/unit circle|trigonometric graphs/.test(h))s.d3='trigCircleWave';
+ });
+}
 var c10=chapter('maths-conic-sections');
 if(c10){
  c10.sections.forEach(function(s){
