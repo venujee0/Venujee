@@ -187,7 +187,7 @@
 
   function addSky(scene) {
     const sky = new THREE.Group();
-    const dome = new THREE.Mesh(new THREE.SphereGeometry(120, 32, 20), new THREE.MeshBasicMaterial({ color: 0x91c9ee, side: THREE.BackSide, fog: false }));
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(120, 48, 24), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, vertexShader: 'varying vec3 vWorldPosition; void main(){ vec4 worldPosition=modelMatrix*vec4(position,1.0); vWorldPosition=worldPosition.xyz; gl_Position=projectionMatrix*viewMatrix*worldPosition; }', fragmentShader: 'varying vec3 vWorldPosition; void main(){ float h=normalize(vWorldPosition).y; vec3 horizon=vec3(0.82,0.91,0.97); vec3 zenith=vec3(0.24,0.52,0.77); float blend=smoothstep(-0.08,0.78,h); gl_FragColor=vec4(mix(horizon,zenith,blend),1.0); }' }));
     dome.position.y = 5;
     sky.add(dome);
     const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1, transparent: true, opacity: 0.97 });
@@ -442,8 +442,15 @@
     const gait = Math.abs(speed) < 0.15 ? 'idle' : Math.abs(speed) > 2.7 ? 'run' : 'walk';
     if (!state.mixer || !state.animationClips.length) { state.proceduralGait = gait; state.activeClipName = state.rigBones && state.rigBones.length ? gait : ''; return; }
     if (state.activeClipName === gait) { if (state.activeAction) state.activeAction.setEffectiveTimeScale(gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35))); return; }
-    const clip = state.animationClips.find(item => new RegExp(gait, 'i').test(item.name || '')) || state.animationClips[0];
-    if (!clip) return;
+    const clip = state.animationClips.find(item => new RegExp(gait, 'i').test(item.name || ''));
+    if (!clip) {
+      if (state.mixer) state.mixer.stopAllAction();
+      state.mixer = null;
+      state.activeAction = null;
+      state.proceduralGait = gait;
+      state.activeClipName = state.rigBones && state.rigBones.length ? gait : '';
+      return;
+    }
     const next = state.mixer.clipAction(clip);
     const rate = gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : (gait === 'walk' ? Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35)) : 1);
     next.reset().setEffectiveTimeScale(rate).fadeIn(0.18).play();
@@ -577,7 +584,7 @@
         let loadedRoot, loadedAnimations = [];
         if (item.format === 'fbx') {
           const fbxLoader = new FBXLoader();
-          const fbx = await fbxLoader.loadAsync(item.asset);
+          const fbx = await fbxLoader.loadAsync(new URL(item.asset, document.baseURI).href);
           loadedRoot = fbx;
           loadedAnimations = fbx.animations || [];
         } else {
@@ -585,7 +592,7 @@
           const ktx2 = new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(state.renderer);
           loader.setKTX2Loader(ktx2);
           loader.setMeshoptDecoder(MeshoptDecoder);
-          const gltf = await loader.loadAsync(item.asset);
+          const gltf = await loader.loadAsync(new URL(item.asset, document.baseURI).href);
           loadedRoot = gltf.scene;
           loadedAnimations = gltf.animations || [];
         }
