@@ -77,6 +77,77 @@
     return { world, segments, length };
   }
 
+  const ROADSIDE_ASSETS = {
+    grass: 'https://3d-api.freegameui.net/files/models/nature-terrain-grass-detail-kit/9a486c037a15/glb.glb?dl=1',
+    broadleaf: 'https://3d-api.freegameui.net/files/models/nature-tree-broadleaf-kit/d0810ea4c492/glb.glb?dl=1',
+    conifer: 'https://3d-api.freegameui.net/files/models/nature-tree-conifer-kit/0c010ff27ae7/glb.glb?dl=1'
+  };
+
+  function markFoliage(root) {
+    root.traverse(node => {
+      if (!node.isMesh) return;
+      node.castShadow = true;
+      node.receiveShadow = true;
+      if (node.material) (Array.isArray(node.material) ? node.material : [node.material]).forEach(mat => {
+        if (mat) { mat.side = THREE.DoubleSide; mat.needsUpdate = true; }
+      });
+    });
+  }
+
+  async function loadRoadsideAssets(state) {
+    const loader = new GLTFLoader();
+    const specs = [
+      { key: 'grass', url: ROADSIDE_ASSETS.grass },
+      { key: 'broadleaf', url: ROADSIDE_ASSETS.broadleaf },
+      { key: 'conifer', url: ROADSIDE_ASSETS.conifer }
+    ];
+    const results = await Promise.allSettled(specs.map(spec => loader.loadAsync(spec.url)));
+    if (!state.host.isConnected) return;
+    const loaded = {};
+    results.forEach((result, index) => {
+      if (result.status === 'fulfilled') loaded[specs[index].key] = result.value.scene;
+      else console.warn('[VenuJEE 3D] Roadside asset unavailable:', specs[index].key, result.reason);
+    });
+    state.environment.segments.forEach((segment, index) => {
+      const zOffsets = [-28, 24];
+      zOffsets.forEach((z, copyIndex) => {
+        if (loaded.broadleaf) {
+          const trees = loaded.broadleaf.clone(true);
+          trees.scale.setScalar(0.30);
+          trees.position.set(-18 - (copyIndex % 2) * 2, 0, z);
+          trees.rotation.y = (index + copyIndex) * 0.42;
+          markFoliage(trees);
+          segment.add(trees);
+        }
+        if (loaded.conifer) {
+          const trees = loaded.conifer.clone(true);
+          trees.scale.setScalar(0.30);
+          trees.position.set(14 + (copyIndex % 2) * 1.5, 0, z + 9);
+          trees.rotation.y = (index + copyIndex) * -0.36;
+          markFoliage(trees);
+          segment.add(trees);
+        }
+      });
+      if (loaded.grass) {
+        for (let side of [-1, 1]) {
+          for (let z = -42; z <= 42; z += 21) {
+            const patch = loaded.grass.clone(true);
+            patch.scale.setScalar(1.25);
+            patch.position.set(side * (6.8 + ((index + z) % 2) * 0.5), 0.015, z);
+            patch.rotation.y = (index * 0.7 + z * 0.03) % (Math.PI * 2);
+            markFoliage(patch);
+            segment.add(patch);
+          }
+        }
+      }
+    });
+    state.vegetationStatus = {
+      grass: !!loaded.grass,
+      broadleafTrees: !!loaded.broadleaf,
+      coniferTrees: !!loaded.conifer
+    };
+  }
+
   function addSky(scene) {
     const sky = new THREE.Group();
     const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1, transparent: true, opacity: 0.94 });
@@ -198,10 +269,11 @@
     const environment = addEnvironment(scene);
     const sky = addSky(scene);
 
-    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, environment, sky, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
+    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, environment, sky, vegetationStatus: { grass: false, broadleafTrees: false, coniferTrees: false }, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
     container.dataset.modelState = 'loading';
     mounted.set(container, state);
     active.add(state);
+    loadRoadsideAssets(state).catch(error => console.warn('[VenuJEE 3D] Roadside vegetation failed:', error));
 
     const resize = () => {
       if (!host.isConnected) return;
