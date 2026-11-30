@@ -1,6 +1,5 @@
-/* Class XI Mathematics Chapters 1–14: additional original practice banks.
-   40 questions per chapter: 20 NCERT/CBSE foundation, 10 JEE Main patterns,
-   and 10 original JEE Advanced-style problems. Each solution is bilingual and stepwise. */
+/* Class XI Mathematics Chapters 1–14: generated concept-drill banks.
+   The parameterized drills are not represented as independently authored JEE Advanced questions. */
 (function(){
 'use strict';
 var chapters=window.VENU_CHAPTERS_DATA||[];
@@ -8,9 +7,9 @@ var B=function(en,hi){return {en:en,hi:hi};};
 function add(id,title,hiTitle,groups){
  var ch=chapters.filter(function(x){return x.id===id;})[0];
  if(!ch)throw new Error('Missing chapter for enhanced practice: '+id);
- var htmlEn='<p><b>How to use this bank:</b> First identify the concept, then write the applicable formula, substitute values, show the calculation and check the answer. Questions 31–40 are challenging JEE Advanced-style practice patterns; they are original practice questions, not copied official PYQs.</p>';
- var htmlHi='<p><b>इस अभ्यास-संग्रह का उपयोग:</b> पहले अवधारणा पहचानें, फिर सही सूत्र लिखें, मान रखें, गणना के चरण दिखाएँ और उत्तर की जाँच करें। प्रश्न 31–40 कठिन JEE Advanced-शैली के मौलिक अभ्यास प्रश्न हैं; इन्हें आधिकारिक PYQ बताकर प्रस्तुत नहीं किया गया है।</p>';
- var labels=[['NCERT','एनसीईआरटी'],['CBSE / ISC','सीबीएसई / आईएससी'],['JEE Main','जेईई मेन'],['JEE Advanced style','जेईई एडवांस्ड शैली']];
+ var htmlEn='<p><b>How to use this bank:</b> First identify the concept, then write the applicable formula, substitute values, show the calculation and check the answer. Questions 31–40 are mixed concept drills. This generated bank is not a substitute for an individually authored JEE Advanced problem set.</p>';
+ var htmlHi='<p><b>इस अभ्यास-संग्रह का उपयोग:</b> पहले अवधारणा पहचानें, फिर सही सूत्र लिखें, मान रखें, गणना के चरण दिखाएँ और उत्तर की जाँच करें। प्रश्न 31–40 मिश्रित अवधारणा-अभ्यास हैं। यह स्वचालित अभ्यास-संग्रह अलग-अलग रचे गए कठिन JEE Advanced प्रश्नों का विकल्प नहीं है।</p>';
+ var labels=[['NCERT','एनसीईआरटी'],['CBSE / ISC','सीबीएसई / आईएससी'],['JEE Main','जेईई मेन'],['Mixed practice','मिश्रित अभ्यास']];
  groups.forEach(function(g,gi){
   for(var i=1;i<=10;i++){
    var n=(gi*10)+i, d=g(i);
@@ -19,17 +18,8 @@ function add(id,title,hiTitle,groups){
    htmlHi+='<article class="practice-question" data-level="'+(gi===3?'advanced':gi===2?'main':'foundation')+'"><h4>प्रश्न '+n+' · '+labelHi+'</h4><p>'+d.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+d.formulaHi+'</p><ol>'+d.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+d.answerHi+'</p></details></article>';
   }
  });
- /* Add a separate 10-question advanced challenge set (Q41–Q50). These are
-    fresh parameterized variants of the chapter's hardest original problem patterns. */
- var challengeEn='<h3>Additional JEE Advanced-style challenge set</h3><p>These are 10 extra original problems, separate from Q1–Q40. Use a complete derivation and check the final result.</p>';
- var challengeHi='<h3>अतिरिक्त जेईई एडवांस्ड-शैली चुनौती प्रश्न</h3><p>ये प्रश्न 1–40 से अलग 10 अतिरिक्त मौलिक प्रश्न हैं। पूरा हल लिखें और अंतिम उत्तर की जाँच करें।</p>';
- for(var ci=1;ci<=10;ci++){
-  var cd=groups[3](ci+10), cn=40+ci;
-  challengeEn+='<article class="practice-question" data-level="advanced"><h4>Q'+cn+' · JEE Advanced challenge</h4><p>'+cd.en+'</p><details><summary>Show step-by-step solution</summary><p><b>Concept / formula:</b> '+cd.formulaEn+'</p><ol>'+cd.stepsEn.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>Answer:</b> '+cd.answerEn+'</p></details></article>';
-  challengeHi+='<article class="practice-question" data-level="advanced"><h4>प्रश्न '+cn+' · जेईई एडवांस्ड चुनौती</h4><p>'+cd.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+cd.formulaHi+'</p><ol>'+cd.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+cd.answerHi+'</p></details></article>';
- }
  ch.sections.push({h:B('Complete 40-question practice bank — '+title,'40 प्रश्नों का संपूर्ण अभ्यास-संग्रह — '+hiTitle),body:B(htmlEn,htmlHi)});
- ch.sections.push({h:B('Additional 10 hardest challenge questions — '+title,'अतिरिक्त 10 कठिन चुनौती प्रश्न — '+hiTitle),body:B(challengeEn,challengeHi)});
+
 }
 add('maths-sets','Sets','समुच्चय',[
 function(i){var a=2+i,b=5+i;return {en:'Let A={1,2,…,'+a+'} and B={'+(a-1)+','+a+','+(a+1)+',…,'+(a+b-2)+'}. Find A∩B.',hi:'मान लें A={1,2,…,'+a+'} और B={'+(a-1)+','+a+','+(a+1)+',…,'+(a+b-2)+'}। A∩B ज्ञात करें।',formulaEn:'Intersection contains only common elements.',formulaHi:'प्रतिच्छेद में केवल उभयनिष्ठ अवयव आते हैं।',stepsEn:['List the elements common to both sets.','The common elements are '+(a-1)+' and '+a+'.'],stepsHi:['दोनों समुच्चयों के उभयनिष्ठ अवयव लिखें।','उभयनिष्ठ अवयव '+(a-1)+' और '+a+' हैं।'],answerEn:'{'+(a-1)+','+a+'}',answerHi:'{'+(a-1)+','+a+'}'};},
