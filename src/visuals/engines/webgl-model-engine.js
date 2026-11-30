@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  let THREE = null, GLTFLoader = null, OrbitControls = null, KTX2Loader = null, MeshoptDecoder = null, imports = null;
+  let THREE = null, GLTFLoader = null, FBXLoader = null, OrbitControls = null, KTX2Loader = null, MeshoptDecoder = null, imports = null;
   const mounted = new WeakMap();
   const active = new Set();
   let raf = 0;
@@ -20,12 +20,14 @@
       imports = Promise.all([
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js'),
+        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/FBXLoader.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/meshopt_decoder.module.js')
-      ]).then(([three, loader, controls, ktx2, meshopt]) => {
+      ]).then(([three, loader, fbx, controls, ktx2, meshopt]) => {
         THREE = three;
         GLTFLoader = loader.GLTFLoader;
+        FBXLoader = fbx.FBXLoader;
         OrbitControls = controls.OrbitControls;
         KTX2Loader = ktx2.KTX2Loader;
         MeshoptDecoder = meshopt.MeshoptDecoder;
@@ -42,7 +44,18 @@
     const segments = [];
     const length = 100;
     const grassMat = new THREE.MeshStandardMaterial({ color: 0x78b85b, roughness: 1 });
-    const roadMat = new THREE.MeshStandardMaterial({ color: 0x303943, roughness: 0.96 });
+    const roadMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.96 });
+    const roadTexturePath = window.VENU_MOTION_MODELS && window.VENU_MOTION_MODELS.environment && window.VENU_MOTION_MODELS.environment.roadTexture;
+    if (roadTexturePath) {
+      new THREE.TextureLoader().load(roadTexturePath, texture => {
+        texture.colorSpace = THREE.SRGBColorSpace;
+        texture.wrapS = THREE.RepeatWrapping;
+        texture.wrapT = THREE.RepeatWrapping;
+        texture.repeat.set(1, 12);
+        roadMat.map = texture;
+        roadMat.needsUpdate = true;
+      }, undefined, error => console.warn('[VenuJEE 3D] Supplied road texture unavailable:', error));
+    }
     const edgeMat = new THREE.MeshStandardMaterial({ color: 0xc7cdd0, roughness: 1 });
     const lineMat = new THREE.MeshBasicMaterial({ color: 0xf4f0d7 });
     for (let index = -1; index <= 1; index++) {
@@ -527,16 +540,26 @@
       state.activeAction = null;
       state.activeClipName = '';
       const task = (async () => {
-        const loader = new GLTFLoader();
-        const ktx2 = new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(state.renderer);
-        loader.setKTX2Loader(ktx2);
-        loader.setMeshoptDecoder(MeshoptDecoder);
-        const gltf = await loader.loadAsync(item.asset);
+        let loadedRoot, loadedAnimations = [];
+        if (item.format === 'fbx') {
+          const fbxLoader = new FBXLoader();
+          const fbx = await fbxLoader.loadAsync(item.asset);
+          loadedRoot = fbx;
+          loadedAnimations = fbx.animations || [];
+        } else {
+          const loader = new GLTFLoader();
+          const ktx2 = new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(state.renderer);
+          loader.setKTX2Loader(ktx2);
+          loader.setMeshoptDecoder(MeshoptDecoder);
+          const gltf = await loader.loadAsync(item.asset);
+          loadedRoot = gltf.scene;
+          loadedAnimations = gltf.animations || [];
+        }
         if (!container.isConnected || state.objectKey !== key) {
-          disposeObject(gltf.scene);
+          disposeObject(loadedRoot);
           return false;
         }
-        state.model = gltf.scene;
+        state.model = loadedRoot;
         state.wheelNodes = configureModel(state.model, item, key);
         state.wheelRadius = Math.max(0.01, Number(item.wheelRadius) || 0.32);
         state.motionDistance = 0;
@@ -546,7 +569,8 @@
         if (key === 'car') state.model.scale.multiplyScalar(1.24);
         state.motionOrigin = state.model.position.clone();
         state.motionOriginRotationY = state.model.rotation.y;
-        state.animationClips = gltf.animations || [];
+        state.model.userData.userAssetFormat = item.format || 'glb';
+        state.animationClips = loadedAnimations;
         if (state.animationClips.length && item.playAnimations !== false) {
           state.mixer = new THREE.AnimationMixer(state.model);
           const preferred = item.defaultClip || (key === 'man' ? 'idle' : '');
