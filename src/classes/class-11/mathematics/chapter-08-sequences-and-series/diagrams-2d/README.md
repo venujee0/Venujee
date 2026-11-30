@@ -1,3 +1,3 @@
-# 2D diagrams and graphs
+# 2D diagram notes
 
-Create accurate, topic-specific diagrams. Record labels, axes, units, scales, language keys, alt text and source topic ID. Check all graph behavior and intercepts.
+Five conceptual diagrams are registered in the chapter visual module: sequence positions, sigma sum, AP equal differences, GP equal ratios and AM/GM means.

@@ -38,6 +38,22 @@ var files=[
   "src/classes/class-11/mathematics/chapter-07-binomial-theorem/examples/examples.js",
   "src/classes/class-11/mathematics/chapter-07-binomial-theorem/exercises/practice.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/index.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/01-sequences.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/02-series-sigma.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/03-arithmetic-progression.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/04-ap-sum.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/05-arithmetic-mean.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/06-geometric-progression.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/07-gp-sum.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/08-infinite-gp.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/09-geometric-mean.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/10-am-gm-inequality.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/11-special-sums.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/12-advanced-patterns.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/visuals.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/formulas/formulas.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/examples/examples.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/exercises/practice.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/index.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/index.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/index.js",
@@ -497,7 +513,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=32';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=33';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);

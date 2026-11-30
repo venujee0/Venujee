@@ -1,3 +1,3 @@
-# Practice and assessment
+# Practice
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+Bilingual chapter practice with answer key is in `practice.js`. Questions are labelled by level; original JEE-style practice is not misrepresented as a year-tagged PYQ.
