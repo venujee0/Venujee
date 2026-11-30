@@ -40,17 +40,18 @@
     grass.receiveShadow = true;
     scene.add(grass);
 
-    const road = new THREE.Mesh(new THREE.PlaneGeometry(100, 5.6), new THREE.MeshStandardMaterial({ color: 0x303943, roughness: 0.96 }));
+    // The vehicle's forward axis is +Z, so the road and lane markings run along Z.
+    const road = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 100), new THREE.MeshStandardMaterial({ color: 0x303943, roughness: 0.96 }));
     road.rotation.x = -Math.PI / 2;
     road.position.y = -0.02;
     road.receiveShadow = true;
     scene.add(road);
 
     const lineMaterial = new THREE.MeshBasicMaterial({ color: 0xf4f0d7 });
-    for (let x = -45; x < 50; x += 5) {
-      const dash = new THREE.Mesh(new THREE.PlaneGeometry(2.3, 0.09), lineMaterial);
+    for (let z = -45; z < 50; z += 5) {
+      const dash = new THREE.Mesh(new THREE.PlaneGeometry(0.09, 2.3), lineMaterial);
       dash.rotation.x = -Math.PI / 2;
-      dash.position.set(x, 0.002, 0);
+      dash.position.set(0, 0.002, z);
       scene.add(dash);
     }
   }
