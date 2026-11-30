@@ -186,6 +186,10 @@ try {
   if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
   const manModelStatus = await waitForRealModel("man");
   if (manModelStatus.animationClips < 1) throw new Error("Man model loaded without any walk/run animation clips: " + JSON.stringify(manModelStatus));
+  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
+  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
+  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
   const manFingerprint = await canvasFingerprint();
   if (carFingerprint === manFingerprint) throw new Error("Selecting the man did not change the rendered 3D scene");
   await page.locator('#app .fig3 [data-object="bike"]').click();
@@ -207,6 +211,7 @@ try {
   await accelerator.dispatchEvent("pointerup", { pointerId: 7, pointerType: "mouse", isPrimary: true, buttons: 0 });
   const forwardSpeed = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
   if (!(forwardSpeed > 0.5)) throw new Error("Manual accelerator did not increase speed: " + forwardSpeed);
+  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.wheelAngles && s.wheelAngles.some(a => Math.abs(a) > 0.1); }, null, { timeout: 8000 });
   const brake = driveCard.locator('[data-drive-hold="brake"]');
   await brake.dispatchEvent("pointerdown", { pointerId: 8, pointerType: "mouse", isPrimary: true, buttons: 1 });
   await page.waitForTimeout(450);
