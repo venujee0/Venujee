@@ -32,7 +32,7 @@ function build(lang){
  var out='<h3>'+(hi?'0° से 360° तक छहों त्रिकोणमितीय फलनों के सटीक मान':'Exact values of all six trigonometric functions from 0° to 360°')+'</h3><div class="math-table-wrap trig-values-scroll"><table class="math-table"><thead><tr>';
  headers.forEach(function(x){out+='<th>'+x+'</th>';});
  out+='</tr></thead><tbody>';
- rows.forEach(function(r){out+='<tr>';for(var k=0;k<7;k++){var value=r[k];if(hi&&(k===4||k===6)&&r[k+1])value=r[k+1];out+='<td>'+value+'</td>';}out+='</tr>';});
+ rows.forEach(function(r){out+='<tr>';for(var k=0;k<7;k++){var value=r[k];if(hi&&value.indexOf('Undefined')===0)value='अपरिभाषित (सीमा ±∞)';out+='<td>'+value+'</td>';}out+='</tr>';});
  out+='</tbody></table></div>';
  out+='<p><b>'+(hi?'फलनों के नाम:':'Function names:')+'</b> '+(hi?'ज्या (sin θ), कोज्या (cos θ), स्पर्शज्या (tan θ), कोटिस्पर्शज्या (cot θ), छेदज्या (sec θ), कोटिछेदज्या (cosec θ)।':'Sine (sin θ), Cosine (cos θ), Tangent (tan θ), Cotangent (cot θ), Secant (sec θ), Cosecant (cosec θ).')+'</p>';
  out+='<p><b>'+(hi?'महत्त्वपूर्ण:':'Important:')+'</b> '+(hi?'जहाँ हर शून्य होता है, वहाँ फलन अपरिभाषित होता है। ±∞ केवल सीमा के व्यवहार को दर्शाता है, उस कोण पर फलन का मान नहीं।':'When a denominator is zero, the function is undefined. ±∞ describes limiting behaviour, not the function value at that angle.')+'</p>';
