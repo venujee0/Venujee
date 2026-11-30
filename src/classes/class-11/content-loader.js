@@ -69,6 +69,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-09-straight-lines/topics/10-point-line-distance.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/topics/11-foot-reflection.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/topics/12-jee-advanced-patterns.js",
+ "src/classes/class-11/mathematics/chapter-09-straight-lines/topics/13-triangle-centres.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/visuals.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/examples/examples.js",
@@ -527,6 +528,8 @@ var files=[
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/17-ellipse-tangent-normal.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/18-hyperbola-tangent-asymptotes.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/19-degenerate-conics-general-equation.js",
+ "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/20-parametric-circle.js",
+ "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/21-two-circle-intersections.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/visuals.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/examples/examples.js",
@@ -648,7 +651,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=87';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=88';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
