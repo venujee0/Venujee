@@ -288,7 +288,8 @@
     const clip = state.animationClips.find(item => new RegExp(gait, 'i').test(item.name || '')) || state.animationClips[0];
     if (!clip) return;
     const next = state.mixer.clipAction(clip);
-    next.reset().setEffectiveTimeScale(gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35)).fadeIn(0.18).play();
+    const rate = gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : (gait === 'walk' ? Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35)) : 1);
+    next.reset().setEffectiveTimeScale(rate).fadeIn(0.18).play();
     if (state.activeAction && state.activeAction !== next) state.activeAction.fadeOut(0.18);
     state.activeAction = next;
     state.activeClipName = gait;
