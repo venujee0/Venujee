@@ -38,26 +38,43 @@
   }
 
   function addEnvironment(scene) {
-    const grass = new THREE.Mesh(new THREE.PlaneGeometry(100, 100), new THREE.MeshStandardMaterial({ color: 0x659b4d, roughness: 1 }));
-    grass.rotation.x = -Math.PI / 2;
-    grass.position.y = -0.035;
-    grass.receiveShadow = true;
-    scene.add(grass);
-
-    // The vehicle's forward axis is +Z, so the road and lane markings run along Z.
-    const road = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 100), new THREE.MeshStandardMaterial({ color: 0x303943, roughness: 0.96 }));
-    road.rotation.x = -Math.PI / 2;
-    road.position.y = -0.02;
-    road.receiveShadow = true;
-    scene.add(road);
-
-    const lineMaterial = new THREE.MeshBasicMaterial({ color: 0xf4f0d7 });
-    for (let z = -45; z < 50; z += 5) {
-      const dash = new THREE.Mesh(new THREE.PlaneGeometry(0.09, 2.3), lineMaterial);
-      dash.rotation.x = -Math.PI / 2;
-      dash.position.set(0, 0.002, z);
-      scene.add(dash);
+    const world = new THREE.Group();
+    const segments = [];
+    const length = 100;
+    const grassMat = new THREE.MeshStandardMaterial({ color: 0x78b85b, roughness: 1 });
+    const roadMat = new THREE.MeshStandardMaterial({ color: 0x303943, roughness: 0.96 });
+    const edgeMat = new THREE.MeshStandardMaterial({ color: 0xc7cdd0, roughness: 1 });
+    const lineMat = new THREE.MeshBasicMaterial({ color: 0xf4f0d7 });
+    for (let index = -1; index <= 1; index++) {
+      const segment = new THREE.Group();
+      segment.position.z = index * length;
+      const grass = new THREE.Mesh(new THREE.PlaneGeometry(1000, length), grassMat);
+      grass.rotation.x = -Math.PI / 2;
+      grass.position.y = -0.035;
+      grass.receiveShadow = true;
+      segment.add(grass);
+      const road = new THREE.Mesh(new THREE.PlaneGeometry(5.6, length), roadMat);
+      road.rotation.x = -Math.PI / 2;
+      road.position.y = -0.02;
+      road.receiveShadow = true;
+      segment.add(road);
+      [-2.86, 2.86].forEach(x => {
+        const edge = new THREE.Mesh(new THREE.PlaneGeometry(0.12, length), edgeMat);
+        edge.rotation.x = -Math.PI / 2;
+        edge.position.set(x, -0.018, 0);
+        segment.add(edge);
+      });
+      for (let z = -48; z < 50; z += 5) {
+        const dash = new THREE.Mesh(new THREE.PlaneGeometry(0.09, 2.3), lineMat);
+        dash.rotation.x = -Math.PI / 2;
+        dash.position.set(0, 0.002, z);
+        segment.add(dash);
+      }
+      world.add(segment);
+      segments.push(segment);
     }
+    scene.add(world);
+    return { world, segments, length };
   }
 
   function disposeObject(root) {
@@ -106,7 +123,9 @@
     statusNode.textContent = 'Loading realistic 3D model…';
     statusNode.style.cssText = 'position:absolute;inset:0;display:grid;place-items:center;padding:18px;text-align:center;background:rgba(248,250,252,.86);color:#172033;font:600 14px system-ui;z-index:2';
     host.appendChild(statusNode);
-    originalCanvas.style.display = 'none';
+    originalCanvas.style.setProperty('display', 'none', 'important');
+    originalCanvas.style.setProperty('height', '0', 'important');
+    originalCanvas.style.setProperty('visibility', 'hidden', 'important');
 
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
@@ -130,9 +149,9 @@
     const fill = new THREE.DirectionalLight(0xc9e2ff, 1.25);
     fill.position.set(7, 5, -6);
     scene.add(fill);
-    addEnvironment(scene);
+    const environment = addEnvironment(scene);
 
-    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
+    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, environment, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
     container.dataset.modelState = 'loading';
     mounted.set(container, state);
     active.add(state);
@@ -233,15 +252,22 @@
     if (!state) return false;
     state.motionDistance = Number.isFinite(Number(distance)) ? Number(distance) : state.motionDistance;
     state.motionSpeed = Number.isFinite(Number(speed)) ? Number(speed) : state.motionSpeed;
-    setCharacterGait(state, state.motionSpeed);
     state.motionAcceleration = Number.isFinite(Number(acceleration)) ? Number(acceleration) : 0;
+    setCharacterGait(state, state.motionSpeed);
     if (state.model && state.motionOrigin) {
-      const nextZ = state.motionOrigin.z + state.motionDistance * 0.18;
-      const deltaZ = nextZ - state.model.position.z;
-      state.model.position.z = nextZ;
-      // Keep the selected vehicle framed while it travels down the straight road.
-      state.camera.position.z += deltaZ;
-      state.controls.target.z += deltaZ;
+      // Keep the selected object near the camera; recycle road/grass segments
+      // behind it so the road appears endless in both forward and reverse.
+      const travel = state.motionDistance * 0.18;
+      const { segments, length } = state.environment;
+      const offset = -travel;
+      const base = Math.floor(offset / length) * length;
+      segments.forEach((segment, index) => {
+        let z = base + (index - 1) * length;
+        while (z - offset < -length) z += length * 3;
+        while (z - offset > length) z -= length * 3;
+        segment.position.z = z;
+      });
+      state.model.position.copy(state.motionOrigin);
       state.model.rotation.y = state.motionOriginRotationY + (state.motionSpeed < -0.05 ? Math.PI : 0);
       if (!state.motionArrows) {
         const origin = new THREE.Vector3(state.motionOrigin.x, state.motionOrigin.y + 0.25, state.motionOrigin.z);
@@ -252,8 +278,8 @@
         };
         state.scene.add(state.motionArrows.displacement, state.motionArrows.velocity, state.motionArrows.acceleration);
       }
-      const delta = new THREE.Vector3(0, 0, state.motionDistance * 0.18);
-      const displacementLength = delta.length();
+      const delta = new THREE.Vector3(0, 0, travel);
+      const displacementLength = Math.min(12, delta.length());
       if (displacementLength > 0.01) {
         state.motionArrows.displacement.visible = true;
         state.motionArrows.displacement.position.copy(state.motionOrigin).add(new THREE.Vector3(0, 0.25, 0));
