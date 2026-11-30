@@ -15,6 +15,7 @@ assert.deepEqual(Array.from(catalog.models.car.wheelNodes), ["wheel_FL", "wheel_
 assert.deepEqual(Array.from(catalog.models.bike.wheelNodes), ["wheel_F", "wheel_R"]);
 assert.equal("riderAsset" in catalog.models.bike, false, "Bike catalog must not include a rider asset");
 assert.match(catalog.models.bike.sourceDescription, /rider-free/i);
+assert.equal(catalog.models.bike.playAnimations, false, "Bike wheel rotation must be driven by distance, not a looping wheel clip");
 assert.match(catalog.models.car.asset, /tevy\.dev\/models\/muscle-car\/v1\/lod0\.glb/);
 assert.match(catalog.models.bike.asset, /tevy\.dev\/models\/cruiser-motorcycle\/v1\/lod0\.glb/);
 assert.equal(catalog.models.car.license, "CC0-1.0");
