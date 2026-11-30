@@ -190,33 +190,11 @@ try {
     return {legacyCanvasHidden:!!canvas&&(getComputedStyle(canvas).display==="none"||getComputedStyle(canvas).visibility==="hidden"),hostVisible:!!host&&getComputedStyle(host).display!=="none",driveBeforePicker:!!drive&&!!picker&&!!(drive.compareDocumentPosition(picker)&Node.DOCUMENT_POSITION_FOLLOWING)};
   });
   if(!visualOrder.legacyCanvasHidden||!visualOrder.hostVisible||!visualOrder.driveBeforePicker)throw new Error("Real-world 3D layout must hide the duplicate canvas and place driving controls immediately below the WebGL viewer: "+JSON.stringify(visualOrder));
-  await page.evaluate(()=>{const el=document.querySelector("#app .fig3 .d3");window.VENU_WEBGL_MODELS.setMotion(el,10000,12,1);});
-  const longRoadStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  const roadCenters=longRoadStatus.roadSegmentCenters.slice().sort((a,b)=>a-b);
-  if(roadCenters.length!==3||roadCenters.some((z,i)=>i>0&&Math.abs((z-roadCenters[i-1])-100)>0.01))throw new Error("Road/grass segments must remain contiguous after long-distance travel: "+JSON.stringify(roadCenters));
-  await page.evaluate(()=>window.VENU_WEBGL_MODELS.setMotion(document.querySelector("#app .fig3 .d3"),0,0,0));
-  await page.locator('#app .fig3 [data-object="man"]').click();
-  if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
-  const manModelStatus = await waitForRealModel("man");
-  if (manModelStatus.animationClips < 1 && manModelStatus.rigBones < 1) throw new Error("Man model loaded without animation clips or a usable rig: " + JSON.stringify(manModelStatus));
-  // Start the character moving before asserting the walk gait; the initial scene is at rest.
-  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
-  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
-  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
-  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
-  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
-  const manFingerprint = await canvasFingerprint();
-  if (carFingerprint === manFingerprint) throw new Error("Selecting the man did not change the rendered 3D scene");
-  await page.locator('#app .fig3 [data-object="bike"]').click();
-  if (await page.locator('#app .fig3 [data-object="bike"]').getAttribute("aria-pressed") !== "true") throw new Error("Bike selection did not activate");
-  const bikeModelStatus = await waitForRealModel("bike");
-  if (bikeModelStatus.wheelNodes !== 2) throw new Error("Rider-free motorcycle must load two separate wheel pivots: " + JSON.stringify(bikeModelStatus));
-  const bikeFingerprint = await canvasFingerprint();
-  if (bikeFingerprint === manFingerprint) throw new Error("Selecting the bike did not change the rendered 3D scene");
-  await page.locator('#app .fig3 [data-object="car"]').click();
-  await waitForRealModel("car");
-  if (await page.locator('#app .fig3 [data-object="car"]').getAttribute("aria-pressed") !== "true") throw new Error("Car selection did not reactivate");
-
+  const pedalPlacement = await page.evaluate(() => {
+    const d=document.querySelector("#app .fig3 .d3"), host=d&&d.querySelector(".d3-webgl-host"), drive=d&&d.querySelector(".d3drive"), row=d&&d.querySelector(".d3pedal-row");
+    return {hostNextIsDrive:!!host&&host.nextElementSibling===drive, pedalsVisible:!!row&&getComputedStyle(row).display!=="none"&&row.getBoundingClientRect().height>0};
+  });
+  if(!pedalPlacement.hostNextIsDrive||!pedalPlacement.pedalsVisible)throw new Error("Accelerator/brake pedals must be visible immediately below the actual 3D model: "+JSON.stringify(pedalPlacement));
   // Manual driving mode: accelerator, brake and reverse must update signed kinematics.
   const driveCard = page.locator("#app .fig3 .d3").first();
   await driveCard.locator('[data-drive-mode="manual"]').click();
@@ -251,6 +229,32 @@ try {
   }
   await driveCard.locator('[data-drive-mode="auto"]').click();
   if (await driveCard.locator(".d3time").isHidden()) throw new Error("Automatic mode did not restore the original timeline controls");
+  await page.evaluate(()=>{const el=document.querySelector("#app .fig3 .d3");window.VENU_WEBGL_MODELS.setMotion(el,10000,12,1);});
+  const longRoadStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
+  const roadCenters=longRoadStatus.roadSegmentCenters.slice().sort((a,b)=>a-b);
+  if(roadCenters.length!==3||roadCenters.some((z,i)=>i>0&&Math.abs((z-roadCenters[i-1])-100)>0.01))throw new Error("Road/grass segments must remain contiguous after long-distance travel: "+JSON.stringify(roadCenters));
+  await page.evaluate(()=>window.VENU_WEBGL_MODELS.setMotion(document.querySelector("#app .fig3 .d3"),0,0,0));
+  await page.locator('#app .fig3 [data-object="man"]').click();
+  if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
+  const manModelStatus = await waitForRealModel("man");
+  if (manModelStatus.animationClips < 1 && manModelStatus.rigBones < 1) throw new Error("Man model loaded without animation clips or a usable rig: " + JSON.stringify(manModelStatus));
+  // Start the character moving before asserting the walk gait; the initial scene is at rest.
+  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
+  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+  await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
+  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+  const manFingerprint = await canvasFingerprint();
+  if (carFingerprint === manFingerprint) throw new Error("Selecting the man did not change the rendered 3D scene");
+  await page.locator('#app .fig3 [data-object="bike"]').click();
+  if (await page.locator('#app .fig3 [data-object="bike"]').getAttribute("aria-pressed") !== "true") throw new Error("Bike selection did not activate");
+  const bikeModelStatus = await waitForRealModel("bike");
+  if (bikeModelStatus.wheelNodes !== 2) throw new Error("Rider-free motorcycle must load two separate wheel pivots: " + JSON.stringify(bikeModelStatus));
+  const bikeFingerprint = await canvasFingerprint();
+  if (bikeFingerprint === manFingerprint) throw new Error("Selecting the bike did not change the rendered 3D scene");
+  await page.locator('#app .fig3 [data-object="car"]').click();
+  await waitForRealModel("car");
+  if (await page.locator('#app .fig3 [data-object="car"]').getAttribute("aria-pressed") !== "true") throw new Error("Car selection did not reactivate");
 
   const roadSceneReady = await page.evaluate(() => !!(window.VENU_D3.motiontrack && window.VENU_D3.motiontrack.roadScene && window.VENU_D3.motiontrack.objectPicker));
   if (!roadSceneReady) throw new Error("Roadside scene configuration or object picker is missing");
