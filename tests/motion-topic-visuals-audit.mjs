@@ -41,6 +41,13 @@ for (const file of topicFiles) {
   assert.ok(loader.includes(full), "Topic is not loaded by content-loader: "+file);
   assert.ok(fs.readFileSync(full,"utf8").includes("ch.sections.push"),"Topic has no chapter section: "+file);
 }
+const examplePath = base+"examples/21-example-21.js";
+const formulaPath = base+"formulas/09-formula-9.js";
+assert.ok(fs.existsSync(examplePath) && loader.includes(examplePath),"Missing loaded worked example for section 2.13");
+assert.ok(fs.existsSync(formulaPath) && loader.includes(formulaPath),"Missing loaded formula for section 2.13");
+const exercise = fs.readFileSync(base+"exercises/01-practice-exercise.js","utf8");
+assert.ok(exercise.includes("displacement=60 m"),"Velocity-time graph answer key must use 60 m");
+assert.ok(exercise.includes("displacement=44 m"),"Acceleration-time challenge answer key must use 44 m");
 const topicSource = fs.readFileSync(base+"topics/13a-acceleration-time-graph.js","utf8");
 assert.ok(topicSource.includes("2.13 Acceleration-time graph"));
 assert.ok(topicSource.includes("Δv = ∫ a(t) dt"));
