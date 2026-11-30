@@ -51,6 +51,7 @@ function authoredKey(ch,t){
   if(/ways of writing|roster|set.builder/.test(t))return 'math1_roster';
   if(/types of sets/.test(t))return 'math1_types';
   if(/quick visual proof/.test(t))return 'math1_power_tree';
+  if(/interval notation/.test(t))return 'math1_interval_inequality';
   if(/interval/.test(t))return 'math1_intervals';
   if(/subsets/.test(t)&&/counting|power set/.test(t))return 'math1_power_set';
   if(/subsets/.test(t))return 'math1_subsets';
@@ -103,7 +104,7 @@ function authoredKey(ch,t){
   if(/sum and difference/.test(t))return 'math3_sum_difference';
   if(/multiple.angle|half.angle/.test(t))return 'math3_multiple_half_angle';
   if(/trigonometric equations/.test(t))return 'math3_trigonometric_equations';
-  if(/trigonometric graphs and identities/.test(t))return 'math3_sixgraphs_advanced';
+  if(/trigonometric graphs and identities/.test(t))return null;
  }
  if(ch===4){
   if(/imaginary unit/.test(t))return 'math4_imaginary_unit';
@@ -306,6 +307,10 @@ function choose(ch,title,index){
   return null;
  }
  if(ch===3){
+  if(/trigonometric graphs and identities/.test(t)){
+   var gd1='',gd2='';for(var gi2=0;gi2<=100;gi2++){var ga2=2*Math.PI*gi2/100,gx2=70+550*gi2/100;gd1+=(gi2?'L':'M')+gx2.toFixed(2)+' '+(170-85*Math.sin(ga2)).toFixed(2);gd2+=(gi2?'L':'M')+gx2.toFixed(2)+' '+(170-85*Math.cos(ga2)).toFixed(2);}
+   return axes()+'<path d="'+gd1+'" fill="none" stroke="#2563eb" stroke-width="3"/><path d="'+gd2+'" fill="none" stroke="#059669" stroke-width="3"/><path d="M207.5 30V305M482.5 30V305" stroke="#dc2626" stroke-dasharray="5 5"/><text x="555" y="50">sin x</text><text x="555" y="285">cos x</text><text x="340" y="325" text-anchor="middle">sin²x + cos²x = 1</text>';
+  }
   if(/sine.*cosine|cosine.*sine|sin.*cos/.test(t)){
    var sd='',cd='';for(var gi=0;gi<=100;gi++){var ga=2*Math.PI*gi/100,gx=70+550*gi/100;sd+=(gi?'L':'M')+gx.toFixed(2)+' '+(170-110*Math.sin(ga)).toFixed(2);cd+=(gi?'L':'M')+gx.toFixed(2)+' '+(170-110*Math.cos(ga)).toFixed(2);}
    return axes()+'<path d="'+sd+'" fill="none" stroke="#2563eb" stroke-width="3"/><path d="'+cd+'" fill="none" stroke="#059669" stroke-width="3"/><g font-size="14" text-anchor="middle"><text x="70" y="195">0</text><text x="207.5" y="195">π/2</text><text x="345" y="195">π</text><text x="482.5" y="195">3π/2</text><text x="620" y="195">2π</text></g><text x="565" y="50">sin x</text><text x="565" y="285">cos x</text>';
