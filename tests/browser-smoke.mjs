@@ -136,7 +136,13 @@ try {
   await page.locator("#app a.tl").filter({ hasText: "Motion in a Straight Line" }).click();
   await page.locator('#app a.tl[href^="#b11-physics-p"]').filter({ hasText: "Motion and reference frame" }).click();
   await page.locator("#app .fig2 svg").waitFor({ state: "visible", timeout: 15000 });
-  await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
+  const activeCanvas=page.locator("#app .fig3 canvas.d3c").first();
+  await activeCanvas.waitFor({state:"attached",timeout:15000});
+  const canvasState=await activeCanvas.evaluate(cv=>{
+    const chain=[];for(let el=cv;el&&el!==document.body;el=el.parentElement){const cs=getComputedStyle(el);chain.push({tag:el.tagName,cls:el.className,hidden:el.hidden,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,rect:el.getBoundingClientRect().toJSON()});}
+    return {canvas:{hidden:cv.hidden,display:getComputedStyle(cv).display,visibility:getComputedStyle(cv).visibility,opacity:getComputedStyle(cv).opacity,rect:cv.getBoundingClientRect().toJSON()},chain};
+  });
+  if(!await activeCanvas.isVisible())throw new Error("3D canvas exists but is hidden: "+JSON.stringify(canvasState));
   const chapter2Controls = await page.locator("#app .fig3 input[type=range]").count();
   if (!chapter2Controls) throw new Error("Chapter 2 interactive 3D controls are missing");
   const zoomBefore = await page.locator("#app .fig3 [data-zoom-label]").innerText();
