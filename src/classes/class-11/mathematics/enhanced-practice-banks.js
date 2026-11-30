@@ -18,7 +18,9 @@ function add(id,title,hiTitle,groups){
    htmlHi+='<article class="practice-question" data-level="'+(gi===3?'mixed':gi===2?'main':'foundation')+'"><h4>प्रश्न '+n+' · '+labelHi+'</h4><p>'+d.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+d.formulaHi+'</p><ol>'+d.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+d.answerHi+'</p></details></article>';
   }
  });
- ch.sections.push({h:B('40-question concept-drill set (generated variants) — '+title,'40 प्रश्नों का अवधारणा-अभ्यास (उत्पन्न रूपांतर) — '+hiTitle),body:B(htmlEn,htmlHi)});
+ var collapsedEn='<details class="practice-bank-collapsed"><summary>Open 40 foundation and mixed concept drills (generated variants)</summary>'+htmlEn+'</details>';
+ var collapsedHi='<details class="practice-bank-collapsed"><summary>40 आधारभूत एवं मिश्रित अवधारणा-अभ्यास खोलें (उत्पन्न रूपांतर)</summary>'+htmlHi+'</details>';
+ ch.sections.push({h:B('40-question foundation and mixed concept drills — '+title,'40 प्रश्नों का आधारभूत एवं मिश्रित अवधारणा-अभ्यास — '+hiTitle),body:B(collapsedEn,collapsedHi)});
 
 }
 add('maths-sets','Sets','समुच्चय',[
