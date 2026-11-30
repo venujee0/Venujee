@@ -143,7 +143,8 @@ try {
     const chain=[];for(let el=cv;el&&el!==document.body;el=el.parentElement){const cs=getComputedStyle(el);chain.push({tag:el.tagName,cls:el.className,hidden:el.hidden,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,rect:el.getBoundingClientRect().toJSON()});}
     return {canvas:{hidden:cv.hidden,style:cv.getAttribute("style"),className:cv.className,display:getComputedStyle(cv).display,visibility:getComputedStyle(cv).visibility,opacity:getComputedStyle(cv).opacity,rect:cv.getBoundingClientRect().toJSON()},chain};
   });
-  if(!await activeCanvas.isVisible())throw new Error("3D canvas exists but is hidden: "+JSON.stringify(canvasState));
+  if(await activeCanvas.isVisible())throw new Error("The duplicate canvas scene must be hidden when the realistic WebGL model is active: "+JSON.stringify(canvasState));
+  await page.locator("#app .fig3 .d3-webgl-host").waitFor({state:"visible",timeout:45000});
   const chapter2Controls = await page.locator("#app .fig3 input[type=range]").count();
   if (!chapter2Controls) throw new Error("Chapter 2 interactive 3D controls are missing");
   const zoomBefore = await page.locator("#app .fig3 [data-zoom-label]").innerText();
