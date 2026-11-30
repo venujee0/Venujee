@@ -151,6 +151,50 @@ try {
   await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
 
+  // Audit the other active Class 11 science chapters without assuming every topic needs a diagram.
+  await page.waitForFunction(() => ["physics-units-dimensions","chemistry-mole-concept"].every(id => {
+    const chapter = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === id);
+    return chapter && chapter.sections && chapter.sections.length > 0;
+  }), { timeout: 30000 });
+  const scienceVisualAudit = await page.evaluate(() => {
+    const ids = ["physics-units-dimensions","chemistry-mole-concept"];
+    const report = [];
+    for (const id of ids) {
+      const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
+      let diagrams = 0, models = 0;
+      for (const section of chapter.sections) {
+        if (section.body && (!section.body.en || !section.body.hi)) throw new Error(id + ": incomplete bilingual topic at " + (section.h && section.h.en));
+        if (section.dg) {
+          const draw = window.VENU_DG[section.dg];
+          if (typeof draw !== "function") throw new Error(id + ": missing 2D diagram " + section.dg);
+          const en = draw("en"), hi = draw("hi");
+          if (!(en.includes("<svg") || en.includes("<table")) || !(hi.includes("<svg") || hi.includes("<table"))) {
+            throw new Error(id + ": invalid bilingual 2D visual " + section.dg);
+          }
+          diagrams++;
+        }
+        if (section.d3) {
+          const model = window.VENU_D3[section.d3];
+          if (!model || typeof model.frame !== "function") throw new Error(id + ": missing 3D model " + section.d3);
+          const S = new Proxy({}, { get: () => () => {} });
+          model.frame(S, 1.25, Object.fromEntries((model.params || []).map(p => [p.k, p.val])), "en");
+          model.frame(S, 1.25, Object.fromEntries((model.params || []).map(p => [p.k, p.val])), "hi");
+          models++;
+        }
+      }
+      report.push({id, topics:chapter.sections.length, diagrams, models});
+    }
+    const physics = window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-units-dimensions");
+    const vernier = physics.sections.find(s => /Vernier calipers/i.test(s.h.en));
+    const screw = physics.sections.find(s => /Screw gauge/i.test(s.h.en));
+    if (!vernier || !vernier.photo || !/Caliper_full_view/i.test(vernier.photo.url) || !vernier.d3) {
+      throw new Error("Vernier section must include the complete instrument photograph and interactive model");
+    }
+    if (!screw || !screw.photo || !screw.d3) throw new Error("Micrometer section must include its photograph and interactive model");
+    return report;
+  });
+  console.log("PASS: additional science chapter visual audit " + JSON.stringify(scienceVisualAudit));
+
   // Audit all five Class 11 Mathematics chapters: unique 2D diagrams, bilingual topic content and real 3D models.
   await page.waitForFunction(() => {
     const ids = ["maths-sets","maths-relations-functions","maths-trigonometric-functions","maths-complex-numbers","maths-linear-inequalities"];
