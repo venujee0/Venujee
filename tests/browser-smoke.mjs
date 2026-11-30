@@ -196,7 +196,9 @@ try {
   });
   if(!pedalPlacement.hostNextIsDrive||!pedalPlacement.pedalsVisible||!pedalPlacement.pedalsFirst)throw new Error("Accelerator/brake pedals must be visible immediately below the actual 3D model: "+JSON.stringify(pedalPlacement));
   // Manual driving mode: accelerator, brake and reverse must update signed kinematics.
-  const driveCard = page.locator("#app .fig3 .d3").first();
+  const driveCard = page.locator("#app .fig3 .d3:visible").first();
+  await driveCard.scrollIntoViewIfNeeded();
+  if (!await driveCard.isVisible()) throw new Error("Visible motion 3D driving card was not found");
   await driveCard.locator('[data-drive-mode="manual"]').click();
   const vadDashboard = driveCard.locator('.d3instrument-grid');
   if (await vadDashboard.count() !== 1 || await vadDashboard.locator('[data-drive="velocity"]').count() !== 1 || await vadDashboard.locator('[data-drive="acceleration"]').count() !== 1 || await vadDashboard.locator('[data-drive="displacement"]').count() !== 1) throw new Error("V/A/D meter must be grouped above the 3D model");
