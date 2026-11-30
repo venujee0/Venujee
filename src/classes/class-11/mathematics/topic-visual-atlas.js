@@ -43,6 +43,100 @@ function geometric(){return '<path d="M75 265H610M90 290V35" stroke="#334155" st
 function boxplot(){return '<path d="M80 165H610" stroke="#334155" stroke-width="2"/><path d="M140 165H540M140 125V205M540 125V205" stroke="#2563eb" stroke-width="3"/><rect x="250" y="105" width="170" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><path d="M330 105V225" stroke="#dc2626" stroke-width="4"/><g font-size="17" text-anchor="middle"><text x="140" y="245">Min</text><text x="250" y="245">Q₁</text><text x="330" y="245">Median</text><text x="420" y="245">Q₃</text><text x="540" y="245">Max</text></g>';}
 function scatter(){return '<path d="M70 265H610M90 290V35" stroke="#334155" stroke-width="2"/><g fill="#2563eb"><circle cx="130" cy="245" r="6"/><circle cx="190" cy="225" r="6"/><circle cx="250" cy="185" r="6"/><circle cx="310" cy="175" r="6"/><circle cx="370" cy="135" r="6"/><circle cx="430" cy="105" r="6"/><circle cx="500" cy="70" r="6"/></g><path d="M110 255L530 55" stroke="#059669" stroke-width="3"/><text x="520" y="35">positive correlation</text>';}
 
+function authoredKey(ch,t){
+ if(ch===1){
+  if(/what is a set|set definition/.test(t))return 'math1_definition';
+  if(/standard sets/.test(t))return 'math1_number_sets';
+  if(/ways of writing|roster|set.builder/.test(t))return 'math1_roster';
+  if(/types of sets/.test(t))return 'math1_types';
+  if(/subsets/.test(t)&&/counting|power set/.test(t))return 'math1_power_set';
+  if(/subsets/.test(t))return 'math1_subsets';
+  if(/interval/.test(t))return 'math1_intervals';
+  if(/universal set|venn/.test(t))return 'math1_venn';
+  if(/operations on sets/.test(t))return 'math1_operations';
+  if(/laws of set algebra/.test(t))return 'math1_laws';
+  if(/proof|element method/.test(t))return 'math1_element_proof';
+  if(/cardinality bounds/.test(t))return 'math1_feasibility';
+  if(/cardinality|inclusion/.test(t))return 'math1_cardinality';
+  if(/three sets/.test(t))return 'math1_three_sets';
+  if(/survey/.test(t))return 'math1_survey';
+  if(/maximum and minimum/.test(t))return 'math1_bounds';
+  if(/advanced counting/.test(t))return 'math1_advanced_counting';
+  if(/common mistakes/.test(t))return 'math1_common_mistakes';
+  if(/practice exercise/.test(t))return 'math1_practice';
+  if(/answers and solutions/.test(t))return 'math1_solutions';
+  if(/empty set|singleton/.test(t))return 'math1_empty_set';
+  if(/quick visual proof/.test(t))return 'math1_power_tree';
+  if(/disjoint|overlapping|equivalent/.test(t))return 'math1_disjoint';
+ }
+ if(ch===2){
+  if(/ordered pairs/.test(t))return 'math2_ordered';
+  if(/cartesian product/.test(t)&&/number of elements/.test(t))return 'math2_count';
+  if(/cartesian product/.test(t))return 'math2_cartesian';
+  if(/domain.*range.*relation|domain, codomain/.test(t))return 'math2_domainrange';
+  if(/domain and range of a function/.test(t))return 'math2_domainfunction';
+  if(/types of functions/.test(t))return 'math2_types';
+  if(/composition/.test(t))return 'math2_composition';
+  if(/algebra of functions/.test(t))return 'math2_algebra';
+  if(/real-valued functions/.test(t))return 'math2_realgraphs';
+  if(/graphs of functions/.test(t))return 'math2_graphs';
+  if(/advanced relations and functions/.test(t))return 'math2_equivalence';
+  if(/relations/.test(t))return 'math2_relation';
+  if(/functions/.test(t))return 'math2_function';
+ }
+ if(ch===3){
+  if(/angles and rotation/.test(t))return 'math3_angles_and_rotation';
+  if(/degree measure/.test(t))return 'math3_degree_measure';
+  if(/radian measure/.test(t))return 'math3_radian_measure';
+  if(/degree.radian conversion/.test(t))return 'math3_degree_radian_conversion';
+  if(/trigonometric ratios/.test(t))return 'math3_trigonometric_ratios';
+  if(/unit circle/.test(t))return 'math3_unit_circle';
+  if(/quadrant/.test(t))return 'math3_quadrant_signs';
+  if(/standard.angle values/.test(t))return 'math3_standard_values';
+  if(/six trigonometric functions/.test(t))return 'math3_six_functions';
+  if(/domain and range/.test(t))return 'math3_domain_range';
+  if(/periodicity/.test(t))return 'math3_periodicity';
+  if(/even and odd/.test(t))return 'math3_even_odd';
+  if(/allied angles/.test(t))return 'math3_allied_angles';
+  if(/sum and difference/.test(t))return 'math3_sum_difference';
+  if(/multiple.angle|half.angle/.test(t))return 'math3_multiple_half_angle';
+  if(/trigonometric equations/.test(t))return 'math3_trigonometric_equations';
+  if(/trigonometric graphs and identities/.test(t))return 'math3_sixgraphs_advanced';
+ }
+ if(ch===4){
+  if(/imaginary unit/.test(t))return 'math4_imaginary_unit';
+  if(/complex numbers in/.test(t))return 'math4_complex_form';
+  if(/equality of complex/.test(t))return 'math4_equality';
+  if(/addition and subtraction/.test(t))return 'math4_addition_subtraction';
+  if(/multiplication/.test(t))return 'math4_multiplication';
+  if(/division/.test(t))return 'math4_division';
+  if(/integral powers/.test(t))return 'math4_powers';
+  if(/square roots of negative/.test(t))return 'math4_negative_square_roots';
+  if(/modulus/.test(t))return 'math4_modulus';
+  if(/conjugate/.test(t))return 'math4_conjugate';
+  if(/argand plane/.test(t))return 'math4_argand_plane';
+  if(/polar form/.test(t))return 'math4_polar_form';
+  if(/quadratic equations/.test(t))return 'math4_quadratic_equations';
+  if(/complex roots/.test(t))return 'math4_complex_roots';
+  if(/advanced complex/.test(t))return 'math4_locus';
+ }
+ if(ch===5){
+  if(/meaning and symbols/.test(t))return 'math5_meaning';
+  if(/properties of inequalities/.test(t))return 'math5_properties';
+  if(/one variable/.test(t))return 'math5_one_variable';
+  if(/compound inequalities/.test(t))return 'math5_compound_inequalities';
+  if(/intervals/.test(t))return 'math5_intervals';
+  if(/word problems/.test(t))return 'math5_word_problems';
+  if(/two variables/.test(t))return 'math5_two_variable';
+  if(/boundary lines/.test(t))return 'math5_boundary_lines';
+  if(/half.planes/.test(t))return 'math5_half_planes';
+  if(/testing points/.test(t))return 'math5_test_points';
+  if(/systems/.test(t))return 'math5_systems';
+  if(/feasible regions/.test(t))return 'math5_feasible_region';
+  if(/advanced inequalities/.test(t))return 'math5_nonlinear';
+ }
+ return null;
+}
 function choose(ch,title,index){
  var t=String(title||'').toLowerCase();
  function numberLine(){return '<path d="M80 170H600" stroke="#334155" stroke-width="3"/><path d="M100 160V180M200 160V180M300 160V180M400 160V180M500 160V180" stroke="#334155" stroke-width="2"/><g font-size="17" text-anchor="middle"><text x="100" y="205">−2</text><text x="200" y="205">−1</text><text x="300" y="205">0</text><text x="400" y="205">1</text><text x="500" y="205">2</text></g>';}
@@ -157,12 +251,16 @@ function choose(ch,title,index){
  return null;
 }
 CH.forEach(function(ch){
- var n=Number(ch.ord),count=0;
+ var n=Number(ch.ord),count=0,keyCounts={};
+ (ch.sections||[]).forEach(function(s){if(s.dg&&DG[s.dg])keyCounts[s.dg]=(keyCounts[s.dg]||0)+1;});
  (ch.sections||[]).forEach(function(s,i){
   var heading=(s.h&&s.h.en)||'';
   if(!/^\s*\d+(?:\.\d+)*\s+/.test(heading))return;
-  if(s.dg&&DG[s.dg])return;
+  var exact=authoredKey(n,heading);
+  if(exact&&DG[exact]){s.dg=exact;return;}
+  if(s.dg&&DG[s.dg]&&keyCounts[s.dg]===1)return;
   var body=choose(n,heading,i);
+  if(!body&&s.dg&&DG[s.dg])return;
   if(!body)return;
   var key='topic_auto_'+n+'_'+i;
   DG[key]=svg(heading,(s.h&&s.h.hi)||heading,body);
