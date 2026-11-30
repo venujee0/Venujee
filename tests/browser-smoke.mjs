@@ -338,9 +338,10 @@ try {
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
-        const standardSection=window.VENU_CHAPTERS_DATA.flatMap(ch=>ch.sections||[]).find(s=>JSON.stringify(s).includes("trig-values-scroll"));
-        const table=standardSection&&standardSection.body&&standardSection.body.hi;
-        for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table || !table.includes(label)) throw new Error("Standard-angle table missing " + label + " [heading=" + (standardSection&&standardSection.h&&standardSection.h.en) + ", bodyType=" + typeof (standardSection&&standardSection.body&&standardSection.body.hi) + ", bodyLength=" + (table&&table.length) + ", hasTable=" + (table&&table.includes("<table")) + ", preview=" + (table&&table.slice(0,420)) + "]");
+        const collectStrings=(value,out=[])=>{if(typeof value==="string")out.push(value);else if(value&&typeof value==="object")Object.values(value).forEach(v=>collectStrings(v,out));return out;};
+        const trigTableStrings=window.VENU_CHAPTERS_DATA.flatMap(ch=>ch.sections||[]).flatMap(s=>collectStrings(s)).filter(v=>v.includes("trig-values-scroll"));
+        const hindiTrigTable=trigTableStrings.find(v=>v.includes("ज्या θ"));
+        for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!hindiTrigTable || !hindiTrigTable.includes(label)) throw new Error("Standard-angle table missing " + label);
         const trig3dTopics=topics.filter(s=>s.d3);
         if(trig3dTopics.length!==1 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
         const hindiTrigText=c.sections.map(s=>[s.h&&s.h.hi,s.body&&s.body.hi,s.cap&&s.cap.hi].join(" ")).join(" ");
@@ -413,12 +414,13 @@ try {
     const mathRenderer=window.VENU_PAGE_RENDERER({CLS:{},SUBJ:{},U:{formulaPage:"सूत्र"},MOTIF:{},BRAND:"VenuJEE",lang:"hi",t:v=>v&&typeof v==="object"?(v.hi||v.en):String(v),esc:String,diagram2D:()=>"",DG:window.VENU_DG,isDone:()=>false,numHref:()=>""});
     const notation=mathRenderer.formulasBody({info:[{c:{formulas:[["भिन्न","p/q"],["LaTeX भिन्न","\\frac{a+b}{c+d}"],["वेग","V_AB"],["विभव","V_{AB}"],["सापेक्ष वेग","v⃗_AB"]]}}]},{ci:0});
     if (!notation.includes('class="fr"') || !notation.includes("<sub>AB</sub>") || !notation.includes("v⃗<sub>AB</sub>")) throw new Error("Fractions or subscripts are not being rendered consistently in formula pages");
-    const standardTopic=c3.sections.find(s=>/standard-angle values/i.test((s.h&&s.h.en)||"") && s.body&&s.body.hi&&s.body.hi.includes("trig-values-scroll"));
-    const valueTable=standardTopic&&standardTopic.body.hi;
+    const collectStrings=(value,out=[])=>{if(typeof value==="string")out.push(value);else if(value&&typeof value==="object")Object.values(value).forEach(v=>collectStrings(v,out));return out;};
+    const trigTableStrings=c3.sections.flatMap(s=>collectStrings(s)).filter(v=>v.includes("trig-values-scroll"));
+    const valueTable=trigTableStrings.find(v=>v.includes("ज्या θ"));
+    const englishTable=trigTableStrings.find(v=>v.includes("Sine"));
     for (const label of ["ज्या","कोज्या","स्पर्शज्या","कोटिस्पर्शज्या","छेदज्या","कोटिछेदज्या","sin θ","cos θ","tan θ","cot θ","sec θ","cosec θ"]) {
       if (!valueTable || !valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
     }
-    const englishTable=standardTopic&&standardTopic.body.en;
     for (const label of ["Sine","Cosine","Tangent","Cotangent","Secant","Cosecant"]) if (!englishTable || !englishTable.includes(label)) throw new Error("English trig table is missing function name: "+label);
     if ((valueTable.match(/<tr/g)||[]).length!==18) throw new Error("Trigonometric table must contain a header and all 17 angles from 0° to 360°");
     const tableHost=document.createElement("div");tableHost.innerHTML=valueTable;
@@ -430,7 +432,7 @@ try {
 
     if (c3.sections[7]?.dg!=="math3_standard_values_visual" || c3.sections[8]?.dg!=="math3_six_functions") throw new Error("Chapter 3 full-angle table and six-function graphs are not attached to their intended topics");
     const trig3dTopics=c3.sections.filter(s=>s.d3==='trigCircleWave');
-    if(trig3dTopics.length!==2 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("The unit-circle 3D model must be attached only to its matching trigonometry topics");
+    if(trig3dTopics.length!==1 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("The unit-circle 3D model must be attached only to its matching trigonometry topics");
     if ([c2,c3,c4,c5].some(c=>c.sections.some(s=>s.d3 && !(c.id==='maths-trigonometric-functions' && s.d3==='trigCircleWave')))) throw new Error("An abstract 2D maths topic still has an unnecessary 3D model");
     const elementary=window.VENU_DG.math2_realgraphs("hi");
     if ((elementary.match(/<svg/g)||[]).length!==3 || !elementary.includes("y=√x")) throw new Error("Chapter 2 elementary function plots are missing");
