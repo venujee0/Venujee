@@ -64,3 +64,19 @@ External diagrams were used as reference material, not copied into the site.
 - Runtime check generated exactly 40 distinct question prompts in each of the 14 chapter banks: 560 total; no undefined, NaN, or Infinity tokens were found in the generated question HTML.
 - The formula, worked-example, syllabus-extension, visual-atlas and 3D model scripts passed targeted syntax/runtime checks.
 - The full GitHub validation workflow and live Android/browser visual testing must still be treated separately. The repository's existing Physics motion-kinematics test has previously failed at tests/motion-kinematics.mjs:14 with 0 !== 4; that test is outside this Mathematics change. Do not treat a passed JS syntax step as proof of full browser correctness.
+
+
+## VenuJEE (23) follow-up update — 30 Nov 2026
+
+- Added 10 additional advanced challenge questions to each of Chapters 1–14 (140 additional prompts; 700 new prompts across the 40-question banks plus these 10-question sets). The additional items have bilingual prompts, formula cues, worked steps and answers. They are original parameterized practice variants based on the chapter's advanced problem pattern; they are not claimed to be copied official JEE/CBSE/ISC past-paper questions.
+- Added a five-link chapter navigation strip on each chapter opener: Notes, Examples, Diagrams, Graphs and Practice. Links resolve to the corresponding in-book page/section; the Practice link prioritizes the added advanced challenge section.
+- Added responsive tab styling for mobile screens.
+- Reworked the topic visual atlas so it selects a diagram family using the topic heading and chapter context. Unmatched topics no longer receive a generic, potentially unrelated graph. This avoids false visual matches; a full review of every real topic heading is still needed to identify any relevant topics that need an additional specific visual.
+- Trigonometric fallback graphs now use sampled sine/cosine curves and split tangent branches at the vertical asymptotes, with radian/π labels.
+
+### Follow-up validation performed
+- Parsed the modified JavaScript modules successfully.
+- Executed the practice-bank generator in a mock chapter registry: all 14 chapters generated 40 base questions plus 10 additional challenge questions (700 total); each additional set contained 10 distinct prompts with worked-step and answer blocks; no undefined, NaN or Infinity tokens were found.
+- Executed the visual atlas against representative topic titles from all 14 chapters. Relevant titles received chapter/topic-matched visuals; “Common mistakes” topics were intentionally left without a graph.
+- Executed the chapter-opener renderer with a mock chapter and verified all five tabs render with valid in-book page hashes.
+- These are targeted runtime checks, not a full live browser or Android visual test. The repository's earlier Physics motion-kinematics test failure remains outside the Mathematics scope and has not been represented as fixed.
