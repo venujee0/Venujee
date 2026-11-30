@@ -5,6 +5,7 @@ const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMo
 const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
 page.on("console", message => { if (message.type() === "error") { const location=message.location(); errors.push(message.text()+" ["+(location.url||"unknown")+"]"); } });
+page.on("response", response => { if (response.status() >= 400) errors.push("HTTP "+response.status()+": "+response.url()); });
 page.on("requestfailed", request => {
   if (!/google-analytics|doubleclick|recaptcha|firestore\.googleapis\.com/.test(request.url())) errors.push("Request failed: " + request.url());
 });
