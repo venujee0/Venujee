@@ -268,6 +268,7 @@ var D3R=window.VENU_D3R;
     for(var i=0;i<nodes.length;i++){(function(el){
       var def=window.VENU_D3[el.getAttribute('data-d3')];if(!def)return;
       var cv=el.querySelector('canvas'),v=def.view||{yaw:-0.6,pitch:0.32,zoom:1};
+      if(cv)cv.style.display='block';
       var m={cv:cv,ctx:cv.getContext('2d'),def:def,w:0,h:0,dpr:1,yaw:v.yaw,pitch:v.pitch,zoom:v.zoom||1,panX:0,panY:0,t:0,play:!rt.reduce,drag:false,P:{},l:rt.lang,object:'car',soundOn:false,audio:null};
       (def.params||[]).forEach(function(p){m.P[p.k]=p.val});
       var pb=el.querySelector('[data-d3a="play"]');
