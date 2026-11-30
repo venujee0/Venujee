@@ -87,7 +87,9 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
     topicRows.push({chapter:ch.ord,heading,key:s.dg});
   }
   for (const s of scenes) {
-    if (typeof D3[s.d3] !== "function") missing3d.push(ch.ord + ": " + ((s.h&&s.h.en)||"") + " [d3=" + s.d3 + "]");
+    const model = D3[s.d3];
+    const validModel = typeof model === "function" || (model && typeof model.frame === "function");
+    if (!validModel) missing3d.push(ch.ord + ": " + ((s.h&&s.h.en)||"") + " [d3=" + s.d3 + "]");
   }
   chapterSummary.push({
     chapter:ch.ord,
