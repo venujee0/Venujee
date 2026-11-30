@@ -429,6 +429,10 @@ try {
     if ((trig.match(/<svg/g)||[]).length!==6 || !trig.includes(">π</tspan>") || !trig.includes(">3π</tspan>") || !trig.includes(">2</tspan>") || !trig.includes("x (रेडियन)") || !trig.includes("stroke-dasharray=\"6 5\"")) throw new Error("Chapter 3 six-graph atlas is missing radian axis labels, key angle ticks or asymptotes");
     const locus=window.VENU_DG.math4_locus("hi");
     if (!locus.includes('r="80"') || !locus.includes("दोनों अक्षों का पैमाना समान")) throw new Error("Chapter 4 locus circle is not drawn to equal scale");
+    const complexChallenge=JSON.stringify(c4.sections);
+    if (!complexChallenge.includes("3(x+2)²+3(y−1)²=8") || !complexChallenge.includes("√(8/3)")) throw new Error("Complex-plane locus challenge solution is incorrect or stale");
+    const inequalityChallenge=JSON.stringify(c5.sections);
+    if (!inequalityChallenge.includes("−3x+2≤8 से x≥−2") || !inequalityChallenge.includes("[−2,10/3]")) throw new Error("Absolute-value inequality challenge solution is incorrect or stale");
 
     if (c3.sections[7]?.dg!=="math3_standard_values_visual" || c3.sections[8]?.dg!=="math3_six_functions") throw new Error("Chapter 3 full-angle table and six-function graphs are not attached to their intended topics");
     const trig3dTopics=c3.sections.filter(s=>s.d3==='trigCircleWave');
