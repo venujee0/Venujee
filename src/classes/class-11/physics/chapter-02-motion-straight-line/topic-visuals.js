@@ -317,6 +317,9 @@ D3.c2_commonErrors=model("errors","Common errors and strategy — 3D interactive
  D3.c2_commonErrors=model('commonErrors','Graph reading: compare correct and incorrect signs','ग्राफ पठन: सही और गलत चिह्न की तुलना',[T],function(S,t,q,P,l){
   S.line([-2.2,0,0],[2.2,0,0],'muted',1);S.line([-2,-1.2,0],[-2,1.2,0],'muted',1);S.path([[-1.8,-.8,0],[1.8,.8,0]],'good',4,false);S.path([[-1.8,.8,.5],[1.8,-.8,.5]],'bad',4,false);S.text([0,1.1,0],'Check axes, signs and units','ink',9,'center',true);S.hud(.5,.84,'A negative slope means negative velocity (on x-t)','accent',10,'center',true);
  });
+ D3.c2_referenceFrame.roadScene=true;
+ D3.c2_referenceFrame.objectPicker=true;
+ D3.c2_freeFall.houseScene=true;
  window.VENU_MOTION_TOPIC_VISUALS=topics.slice();
 })();
 
