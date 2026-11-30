@@ -460,3 +460,9 @@ svg text{font-family:inherit}
  .d3zoom output{grid-column:1/-1;text-align:center}
  .d3time label{grid-template-columns:auto minmax(0,1fr) 4.2em}
 }
+
+/* Motion viewer sound control */
+.d3sound{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 12px;border-top:1px solid var(--line);background:var(--paper)}
+.d3sound [data-d3-sound]{min-height:38px;font-weight:700}
+.d3sound [data-d3-sound][aria-pressed="true"]{border-color:var(--good);color:var(--good)}
+@media(max-width:420px){.d3sound{align-items:flex-start}.d3sound .d3hint{margin:0;width:auto}}
