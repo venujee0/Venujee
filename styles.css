@@ -466,3 +466,10 @@ svg text{font-family:inherit}
 .d3sound [data-d3-sound]{min-height:38px;font-weight:700}
 .d3sound [data-d3-sound][aria-pressed="true"]{border-color:var(--good);color:var(--good)}
 @media(max-width:420px){.d3sound{align-items:flex-start}.d3sound .d3hint{margin:0;width:auto}}
+
+
+/* Chapter section navigation tabs (Notes / Examples / Diagrams / Graphs / Practice). */
+.chapter-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:10px;border:1px solid var(--edge);border-radius:13px;background:var(--soft)}
+.chapter-tabs .btn{flex:1 1 auto;min-width:88px;text-align:center;text-decoration:none}
+.chapter-tabs .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:480px){.chapter-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:8px}.chapter-tabs .btn{min-width:0;padding:9px 6px;font-size:.82rem}.chapter-tabs .btn:last-child{grid-column:1/-1}}
