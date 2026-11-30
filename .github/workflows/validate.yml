@@ -40,3 +40,6 @@ jobs:
       - name: Run Physics motion kinematics regression
         if: always()
         run: node tests/motion-kinematics.mjs
+      - name: Audit original bilingual Mathematics challenge banks
+        if: always()
+        run: node tests/math-question-bank-audit.mjs
