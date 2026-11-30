@@ -59,7 +59,7 @@ function openerBody(bk,p){
   var firstSection=rec.c.sections[0]||null;
   var diagramSection=rec.c.sections.filter(function(s){return !!(s.dg||s.d3)})[0]||firstSection;
   var graphSection=rec.c.sections.filter(function(s){return /graph|plot|curve|function|trigonometric|parabola|ellipse|hyperbola|histogram|frequency polygon|ogive/i.test((s.h&&s.h.en)||'')})[0]||diagramSection;
-  var practiceSection=rec.c.sections.filter(function(s){return /practice bank|practice exercise|अभ्यास-संग्रह|अभ्यास प्रश्न/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0];
+  var practiceSection=rec.c.sections.filter(function(s){return /complete 40-question practice bank|additional 10 hardest challenge|40 प्रश्नों का संपूर्ण अभ्यास-संग्रह|अतिरिक्त 10 कठिन चुनौती प्रश्न/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0]||rec.c.sections.filter(function(s){return /practice bank|practice exercise|अभ्यास-संग्रह|अभ्यास प्रश्न/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0];
   var tabItems=[
     {en:'Notes',hi:'नोट्स',href:numHref(cls,rec.rev)},
     {en:'Examples',hi:'उदाहरण',href:rec.ex.length?numHref(cls,rec.ex[0]):numHref(cls,rec.fx)},
