@@ -69,7 +69,7 @@ External diagrams were used as reference material, not copied into the site.
 ## VenuJEE (23) follow-up update — 30 Nov 2026
 
 - Added 10 additional advanced challenge questions to each of Chapters 1–14 (140 additional prompts; 700 new prompts across the 40-question banks plus these 10-question sets). The additional items have bilingual prompts, formula cues, worked steps and answers. They are original parameterized practice variants based on the chapter's advanced problem pattern; they are not claimed to be copied official JEE/CBSE/ISC past-paper questions.
-- Added a five-link chapter navigation strip on each chapter opener: Notes, Examples, Diagrams, Graphs and Practice. Links resolve to the corresponding in-book page/section; the Practice link prioritizes the added advanced challenge section.
+- Added a five-link chapter navigation strip to Class 11 Mathematics chapter openers only: Notes, Examples, Diagrams, Graphs and Practice. Links resolve to the corresponding in-book page/section; the Practice link prioritizes the added advanced challenge section. The shared renderer is explicitly scoped so Class 12 and other subjects do not receive these tabs.
 - Added responsive tab styling for mobile screens.
 - Reworked the topic visual atlas so it selects a diagram family using the topic heading and chapter context. Unmatched topics no longer receive a generic, potentially unrelated graph. This avoids false visual matches; a full review of every real topic heading is still needed to identify any relevant topics that need an additional specific visual.
 - Trigonometric fallback graphs now use sampled sine/cosine curves and split tangent branches at the vertical asymptotes, with radian/π labels.
