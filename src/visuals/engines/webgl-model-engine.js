@@ -197,9 +197,10 @@
     root.traverse(node => {
       const name = String(node.name || '').toLowerCase();
       const wheelLike = /(wheel|tire|tyre)/i.test(name) && !/(wheelbase|wheelarch|wheelhouse)/i.test(name);
+      const wheelPivot = wheelLike && !node.isMesh && !/(mesh|geometry|geo|tire|tyre)/i.test(name);
       if (wanted.has(name) ||
-          (key === 'car' && (/^wheel[_-](fl|fr|rl|rr)$/.test(name) || wheelLike)) ||
-          (key === 'bike' && (/^(front|rear)[_-]wheel$/.test(name) || wheelLike))) {
+          (key === 'car' && (/^wheel[_-](fl|fr|rl|rr)$/.test(name) || wheelPivot)) ||
+          (key === 'bike' && (/^(front|rear)[_-]wheel$/.test(name) || wheelPivot))) {
         wheels.push({ node, radius: Math.max(0.01, Number(item.wheelRadius) || 0.32) });
       }
       if (!node.isMesh) return;
@@ -352,7 +353,7 @@
         state.motionOrigin = state.model.position.clone();
         state.motionOriginRotationY = state.model.rotation.y;
         state.animationClips = gltf.animations || [];
-        if (state.animationClips.length) {
+        if (state.animationClips.length && item.playAnimations !== false) {
           state.mixer = new THREE.AnimationMixer(state.model);
           const preferred = item.defaultClip || (key === 'man' ? 'idle' : '');
           const clip = state.animationClips.find(a => new RegExp(preferred, 'i').test(a.name || '')) || state.animationClips[0];
