@@ -1,3 +1,3 @@
-# Interactive and cinematic-realistic models
+# 3D visual decision
 
-Use accurate interactive models only where they aid learning. Photoreal scenes require licensed assets, PBR materials, plausible lighting, optimized textures, verified mesh/node names and mobile testing. Canvas primitives are not cinematic realism.
+This chapter is discrete counting. Position slots, case trees, circular arrangements and selection diagrams communicate the mathematics more accurately in 2D. No decorative 3D model is added where it would not improve understanding.

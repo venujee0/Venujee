@@ -11,6 +11,8 @@ var files=[
   "src/classes/class-11/mathematics/chapter-04-complex-numbers-quadratic-equations/index.js",
   "src/classes/class-11/mathematics/chapter-05-linear-inequalities/index.js",
   "src/classes/class-11/mathematics/chapter-06-permutations-and-combinations/index.js",
+  "src/classes/class-11/mathematics/chapter-06-permutations-and-combinations/topics/complete-topic-pack.js",
+  "src/classes/class-11/mathematics/chapter-06-permutations-and-combinations/visuals.js",
   "src/classes/class-11/mathematics/chapter-07-binomial-theorem/index.js",
   "src/classes/class-11/mathematics/chapter-08-sequences-and-series/index.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/index.js",
@@ -472,7 +474,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=30';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=31';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
