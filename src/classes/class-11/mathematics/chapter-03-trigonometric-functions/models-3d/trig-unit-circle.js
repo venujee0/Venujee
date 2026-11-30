@@ -8,8 +8,9 @@ D3.trigCircleWave={
  hi:'एकक वृत्त का घूर्णन ज्या और कोज्या तरंगें बनाता है',
  h:0.82,
  view:{yaw:-0.55,pitch:0.48,zoom:1.05},
+ params:[{k:'angle',en:'Angle θ',hi:'कोण θ',min:0,max:360,step:5,val:45,unit:'°'}],
  frame:function(S,t,P,l){
-  var phase=2*Math.PI*((t%1+1)%1),cx=-2.0,r=1.0;
+  var angle=P&&P.angle!==undefined?P.angle:360*((t%1+1)%1),phase=2*Math.PI*angle/360,cx=-2.0,r=1.0;
   S.ring([cx,0,0],r,'xy','accent',2.6);
   S.arrow([cx-1.55,0,0],[cx+1.55,0,0],'muted',1.2);
   S.arrow([cx,-1.55,0],[cx,1.55,0],'muted',1.2);
