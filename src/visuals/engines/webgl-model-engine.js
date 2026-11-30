@@ -200,8 +200,8 @@
       const parentIsWheel = node.parent && /(wheel|tire|tyre)/i.test(String(node.parent.name || ''));
       const wheelPivot = wheelLike && !parentIsWheel && !/(mesh|geometry|geo|tire|tyre)/i.test(name);
       if (wanted.has(name) ||
-          (key === 'car' && (/^wheel[_-](fl|fr|rl|rr)$/.test(name) || wheelPivot)) ||
-          (key === 'bike' && (/^(front|rear)[_-]wheel$/.test(name) || wheelPivot))) {
+          (!wanted.size && key === 'car' && (/^wheel[_-](fl|fr|rl|rr)$/.test(name) || wheelPivot)) ||
+          (!wanted.size && key === 'bike' && (/^(front|rear)[_-]wheel$/.test(name) || wheelPivot))) {
         wheels.push({ node, radius: Math.max(0.01, Number(item.wheelRadius) || 0.32) });
       }
       if (!node.isMesh) return;
