@@ -28,8 +28,8 @@ function add(id,title,hiTitle,groups){
   challengeEn+='<article class="practice-question" data-level="advanced"><h4>Q'+cn+' · JEE Advanced challenge</h4><p>'+cd.en+'</p><details><summary>Show step-by-step solution</summary><p><b>Concept / formula:</b> '+cd.formulaEn+'</p><ol>'+cd.stepsEn.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>Answer:</b> '+cd.answerEn+'</p></details></article>';
   challengeHi+='<article class="practice-question" data-level="advanced"><h4>प्रश्न '+cn+' · जेईई एडवांस्ड चुनौती</h4><p>'+cd.hi+'</p><details><summary>चरण-दर-चरण हल देखें</summary><p><b>अवधारणा / सूत्र:</b> '+cd.formulaHi+'</p><ol>'+cd.stepsHi.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p><b>उत्तर:</b> '+cd.answerHi+'</p></details></article>';
  }
- ch.sections.push({h:B('Additional 10 hardest challenge questions — '+title,'अतिरिक्त 10 कठिन चुनौती प्रश्न — '+hiTitle),body:B(challengeEn,challengeHi)});
  ch.sections.push({h:B('Complete 40-question practice bank — '+title,'40 प्रश्नों का संपूर्ण अभ्यास-संग्रह — '+hiTitle),body:B(htmlEn,htmlHi)});
+ ch.sections.push({h:B('Additional 10 hardest challenge questions — '+title,'अतिरिक्त 10 कठिन चुनौती प्रश्न — '+hiTitle),body:B(challengeEn,challengeHi)});
 }
 add('maths-sets','Sets','समुच्चय',[
 function(i){var a=2+i,b=5+i;return {en:'Let A={1,2,…,'+a+'} and B={'+(a-1)+','+a+','+(a+1)+',…,'+(a+b-2)+'}. Find A∩B.',hi:'मान लें A={1,2,…,'+a+'} और B={'+(a-1)+','+a+','+(a+1)+',…,'+(a+b-2)+'}। A∩B ज्ञात करें।',formulaEn:'Intersection contains only common elements.',formulaHi:'प्रतिच्छेद में केवल उभयनिष्ठ अवयव आते हैं।',stepsEn:['List the elements common to both sets.','The common elements are '+(a-1)+' and '+a+'.'],stepsHi:['दोनों समुच्चयों के उभयनिष्ठ अवयव लिखें।','उभयनिष्ठ अवयव '+(a-1)+' और '+a+' हैं।'],answerEn:'{'+(a-1)+','+a+'}',answerHi:'{'+(a-1)+','+a+'}'};},
