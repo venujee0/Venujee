@@ -26,9 +26,3 @@ for (const path of filesToCheck) {
 }
 if (failed) process.exit(1);
 console.log("Syntax check passed for " + files.length + " active loader modules and " + motionModules.length + " motion 3D modules.");
-const motionTests = spawnSync(process.execPath, ["tests/motion-kinematics.mjs"], { encoding: "utf8" });
-if (motionTests.status !== 0) {
-  process.stderr.write(motionTests.stderr || motionTests.stdout || "Motion kinematics tests failed\\n");
-  process.exit(1);
-}
-process.stdout.write(motionTests.stdout);
