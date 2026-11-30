@@ -435,6 +435,6 @@
     setMotion: setMotion,
     rescan: () => scan(document),
     isReady: key => !!assetFor(key),
-    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, animationClips: state.animationClips.length, activeClip: state.activeClipName } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
+    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, wheelAngles: state.wheelNodes.map(({ node }) => node.rotation.x), motionDistance: state.motionDistance, animationClips: state.animationClips.length, activeClip: state.activeClipName } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
   };
 })();
