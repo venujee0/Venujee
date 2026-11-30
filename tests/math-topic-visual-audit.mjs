@@ -73,6 +73,7 @@ const topicRows = [];
 const missingVisuals = [];
 const missingBilingual = [];
 const missing3d = [];
+const invalidSvg = [];
 const chapterSummary = [];
 
 for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
@@ -84,6 +85,12 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
     const heading = (s.h && s.h.en) || "(no English heading)";
     if (!s.h || !s.h.en || !s.h.hi) missingBilingual.push(ch.ord + ": " + heading);
     if (!s.dg || typeof DG[s.dg] !== "function") missingVisuals.push(ch.ord + ": " + heading + " [dg=" + s.dg + "]");
+    else {
+      for (const lang of ["en","hi"]) {
+        try { const svg = DG[s.dg](lang); if (typeof svg !== "string" || !svg.includes("<svg")) invalidSvg.push(ch.ord + ": " + heading + " [" + lang + "]"); }
+        catch (error) { invalidSvg.push(ch.ord + ": " + heading + " [" + lang + "] " + error.message); }
+      }
+    }
     topicRows.push({chapter:ch.ord,heading,key:s.dg});
   }
   for (const s of scenes) {
@@ -109,10 +116,11 @@ console.log(JSON.stringify({
   modelRegistryKeys:Object.keys(D3).length,
   chapterSummary,
   missingVisuals,
+  invalidSvg,
   missingBilingual,
   missing3d
 }, null, 2));
 
-if (missingVisuals.length || missingBilingual.length || missing3d.length) {
+if (missingVisuals.length || invalidSvg.length || missingBilingual.length || missing3d.length) {
   process.exitCode = 1;
 }
