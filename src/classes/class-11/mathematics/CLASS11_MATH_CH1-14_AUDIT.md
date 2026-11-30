@@ -71,7 +71,7 @@ External diagrams were used as reference material, not copied into the site.
 - Added 10 additional advanced challenge questions to each of Chapters 1–14 (140 additional prompts; 700 new prompts across the 40-question banks plus these 10-question sets). The additional items have bilingual prompts, formula cues, worked steps and answers. They are original parameterized practice variants based on the chapter's advanced problem pattern; they are not claimed to be copied official JEE/CBSE/ISC past-paper questions.
 - Added a five-link chapter navigation strip to Class 11 Mathematics chapter openers only: Notes, Examples, Diagrams, Graphs and Practice. Links resolve to the corresponding in-book page/section; the Practice link prioritizes the added advanced challenge section. The shared renderer is explicitly scoped so Class 12 and other subjects do not receive these tabs.
 - Added responsive tab styling for mobile screens.
-- Reworked the topic visual atlas so it selects a diagram family using the topic heading and chapter context. Unmatched topics no longer receive a generic, potentially unrelated graph. This avoids false visual matches; a full review of every real topic heading is still needed to identify any relevant topics that need an additional specific visual.
+- Reworked the topic visual atlas to select topic-specific diagrams. The later one-by-one audit below supersedes the earlier representative-title pass.
 - Trigonometric fallback graphs now use sampled sine/cosine curves and split tangent branches at the vertical asymptotes, with radian/π labels.
 - Chapter 11 3D activation now attaches only the matching registered model (coordinate space, direction vector, section formula, skew-line distance, or plane). Unmatched/review topics no longer receive the same generic 3D scene. The six registered model IDs were checked against the model registry.
 
@@ -79,6 +79,57 @@ External diagrams were used as reference material, not copied into the site.
 - Parsed the modified JavaScript modules successfully.
 - Executed the practice-bank generator in a mock chapter registry: all 14 chapters generated 40 base questions plus 10 additional challenge questions (700 total); each additional set contained 10 distinct prompts with worked-step and answer blocks; no undefined, NaN or Infinity tokens were found.
 - Independently recalculated the mathematical answers for all 140 additional challenge items (sets inclusion–exclusion, function composition, trigonometric identity values, De Moivre powers, linear-programming vertices, circular permutations, binomial coefficients, AM–GM, triangle centres, hyperbola parameters, skew-line distance, stationary points, coefficient of variation and Bayes' theorem): 140/140 matched.
-- Executed the visual atlas against representative topic titles from all 14 chapters. Relevant titles received chapter/topic-matched visuals; “Common mistakes” topics were intentionally left without a graph.
+- The representative-title visual test was superseded by the complete one-by-one audit recorded below.
 - Executed the chapter-opener renderer with a mock chapter and verified all five tabs render with valid in-book page hashes.
 - These are targeted runtime checks, not a full live browser or Android visual test. The repository's earlier Physics motion-kinematics test failure remains outside the Mathematics scope and has not been represented as fixed.
+
+## VenuJEE one-by-one visual audit — 30 Nov 2026
+
+### Actual topic-section count
+The loader contains 202 Mathematics topic JavaScript modules. The four advanced modules in Chapters 2–5 each expand into three separate content sections rather than one, adding eight sections; the Chapter 6 complete-topic pack contributes formulas/examples rather than another section. The actual count is therefore **209 topic sections across Chapters 1–14**.
+
+| Chapter | Actual sections | Topic-specific 2D visuals | Distinct visual outputs |
+|---|---:|---:|---:|
+| 1 Sets | 23 | 23 | 23 |
+| 2 Relations and Functions | 15 | 15 | 15 |
+| 3 Trigonometric Functions | 19 | 19 | 19 |
+| 4 Complex Numbers and Quadratic Equations | 17 | 17 | 17 |
+| 5 Linear Inequalities | 15 | 15 | 15 |
+| 6 Permutations and Combinations | 9 | 9 | 9 |
+| 7 Binomial Theorem | 10 | 10 | 10 |
+| 8 Sequences and Series | 14 | 14 | 14 |
+| 9 Straight Lines | 12 | 12 | 12 |
+| 10 Conic Sections | 13 | 13 | 13 |
+| 11 3D Geometry | 14 | 14 | 14 |
+| 12 Limits and Derivatives | 16 | 16 | 16 |
+| 13 Statistics | 15 | 15 | 15 |
+| 14 Probability | 17 | 17 | 17 |
+| **Total** | **209** | **209** | **209** |
+
+### Visual corrections made
+- Replaced the broad topic-family fallback with exact topic-to-diagram mappings for Chapters 1–5.
+- Added separate diagrams for each advanced subtopic in the multi-section files: equivalence relations, bijections, piecewise/modulus/signum graphs; six trig graphs, general solutions and product/sum identities; complex argument/locus/root topics; quadratic/rational/modulus and unbounded inequality regions.
+- Added dedicated visuals for all Chapter 6–8 topics, including factorials, repeated arrangements, middle terms, constant terms, AP sums, infinite GP, AM–GM, Fibonacci recurrence and growth/decay.
+- Split the Chapter 9 distance, midpoint/section, point-line distance, perpendicular-foot and mixed JEE visuals so they no longer reuse the same diagram.
+- Added topic-specific conic, 3D coordinate, derivative, statistics and probability diagrams for every section.
+- Added a separate practice-workflow diagram to Chapter 6's practice exercise.
+- Repaired the Chapter 1 feasibility-bounds SVG that previously emitted an invalid undefined value.
+- Kept the six-function standard-angle values as a bilingual table rather than forcing it into an inaccurate graph.
+
+### Targeted rendering tests
+- Executed the atlas against all 209 actual section headings, including non-numbered advanced subtopics.
+- Verified **209/209 sections receive a distinct diagram key and distinct rendered visual body**.
+- Rendered English and Hindi variants for every section: **418 language variants**.
+- No duplicate visual bodies within the audited set.
+- No missing diagrams, missing renderer functions, undefined, NaN, or Infinity output.
+- All 202 topic-module JavaScript files had passed syntax parsing during the file-by-file inspection; modified atlas, visuals, activator and model modules were parsed again after changes.
+
+### 3D model tests
+- 3D is used where spatial/conic/set models add learning value, not forced onto every algebra topic.
+- Chapter 1 Sets: 9 registered 3D model files loaded; all model frames executed in English and Hindi.
+- Chapter 11 3D Geometry: 14 topics now map to 14 distinct 3D scenes; all 14 frames executed in English and Hindi.
+- Conic double-cone scene was also frame-tested in both languages.
+- Total unique 3D model scenes frame-tested: 24.
+
+### Remaining QA limitation
+These are source-level and controlled runtime-renderer checks. They do not replace a full live-browser screenshot review or testing on a physical Android device. Those visual/device checks remain separate and are not claimed as completed.
