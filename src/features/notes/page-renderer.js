@@ -56,18 +56,22 @@ function tlRow(href,tn,tag,title,pg,ck,subj){
 
 function openerBody(bk,p){
   var rec=bk.info[p.ci], c=rec.c, alt=lang==='en'?'hi':'en', cls=bk.base;
-  var firstSection=rec.c.sections[0]||null;
-  var diagramSection=rec.c.sections.filter(function(s){return !!(s.dg||s.d3)})[0]||firstSection;
-  var graphSection=rec.c.sections.filter(function(s){return /graph|plot|curve|function|trigonometric|parabola|ellipse|hyperbola|histogram|frequency polygon|ogive/i.test((s.h&&s.h.en)||'')})[0]||diagramSection;
-  var practiceSection=rec.c.sections.filter(function(s){return /additional 10 hardest challenge|अतिरिक्त 10 कठिन चुनौती प्रश्न/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0]||rec.c.sections.filter(function(s){return /complete 40-question practice bank|40 प्रश्नों का संपूर्ण अभ्यास-संग्रह/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0]||rec.c.sections.filter(function(s){return /practice bank|practice exercise|अभ्यास-संग्रह|अभ्यास प्रश्न/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0];
-  var tabItems=[
-    {en:'Notes',hi:'नोट्स',href:numHref(cls,rec.rev)},
-    {en:'Examples',hi:'उदाहरण',href:rec.ex.length?numHref(cls,rec.ex[0]):numHref(cls,rec.fx)},
-    {en:'Diagrams',hi:'आरेख',href:diagramSection?numHref(cls,rec.secs[rec.c.sections.indexOf(diagramSection)].num):numHref(cls,rec.fx)},
-    {en:'Graphs',hi:'ग्राफ',href:graphSection?numHref(cls,rec.secs[rec.c.sections.indexOf(graphSection)].num):numHref(cls,rec.fx)},
-    {en:'Practice',hi:'अभ्यास',href:practiceSection?numHref(cls,rec.secs[rec.c.sections.indexOf(practiceSection)].num):numHref(cls,rec.fx)}
-  ];
-  var tabs='<nav class="chapter-tabs" aria-label="'+(lang==='hi'?'अध्याय अनुभाग':'Chapter sections')+'">'+tabItems.map(function(x){return '<a class="btn" href="'+x.href+'">'+(lang==='hi'?x.hi:x.en)+'</a>';}).join('')+'</nav>';
+  var tabs='';
+  /* Scope the new section tabs to Class 11 Mathematics only; leave Class 12 and other subjects unchanged. */
+  if(rec.c.cls===11&&rec.c.subject==='maths'){
+    var firstSection=rec.c.sections[0]||null;
+    var diagramSection=rec.c.sections.filter(function(s){return !!(s.dg||s.d3)})[0]||firstSection;
+    var graphSection=rec.c.sections.filter(function(s){return /graph|plot|curve|function|trigonometric|parabola|ellipse|hyperbola|histogram|frequency polygon|ogive/i.test((s.h&&s.h.en)||'')})[0]||diagramSection;
+    var practiceSection=rec.c.sections.filter(function(s){return /additional 10 hardest challenge|अतिरिक्त 10 कठिन चुनौती प्रश्न/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0]||rec.c.sections.filter(function(s){return /complete 40-question practice bank|40 प्रश्नों का संपूर्ण अभ्यास-संग्रह/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0]||rec.c.sections.filter(function(s){return /practice bank|practice exercise|अभ्यास-संग्रह|अभ्यास प्रश्न/i.test((s.h&&s.h.en||'')+' '+(s.h&&s.h.hi||''))})[0];
+    var tabItems=[
+      {en:'Notes',hi:'नोट्स',href:numHref(cls,rec.rev)},
+      {en:'Examples',hi:'उदाहरण',href:rec.ex.length?numHref(cls,rec.ex[0]):numHref(cls,rec.fx)},
+      {en:'Diagrams',hi:'आरेख',href:diagramSection?numHref(cls,rec.secs[rec.c.sections.indexOf(diagramSection)].num):numHref(cls,rec.fx)},
+      {en:'Graphs',hi:'ग्राफ',href:graphSection?numHref(cls,rec.secs[rec.c.sections.indexOf(graphSection)].num):numHref(cls,rec.fx)},
+      {en:'Practice',hi:'अभ्यास',href:practiceSection?numHref(cls,rec.secs[rec.c.sections.indexOf(practiceSection)].num):numHref(cls,rec.fx)}
+    ];
+    tabs='<nav class="chapter-tabs" aria-label="'+(lang==='hi'?'अध्याय अनुभाग':'Chapter sections')+'">'+tabItems.map(function(x){return '<a class="btn" href="'+x.href+'">'+(lang==='hi'?x.hi:x.en)+'</a>';}).join('')+'</nav>';
+  }
   var rows=rec.secs.map(function(s){return tlRow(numHref(cls,s.num),'','',t(s.h),s.num)}).join('')
     +tlRow(numHref(cls,rec.fx),'','',t(U.formulaPage),rec.fx)
     +tlRow(numHref(cls,rec.ex[0]),'','',t(U.examples),rec.ex[0]+(rec.ex.length>1?'–'+rec.ex[rec.ex.length-1]:''))
