@@ -554,68 +554,6 @@
     raf = requestAnimationFrame(frame);
   }
 
-  function buildProceduralMan(state, item) {
-    const root = new THREE.Group();
-    root.name = 'VenuJEE_Procedural_Man';
-    const skin = new THREE.MeshStandardMaterial({ color: 0xc98f68, roughness: 0.82 });
-    const shirt = new THREE.MeshStandardMaterial({ color: 0x2563a6, roughness: 0.88 });
-    const trousers = new THREE.MeshStandardMaterial({ color: 0x263445, roughness: 0.9 });
-    const shoes = new THREE.MeshStandardMaterial({ color: 0x171d25, roughness: 0.95 });
-    const hair = new THREE.MeshStandardMaterial({ color: 0x211b18, roughness: 1 });
-    const white = new THREE.MeshStandardMaterial({ color: 0xf4f2e9, roughness: 0.7 });
-    function capsule(parent, material, radius, length, y) {
-      const mesh = new THREE.Mesh(new THREE.CapsuleGeometry(radius, length, 4, 8), material);
-      mesh.position.y = y;
-      mesh.castShadow = true; mesh.receiveShadow = true; parent.add(mesh); return mesh;
-    }
-    capsule(root, trousers, 0.24, 0.34, 1.02);
-    capsule(root, shirt, 0.29, 0.42, 1.48);
-    const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.085,0.09,0.16,12),skin);
-    neck.position.set(0,1.84,0);root.add(neck);
-    const head = new THREE.Mesh(new THREE.SphereGeometry(0.17,20,16),skin);
-    head.position.set(0,2.04,0.015);head.scale.set(0.9,1.12,0.92);head.castShadow=true;root.add(head);
-    const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.174,18,12,0,Math.PI*2,0,Math.PI*0.48),hair);
-    hairCap.position.set(0,2.095,-0.005);hairCap.castShadow=true;root.add(hairCap);
-    const nose = new THREE.Mesh(new THREE.SphereGeometry(0.035,10,8),skin);
-    nose.position.set(0,2.035,0.17);nose.scale.set(0.72,0.8,1);root.add(nose);
-    [-1,1].forEach(side=>{
-      const eye = new THREE.Mesh(new THREE.SphereGeometry(0.018,8,8),white);
-      eye.position.set(side*0.064,2.07,0.15);root.add(eye);
-    });
-    const joints=[];
-    [-1,1].forEach(side=>{
-      const leg=new THREE.Group();leg.position.set(side*0.135,0.91,0);root.add(leg);
-      capsule(leg,trousers,0.105,0.55,-0.30);
-      const foot=new THREE.Mesh(new THREE.BoxGeometry(0.17,0.10,0.29),shoes);
-      foot.position.set(0,-0.67,0.075);foot.castShadow=true;leg.add(foot);
-      joints.push({node:leg,role:'leg',side,baseX:0,baseZ:0});
-      const arm=new THREE.Group();arm.position.set(side*0.34,1.69,0);root.add(arm);
-      capsule(arm,shirt,0.095,0.34,-0.23);
-      const forearm=new THREE.Group();forearm.position.set(0,-0.43,0);arm.add(forearm);
-      capsule(forearm,skin,0.072,0.34,-0.20);
-      const hand=new THREE.Mesh(new THREE.SphereGeometry(0.075,10,8),skin);
-      hand.position.set(0,-0.43,0);forearm.add(hand);
-      joints.push({node:arm,role:'arm',side,baseX:0,baseZ:0});
-      joints.push({node:forearm,role:'arm',side,baseX:0,baseZ:0});
-    });
-    root.traverse(node=>{if(node.isMesh){node.castShadow=true;node.receiveShadow=true;}});
-    state.rigBones=joints;
-    state.animationClips=[];
-    state.mixer=null;
-    state.activeAction=null;
-    state.activeClipName='procedural';
-    state.proceduralGait='idle';
-    state.model=root;
-    state.scene.add(root);
-    fitModel(state,root,{displayHeight:2.25});
-    state.wheelNodes=[];
-    state.motionOrigin=root.position.clone();
-    state.motionOriginRotationY=root.rotation.y;
-    root.userData.userAssetFormat='procedural-fallback';
-    root.userData.fallbackReason='User FBX could not be parsed by the browser FBXLoader';
-    return root;
-  }
-
   async function loadModel(container, key) {
     const item = assetFor(key);
     if (!item) return false;
@@ -704,22 +642,8 @@
       return loaded;
     } catch (error) {
       console.warn('[VenuJEE 3D] User model load failed:', key, error);
-      if (state && key === 'man' && container.isConnected && state.objectKey === key) {
-        try {
-          buildProceduralMan(state,item);
-          state.modelState='loaded';
-          state.motionDistance=0;state.motionSpeed=0;state.motionAcceleration=0;
-          container.dataset.modelState='loaded';container.dataset.modelKey=key;
-          container.dataset.modelFallback='procedural';
-          container.dataset.modelError=String(error && error.message || error);
-          state.host.dataset.modelState='loaded';
-          state.statusNode.hidden=true;state.statusNode.textContent='';
-          resizeState(state);startLoop();
-          state.loadPromise=null;
-          return true;
-        } catch(fallbackError) {
-          console.warn('[VenuJEE 3D] Procedural man fallback failed:',fallbackError);
-        }
+      if (key === 'man') {
+        console.warn('[VenuJEE 3D] Original supplied Man FBX is not supported by the active loader. No substitute character will be displayed.', error);
       }
       if (state) {
         state.loadPromise = null;
