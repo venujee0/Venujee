@@ -1,0 +1,65 @@
+# Class XI Mathematics Chapters 1–14 — content and visual QA update
+
+## Scope and safety
+- Scope: Mathematics Chapters 1–14 only.
+- Class XII, Mock Test content, Physics motion assets, and Chemistry chapters were not edited by this update.
+- All added practice questions are newly authored, syllabus-aligned problems. They are not copied and are not represented as official past-paper questions.
+
+## Additions
+- 40 additional questions in every chapter (560 total).
+  - Q1–10: NCERT-style foundation
+  - Q11–20: CBSE / ISC-style practice
+  - Q21–30: JEE Main-style
+  - Q31–40: challenging JEE Advanced-style original problems
+- Every added question has a bilingual prompt, a formula/concept cue, calculation steps, and an answer.
+- 14 additional bilingual worked-example sections, one per chapter.
+- 131 formula-sheet entries across the 14 chapter formula sheets; displayed through the theme-aware formula-box component.
+- Nine NCERT/CBSE/JEE gap-closure sections:
+  - Ch 2: rational, exponential and logarithmic functions
+  - Ch 3: sum-to-product and triple-angle identities
+  - Ch 4: Fundamental Theorem of Algebra and root interpretation
+  - Ch 7: binomial theorem proof by coefficient selection
+  - Ch 9: centroid, orthocentre and circumcentre
+  - Ch 10: degenerate conics
+  - Ch 12: implicit differentiation, monotonicity, local maxima and minima
+- Six new interactive 3D model scenes:
+  - Ch 11: coordinate axes/planes/projections, direction vector, section formula, skew lines, and a plane with normal vector
+  - Ch 10: double cone with a correctly modelled horizontal circular section
+- A topic-visual atlas attaches a chapter-appropriate 2D diagram to numbered topic sections when no valid topic diagram is already registered.
+- Additional diagram corrections:
+  - Ch 10 parabola diagram now shows a right-opening parabola, its vertex, focus and directrix consistently.
+  - Ch 10 hyperbola branches and asymptotes redrawn.
+  - Ch 11 octant diagram now labels all eight sign combinations.
+  - Ch 3 trigonometric plots use sampled function curves, radians, π tick labels, and vertical asymptotes; the six-function 0°–360° table was checked against standard values.
+
+## ISC/CISCE extensions
+The supplementary sections add the ISC-specific material that does not sit neatly inside the NCERT 14-chapter sequence:
+- Mathematical reasoning and logical connectives
+- Signum and greatest-integer functions
+- Half-angle identities
+- Square roots of complex numbers and cube roots of unity
+- Quadratic/rational inequalities by sign intervals
+- Restricted permutations and digit formation
+- Special sums of natural numbers
+- Shifting the origin, line families, parallel-line distance and angle bisectors
+- Circle forms and focal properties of conics
+- Exponential/logarithmic limits, trigonometric derivatives and rates of change
+- Combined mean/variance, quartiles, correlation, index numbers and moving averages
+- Axiomatic probability
+
+## External reference approach
+Graphs were authored as VenuJEE SVGs/models after checking mathematical conventions against:
+- NCERT Class XI Mathematics chapter material
+- CBSE Class XI Mathematics syllabus
+- NTA JEE Main syllabus and JEE Advanced syllabus
+- CISCE/ISC Mathematics Class XI syllabus
+- Desmos graphing documentation for radians, π-axis labels, trigonometric functions and function plots
+- GeoGebra 3D documentation and conic-section references for plane/cone intersections and 3D geometry
+
+External diagrams were used as reference material, not copied into the site.
+
+## Validation status
+- The eight new JavaScript modules were parsed and executed in a controlled mock chapter registry.
+- Runtime check generated exactly 40 distinct question prompts in each of the 14 chapter banks: 560 total; no undefined, NaN, or Infinity tokens were found in the generated question HTML.
+- The formula, worked-example, syllabus-extension, visual-atlas and 3D model scripts passed targeted syntax/runtime checks.
+- The full GitHub validation workflow and live Android/browser visual testing must still be treated separately. The repository's existing Physics motion-kinematics test has previously failed at tests/motion-kinematics.mjs:14 with 0 !== 4; that test is outside this Mathematics change. Do not treat a passed JS syntax step as proof of full browser correctness.
