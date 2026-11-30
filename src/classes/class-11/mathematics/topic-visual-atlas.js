@@ -44,6 +44,7 @@ function boxplot(){return '<path d="M80 165H610" stroke="#334155" stroke-width="
 function scatter(){return '<path d="M70 265H610M90 290V35" stroke="#334155" stroke-width="2"/><g fill="#2563eb"><circle cx="130" cy="245" r="6"/><circle cx="190" cy="225" r="6"/><circle cx="250" cy="185" r="6"/><circle cx="310" cy="175" r="6"/><circle cx="370" cy="135" r="6"/><circle cx="430" cy="105" r="6"/><circle cx="500" cy="70" r="6"/></g><path d="M110 255L530 55" stroke="#059669" stroke-width="3"/><text x="520" y="35">positive correlation</text>';}
 
 function authoredKey(ch,t){
+ t=String(t||'').toLowerCase();
  if(ch===1){
   if(/what is a set|set definition/.test(t))return 'math1_definition';
   if(/standard sets/.test(t))return 'math1_number_sets';
@@ -138,6 +139,7 @@ function authoredKey(ch,t){
  return null;
 }
 function topicSpecific(ch,t,index){
+ t=String(t||'').toLowerCase();
  var panel=function(label,formula){return '<rect x="90" y="55" width="500" height="220" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/><text x="340" y="115" text-anchor="middle" font-size="24">'+label+'</text><path d="M160 145H520" stroke="#64748b" stroke-width="2"/><text x="340" y="210" text-anchor="middle" font-size="22">'+formula+'</text>';};
  if(ch===6){
   if(/factorial/.test(t))return '<g fill="#dbeafe" stroke="#2563eb" stroke-width="2"><rect x="95" y="65" width="85" height="70" rx="9"/><rect x="205" y="65" width="85" height="70" rx="9"/><rect x="315" y="65" width="85" height="70" rx="9"/><rect x="425" y="65" width="85" height="70" rx="9"/></g><g font-size="22" text-anchor="middle"><text x="137" y="108">4!</text><text x="247" y="108">4×3!</text><text x="357" y="108">4×3×2!</text><text x="467" y="108">24</text></g><text x="340" y="220" text-anchor="middle" font-size="23">n! = n(n−1)…2·1</text>';
