@@ -303,23 +303,23 @@ out+='</div>';return out;};DG.math3_sixgraphs=DG.math3_six_functions;
 'use strict';
 var DG=window.VENU_DG;
 var rows=[
-['0°','0','0','1','0','अपरिभाषित','1','अपरिभाषित'],
+['0°','0','0','1','0','undefined','1','undefined'],
 ['30°','π/6','1/2','√3/2','1/√3','√3','2/√3','2'],
 ['45°','π/4','1/√2','1/√2','1','1','√2','√2'],
 ['60°','π/3','√3/2','1/2','√3','1/√3','2','2/√3'],
-['90°','π/2','1','0','अपरिभाषित','0','अपरिभाषित','1'],
+['90°','π/2','1','0','undefined','0','undefined','1'],
 ['120°','2π/3','√3/2','−1/2','−√3','−1/√3','−2','2/√3'],
 ['135°','3π/4','1/√2','−1/√2','−1','−1','−√2','√2'],
 ['150°','5π/6','1/2','−√3/2','−1/√3','−√3','−2/√3','2'],
-['180°','π','0','−1','0','अपरिभाषित','−1','अपरिभाषित'],
+['180°','π','0','−1','0','undefined','−1','undefined'],
 ['210°','7π/6','−1/2','−√3/2','1/√3','√3','−2/√3','−2'],
 ['225°','5π/4','−1/√2','−1/√2','1','1','−√2','−√2'],
 ['240°','4π/3','−√3/2','−1/2','√3','1/√3','−2','−2/√3'],
-['270°','3π/2','−1','0','अपरिभाषित','0','अपरिभाषित','−1'],
+['270°','3π/2','−1','0','undefined','0','undefined','−1'],
 ['300°','5π/3','−√3/2','1/2','−√3','−1/√3','2','−2/√3'],
 ['315°','7π/4','−1/√2','1/√2','−1','−1','√2','−√2'],
 ['330°','11π/6','−1/2','√3/2','−1/√3','−√3','2/√3','−2'],
-['360°','2π','0','1','0','अपरिभाषित','1','अपरिभाषित']
+['360°','2π','0','1','0','undefined','1','undefined']
 ];
 
 /* Mobile-readable table: scroll horizontally rather than shrinking eight columns to illegible text. */
@@ -330,15 +330,15 @@ DG.math3_standard_values=function(lang){
  ['स्पर्शज्या θ','','tan θ'],['कोटिस्पर्शज्या θ','','cot θ'],
  ['छेदज्या θ','','sec θ'],['कोटिछेदज्या θ','','cosec θ']
  ]:[
- ['Angle','कोण',''],['Radians','रेडियन',''],
- ['Sine','ज्या','sin θ'],['Cosine','कोज्या','cos θ'],
- ['Tangent','स्पर्शज्या','tan θ'],['Cotangent','कोटिस्पर्शज्या','cot θ'],
- ['Secant','छेदज्या','sec θ'],['Cosecant','कोटिछेदज्या','cosec θ']
+ ['Angle','',''],['Radians','',''],
+ ['Sine','','sin θ'],['Cosine','','cos θ'],
+ ['Tangent','','tan θ'],['Cotangent','','cot θ'],
+ ['Secant','','sec θ'],['Cosecant','','cosec θ']
  ];
  var out='<div class="trig-values-scroll" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch"><table style="border-collapse:collapse;min-width:900px;width:100%;font-size:13px;text-align:center"><thead><tr style="background:#dbeafe">';
  headers.forEach(function(v){out+='<th style="padding:9px 7px;border:1px solid #cbd5e1;white-space:nowrap"><span style="display:block;font-weight:700">'+v[0]+'</span><span style="display:block;font-size:11px;font-weight:400">'+v[1]+'</span>'+(v[2]?'<span style="display:block;font-weight:700">'+v[2]+'</span>':'')+'</th>';});
  out+='</tr></thead><tbody>';
- rows.forEach(function(row,r){out+='<tr style="background:'+(r%2?'#f8fafc':'#eff6ff')+'">';row.forEach(function(v){var m=String(v).match(/^(.+?)\/(.+)$/);var cell=m?'<span class="fr"><span>'+m[1]+'</span><span>'+m[2]+'</span></span>':v;out+='<td style="padding:7px 6px;border:1px solid #cbd5e1;white-space:nowrap">'+cell+'</td>';});out+='</tr>';});
+ rows.forEach(function(row,r){out+='<tr style="background:'+(r%2?'#f8fafc':'#eff6ff')+'">';row.forEach(function(v){var value=v==='undefined'?(h?'अपरिभाषित (एकपक्षीय सीमाएँ ±∞)':'Undefined (one-sided limits ±∞)'):v;var m=String(value).match(/^(.+?)\/(.+)$/);var cell=m?'<span class="fr"><span>'+m[1]+'</span><span>'+m[2]+'</span></span>':value;out+='<td style="padding:7px 6px;border:1px solid #cbd5e1;white-space:nowrap">'+cell+'</td>';});out+='</tr>';});
  out+='</tbody></table></div><p style="font-size:12px;text-align:center">'+(h?'अपरिभाषित मान वहाँ हैं जहाँ संबंधित हर शून्य होता है। मोबाइल पर पूरी सारणी देखने के लिए दाएँ-बाएँ खिसकाएँ।':'Undefined values occur where the corresponding denominator is zero. Scroll horizontally to view all columns on mobile.')+'</p>';
  return out;
 };
