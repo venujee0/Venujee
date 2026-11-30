@@ -270,12 +270,16 @@ try {
     const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
     if (maths.length !== 14) return false;
     const trig = maths.find(c => c.ord === 3);
-    if (!trig || !trig.sections.some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll"))) return false;
+    return !!(trig && trig.sections.some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll")));
+  }, { timeout: 60000 });
+  // Wait separately for the later-loaded challenge-bank modules; the content loader is sequential.
+  await page.waitForFunction(() => {
+    const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
+    if (maths.length !== 14) return false;
     return maths.every(c => {
-      const titles = (c.sections || []).map(s => (s.h && s.h.en) || "");
-      const primary = titles.some(h => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set/i.test(h));
-      const secondary = c.ord === 9 || c.ord === 10 || titles.some(h => /Additional original JEE Advanced challenge set/i.test(h));
-      return primary && secondary;
+      const bodies = (c.sections || []).map(s => (s.body && s.body.en) || "");
+      const html = bodies.join("");
+      return (html.match(/class="practice-question" data-level="advanced"/g) || []).length >= 10;
     });
   }, { timeout: 60000 });
   const mathsAudit = await page.evaluate(() => {
