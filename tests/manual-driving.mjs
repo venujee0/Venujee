@@ -25,6 +25,7 @@ car.brake = true;
 for (let i = 0; i < 20; i++) stepDrive(car, 0.05);
 assert.ok(car.speed < forwardSpeed, "brake must reduce forward speed");
 assert.ok(car.acceleration <= 0, "braking forward motion has negative acceleration");
+assert.ok(car.speed >= 0, "braking must stop forward motion without accidentally reversing");
 assert.ok(car.distance >= Math.abs(car.displacement), "total distance cannot be smaller than displacement magnitude");
 
 const reverse = fresh();
