@@ -26,6 +26,7 @@
   - Ch 11: coordinate axes/planes/projections, direction vector, section formula, skew lines, and a plane with normal vector
   - Ch 10: double cone with a correctly modelled horizontal circular section
 - A topic-visual atlas attaches a chapter-appropriate 2D diagram to numbered topic sections when no valid topic diagram is already registered.
+- Every numbered topic section receives an expandable bilingual solve-guide with a step sequence and a chapter-specific common-mistake warning; selected topics also get a keyword-specific solving tip.
 - Additional diagram corrections:
   - Ch 10 parabola diagram now shows a right-opening parabola, its vertex, focus and directrix consistently.
   - Ch 10 hyperbola branches and asymptotes redrawn.
@@ -59,7 +60,7 @@ Graphs were authored as VenuJEE SVGs/models after checking mathematical conventi
 External diagrams were used as reference material, not copied into the site.
 
 ## Validation status
-- The eight new JavaScript modules were parsed and executed in a controlled mock chapter registry.
+- The nine new JavaScript modules were parsed and executed in a controlled mock chapter registry.
 - Runtime check generated exactly 40 distinct question prompts in each of the 14 chapter banks: 560 total; no undefined, NaN, or Infinity tokens were found in the generated question HTML.
 - The formula, worked-example, syllabus-extension, visual-atlas and 3D model scripts passed targeted syntax/runtime checks.
 - The full GitHub validation workflow and live Android/browser visual testing must still be treated separately. The repository's existing Physics motion-kinematics test has previously failed at tests/motion-kinematics.mjs:14 with 0 !== 4; that test is outside this Mathematics change. Do not treat a passed JS syntax step as proof of full browser correctness.
