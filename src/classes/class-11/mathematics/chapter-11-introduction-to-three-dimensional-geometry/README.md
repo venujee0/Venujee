@@ -1,7 +1,9 @@
 # Class 11 Mathematics — Chapter 11
 
-**Content pack added:** 11 topic modules; 12 formula entries; 8 worked examples; 12 practice questions with answers; 5 isometric/2D explanatory diagrams. Covers coordinate planes and octants, projections, distance, section formula, centroid, direction ratios/cosines and angles. These are labelled 2D schematics, not interactive 3D models.
+**Content pack:** 14 topic modules; 17 formula entries; 8 worked examples; 14 bilingual practice questions with answers; 6 labelled isometric/2D schematics. Includes axes/planes, octants, projections, distance, section and centroid, direction ratios/cosines, angle, line equations, skew-line shortest distance and planes. CBSE 2026–27 summative core includes axes/planes, coordinates and distance; section formula is listed as formative-only. JEE material extends to line/plane/skew-line problems. Schematics are not interactive 3D models.
 
-**Structure:** topic modules, formulas, worked examples, exercises and topic-specific diagrams are kept in this chapter folder and registered in the Class 11 content loader.
+**Structure:** Topic modules, formula bank, worked examples, exercises and labelled diagrams are stored separately in this chapter folder and registered in the Class 11 content loader.
 
-**Scope note:** JEE-style questions in this pack are original practice questions unless explicitly identified as official previous-year questions. Verify the final exam mapping against the latest official syllabus before marking syllabus coverage complete. Browser rendering and mobile visual QA are still required before academic sign-off.
+**Syllabus mapping:** The chapter distinguishes CBSE 2026–27 summative topics, CBSE formative-only topics and JEE Main/Advanced extensions. JEE-style practice questions here are original practice patterns, not year-labelled official previous-year questions.
+
+**QA status:** Repository syntax and build checks are still required; this README does not claim completed browser or mobile visual testing.
