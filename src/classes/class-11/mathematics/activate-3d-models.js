@@ -11,8 +11,6 @@ if(c3){
 }
 var c10=chapter('maths-conic-sections');
 if(c10){
- c10.sections.forEach(function(s){
-  if(/conic|circle|parabola|ellipse|hyperbola|cone/i.test(s.h.en))s.d3='conicsections';
- });
+ if(c10.sections.length)c10.sections[0].d3='conicsections';
 }
 })();
