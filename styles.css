@@ -483,6 +483,9 @@ svg text{font-family:inherit}
 .d3drive-mode>div{display:flex;gap:7px;flex-wrap:wrap}
 .d3drive-mode button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .d3drive-ui{display:block}
+/* In manual mode, put the two pedals first, immediately after the WebGL viewport. */
+.d3drive-ui{order:1}
+.d3drive-mode{order:2}
 .d3[data-drive-mode="manual"] .d3time{display:none}
 .d3[data-drive-mode="manual"] .d3bar [data-d3a="play"]{display:none}
 .d3drive-readings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
