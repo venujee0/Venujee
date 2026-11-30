@@ -70,9 +70,9 @@ if (mathChapters.length !== 14) {
 const straightLines = mathChapters.find((c) => c.ord === 9);
 const conics = mathChapters.find((c) => c.ord === 10);
 const requiredGeometryTopics = [
-  { chapter:straightLines, heading:/9\\.13 Centroid, orthocentre, circumcentre and incentre/i, key:"line_triangle_centres", labels:["Euler line","एउलर रेखा"] },
-  { chapter:conics, heading:/10\\.20 Parametric equation of a circle/i, key:"circle_parametric", labels:["tangent","स्पर्शरेखा"] },
-  { chapter:conics, heading:/10\\.21 Intersection of two circles/i, key:"circle_circle_intersections", labels:["radical axis","मूलाक्ष"] }
+  { chapter:straightLines, heading:/9\.13 Centroid, orthocentre, circumcentre and incentre/i, key:"line_triangle_centres", labels:["Euler line","एउलर रेखा"] },
+  { chapter:conics, heading:/10\.20 Parametric equation of a circle/i, key:"circle_parametric", labels:["tangent","स्पर्शरेखा"] },
+  { chapter:conics, heading:/10\.21 Intersection of two circles/i, key:"circle_circle_intersections", labels:["radical axis","मूलाक्ष"] }
 ];
 for (const item of requiredGeometryTopics) {
   const section = (item.chapter.sections || []).find((s) => item.heading.test((s.h && s.h.en) || ""));
