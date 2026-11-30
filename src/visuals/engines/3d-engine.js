@@ -22,23 +22,46 @@ var D3R=window.VENU_D3R;
 
   function createEngineAudio(m){
     var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;
-    try{var ac=new AC(),osc=ac.createOscillator(),harm=ac.createOscillator(),filter=ac.createBiquadFilter(),gain=ac.createGain(),mix=ac.createGain();
-      osc.type='sawtooth';harm.type='triangle';filter.type='lowpass';filter.frequency.value=520;gain.gain.value=0;mix.gain.value=0.22;
-      osc.connect(filter);harm.connect(filter);filter.connect(gain);gain.connect(mix);mix.connect(ac.destination);
-      osc.frequency.value=42;harm.frequency.value=84;osc.start();harm.start();
-      return {ctx:ac,osc:osc,harm:harm,filter:filter,gain:gain,mix:mix};
+    try{
+      var ac=new AC(),master=ac.createGain(),compressor=ac.createDynamicsCompressor();
+      var low=ac.createOscillator(),mid=ac.createOscillator(),high=ac.createOscillator();
+      var pulse=ac.createOscillator(),pulseGain=ac.createGain(),body=ac.createBiquadFilter();
+      var rasp=ac.createBiquadFilter(),raspGain=ac.createGain(),noise=ac.createBufferSource(),noiseGain=ac.createGain();
+      var length=ac.sampleRate*2,buffer=ac.createBuffer(1,length,ac.sampleRate),data=buffer.getChannelData(0);
+      for(var i=0;i<length;i++)data[i]=(Math.random()*2-1)*0.42;
+      noise.buffer=buffer;noise.loop=true;
+      low.type='sawtooth';mid.type='triangle';high.type='sawtooth';pulse.type='square';
+      body.type='lowpass';body.frequency.value=1050;body.Q.value=0.7;
+      rasp.type='bandpass';rasp.frequency.value=850;rasp.Q.value=0.65;
+      pulseGain.gain.value=0.24;raspGain.gain.value=0.025;noiseGain.gain.value=0.018;
+      low.connect(body);mid.connect(body);high.connect(body);body.connect(pulseGain);pulseGain.connect(master);
+      pulse.connect(pulseGain.gain);
+      noise.connect(rasp);rasp.connect(noiseGain);noiseGain.connect(master);
+      master.connect(compressor);compressor.connect(ac.destination);
+      master.gain.value=0;compressor.threshold.value=-20;compressor.knee.value=18;compressor.ratio.value=3.5;compressor.attack.value=0.012;compressor.release.value=0.16;
+      low.start();mid.start();high.start();pulse.start();noise.start();
+      return {ctx:ac,low:low,mid:mid,high:high,pulse:pulse,body:body,rasp:rasp,master:master,raspGain:raspGain,noiseGain:noiseGain};
     }catch(e){return null;}
   }
   function updateEngineAudio(m){
     var a=m.audio;if(!a)return;
-    var moving=m.play&&m.t>0.03,duration=m.def.duration||m.P.T||10;
-    var speed=moving?Math.max(0,10/Math.max(0.1,duration-(m.P.rest||0))):0;
-    var bike=m.object==='bike',man=m.object==='man',rev=(bike?66:42)+speed*(bike?22:13);
-    try{var now=a.ctx.currentTime;
-      a.osc.frequency.setTargetAtTime(Math.max(1,rev),now,0.08);
-      a.harm.frequency.setTargetAtTime(Math.max(1,rev*2),now,0.08);
-      a.filter.frequency.setTargetAtTime(bike?850:600,now,0.1);
-      a.gain.gain.setTargetAtTime(m.soundOn&&moving&&!man?0.13:0,now,0.12);
+    var bike=m.object==='bike',car=m.object==='car',audible=m.soundOn&&(bike||car);
+    var moving=m.play&&m.t>(m.P.rest||0);
+    var duration=m.def.duration||m.P.T||10,span=Math.max(0.1,duration-(m.P.rest||0));
+    var progress=moving?Math.max(0,Math.min(1,(m.t-(m.P.rest||0))/span)):0;
+    var idle=bike?22:38,rev=idle+progress*(bike?29:52);
+    try{
+      var now=a.ctx.currentTime;
+      a.low.frequency.setTargetAtTime(rev,now,0.09);
+      a.mid.frequency.setTargetAtTime(rev*(bike?2.02:2),now,0.09);
+      a.high.frequency.setTargetAtTime(rev*(bike?3.04:3),now,0.09);
+      a.pulse.frequency.setTargetAtTime(rev*(bike?0.98:1.96),now,0.08);
+      a.body.frequency.setTargetAtTime((bike?780:1050)+progress*(bike?520:850),now,0.12);
+      a.rasp.frequency.setTargetAtTime(bike?1150:920,now,0.12);
+      a.master.gain.setTargetAtTime(audible?0.20:0,now,0.12);
+      a.raspGain.gain.setTargetAtTime(audible?(bike?0.045:0.035):0,now,0.12);
+      a.noiseGain.gain.setTargetAtTime(audible?(bike?0.025:0.018):0,now,0.12);
+      a.pulseGain.gain.setTargetAtTime(bike?0.19:0.24,now,0.12);
     }catch(e){}
   }
   function render(m){
@@ -223,7 +246,7 @@ var D3R=window.VENU_D3R;
       return '<div class="d3control"><label class="d3p"><span>'+(rt.lang==='hi'?p.hi:p.en)+'</span><input type="range" data-k="'+p.k+'" min="'+p.min+'" max="'+p.max+'" step="'+(p.step||1)+'" value="'+p.val+'"><output>'+p.val+(p.unit||'')+'</output></label><div class="d3stepper" aria-label="'+(rt.lang==='hi'?'एक-एक चरण में मान बदलें':'Adjust by one step')+'"><button type="button" data-d3step="-1" data-k="'+p.k+'" aria-label="'+(rt.lang==='hi'?'एक चरण घटाएँ':'Decrease one step')+'">−</button><span>'+(rt.lang==='hi'?'एक चरण':'1 step')+'</span><button type="button" data-d3step="1" data-k="'+p.k+'" aria-label="'+(rt.lang==='hi'?'एक चरण बढ़ाएँ':'Increase one step')+'">+</button></div></div>';
     }).join('');
     return '<div class="d3" data-d3="'+name+'"><canvas class="d3c" role="img" aria-label="'+rt.esc(rt.lang==='hi'?(d.hi||name):(d.en||name))+'"></canvas>'+(d.objectPicker?'<div class="d3object"><b>'+(rt.lang==='hi'?'3D वस्तु चुनें':'Choose 3D object')+'</b><div class="d3object-options"><button type="button" data-object="car" aria-pressed="true">🚗 '+(rt.lang==='hi'?'कार':'Car')+'</button><button type="button" data-object="man" aria-pressed="false">🚶 '+(rt.lang==='hi'?'आदमी':'Man')+'</button><button type="button" data-object="bike" aria-pressed="false">🏍️ '+(rt.lang==='hi'?'बाइक':'Bike')+'</button></div></div>':'')
-      +'<div class="d3sound"><button type="button" class="btn sm" data-d3-sound aria-pressed="false">🔇 Sound Off</button><span class="d3hint">Engine sound (user controlled)</span></div><div class="d3time"><label><span>'+(rt.lang==='hi'?'समय':'Time')+'</span><input type="range" data-d3-time min="0" max="'+timelineMax+'" step="0.01" value="0" aria-label="'+(rt.lang==='hi'?'समय आगे-पीछे करें':'Scrub animation time')+'"><output data-d3-time-label>0.00 s</output></label></div>'
+      +'<div class="d3sound"><button type="button" class="btn sm" data-d3-sound aria-pressed="false">'+(rt.lang==='hi'?'🔇 ध्वनि बंद':'🔇 Sound Off')+'</button><span class="d3hint">'+(rt.lang==='hi'?'इंजन की ध्वनि':'Engine sound')+'</span></div><div class="d3time"><label><span>'+(rt.lang==='hi'?'समय':'Time')+'</span><input type="range" data-d3-time min="0" max="'+timelineMax+'" step="0.01" value="0" aria-label="'+(rt.lang==='hi'?'समय आगे-पीछे करें':'Scrub animation time')+'"><output data-d3-time-label>0.00 s</output></label></div>'
       +'<div class="d3bar"><button type="button" class="btn sm" data-d3a="play">'+rt.t(rt.U.pauseW)+'</button><button type="button" class="btn sm" data-d3a="reset">'+rt.t(rt.U.resetW)+'</button><span class="d3hint">'+rt.t(rt.U.dragHint)+'</span></div>'+'<div class="d3camera" role="group" aria-label="'+(rt.lang==='hi'?'कैमरा दृश्य':'Camera views')+'"><button type="button" class="btn sm" data-d3a="front" aria-label="'+(rt.lang==='hi'?'सामने का दृश्य':'Front view')+'">'+(rt.lang==='hi'?'सामने':'Front')+'</button><button type="button" class="btn sm" data-d3a="side" aria-label="'+(rt.lang==='hi'?'बगल का दृश्य':'Side view')+'">'+(rt.lang==='hi'?'बगल':'Side')+'</button><button type="button" class="btn sm" data-d3a="center" aria-label="'+(rt.lang==='hi'?'केंद्रित दृश्य':'Centered view')+'">'+(rt.lang==='hi'?'केंद्र':'Center')+'</button></div>'+'<div class="d3zoom" role="group" aria-label="'+(rt.lang==='hi'?'3D ज़ूम नियंत्रण':'3D zoom controls')+'"><button type="button" class="btn sm" data-zoom-out aria-label="'+(rt.lang==='hi'?'ज़ूम कम करें':'Zoom out')+'">−</button><input type="range" data-zoom-range min="0.2" max="8" step="0.1" value="'+(d.view&&d.view.zoom||1)+'" aria-label="'+(rt.lang==='hi'?'ज़ूम स्तर':'Zoom level')+'"><button type="button" class="btn sm" data-zoom-in aria-label="'+(rt.lang==='hi'?'ज़ूम बढ़ाएँ':'Zoom in')+'">+</button><output data-zoom-label>'+(d.view&&d.view.zoom||1).toFixed(1)+'×</output></div>'
       +(pars?'<div class="d3pars">'+pars+'</div>':'')+'</div>';
   };
@@ -241,7 +264,7 @@ var D3R=window.VENU_D3R;
       pl();
       pb.addEventListener('click',function(){m.play=!m.play;pl()});
       var soundBtn=el.querySelector('[data-d3-sound]');
-      function soundUI(){soundBtn.textContent=m.soundOn?'🔊 Sound On':'🔇 Sound Off';soundBtn.setAttribute('aria-pressed',String(m.soundOn));}
+      function soundUI(){soundBtn.textContent=m.soundOn?(rt.lang==='hi'?'🔊 ध्वनि चालू':'🔊 Sound On'):(rt.lang==='hi'?'🔇 ध्वनि बंद':'🔇 Sound Off');soundBtn.setAttribute('aria-pressed',String(m.soundOn));}
       soundBtn.addEventListener('click',function(){m.soundOn=!m.soundOn;if(m.soundOn&&!m.audio)m.audio=createEngineAudio(m);if(m.audio&&m.audio.ctx.state==='suspended')m.audio.ctx.resume();soundUI();updateEngineAudio(m);});
       soundUI();
       function camera(yaw,pitch,name){m.yaw=yaw;m.pitch=pitch;m.panX=0;m.panY=0;el.setAttribute('data-camera-view',name);if(!m.play)render(m);}
