@@ -133,6 +133,7 @@
     addEnvironment(scene);
 
     const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
+    container.dataset.modelState = 'loading';
     mounted.set(container, state);
     active.add(state);
 
@@ -361,6 +362,8 @@
           state.activeClipName = /run/i.test(clip.name || '') ? 'run' : (/walk/i.test(clip.name || '') ? 'walk' : 'idle');
         }
         state.modelState = 'loaded';
+        container.dataset.modelState = 'loaded';
+        container.dataset.modelKey = key;
         state.statusNode.hidden = true;
         state.statusNode.textContent = '';
         state.host.dataset.modelState = 'loaded';
@@ -377,11 +380,22 @@
       if (state) {
         state.loadPromise = null;
         state.modelState = 'error';
+        container.dataset.modelState = 'error';
+        container.dataset.modelKey = key;
         state.host.dataset.modelState = 'error';
         state.statusNode.hidden = false;
         state.statusNode.textContent = '3D model could not load. Check the connection and tap the object again to retry.';
         state.host.style.display = 'block';
         state.originalCanvas.style.display = 'none';
+      } else if (container && container.isConnected) {
+        container.dataset.modelState = 'error';
+        container.dataset.modelKey = key;
+        const canvas = container.querySelector('canvas.d3c');
+        if (canvas) canvas.style.display = 'none';
+        let notice = container.querySelector('.d3-webgl-status-error');
+        if (!notice) { notice = document.createElement('div'); notice.className = 'd3-webgl-status-error'; container.appendChild(notice); }
+        notice.textContent = 'Advanced 3D model could not start. Please reload or check your connection.';
+        notice.style.cssText = 'padding:18px;text-align:center;border-radius:12px;background:#fff1f2;color:#9f1239;font:600 14px system-ui';
       }
       return false;
     }
@@ -419,6 +433,6 @@
     setMotion: setMotion,
     rescan: () => scan(document),
     isReady: key => !!assetFor(key),
-    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, animationClips: state.animationClips.length, activeClip: state.activeClipName } : null; }
+    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, animationClips: state.animationClips.length, activeClip: state.activeClipName } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
   };
 })();
