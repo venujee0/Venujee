@@ -499,3 +499,9 @@ svg text{font-family:inherit}
 .d3drive-note,.d3drive-unavailable{margin:0;color:var(--muted);font-size:.8rem;line-height:1.45}
 .d3drive-unavailable{display:none;padding:9px;border-radius:9px;background:var(--soft)}
 @media(max-width:420px){.d3drive-readings{grid-template-columns:repeat(2,minmax(0,1fr))}.d3drive-mode{align-items:flex-start;flex-direction:column}.d3drive-mode>div{width:100%}.d3drive-mode button{flex:1}}
+
+
+/* Motion-vector legend over the WebGL scene. */
+.d3-motion-arrow-legend{position:absolute;z-index:3;top:10px;left:10px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 20px);pointer-events:none}
+.d3-motion-arrow-legend span{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;border:1px solid #ffffffb8;border-radius:999px;background:#101820d9;color:#fff;font:700 11px/1.2 system-ui,sans-serif;box-shadow:0 2px 8px #0003}
+.d3-motion-arrow-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;flex:0 0 9px}
