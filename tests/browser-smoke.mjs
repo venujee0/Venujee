@@ -179,6 +179,34 @@ try {
   if (bikeFingerprint === manFingerprint) throw new Error("Selecting the bike did not change the rendered 3D scene");
   await page.locator('#app .fig3 [data-object="car"]').click();
   if (await page.locator('#app .fig3 [data-object="car"]').getAttribute("aria-pressed") !== "true") throw new Error("Car selection did not reactivate");
+
+  // Manual driving mode: accelerator, brake and reverse must update signed kinematics.
+  const driveCard = page.locator("#app .fig3 .d3").first();
+  await driveCard.locator('[data-drive-mode="manual"]').click();
+  const accelerator = driveCard.locator('[data-drive-hold="throttle"]');
+  await accelerator.dispatchEvent("pointerdown", { pointerId: 7, pointerType: "mouse", isPrimary: true, buttons: 1 });
+  await page.waitForTimeout(700);
+  await accelerator.dispatchEvent("pointerup", { pointerId: 7, pointerType: "mouse", isPrimary: true, buttons: 0 });
+  const forwardSpeed = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
+  if (!(forwardSpeed > 0.5)) throw new Error("Manual accelerator did not increase speed: " + forwardSpeed);
+  const brake = driveCard.locator('[data-drive-hold="brake"]');
+  await brake.dispatchEvent("pointerdown", { pointerId: 8, pointerType: "mouse", isPrimary: true, buttons: 1 });
+  await page.waitForTimeout(450);
+  await brake.dispatchEvent("pointerup", { pointerId: 8, pointerType: "mouse", isPrimary: true, buttons: 0 });
+  const brakedSpeed = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
+  if (!(brakedSpeed < forwardSpeed)) throw new Error("Manual brake did not reduce speed");
+  const reverse = driveCard.locator('[data-drive-hold="reverse"]');
+  await reverse.dispatchEvent("pointerdown", { pointerId: 9, pointerType: "mouse", isPrimary: true, buttons: 1 });
+  await page.waitForTimeout(1500);
+  await reverse.dispatchEvent("pointerup", { pointerId: 9, pointerType: "mouse", isPrimary: true, buttons: 0 });
+  const reverseVelocity = Number.parseFloat(await driveCard.locator('[data-drive="velocity"]').innerText());
+  if (!(reverseVelocity < 0)) throw new Error("Reverse gear did not produce negative velocity");
+  for (const key of ["speed", "velocity", "acceleration", "displacement", "distance", "time"]) {
+    if (!(await driveCard.locator('[data-drive="' + key + '"]').count())) throw new Error("Missing manual telemetry: " + key);
+  }
+  await driveCard.locator('[data-drive-mode="auto"]').click();
+  if (await driveCard.locator(".d3time").isHidden()) throw new Error("Automatic mode did not restore the original timeline controls");
+
   const roadSceneReady = await page.evaluate(() => !!(window.VENU_D3.motiontrack && window.VENU_D3.motiontrack.roadScene && window.VENU_D3.motiontrack.objectPicker));
   if (!roadSceneReady) throw new Error("Roadside scene configuration or object picker is missing");
 
