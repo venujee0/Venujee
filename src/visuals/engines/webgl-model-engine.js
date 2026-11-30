@@ -187,10 +187,13 @@
 
   function addSky(scene) {
     const sky = new THREE.Group();
-    const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1, transparent: true, opacity: 0.94 });
-    const cloudGeo = new THREE.SphereGeometry(1, 16, 12);
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(120, 32, 20), new THREE.MeshBasicMaterial({ color: 0x91c9ee, side: THREE.BackSide, fog: false }));
+    dome.position.y = 5;
+    sky.add(dome);
+    const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1, transparent: true, opacity: 0.97 });
+    const cloudGeo = new THREE.SphereGeometry(1, 24, 16);
     const clouds = [];
-    for (let i = 0; i < 7; i++) {
+    for (let i = 0; i < 11; i++) {
       const cloud = new THREE.Group();
       const puffCount = 4 + (i % 3);
       for (let p = 0; p < puffCount; p++) {
@@ -199,7 +202,7 @@
         puff.position.set((p - (puffCount - 1) / 2) * 0.78, Math.sin(p * 1.7) * 0.16, Math.cos(p * 1.3) * 0.12);
         cloud.add(puff);
       }
-      cloud.position.set(-24 + i * 8, 8.5 + (i % 3) * 1.15, -34 - (i % 2) * 12);
+      cloud.position.set(-29 + i * 5.8, 10.5 + (i % 4) * 1.35, -30 - (i % 3) * 8);
       cloud.scale.setScalar(0.85 + (i % 3) * 0.18);
       cloud.userData.baseX = cloud.position.x;
       cloud.userData.drift = 0.45 + (i % 4) * 0.11;
@@ -210,13 +213,16 @@
       new THREE.SphereGeometry(1.65, 32, 24),
       new THREE.MeshBasicMaterial({ color: 0xffd45e })
     );
-    sun.position.set(-18, 15, -48);
+    sun.position.set(-16, 20, -48);
     sky.add(sun);
     const halo = new THREE.Mesh(
       new THREE.SphereGeometry(2.35, 32, 24),
       new THREE.MeshBasicMaterial({ color: 0xffd45e, transparent: true, opacity: 0.16, depthWrite: false })
     );
     halo.position.copy(sun.position);
+    const sunlight = new THREE.DirectionalLight(0xffe2a3, 1.65);
+    sunlight.position.copy(sun.position);
+    sky.add(sunlight);
     sky.add(halo);
     scene.add(sky);
     return { group: sky, clouds, sun, time: 0 };
@@ -404,9 +410,37 @@
     return wheels;
   }
 
+  function collectRigBones(root) {
+    const bones = [];
+    root.traverse(node => {
+      if (!node.isBone) return;
+      const name = String(node.name || '').toLowerCase();
+      let role = '';
+      if (/(upleg|upperleg|thigh|calf|shin|lowerleg|foot)/.test(name)) role = 'leg';
+      else if (/(upperarm|lowerarm|forearm|arm|hand)/.test(name)) role = 'arm';
+      if (!role) return;
+      const side = /(left|_l$|\.l$|^l_)/.test(name) ? 1 : (/(right|_r$|\.r$|^r_)/.test(name) ? -1 : (bones.length % 2 ? -1 : 1));
+      bones.push({ node, role, side, baseX: node.rotation.x, baseZ: node.rotation.z });
+    });
+    return bones;
+  }
+
+  function animateRig(state, delta) {
+    if (!state || state.objectKey !== 'man' || !state.rigBones || !state.rigBones.length || state.mixer) return;
+    const gait = state.proceduralGait || 'idle';
+    const phase = state.clock.elapsedTime * (gait === 'run' ? 10.5 : 6.4);
+    const amplitude = gait === 'run' ? 0.78 : (gait === 'walk' ? 0.42 : 0.035);
+    state.rigBones.forEach(joint => {
+      const swing = Math.sin(phase) * amplitude * joint.side;
+      joint.node.rotation.x = joint.baseX + (joint.role === 'leg' ? swing : -swing * 0.58);
+      joint.node.rotation.z = joint.baseZ + (joint.role === 'arm' ? Math.cos(phase) * amplitude * 0.12 : 0);
+    });
+  }
+
   function setCharacterGait(state, speed) {
-    if (!state || state.objectKey !== 'man' || !state.mixer || !state.animationClips.length) return;
+    if (!state || state.objectKey !== 'man') return;
     const gait = Math.abs(speed) < 0.15 ? 'idle' : Math.abs(speed) > 2.7 ? 'run' : 'walk';
+    if (!state.mixer || !state.animationClips.length) { state.proceduralGait = gait; state.activeClipName = state.rigBones && state.rigBones.length ? gait : ''; return; }
     if (state.activeClipName === gait) { if (state.activeAction) state.activeAction.setEffectiveTimeScale(gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35))); return; }
     const clip = state.animationClips.find(item => new RegExp(gait, 'i').test(item.name || '')) || state.animationClips[0];
     if (!clip) return;
@@ -497,7 +531,7 @@
         }
         const delta = Math.min(state.clock.getDelta(), 0.05);
         if (state.mixer && !reducedMotion) state.mixer.update(delta);
-        if (!reducedMotion) updateSky(state.sky, delta);
+        if (!reducedMotion) { animateRig(state, delta); updateSky(state.sky, delta); }
         if (state.wheelNodes.length && !reducedMotion) {
           const angle = state.motionDistance / Math.max(0.01, state.wheelRadius || 0.32);
           state.wheelNodes.forEach(({ node, radius }) => {
@@ -561,6 +595,7 @@
         }
         state.model = loadedRoot;
         state.wheelNodes = configureModel(state.model, item, key);
+        state.rigBones = key === 'man' ? collectRigBones(state.model) : [];
         state.wheelRadius = Math.max(0.01, Number(item.wheelRadius) || 0.32);
         state.motionDistance = 0;
         state.motionSpeed = 0;
@@ -581,6 +616,7 @@
           state.activeClipName = /run/i.test(clip.name || '') ? 'run' : (/walk/i.test(clip.name || '') ? 'walk' : 'idle');
         }
         state.modelState = 'loaded';
+        if (key === 'man' && !state.animationClips.length && !state.rigBones.length) console.warn('[VenuJEE 3D] Character loaded without animation clips or recognizable limb bones.');
         container.dataset.modelState = 'loaded';
         container.dataset.modelKey = key;
         state.statusNode.hidden = true;
@@ -603,7 +639,8 @@
         container.dataset.modelKey = key;
         state.host.dataset.modelState = 'error';
         state.statusNode.hidden = false;
-        state.statusNode.textContent = '3D model could not load. Check the connection and tap the object again to retry.';
+        state.statusNode.textContent = '3D model could not load (' + String(error && error.message || error).slice(0, 180) + '). Check the connection and tap the object again to retry.';
+        container.dataset.modelError = String(error && error.message || error);
         state.host.style.display = 'block';
         state.originalCanvas.style.display = 'none';
       } else if (container && container.isConnected) {
@@ -652,6 +689,6 @@
     setMotion: setMotion,
     rescan: () => scan(document),
     isReady: key => !!assetFor(key),
-    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, wheelAngles: state.wheelNodes.map(({ node }) => node.rotation.x), motionDistance: state.motionDistance, roadSegmentCenters: state.environment ? state.environment.segments.map(segment => segment.position.z) : [], animationClips: state.animationClips.length, activeClip: state.activeClipName, vegetation: state.vegetationStatus || { grass: false, broadleafTrees: false, coniferTrees: false } } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
+    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, wheelAngles: state.wheelNodes.map(({ node }) => node.rotation.x), motionDistance: state.motionDistance, roadSegmentCenters: state.environment ? state.environment.segments.map(segment => segment.position.z) : [], animationClips: state.animationClips.length, rigBones: (state.rigBones || []).length, activeClip: state.activeClipName, vegetation: state.vegetationStatus || { grass: false, broadleafTrees: false, coniferTrees: false } } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
   };
 })();

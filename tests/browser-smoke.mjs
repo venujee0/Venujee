@@ -198,7 +198,7 @@ try {
   await page.locator('#app .fig3 [data-object="man"]').click();
   if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
   const manModelStatus = await waitForRealModel("man");
-  if (manModelStatus.animationClips < 1) throw new Error("Man model loaded without any walk/run animation clips: " + JSON.stringify(manModelStatus));
+  if (manModelStatus.animationClips < 1 && manModelStatus.rigBones < 1) throw new Error("Man model loaded without animation clips or a usable rig: " + JSON.stringify(manModelStatus));
   // Start the character moving before asserting the walk gait; the initial scene is at rest.
   await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
   await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
@@ -220,6 +220,8 @@ try {
   // Manual driving mode: accelerator, brake and reverse must update signed kinematics.
   const driveCard = page.locator("#app .fig3 .d3").first();
   await driveCard.locator('[data-drive-mode="manual"]').click();
+  const vadDashboard = driveCard.locator('.d3instrument-grid');
+  if (await vadDashboard.count() !== 1 || await vadDashboard.locator('[data-drive="velocity"]').count() !== 1 || await vadDashboard.locator('[data-drive="acceleration"]').count() !== 1 || await vadDashboard.locator('[data-drive="displacement"]').count() !== 1) throw new Error("V/A/D meter must be grouped above the 3D model");
   const accelerator = driveCard.locator('[data-drive-hold="throttle"]');
   await accelerator.dispatchEvent("pointerdown", { pointerId: 7, pointerType: "mouse", isPrimary: true, buttons: 1 });
   await page.waitForTimeout(700);

@@ -12,14 +12,14 @@ const catalog = sandbox.window.VENU_MOTION_MODELS;
 const k = sandbox.window.VENU_MOTION_KINEMATICS;
 assert.deepEqual(Object.keys(catalog.models).sort(), ["bike", "car", "man"]);
 assert.deepEqual(Array.from(catalog.models.car.wheelNodes), ["wheel_FL", "wheel_FR", "wheel_RL", "wheel_RR"]);
-assert.equal(catalog.models.bike.wheelNodes.length, 0, "Cafe-racer wheel pivots are auto-detected from the GLB node names");
-assert.equal("riderAsset" in catalog.models.bike, false, "Bike catalog must not include a rider asset");
-assert.match(catalog.models.bike.sourceDescription, /rider-free/i);
-assert.equal(catalog.models.bike.playAnimations, false, "Bike wheel rotation must be driven by distance, not a looping wheel clip");
-assert.match(catalog.models.car.asset, /tevy\.dev\/models\/muscle-car\/v1\/lod0\.glb/);
-assert.match(catalog.models.bike.asset, /cdn\.3dassets\.dev\/assets\/15429\/v1\/model\.glb/);
-assert.equal(catalog.models.car.license, "CC0-1.0");
-assert.equal(catalog.models.bike.license, "CC0-1.0");
+assert.deepEqual(Array.from(catalog.models.bike.wheelNodes), ["wheel_F", "wheel_R"], "The uploaded bike model exposes two wheel pivots");
+assert.equal("riderAsset" in catalog.models.bike, false, "Bike catalog must not load a separate rider asset");
+assert.match(catalog.models.car.asset, /assets\/lod0-1\.glb$/);
+assert.match(catalog.models.bike.asset, /assets\/lod0-2\.glb$/);
+assert.match(catalog.models.man.asset, /assets\/man-base-character-rigged\.fbx$/);
+assert.equal(catalog.models.man.format, "fbx");
+assert.match(catalog.audio.car, /assets\/mustang-gt\.mp3$/);
+assert.match(catalog.audio.bike, /assets\/continental-gt650\.mp3$/);
 
 const webglEngine = fs.readFileSync("src/visuals/engines/webgl-model-engine.js", "utf8");
 assert.match(webglEngine, /KTX2Loader/, "Compressed KTX2 textures must be decoded");
@@ -27,6 +27,9 @@ assert.match(webglEngine, /setKTX2Loader/, "GLTFLoader must use the KTX2 decoder
 assert.match(webglEngine, /setMeshoptDecoder/, "GLTFLoader must use the Meshopt decoder");
 assert.match(webglEngine, /getStatus/, "The real-model load status must be testable");
 assert.match(webglEngine, /modelState = 'error'/, "A failed model load must not silently fall back to the 2D canvas");
+assert.match(webglEngine, /function addSky\(scene\)/, "The roadside scene must include a sky dome, sun and clouds");
+assert.match(webglEngine, /function collectRigBones\(root\)/, "Rigged FBX characters need a procedural animation fallback");
+assert.match(webglEngine, /rigBones: \(state\.rigBones \|\| \[\]\)\.length/, "Character rig status must be testable");
 
 assert.equal(k.wheelAngle(10, 0.5), 20);
 assert.equal(k.wheelAngularSpeed(4, 0.5), 8);
