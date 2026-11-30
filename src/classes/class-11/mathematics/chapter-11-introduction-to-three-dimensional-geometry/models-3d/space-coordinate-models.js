@@ -66,4 +66,32 @@ D3.conicsections={
   S.hud(0.5,0.92,l==='hi'?'क्षैतिज तल से वृत्तीय परिच्छेद बनता है':'Horizontal plane gives a circle section','accent',12,'center',true);
  }
 };
+D3.spacevector={en:'Direction vector and direction cosines',hi:'दिशा सदिश और दिक्-कोसाइन',h:0.7,view:{yaw:-0.5,pitch:0.42,zoom:1.05},frame:function(S,t,P,l){
+ S.arrow([-2,0,0],[2,0,0],'accent',1.8);S.arrow([0,-2,0],[0,2,0],'teal',1.8);S.arrow([0,0,-1.7],[0,0,1.8],'gold',1.8);
+ var A=[1.5,1.1,1.25];S.arrow([0,0,0],A,'gold',2.8);S.ball(A,0.13,'gold');S.text([1.7,1.2,1.35],'v=(a,b,c)','ink',12,'left',true);
+ S.path([[1.5,1.1,1.25],[1.5,1.1,0],[1.5,0,0],[0,0,0]],'muted',1.4,false,false);
+ S.text([1.6,0.9,0],'a','accent',11,'left',true);S.text([0.8,1.2,0],'b','teal',11,'left',true);S.text([1.55,1.1,0.7],'c','gold',11,'left',true);
+ S.hud(0.5,0.92,l==='hi'?'दिशा अनुपात और दिशा कोण':'Direction ratios and direction angles','accent',12,'center',true);
+}};
+D3.section3d={en:'Section formula on a 3D segment',hi:'त्रिविमीय रेखाखंड पर विभाजन सूत्र',h:0.68,view:{yaw:-0.5,pitch:0.38,zoom:1.05},frame:function(S,t,P,l){
+ var A=[-1.8,-1.1,-0.8],B=[1.8,1.2,1.4],Q=[0.6,0.4,0.48];
+ S.arrow(A,B,'accent',2.2);S.ball(A,0.13,'teal');S.ball(B,0.13,'teal');S.ball(Q,0.15,'gold');
+ S.text([-2,-1.25,-0.8],'A','ink',13,'center',true);S.text([2,1.3,1.5],'B','ink',13,'center',true);S.text([0.8,0.55,0.55],'P','gold',14,'left',true);
+ S.path([A,Q],'gold',2,false,false);S.path([Q,B],'gold',2,false,false);
+ S.hud(0.5,0.92,l==='hi'?'A–P और P–B के अनुपात को देखें':'Compare AP and PB in space','accent',12,'center',true);
+}};
+D3.skewlines={en:'Skew lines and their common perpendicular',hi:'विषम रेखाएँ और उनका उभयनिष्ठ लंब',h:0.72,view:{yaw:-0.48,pitch:0.38,zoom:1.1},frame:function(S,t,P,l){
+ var A=[-1.8,-1,0],B=[1.8,-1,0],C=[-0.7,1.2,-1.2],D=[-0.7,1.2,1.4];
+ S.arrow(A,B,'accent',2.5);S.arrow(C,D,'teal',2.5);
+ S.path([[0.4,-1,0],[-0.7,1.2,0]],'gold',2.5,false,false);
+ S.ball([0.4,-1,0],0.12,'gold');S.ball([-0.7,1.2,0],0.12,'gold');
+ S.text([1.85,-1,0],'l₁','accent',13,'left',true);S.text([-0.65,1.25,1.5],'l₂','teal',13,'left',true);
+ S.hud(0.5,0.92,l==='hi'?'समानांतर नहीं, प्रतिच्छेद भी नहीं':'Not parallel and do not intersect','accent',12,'center',true);
+}};
+D3.plane3d={en:'Plane with a normal vector',hi:'अभिलंब सदिश सहित तल',h:0.72,view:{yaw:-0.5,pitch:0.4,zoom:1.08},frame:function(S,t,P,l){
+ S.path([[-1.6,-1.2,0],[1.6,-1.2,0],[1.6,1.2,0],[-1.6,1.2,0]],'teal',1.8,true,true);
+ S.arrow([0,0,0],[0.9,1.1,1.6],'gold',2.8);S.ball([0,0,0],0.1,'ink');S.text([1,1.2,1.7],'n=(a,b,c)','gold',12,'left',true);
+ S.ball([1.1,0.6,1.2],0.13,'accent');S.path([[1.1,0.6,1.2],[1.1,0.6,0]],'muted',1.5,false,false);
+ S.hud(0.5,0.92,l==='hi'?'तल और उसका अभिलंब सदिश':'Plane and its normal vector','accent',12,'center',true);
+}};
 })();
