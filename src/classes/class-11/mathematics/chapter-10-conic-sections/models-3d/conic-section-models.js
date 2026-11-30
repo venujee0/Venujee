@@ -68,4 +68,12 @@ D3.conicHyperbola=base('Vertical plane: hyperbola section','ऊर्ध्व�
  S.poly([[0.55,-1.85,-1.9],[0.55,1.85,-1.9],[0.55,1.85,1.9],[0.55,-1.85,1.9]],'gold',0.1,'gold');
  S.hud(0.5,0.92,l==='hi'?'दोनों शंकुओं को काटने वाला तल अतिपरवलय बनाता है':'A plane cutting both nappes gives a hyperbola','accent',12,'center',true);
 });
+
+D3.conicOverview=base('Compare all four conic sections on a double cone','द्विशंकु पर चारों शंकु परिच्छेदों की तुलना',function(S,t,P,l){
+ cone(S);axes(S);
+ S.ring([0,0,0.78],0.78,'xy','accent',2.4);
+ S.path([[-0.66,-0.95,0.67],[1.25,-0.95,1.34],[1.25,0.95,1.34],[-0.66,0.95,0.67]],'gold',1.3,true,true);
+ S.path([[0.55,-1.4,-1.55],[0.55,1.4,-1.55],[0.55,1.4,1.55],[0.55,-1.4,1.55]],'chem',1.2,true,true);
+ S.hud(0.5,0.92,l==='hi'?'तल का झुकाव बदलने से वृत्त, दीर्घवृत्त, परवलय और अतिपरवलय बनते हैं':'Changing plane orientation produces circle, ellipse, parabola and hyperbola','accent',11,'center',true);
+});
 })();
