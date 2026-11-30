@@ -48,7 +48,7 @@ CH.forEach(function(ch){
   var en='<details class="topic-solve-guide"><summary>How to solve questions from this topic</summary><ol>'+enSteps.map(function(v){return '<li>'+v+'</li>';}).join('')+'</ol><p><b>Common mistake:</b> '+r[2]+'</p></details>';
   var hi='<details class="topic-solve-guide"><summary>इस विषय के प्रश्न कैसे हल करें</summary><ol>'+hiSteps.map(function(v){return '<li>'+v+'</li>';}).join('')+'</ol><p><b>सामान्य गलती:</b> '+r[3]+'</p></details>';
   if(s.body&&typeof s.body==='object'){s.body.en=(s.body.en||'')+en;s.body.hi=(s.body.hi||'')+hi;}
-  else s.body={en:String(s.body||'')+en,hi:en};
+  else s.body={en:String(s.body||'')+en,hi:String(s.body||'')+hi};
   s._depthGuideAdded=true;
  });
 });
