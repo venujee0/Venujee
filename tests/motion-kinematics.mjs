@@ -12,7 +12,7 @@ const catalog = sandbox.window.VENU_MOTION_MODELS;
 const k = sandbox.window.VENU_MOTION_KINEMATICS;
 assert.deepEqual(Object.keys(catalog.models).sort(), ["bike", "car", "man"]);
 assert.deepEqual(Array.from(catalog.models.car.wheelNodes), ["wheel_FL", "wheel_FR", "wheel_RL", "wheel_RR"]);
-assert.deepEqual(Array.from(catalog.models.bike.wheelNodes), ["wheel_F", "wheel_R"]);
+assert.equal(catalog.models.bike.wheelNodes.length, 0, "Cafe-racer wheel pivots are auto-detected from the GLB node names");
 assert.equal("riderAsset" in catalog.models.bike, false, "Bike catalog must not include a rider asset");
 assert.match(catalog.models.bike.sourceDescription, /rider-free/i);
 assert.equal(catalog.models.bike.playAnimations, false, "Bike wheel rotation must be driven by distance, not a looping wheel clip");
