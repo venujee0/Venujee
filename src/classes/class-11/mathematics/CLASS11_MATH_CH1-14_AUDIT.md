@@ -184,3 +184,6 @@ This correction supersedes any stronger completion claim in the preceding follow
 - The combined validation job then failed at the separate Physics motion assertion `tests/motion-kinematics.mjs:14`: actual bike wheel-node count 0, expected 4. This is not a Mathematics parser or conic-model syntax failure.
 - Because the job stops at that assertion, Chromium installation and browser smoke tests are skipped. Android/device visual QA is also still pending.
 - The duplicated Q41–Q50 generator has been removed. The remaining shared Q1–Q40 are still parameterized concept drills, not a finished bank of 40 independently authored hard questions. Chapters 9 and 10 now have 10 additional original challenge questions each; the other 12 chapters still need their own independently authored advanced sets.
+
+
+- Added a topic-matched 3D trigonometry scene for the Unit Circle and Trigonometric Graphs topics. It connects rotation on the unit circle with the sine and cosine traces. The Chapter 3 README now documents its scope and pending mobile/browser QA.
