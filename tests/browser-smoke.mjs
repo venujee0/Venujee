@@ -75,7 +75,7 @@ try {
     const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
     const p = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-in-a-plane");
     return c && p && c.sections.length >= 20 && p.sections.length >= 20;
-  }, { timeout: 20000 });
+  }, null, { timeout: 20000 });
   const registryCheck = await page.evaluate(() => {
     const specs = [
       ["physics-motion-straight-line", "c2_"],
@@ -225,7 +225,7 @@ try {
   await page.waitForFunction(() => ["physics-units-dimensions","chemistry-mole-concept"].every(id => {
     const chapter = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === id);
     return chapter && chapter.sections && chapter.sections.length > 0;
-  }), { timeout: 30000 });
+  }), null, { timeout: 30000 });
   const scienceVisualAudit = await page.evaluate(() => {
     const ids = ["physics-units-dimensions","chemistry-mole-concept"];
     const report = [];
@@ -271,7 +271,7 @@ try {
     if (maths.length !== 14) return false;
     const trig = maths.find(c => c.ord === 3);
     return !!(trig && trig.sections.some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll")));
-  }, { timeout: 60000 });
+  }, null, { timeout: 60000 });
   // Wait separately for the later-loaded challenge-bank modules; the content loader is sequential.
   await page.waitForFunction(() => {
     const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
