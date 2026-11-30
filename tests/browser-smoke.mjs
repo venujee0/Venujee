@@ -4,7 +4,7 @@ const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
 const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
-page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
+page.on("console", message => { if (message.type() === "error") { const location=message.location(); errors.push(message.text()+" ["+(location.url||"unknown")+"]"); } });
 page.on("requestfailed", request => {
   if (!/google-analytics|doubleclick|recaptcha|firestore\.googleapis\.com/.test(request.url())) errors.push("Request failed: " + request.url());
 });
