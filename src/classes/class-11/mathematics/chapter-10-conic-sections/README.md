@@ -1,9 +1,13 @@
-# Class 11 Mathematics — Chapter 10
+# Class 11 Mathematics — Chapter 10: Conic Sections
 
-**Content pack:** 13 topic modules; 17 formula entries; 8 worked examples; 14 bilingual practice questions with answers; 5 topic-specific 2D diagrams. Includes conic classification/eccentricity, circles, line-circle intersections, parabolas, ellipses and hyperbolas, plus JEE Advanced parametric points, tangents and normals. CBSE 2026–27 core covers standard equations and simple properties; advanced material is clearly beyond the CBSE core.
+**Current structure:** 19 separately loaded topic modules (the original 13 plus 6 new advanced modules). The expanded topics now explicitly cover circle tangents and chord of contact, radical axis/coaxal circles, parabola focal chords and tangent-normal, ellipse tangent-normal, hyperbola tangents/asymptotes, and degenerate conics/general second-degree classification.
 
-**Structure:** Topic modules, formula bank, worked examples, exercises and labelled diagrams are stored separately in this chapter folder and registered in the Class 11 content loader.
+**Visuals:** Topic-specific 2D diagrams are assigned through the Mathematics visual atlas. Five interactive 3D scenes are registered for conic learning: comparative double-cone overview, circle section, ellipse section, parabola section and hyperbola section. The four section scenes display a plane and its corresponding intersection curve. They require browser/device visual QA before final sign-off.
 
-**Syllabus mapping:** The chapter distinguishes CBSE 2026–27 summative topics, CBSE formative-only topics and JEE Main/Advanced extensions. JEE-style practice questions here are original practice patterns, not year-labelled official previous-year questions.
+**Practice:** The original chapter exercise remains, with its answer list collapsed. Ten new original multi-concept JEE Advanced-inspired challenge questions have been added; each question appears before its hint and full solution, which are separately collapsed. These are original practice questions, not official PYQs. A separate pattern-analysis note documents the PYQ structures used for authoring.
 
-**QA status:** Repository syntax and build checks are still required; this README does not claim completed browser or mobile visual testing.
+**Important question-bank limitation:** The shared 40+10 generated practice bank still contains parameterized question families. It must not be described as 50 independently authored, structurally distinct problems. Its complete replacement with varied, individually authored questions remains in progress.
+
+**Language:** The Hindi prompts for the existing 13 topic examples have been corrected where English instructions remained. The six new topic modules include separate Hindi and English explanations. Formula symbols remain standard in both modes.
+
+**Syllabus and academic QA:** The chapter includes standard circle, parabola, ellipse and hyperbola equations plus advanced extensions. Each formula, answer and visual still requires final independent mathematical and live browser verification; this README does not claim completed Android/browser QA.
