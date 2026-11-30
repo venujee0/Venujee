@@ -66,6 +66,27 @@ if (mathChapters.length !== 14) {
   throw new Error("Expected 14 Class XI Mathematics chapters, found " + mathChapters.length);
 }
 
+// Syllabus-critical coordinate-geometry topics: triangle centres and the full circle toolkit.
+const straightLines = mathChapters.find((c) => c.ord === 9);
+const conics = mathChapters.find((c) => c.ord === 10);
+const requiredGeometryTopics = [
+  { chapter:straightLines, heading:/9\\.13 Centroid, orthocentre, circumcentre and incentre/i, key:"line_triangle_centres", labels:["Euler line","एउलर रेखा"] },
+  { chapter:conics, heading:/10\\.20 Parametric equation of a circle/i, key:"circle_parametric", labels:["tangent","स्पर्शरेखा"] },
+  { chapter:conics, heading:/10\\.21 Intersection of two circles/i, key:"circle_circle_intersections", labels:["radical axis","मूलाक्ष"] }
+];
+for (const item of requiredGeometryTopics) {
+  const section = (item.chapter.sections || []).find((s) => item.heading.test((s.h && s.h.en) || ""));
+  if (!section) throw new Error("Missing syllabus-critical geometry topic: " + item.heading);
+  if (section.dg !== item.key || typeof DG[item.key] !== "function") throw new Error("Missing dedicated diagram " + item.key);
+  if (!section.body || !section.body.en || !section.body.hi) throw new Error("Missing bilingual explanation for " + item.key);
+  for (const lang of ["en","hi"]) {
+    const rendered = DG[item.key](lang);
+    if (!rendered.includes("<svg")) throw new Error("Invalid SVG for " + item.key + " (" + lang + ")");
+    if (!rendered.includes(item.labels[lang === "en" ? 0 : 1])) throw new Error("Missing " + lang + " label for " + item.key);
+  }
+}
+
+
 const isTopic = (s) => /^\s*\d+(?:\.\d+)*\s+/.test((s.h && s.h.en) || "") &&
   !/\bpractice\b|challenge set|question bank|formula sheet|revision test/i.test((s.h && s.h.en) || "");
 
