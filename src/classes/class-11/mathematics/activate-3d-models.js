@@ -9,9 +9,10 @@ if(c3){
   var h=((s.h&&s.h.en)||'').toLowerCase();
   if(/coordinate|octant|projection/.test(h))s.d3='spacecoordinates';
   else if(/direction|cosine|ratio|angle between/.test(h))s.d3='spacevector';
-  else if(/skew|plane|line in space|line equation/.test(h))s.d3=/plane/.test(h)?'plane3d':'skewlines';
-  else if(/section|midpoint|centroid|distance/.test(h))s.d3='section3d';
-  else s.d3='spacecoordinates';
+  else if(/skew|shortest distance|common perpendicular/.test(h))s.d3='skewlines';
+  else if(/plane|normal vector/.test(h))s.d3='plane3d';
+  else if(/section formula|midpoint|centroid|distance/.test(h))s.d3='section3d';
+  /* No generic 3D fallback: only attach a model when its geometry matches the topic. */
  });
 }
 var c10=chapter('maths-conic-sections');
