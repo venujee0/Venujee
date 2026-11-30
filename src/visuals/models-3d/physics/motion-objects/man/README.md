@@ -1,12 +1,12 @@
-# Athletic Character
+# Selected Man in Hoodie Character
 
-Target: original athletic male educational character matching the user's multi-view reference: dark tousled hair, navy athletic shorts, grey compression leggings and boots.
+Selected concept: the first free Man in Hoodie option chosen by the user. Do not silently substitute a different character. Before importing, verify the exact creator, source page, direct GLB URL, file integrity, rig, idle/walk/run clips, and CC BY 4.0 attribution text.
 
-Required Blender source and optimized GLB deliverables:
-- Complete front/back/left/right/top/underside geometry
-- Clean humanoid skeleton with foot-ground contact and deformation weights
-- Idle, walk and run animation clips with natural arm swing, stride and body lean
-- Correctly fitted clothing, hair and footwear; no photo-plane shortcuts
-- Animation sampled deterministically from simulation time and speed
+Required optimized GLB deliverables:
+- Complete front/back/left/right/top/underside geometry, not a photo plane
+- Humanoid skeleton with foot-ground contact and clean deformation weights
+- Idle, walk and run clips with natural arm swing, stride, torso movement and body lean
+- Separate animation control driven by simulation time and speed
+- Mobile-friendly geometry and texture sizes
 
-Status: asset not yet created.
+Asset status: pending. No model file has been downloaded or committed yet. The previously discussed candidate must be re-verified before use and credited as required by its license.
