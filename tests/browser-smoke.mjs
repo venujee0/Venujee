@@ -157,7 +157,7 @@ try {
     const hi = window.VENU_DG.c2_positionTime("hi");
     const piece = window.VENU_DG.c2_piecewise("en");
     const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
-    const positionTopic = chapter.sections.find(s => /Position–time graph/i.test(s.h.en));
+    const positionTopic = chapter.sections.find(s => /Position[-–]time graph/i.test(s.h.en));
     const piecewiseTopic = chapter.sections.find(s => /Piecewise motion/i.test(s.h.en));
     const models = [positionTopic,piecewiseTopic].map(s => s && window.VENU_D3[s.d3]);
     if (models.some(m => !m)) throw new Error("The displayed position-time and piecewise topics must have 3D models");
