@@ -357,6 +357,22 @@ try {
   });
   if (paintedMathModels !== mathModels.expected) throw new Error("Only "+paintedMathModels+"/"+mathModels.expected+" Maths 3D models painted");
   await page.evaluate(() => document.getElementById("venu-maths-visual-audit").remove());
+  // Every Class XI Mathematics chapter must expose a genuinely authored, collapsed challenge set.
+  const authoredBanks = await page.evaluate(() => {
+    const rows = window.VENU_CHAPTERS_DATA.filter(c => c.cls === 11 && c.subject === "maths").sort((a,b)=>a.ord-b.ord).map(c => {
+      const sections=(c.sections||[]).filter(s => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set/i.test((s.h&&s.h.en)||""));
+      const html=sections.map(s=>(s.body&&s.body.en)||"").join("");
+      const count=(html.match(/class="practice-question" data-level="advanced"/g)||[]).length;
+      const expected=(c.ord===9||c.ord===10)?10:4;
+      if(count!==expected) throw new Error("Chapter "+c.ord+" authored challenge count "+count+", expected "+expected);
+      if((html.match(/<details>/g)||[]).length<count*2) throw new Error("Chapter "+c.ord+" challenge hints/solutions are not collapsed");
+      return {chapter:c.ord,questions:count};
+    });
+    if(rows.length!==14) throw new Error("Expected 14 maths challenge banks");
+    return rows;
+  });
+  if(authoredBanks.reduce((n,x)=>n+x.questions,0)!==68) throw new Error("Expected 68 individually authored challenge questions");
+
   await page.goto(baseURL + "#b11-maths-toc", { waitUntil: "domcontentloaded" });
   for (const title of ["Sets","Relations and Functions","Trigonometric Functions","Complex Numbers","Linear Inequalities"]) {
     await page.locator("#app .tl-list").getByText(title,{exact:false}).first().waitFor({state:"visible",timeout:15000});
