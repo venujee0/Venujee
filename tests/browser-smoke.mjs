@@ -281,7 +281,7 @@ try {
       ["maths-complex-numbers",14],
       ["maths-linear-inequalities",12]
     ];
-    const isTopic = s => /^\\s*\\d+(?:\\.\\d+)*\\s+/.test((s.h&&s.h.en)||"") && !/\\bpractice\\b|challenge set|question bank|formula sheet|revision test/i.test((s.h&&s.h.en)||"");
+    const isTopic = s => /^\s*\d+(?:\.\d+)*\s+/.test((s.h&&s.h.en)||"") && !/\bpractice\b|challenge set|question bank|formula sheet|revision test/i.test((s.h&&s.h.en)||"");
     const result = [];
     for (const [id, expected] of specs) {
       const c = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
