@@ -151,3 +151,22 @@ This correction supersedes any stronger completion claim in the preceding follow
 - Added `JEE_ADVANCED_PYQ_PATTERN_ANALYSIS.md` with a pattern review for Straight Lines, Circle, Parabola, Ellipse and Hyperbola, grounded in the official IIT paper archive and chapter-wise topic-tagged paper listings.
 - The analysis is a design reference only. It does not claim that every official PYQ has already been individually solved or tagged.
 - Browser/Android visual QA remains incomplete. The last validation workflow failed in the separate Physics motion test at `tests/motion-kinematics.mjs:14` because the bike catalog exposed zero wheel nodes where the test expects two. The Maths changes have not fixed or altered that Physics asset/test.
+
+
+## Follow-up work added after the correction
+
+- Added a dedicated JEE Advanced PYQ pattern-analysis document covering Straight Lines, Circle, Parabola, Ellipse and Hyperbola. It distinguishes official archive sources from third-party topic tagging and does not reproduce official question statements.
+- Expanded Conic Sections from 13 to 19 separately loaded topic modules. The six new topics cover circle tangent/chord of contact, radical axis/coaxal circles, parabola focal chords/tangent-normal, ellipse tangent-normal, hyperbola tangent/asymptotes and degenerate conics.
+- Added five 3D conic learning scenes: a comparative overview plus separate circle, ellipse, parabola and hyperbola plane sections. The scene files are included in the content loader and topic activation map.
+- Added topic-specific 2D SVG branches for the new conic topics.
+- Added 10 original multi-concept JEE Advanced-inspired challenge problems to Straight Lines and 10 to Conic Sections. Each question is visible before its separately collapsed hint and solution.
+- Collapsed the answer keys in the existing Straight Lines and Conic Sections practice sections.
+- Corrected English instruction prompts that remained inside the Hindi worked-example sections of the original 13 Conic Sections topics.
+- Updated both chapter READMEs to state what has been added and what still needs QA.
+
+### Still not complete
+
+- The shared 40+10 enhanced bank used by all 14 chapters still has parameterized question families; its 10-question challenge loop reuses the fourth generator. This is not an acceptable final JEE Advanced question bank and remains to be rewritten chapter by chapter.
+- The ten new challenge questions in each of Chapters 9 and 10 have not yet passed a full independent solution audit or browser rendering test. The authored derivations were checked during preparation, and one angle calculation and one reflection explanation were corrected, but final academic sign-off is pending.
+- The live website has not yet been visually checked topic-by-topic on desktop and Android.
+- The latest known GitHub Actions validation before these additions failed at the separate Physics motion assertion `tests/motion-kinematics.mjs:14` (actual bike wheel-node count 0, expected 4). The new Maths work does not alter Physics motion assets and this failure remains separate.
