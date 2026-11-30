@@ -30,7 +30,7 @@
     else if(d.throttle){acc=3.2;}
     else if(Math.abs(old)>0.001){acc=-Math.sign(old)*0.22;}
     d.speed=clamp(old+acc*dt,-8,35);
-    if(d.brake&&Math.abs(old)<0.18)d.speed=0;
+    if(d.brake&&old*d.speed<=0)d.speed=0;
     d.acceleration=dt>0?(d.speed-old)/dt:0;
     var step=(old+d.speed)*0.5*dt;
     d.displacement=finite(d.displacement)+step;
