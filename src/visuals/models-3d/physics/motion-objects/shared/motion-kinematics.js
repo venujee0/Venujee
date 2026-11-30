@@ -21,5 +21,22 @@
     }
     return samples[samples.length-1];
   }
-  root.VENU_MOTION_KINEMATICS={wheelAngle:wheelAngle,wheelAngularSpeed:wheelAngularSpeed,gait:gait,poseAtTime:poseAtTime};
+  function stepDrive(d,dt){
+    dt=clamp(finite(dt),0,0.05);
+    var old=finite(d.speed),acc=0;
+    d.elapsed=finite(d.elapsed)+dt;
+    if(d.brake){acc=old===0?0:-Math.sign(old)*7.5;}
+    else if(d.reverse){acc=-2.4;}
+    else if(d.throttle){acc=3.2;}
+    else if(Math.abs(old)>0.001){acc=-Math.sign(old)*0.22;}
+    d.speed=clamp(old+acc*dt,-8,35);
+    if(d.brake&&Math.abs(old)<0.18)d.speed=0;
+    d.acceleration=dt>0?(d.speed-old)/dt:0;
+    var step=(old+d.speed)*0.5*dt;
+    d.displacement=finite(d.displacement)+step;
+    d.distance=finite(d.distance)+Math.abs(step);
+    d.sceneX=clamp(-5+d.displacement*0.42,-10,10);
+    return d;
+  }
+  root.VENU_MOTION_KINEMATICS={wheelAngle:wheelAngle,wheelAngularSpeed:wheelAngularSpeed,gait:gait,poseAtTime:poseAtTime,stepDrive:stepDrive};
 })(window);
