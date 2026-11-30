@@ -213,3 +213,24 @@ The index lists 55 questions (2006–2026), with 29% tagged tough. Conditional p
 - Probability: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/probability
 - Complex Numbers: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/mathematics/complex-number
 - Overall chapter index and year-wise coverage: https://www.getmarks.app/exams/jee-advanced-chapter-wise-pyq/
+
+## Official syllabus cross-check — 2026 baseline
+
+The JEE Advanced 2027 syllabus page is currently marked “Coming soon”; therefore this project uses the published **JEE Advanced 2026 official syllabus** as the latest available official baseline, not an assumed 2027 syllabus.
+
+The official 2026 coordinate-geometry scope explicitly includes:
+- Straight lines in multiple forms; angle between lines; point-to-line distance; lines through the intersection of two lines; angle bisectors; concurrency; triangle centroid, orthocentre, incentre and circumcentre.
+- Circle equations in multiple forms; tangent, normal and chord; parametric circle equations; line-circle and circle-circle intersections; circles through common intersection points.
+- Standard parabola, ellipse and hyperbola equations; foci, directrices, eccentricity; parametric points; tangents and normals.
+- Locus problems.
+
+The current VenuJEE additions close three specifically identified coverage gaps in this checklist: triangle centres (9.13), parametric circle tangent/normal (10.20), and circle-circle intersection/common-point circle family (10.21). These are separate bilingual notes with their own 2D diagrams. No 3D model is forced onto these planar concepts.
+
+CBSE Class XI 2025–26 is a narrower school-exam scope: its summative syllabus covers basic straight-line forms and point-line distance, standard conic equations/properties, basic 3D coordinates/distance and other chapter basics. It lists several further items—including composition of functions, general trigonometric solutions, graphical inequalities, normal/general line forms and 3D section formula—as formative-only reinforcement. The new triangle-centre and advanced circle/conic parameter material is therefore tagged as JEE Advanced enrichment, not misrepresented as a CBSE summative requirement.
+
+### Official sources
+- JEE Advanced 2026 Mathematics syllabus PDF: https://jeeadv.ac.in/documents/jee-advanced-2026-syllabus.pdf
+- JEE Advanced official paper archive: https://jeeadv.ac.in/archive.html
+- JEE Advanced 2027 syllabus page (currently says “Coming soon”): https://jeeadv.ac.in/syllabus.html
+- CBSE Class XI Mathematics 2025–26 curriculum PDF: https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Maths_SrSec_2025-26.pdf
+- NCERT Class XI Mathematics Exemplar chapter list: https://ncert.nic.in/exemplar-problems.php?ln=en
