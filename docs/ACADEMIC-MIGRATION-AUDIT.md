@@ -130,3 +130,11 @@ The content loader currently registers the existing Chemistry chapter-1 and Math
 ## Validation additions
 
 The JS syntax workflow now also checks `src/visuals/engines/webgl-model-engine.js` (commit `e29a8eecd9282fe9d035d19b5d984d53da6016aa`). Syntax inclusion is not a successful test result; CI/browser run status must be checked separately.
+
+## Follow-up verification attempt — 30 November 2026
+
+A fresh recursive tree scan at commit `7d2af106be7279757092f75bc76740394a64f0b3` found **zero binary visual assets** in the repository: no GLB/GLTF, texture image, or audio files. The model manifest therefore remains `asset-pending` for all three selectable Motion objects. An attempted direct fetch of the candidate external asset hosts failed because outbound DNS/network access from the execution environment was unavailable. Candidate URLs have not been promoted to `ready`; a later manifest edit explicitly restored all three to `asset-pending` at commit `2725ac58aad944bc17017918c367b082f33a19fc5`.
+
+The latest GitHub Actions run for commit `7d2af106be7279757092f75bc76740394a64f0b3` completed successfully for both validation and Pages deployment. This confirms the repository's configured automated checks and deployment, **not** successful live-browser loading of the GLB assets. The deployed site URL could not be opened by the available browser retrieval service, and no interactive browser session/screenshot test was available. Therefore live-browser verification is **not passed**.
+
+The source tree has 236 JavaScript files under Class XI Chemistry and Mathematics combined. Existing procedural 3D modules and 2D SVG diagrams are present in a subset of chapters, but there are no committed external GLB/photo/audio binaries and no complete topic-by-topic browser test report for all Chemistry/Maths chapters. Point 3 and Point 4 remain open. No placeholder asset was marked ready, and no claim of cinematic-realistic completion is made.
