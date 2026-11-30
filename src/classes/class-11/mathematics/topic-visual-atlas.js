@@ -38,22 +38,112 @@ function boxplot(){return '<path d="M80 165H610" stroke="#334155" stroke-width="
 function scatter(){return '<path d="M70 265H610M90 290V35" stroke="#334155" stroke-width="2"/><g fill="#2563eb"><circle cx="130" cy="245" r="6"/><circle cx="190" cy="225" r="6"/><circle cx="250" cy="185" r="6"/><circle cx="310" cy="175" r="6"/><circle cx="370" cy="135" r="6"/><circle cx="430" cy="105" r="6"/><circle cx="500" cy="70" r="6"/></g><path d="M110 255L530 55" stroke="#059669" stroke-width="3"/><text x="520" y="35">positive correlation</text>';}
 
 function choose(ch,title,index){
- var t=title.toLowerCase();
- if(ch===1)return /interval|number line|bound/.test(t)?curve('line'):venn();
- if(ch===2)return /cartesian|ordered pair|relation|domain|range|mapping/.test(t)?mapping():/log/.test(t)?curve('log'):/exponential/.test(t)?curve('exp'):/rational/.test(t)?curve('reciprocal'):/absolute/.test(t)?curve('abs'):curve(index%3===0?'parabola':'line');
- if(ch===3)return /tangent|tan|cot/.test(t)?curve('tan'):/cos/.test(t)?curve('cosine'):curve('sine');
- if(ch===4)return /argand|modulus|conjugate|polar|complex|unity/.test(t)?argand():(/quadratic|parabola|root/.test(t)?curve('parabola'):argand());
- if(ch===5)return /two.variable|half.plane|feasible|boundary/.test(t)?curve('line')+'<path d="M150 260L430 260L430 90Z" fill="#93c5fd" fill-opacity=".35"/>':curve('line')+'<circle cx="170" cy="170" r="8" fill="#dc2626"/>';
- if(ch===6)return /circular/.test(t)?'<circle cx="340" cy="160" r="100" fill="none" stroke="#2563eb" stroke-width="4"/><g fill="#dcfce7" stroke="#059669"><circle cx="340" cy="60" r="22"/><circle cx="435" cy="130" r="22"/><circle cx="400" cy="250" r="22"/><circle cx="280" cy="250" r="22"/><circle cx="245" cy="130" r="22"/></g><text x="340" y="315" text-anchor="middle">(n−1)! after fixing one seat</text>':/combination|selection/.test(t)?venn():/factorial|permutation|slot/.test(t)?slots():tree();
- if(ch===7)return /pascal|coefficient/.test(t)?'<g font-size="21" text-anchor="middle"><text x="340" y="55">1</text><text x="300" y="105">1</text><text x="380" y="105">1</text><text x="260" y="155">1</text><text x="340" y="155">2</text><text x="420" y="155">1</text><text x="220" y="205">1</text><text x="300" y="205">3</text><text x="380" y="205">3</text><text x="460" y="205">1</text></g>':slots();
- if(ch===8)return /geometric|\bgp\b|common ratio/.test(t)?geometric():discrete();
- if(ch===9)return /distance|foot|reflection/.test(t)?curve('line')+'<path d="M350 95L350 170" stroke="#dc2626" stroke-width="3" stroke-dasharray="5 4"/><circle cx="350" cy="95" r="7" fill="#dc2626"/>':curve('line');
- if(ch===10)return /ellipse/.test(t)?curve('ellipse'):/hyperbola/.test(t)?curve('hyperbola'):/parabola/.test(t)?curve('parabola'):curve('circle');
- if(ch===11)return '<path d="M150 265L480 265L560 205M150 265L150 75M150 75L480 75L560 15M480 265V75M560 205V15" fill="#dbeafe" fill-opacity=".35" stroke="#64748b" stroke-width="2"/><path d="M150 265L430 105" stroke="#dc2626" stroke-width="4"/><circle cx="430" cy="105" r="7" fill="#dc2626"/><text x="440" y="95">P(x,y,z)</text><text x="340" y="315" text-anchor="middle">Projection onto coordinate planes</text>';
- if(ch===12)return /limit|continuity/.test(t)?curve('limit'):curve('tangent');
- if(ch===13)return /quartile|median|box plot|boxplot/.test(t)?boxplot():/correlation|covariance/.test(t)?scatter():stats();
- if(ch===14)return /tree|conditional|bayes|multiplication/.test(t)?tree():/event|union|complement|mutually/.test(t)?venn():sampleSpace();
- return axes();
+ var t=String(title||'').toLowerCase();
+ function numberLine(){return '<path d="M80 170H600" stroke="#334155" stroke-width="3"/><path d="M100 160V180M200 160V180M300 160V180M400 160V180M500 160V180" stroke="#334155" stroke-width="2"/><g font-size="17" text-anchor="middle"><text x="100" y="205">−2</text><text x="200" y="205">−1</text><text x="300" y="205">0</text><text x="400" y="205">1</text><text x="500" y="205">2</text></g>';}
+ function halfPlane(){return axes()+'<path d="M115 285L570 285L570 55Z" fill="#93c5fd" fill-opacity=".35" stroke="#2563eb" stroke-width="3"/><text x="455" y="245">feasible region</text>';}
+ function unitCircle(){return axes()+'<circle cx="340" cy="170" r="105" fill="#dbeafe" fill-opacity=".25" stroke="#2563eb" stroke-width="3"/><path d="M340 170L430 117" stroke="#dc2626" stroke-width="3"/><path d="M430 117V170H340" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/><path d="M380 170A40 40 0 0 0 374 150" fill="none" stroke="#d97706" stroke-width="3"/><text x="438" y="110">(cos θ, sin θ)</text><text x="370" y="160">θ</text>';}
+ function triangle(){return '<path d="M140 270L530 270L330 65Z" fill="#dbeafe" fill-opacity=".5" stroke="#2563eb" stroke-width="3"/><path d="M330 65V270" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><path d="M315 255H330V270" fill="none" stroke="#059669" stroke-width="2"/><text x="325" y="48">hypotenuse</text><text x="170" y="295">base</text><text x="345" y="190">height</text>';}
+ function vector3(){return '<path d="M130 265L520 265M130 265L130 55M130 265L255 325" stroke="#334155" stroke-width="2"/><path d="M130 265L420 95" stroke="#dc2626" stroke-width="4"/><path d="M420 95L397 101L410 119Z" fill="#dc2626"/><path d="M420 95V265H130" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/><text x="430" y="90">v = (a,b,c)</text><text x="425" y="280">x</text><text x="110" y="48">z</text><text x="260" y="320">y</text>';}
+ if(ch===1){
+  if(/interval|number line|real line/.test(t))return numberLine()+'<path d="M200 170H500" stroke="#2563eb" stroke-width="7"/><circle cx="200" cy="170" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/><circle cx="500" cy="170" r="7" fill="#2563eb"/>';
+  if(/venn|union|intersection|complement|difference|de morgan/.test(t))return venn();
+  if(/subset|power set/.test(t))return tree();
+  if(/element|roster|set.builder|cardinality/.test(t))return '<rect x="100" y="70" width="480" height="210" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/><g fill="#dbeafe" stroke="#2563eb"><circle cx="210" cy="150" r="35"/><circle cx="340" cy="150" r="35"/><circle cx="470" cy="150" r="35"/></g><g font-size="22" text-anchor="middle"><text x="210" y="158">a</text><text x="340" y="158">b</text><text x="470" y="158">c</text></g><text x="340" y="245" text-anchor="middle">A = {a, b, c}</text>';
+  return null;
+ }
+ if(ch===2){
+  if(/mapping|domain|codomain|range|relation/.test(t))return mapping();
+  if(/logarith/.test(t))return curve('log');
+  if(/exponential/.test(t))return curve('exp');
+  if(/rational|reciprocal/.test(t))return curve('reciprocal');
+  if(/absolute.value|modulus function/.test(t))return curve('abs');
+  if(/quadratic|polynomial|parabola/.test(t))return curve('parabola');
+  if(/composition|composite|inverse function/.test(t))return mapping()+'<text x="340" y="315" text-anchor="middle">f ∘ g : x → g(x) → f(g(x))</text>';
+  if(/graph|function/.test(t))return curve('line');
+  return null;
+ }
+ if(ch===3){
+  if(/unit circle|radian|angle|rotation/.test(t))return unitCircle();
+  if(/tangent|cotangent|\btan\b|\bcot\b/.test(t))return curve('tan');
+  if(/cosine|\bcos\b/.test(t))return curve('cosine');
+  if(/sine|\bsin\b|trigonometric graph/.test(t))return curve('sine');
+  if(/identity|sum.to.product|product.to.sum|triple.angle|double.angle/.test(t))return triangle()+'<text x="340" y="320" text-anchor="middle">sin²θ + cos²θ = 1 · angle identities</text>';
+  if(/equation|general solution/.test(t))return unitCircle()+'<text x="340" y="320" text-anchor="middle">Solutions repeat every 2π</text>';
+  return null;
+ }
+ if(ch===4){
+  if(/argand|complex plane|modulus|conjugate|polar form|cube roots|roots of unity/.test(t))return argand();
+  if(/quadratic|root|discriminant|fundamental theorem/.test(t))return curve('parabola')+'<text x="340" y="320" text-anchor="middle">Real roots = x-axis intersections</text>';
+  if(/locus|triangle inequality|geometry/.test(t))return unitCircle();
+  return null;
+ }
+ if(ch===5){
+  if(/two.variable|two variable|half.plane|feasible|boundary|linear programming/.test(t))return halfPlane();
+  if(/number line|interval|solution set|one.variable|one variable/.test(t))return numberLine()+'<path d="M200 170H500" stroke="#2563eb" stroke-width="7"/><circle cx="200" cy="170" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/><path d="M500 170L485 160V180Z" fill="#2563eb"/>';
+  if(/inequalit|constraint|shading/.test(t))return halfPlane();
+  return null;
+ }
+ if(ch===6){
+  if(/circular/.test(t))return '<circle cx="340" cy="160" r="100" fill="none" stroke="#2563eb" stroke-width="4"/><g fill="#dcfce7" stroke="#059669"><circle cx="340" cy="60" r="22"/><circle cx="435" cy="130" r="22"/><circle cx="400" cy="250" r="22"/><circle cx="280" cy="250" r="22"/><circle cx="245" cy="130" r="22"/></g><text x="340" y="315" text-anchor="middle">(n−1)! after fixing one seat</text>';
+  if(/combination|selection|choose/.test(t))return venn()+'<text x="340" y="315" text-anchor="middle">Order does not matter</text>';
+  if(/factorial|permutation|slot|arrangement|repetition/.test(t))return slots();
+  if(/counting|fundamental principle|tree|outcome/.test(t))return tree();
+  return null;
+ }
+ if(ch===7){
+  if(/pascal/.test(t))return '<g font-size="21" text-anchor="middle"><text x="340" y="55">1</text><text x="300" y="105">1</text><text x="380" y="105">1</text><text x="260" y="155">1</text><text x="340" y="155">2</text><text x="420" y="155">1</text><text x="220" y="205">1</text><text x="300" y="205">3</text><text x="380" y="205">3</text><text x="460" y="205">1</text></g>';
+  if(/general term|middle term|constant term|coefficient|binomial|expansion|greatest term/.test(t))return slots()+'<text x="340" y="315" text-anchor="middle">Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ</text>';
+  return null;
+ }
+ if(ch===8){
+  if(/geometric|\bgp\b|common ratio|infinite series/.test(t))return geometric();
+  if(/arithmetic|\bap\b|common difference/.test(t))return discrete()+'<text x="340" y="315" text-anchor="middle">aₙ = a + (n−1)d</text>';
+  if(/sigma|summation|special sums|series|sequence|recurrence|fibonacci/.test(t))return discrete();
+  return null;
+ }
+ if(ch===9){
+  if(/distance|foot|reflection|perpendicular/.test(t))return curve('line')+'<path d="M350 95L350 170" stroke="#dc2626" stroke-width="3" stroke-dasharray="5 4"/><circle cx="350" cy="95" r="7" fill="#dc2626"/><text x="365" y="120">perpendicular</text>';
+  if(/slope|inclination|angle between|parallel|intersection|concurr|point.slope|two.point|intercept|normal|general form|straight line|line family/.test(t))return curve('line');
+  if(/triangle|centroid|orthocentre|circumcentre/.test(t))return triangle();
+  if(/coordinate|cartesian/.test(t))return axes()+'<circle cx="430" cy="90" r="7" fill="#dc2626"/><text x="445" y="85">P(x₁,y₁)</text>';
+  return null;
+ }
+ if(ch===10){
+  if(/ellipse/.test(t))return curve('ellipse');
+  if(/hyperbola/.test(t))return curve('hyperbola');
+  if(/parabola/.test(t))return curve('parabola');
+  if(/circle/.test(t))return curve('circle');
+  if(/conic|focus|directrix|eccentricity|degenerate/.test(t))return curve('ellipse')+'<text x="340" y="315" text-anchor="middle">Focus · directrix · eccentricity</text>';
+  return null;
+ }
+ if(ch===11){
+  if(/skew|shortest distance|common perpendicular/.test(t))return '<path d="M115 255L520 255M180 65L180 300" stroke="#64748b" stroke-width="2"/><path d="M125 235L500 70" stroke="#2563eb" stroke-width="4"/><path d="M240 65L240 270" stroke="#dc2626" stroke-width="4"/><path d="M240 180L320 145" stroke="#059669" stroke-width="3" stroke-dasharray="5 4"/><text x="330" y="135">common perpendicular</text>';
+  if(/direction cosine|direction ratio|vector/.test(t))return vector3();
+  if(/section formula|midpoint|internal division|external division/.test(t))return '<path d="M120 210L560 70" stroke="#2563eb" stroke-width="4"/><circle cx="120" cy="210" r="7" fill="#059669"/><circle cx="560" cy="70" r="7" fill="#059669"/><circle cx="296" cy="154" r="8" fill="#dc2626"/><text x="105" y="240">A</text><text x="570" y="65">B</text><text x="285" y="135">P</text><text x="340" y="315" text-anchor="middle">AP : PB = m : n</text>';
+  if(/plane|normal/.test(t))return '<path d="M140 250L430 250L570 150L280 150Z" fill="#93c5fd" fill-opacity=".4" stroke="#2563eb" stroke-width="3"/><path d="M350 200L350 65" stroke="#dc2626" stroke-width="4"/><path d="M350 65L338 85H362Z" fill="#dc2626"/><text x="365" y="70">normal vector n</text>';
+  if(/coordinate|octant|axis|axes|projection/.test(t))return vector3();
+  return null;
+ }
+ if(ch===12){
+  if(/limit|continuity|one.sided|infinite/.test(t))return curve('limit');
+  if(/implicit|product|quotient|chain|derivative|tangent|first principle/.test(t))return curve('tangent');
+  if(/maximum|minimum|monotonic|increasing|decreasing|stationary|extremum/.test(t))return curve('parabola')+'<text x="340" y="315" text-anchor="middle">Stationary point: f′(x)=0</text>';
+  return null;
+ }
+ if(ch===13){
+  if(/quartile|median|box plot|boxplot|five.number/.test(t))return boxplot();
+  if(/correlation|covariance|scatter/.test(t))return scatter();
+  if(/ogive|cumulative frequency/.test(t))return '<path d="M75 275H610M90 290V35" stroke="#334155" stroke-width="2"/><path d="M110 265L210 245L310 200L410 130L520 70" fill="none" stroke="#2563eb" stroke-width="4"/><text x="520" y="45">cumulative frequency</text>';
+  if(/histogram|frequency polygon|frequency|grouped|mean|variance|standard deviation|data|distribution/.test(t))return stats();
+  return null;
+ }
+ if(ch===14){
+  if(/tree|conditional|bayes|multiplication|total probability/.test(t))return tree();
+  if(/event|union|complement|mutually|intersection/.test(t))return venn();
+  if(/sample space|equally likely|dice|coin|random experiment|axiom|probability/.test(t))return sampleSpace();
+  return null;
+ }
+ return null;
 }
 CH.forEach(function(ch){
  var n=Number(ch.ord),count=0;
@@ -61,8 +151,10 @@ CH.forEach(function(ch){
   var heading=(s.h&&s.h.en)||'';
   if(!/^\s*\d+(?:\.\d+)*\s+/.test(heading))return;
   if(s.dg&&DG[s.dg])return;
+  var body=choose(n,heading,i);
+  if(!body)return;
   var key='topic_auto_'+n+'_'+i;
-  DG[key]=svg(heading,(s.h&&s.h.hi)||heading,choose(n,heading,i));
+  DG[key]=svg(heading,(s.h&&s.h.hi)||heading,body);
   s.dg=key;count++;
  });
  ch._topicDiagramFallbacks=count;
