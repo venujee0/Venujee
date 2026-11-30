@@ -133,3 +133,21 @@ The loader contains 202 Mathematics topic JavaScript modules. The four advanced 
 
 ### Remaining QA limitation
 These are source-level and controlled runtime-renderer checks. They do not replace a full live-browser screenshot review or testing on a physical Android device. Those visual/device checks remain separate and are not claimed as completed.
+
+
+## Correction to the 30 Nov visual/question audit claims
+
+This correction supersedes any stronger completion claim in the preceding follow-up sections.
+
+- The earlier **209/209 distinct rendered visual bodies and 418 language variants** statement is withdrawn as a final verification result. That pass used a reconstructed/mock heading list; it did not prove that all live chapter sections loaded from the production modules render distinct topic-accurate visuals.
+- The repository tree currently contains **202 Class XI Mathematics topic JavaScript modules**. Some advanced modules append additional sections at runtime, so the exact live section count must be measured from the actual loader registry, not inferred by adding an assumed number.
+- The visual atlas can generate per-topic SVG fallbacks, but a unique generated key is not proof that the picture is mathematically distinct or pedagogically correct. Every chapter needs a real heading-to-diagram review.
+- The current local authored visual inventory includes 4 separate 2D diagram files for Chapter 1, 10 named 2D diagram keys for Chapter 9 and 5 named 2D diagram keys for Chapter 10. Chapters 9 and 10 have no separate local 3D model files in their chapter folders; Chapter 10 currently has only one double-cone 3D scene registered and it is attached only to the first conic section.
+- The current enhanced practice generator uses four parameterized question functions per chapter, each called ten times; its additional Q41–Q50 challenge loop reuses the fourth function with different indices. Therefore the reported 700 prompts are **not 700 independently authored, structurally distinct problems**. The question bank must be redesigned.
+- The current Straight Lines practice file has 18 questions and a visible answer key. The current Conic Sections practice file has 14 questions and a visible answer key. Both fall short of the requested deep, varied JEE Advanced practice and answer-hiding behaviour.
+- The previous 140-question arithmetic answer check does not validate the mathematical quality, novelty or difficulty of those generated questions.
+
+### Confirmed follow-up work
+- Added `JEE_ADVANCED_PYQ_PATTERN_ANALYSIS.md` with a pattern review for Straight Lines, Circle, Parabola, Ellipse and Hyperbola, grounded in the official IIT paper archive and chapter-wise topic-tagged paper listings.
+- The analysis is a design reference only. It does not claim that every official PYQ has already been individually solved or tagged.
+- Browser/Android visual QA remains incomplete. The last validation workflow failed in the separate Physics motion test at `tests/motion-kinematics.mjs:14` because the bike catalog exposed zero wheel nodes where the test expects two. The Maths changes have not fixed or altered that Physics asset/test.
