@@ -16,6 +16,6 @@ This directory is the independent content boundary for this Class 11 chapter. Ke
 - The added **2.13 acceleration-time graph** lesson is an enrichment item that helps connect acceleration to change in velocity; it is not separately named in the CBSE/JEE Main topic lists above. Equal-distance/equal-time speed cases, piecewise motion, reaction/braking distance and advanced meeting/overtaking cases are additional problem-solving extensions.
 
 Official references:
-- CBSE 2026–27 Physics syllabus: https://cbseacademic.nic.in/web_material/CurriculumMain27/Physics_SecP2_2026-27.pdf
-- JEE Main 2026 syllabus: https://nta.gov.in/Download/ExamPaper/jee_Syllabus_2025_a16557f3cd.pdf
+- CBSE 2026–27 Physics syllabus: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf
+- JEE Main 2026 syllabus: https://nta.gov.in/cms/uploads/jee_Syllabus_2025_a16557f3cd.pdf
 - JEE Advanced 2026 syllabus: https://jeeadv.ac.in/documents/IBEnglish_2026.pdf
