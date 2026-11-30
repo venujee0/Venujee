@@ -12,9 +12,15 @@ function curve(kind){
  if(kind==='parabola')return a+'<path d="M180 55Q340 420 500 55" fill="none" stroke="#2563eb" stroke-width="4"/><text x="510" y="60">y=x²</text>';
  if(kind==='abs')return a+'<path d="M150 45L340 170L530 45" fill="none" stroke="#059669" stroke-width="4"/><text x="535" y="45">|x|</text>';
  if(kind==='reciprocal')return a+'<path d="M95 45Q165 110 245 150M435 190Q520 230 590 295M95 295Q165 230 245 190M435 150Q520 110 590 45" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M340 30V305M70 170H620" stroke="#dc2626" stroke-dasharray="5 5"/><text x="520" y="45">1/x</text>';
- if(kind==='sine')return a+'<path d="M70 170Q105 45 140 170T210 170T280 170T350 170T420 170T490 170T560 170T620 170" fill="none" stroke="#2563eb" stroke-width="3"/><text x="600" y="150">sin x</text><text x="130" y="195">π/2</text><text x="275" y="195">π</text><text x="420" y="195">3π/2</text><text x="555" y="195">2π</text>';
- if(kind==='cosine')return a+'<path d="M70 70Q105 170 140 270T210 270T280 170T350 70T420 70T490 170T560 270T620 270" fill="none" stroke="#059669" stroke-width="3"/><text x="570" y="285">cos x</text>';
- if(kind==='tan')return a+'<path d="M95 270Q165 170 225 70M455 270Q515 170 585 70" fill="none" stroke="#d97706" stroke-width="3"/><path d="M230 30V305M450 30V305" stroke="#dc2626" stroke-dasharray="6 5"/><text x="230" y="25">−π/2</text><text x="445" y="25">π/2</text><text x="545" y="60">tan x</text>';
+ if(kind==='sine'||kind==='cosine'){
+  var d='';for(var si=0;si<=100;si++){var theta=2*Math.PI*si/100,xp=70+550*si/100,yp=170-110*(kind==='sine'?Math.sin(theta):Math.cos(theta));d+=(si?'L':'M')+xp.toFixed(2)+' '+yp.toFixed(2);}
+  return a+'<path d="'+d+'" fill="none" stroke="'+(kind==='sine'?'#2563eb':'#059669')+'" stroke-width="3"/><g font-size="14" text-anchor="middle"><text x="70" y="195">0</text><text x="207.5" y="195">π/2</text><text x="345" y="195">π</text><text x="482.5" y="195">3π/2</text><text x="620" y="195">2π</text></g><text x="570" y="'+(kind==='sine'?'55':'285')+'">'+(kind==='sine'?'sin x':'cos x')+'</text>';
+ }
+
+ if(kind==='tan'){
+  var paths=[];for(var seg=0;seg<4;seg++){var lo=seg*Math.PI/2+0.035,hi=(seg+1)*Math.PI/2-0.035,td='';for(var ti=0;ti<=35;ti++){var th=lo+(hi-lo)*ti/35,tx=70+550*th/(2*Math.PI),ty=170-72*Math.tan(th);ty=Math.max(35,Math.min(305,ty));td+=(ti?'L':'M')+tx.toFixed(2)+' '+ty.toFixed(2);}paths.push('<path d="'+td+'" fill="none" stroke="#d97706" stroke-width="3"/>');}
+  return a+paths.join('')+'<path d="M207.5 30V305M482.5 30V305" stroke="#dc2626" stroke-dasharray="6 5"/><g font-size="14" text-anchor="middle"><text x="207.5" y="25">π/2</text><text x="482.5" y="25">3π/2</text><text x="620" y="195">2π</text></g><text x="560" y="55">tan x</text>';
+ }
  if(kind==='exp')return a+'<path d="M100 285Q220 280 300 235T560 45" fill="none" stroke="#2563eb" stroke-width="4"/><text x="520" y="35">aˣ</text>';
  if(kind==='log')return a+'<path d="M380 285Q390 220 420 180T580 55" fill="none" stroke="#059669" stroke-width="4"/><path d="M340 30V305" stroke="#dc2626" stroke-dasharray="5 5"/><text x="555" y="45">logₐx</text>';
  if(kind==='limit')return a+'<path d="M120 260Q250 260 340 170T560 65" fill="none" stroke="#2563eb" stroke-width="4"/><path d="M340 170V305" stroke="#d97706" stroke-dasharray="5 5"/><circle cx="340" cy="170" r="7" fill="#dc2626"/><text x="350" y="160">limit point</text>';
