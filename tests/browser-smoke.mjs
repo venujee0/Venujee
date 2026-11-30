@@ -152,6 +152,29 @@ try {
   await page.locator('#app .fig3 [data-d3a="center"]').click();
   if (await page.locator("#app .fig3 .d3").getAttribute("data-camera-view") !== "center") throw new Error("Center camera view did not respond");
 
+  // Regression: the roadside 3D scene must visibly switch between all three selectable objects.
+  const objectButtons = page.locator("#app .fig3 [data-object]");
+  if (await objectButtons.count() !== 3) throw new Error("Car, man and bike object picker is incomplete");
+  const sceneCanvas = page.locator("#app .fig3 canvas.d3c");
+  const canvasFingerprint = async () => sceneCanvas.evaluate(cv => {
+    const d=cv.getContext("2d").getImageData(0,0,cv.width,cv.height).data;
+    let hash=2166136261;for(let i=0;i<d.length;i+=16){hash^=d[i];hash=Math.imul(hash,16777619);hash^=d[i+1];hash=Math.imul(hash,16777619);}
+    return hash>>>0;
+  });
+  const carFingerprint = await canvasFingerprint();
+  await page.locator('#app .fig3 [data-object="man"]').click();
+  if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
+  const manFingerprint = await canvasFingerprint();
+  if (carFingerprint === manFingerprint) throw new Error("Selecting the man did not change the rendered 3D scene");
+  await page.locator('#app .fig3 [data-object="bike"]').click();
+  if (await page.locator('#app .fig3 [data-object="bike"]').getAttribute("aria-pressed") !== "true") throw new Error("Bike selection did not activate");
+  const bikeFingerprint = await canvasFingerprint();
+  if (bikeFingerprint === manFingerprint) throw new Error("Selecting the bike did not change the rendered 3D scene");
+  await page.locator('#app .fig3 [data-object="car"]').click();
+  if (await page.locator('#app .fig3 [data-object="car"]').getAttribute("aria-pressed") !== "true") throw new Error("Car selection did not reactivate");
+  const roadSceneReady = await page.evaluate(() => !!(window.VENU_D3.motiontrack && window.VENU_D3.motiontrack.roadScene && window.VENU_D3.motiontrack.objectPicker));
+  if (!roadSceneReady) throw new Error("Roadside scene configuration or object picker is missing");
+
   const piecewiseAudit = await page.evaluate(() => {
     const en = window.VENU_DG.c2_positionTime("en");
     const hi = window.VENU_DG.c2_positionTime("hi");
