@@ -34,5 +34,7 @@ jobs:
             sleep 1
           done
           node tests/browser-smoke.mjs
+      - name: Audit actual Class XI Mathematics topic visuals
+        run: node tests/math-topic-visual-audit.mjs
       - name: Run Physics motion kinematics regression
         run: node tests/motion-kinematics.mjs
