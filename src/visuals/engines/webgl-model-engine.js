@@ -197,7 +197,8 @@
     root.traverse(node => {
       const name = String(node.name || '').toLowerCase();
       const wheelLike = /(wheel|tire|tyre)/i.test(name) && !/(wheelbase|wheelarch|wheelhouse)/i.test(name);
-      const wheelPivot = wheelLike && !node.isMesh && !/(mesh|geometry|geo|tire|tyre)/i.test(name);
+      const parentIsWheel = node.parent && /(wheel|tire|tyre)/i.test(String(node.parent.name || ''));
+      const wheelPivot = wheelLike && !parentIsWheel && !/(mesh|geometry|geo|tire|tyre)/i.test(name);
       if (wanted.has(name) ||
           (key === 'car' && (/^wheel[_-](fl|fr|rl|rr)$/.test(name) || wheelPivot)) ||
           (key === 'bike' && (/^(front|rear)[_-]wheel$/.test(name) || wheelPivot))) {
