@@ -69,7 +69,50 @@ D3.c2_piecewise=model("piecewise","Piecewise motion — 3D interactive model","�
 D3.c2_stopping=model("brake","Stopping distance and reaction time — 3D interactive model","रुकने की दूरी और प्रतिक्रिया समय — 3D इंटरैक्टिव मॉडल",[{"k":"a","en":"Component A","hi":"घटक A","min":-4,"max":4,"val":3,"step":0.25},{"k":"b","en":"Component B","hi":"घटक B","min":-4,"max":4,"val":2,"step":0.25},{"k":"ang","en":"Angle (°)","hi":"कोण (°)","min":0,"max":180,"val":45,"step":1}]);
 D3.c2_commonErrors=model("errors","Common errors and strategy — 3D interactive model","सामान्य गलतियाँ और रणनीति — 3D इंटरैक्टिव मॉडल",[{"k":"a","en":"Component A","hi":"घटक A","min":-4,"max":4,"val":3,"step":0.25},{"k":"b","en":"Component B","hi":"घटक B","min":-4,"max":4,"val":2,"step":0.25},{"k":"ang","en":"Angle (°)","hi":"कोण (°)","min":0,"max":180,"val":45,"step":1}]);
 })();
-(function(){'use strict';var c=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='physics-motion-straight-line';})[0];if(!c)return;var B=function(en,hi){return {en:en,hi:hi};};var en=["Reference frame: observer and moving particle","Distance vs displacement: path and net change","Average speed vs average velocity","Instantaneous velocity: tangent to x–t curve","Acceleration: changing velocity vector","Uniform motion: equal distances in equal times","Position–time graph: rest, forward and reverse motion","Velocity–time graph: slope and signed area","Kinematic equations from a velocity–time trapezium","Variable acceleration: curved velocity graph","Free fall and vertical throw","Relative motion: two observers and velocities","Average speed: equal-distance and equal-time cases","Slope and area under x–t, v–t and a–t graphs","Derivation of the three equations of motion","Vertical motion from a height","Relative motion: same and opposite directions","Piecewise motion: stop, move and reverse","Reaction time and braking distance","Correct and incorrect graph interpretations"],hi=["निर्देश तंत्र: प्रेक्षक और गतिमान कण","दूरी और विस्थापन: पथ तथा कुल परिवर्तन","औसत चाल और औसत वेग","तात्क्षणिक वेग: x–t वक्र की स्पर्शरेखा","त्वरण: बदलता हुआ वेग सदिश","एकसमान गति: समान समय में समान दूरी","स्थिति–समय ग्राफ: विराम, आगे और पीछे की गति","वेग–समय ग्राफ: ढाल और चिह्न सहित क्षेत्रफल","वेग–समय समलंब से गति के समीकरण","परिवर्ती त्वरण: वक्र वेग ग्राफ","मुक्त पतन और ऊर्ध्वाधर प्रक्षेप","सापेक्ष गति: दो प्रेक्षक और वेग","औसत चाल: समान दूरी और समान समय वाले मामले","x–t, v–t और a–t ग्राफ के नीचे ढाल और क्षेत्रफल","गति के तीन समीकरणों की व्युत्पत्ति","ऊँचाई से ऊर्ध्वाधर गति","सापेक्ष गति: समान और विपरीत दिशाएँ","खंडित गति: रुकना, चलना और दिशा बदलना","प्रतिक्रिया समय और ब्रेक लगाने की दूरी","ग्राफ की सही और गलत व्याख्या"];var topicIndex=0;c.sections.forEach(function(s){if(/practice exercise/i.test(s.h.en))return;var i=topicIndex++;var n=["referenceFrame","distanceDisplacement","averageSpeed","instantVelocity","acceleration","uniformMotion","positionTime","velocityTime","kinematicEquations","variableAcceleration","freeFall","relativeMotion","averageCases","slopeArea","derivation","verticalHeight","relativeCases","piecewise","stopping","commonErrors"][i];if(!n)return;s.dg='c2_'+n;s.d3='c2_'+n;s.cap=B(en[i],hi[i]);s.cap3=B(en[i]+' — rotate, zoom and adjust the controls to explore the motion model.',hi[i]+' — मॉडल को घुमाएँ, ज़ूम करें और कंट्रोल बदलकर गति समझें।');});var D3=window.VENU_D3;D3.c2_referenceFrame.roadScene=true;D3.c2_referenceFrame.objectPicker=true;D3.c2_freeFall.houseScene=true;})();
+(function(){
+ 'use strict';
+ var c=(window.VENU_CHAPTERS_DATA||[]).filter(function(x){return x.id==='physics-motion-straight-line';})[0];
+ if(!c)return;
+ var B=function(en,hi){return {en:en,hi:hi};};
+ var en=["Reference frame: observer and moving particle","Distance vs displacement: path and net change","Average speed vs average velocity","Instantaneous velocity: tangent to x–t curve","Acceleration: changing velocity vector","Uniform motion: equal distances in equal times","Position–time graph: rest, forward and reverse motion","Velocity–time graph: slope and signed area","Kinematic equations from a velocity–time trapezium","Variable acceleration: curved velocity graph","Free fall and vertical throw","Relative motion: two observers and velocities","Average speed: equal-distance and equal-time cases","Slope and area under x–t, v–t and a–t graphs","Derivation of the three equations of motion","Vertical motion from a height","Relative motion: same and opposite directions","Piecewise motion: stop, move and reverse","Reaction time and braking distance","Correct and incorrect graph interpretations"];
+ var hi=["निर्देश तंत्र: प्रेक्षक और गतिमान कण","दूरी और विस्थापन: पथ तथा कुल परिवर्तन","औसत चाल और औसत वेग","तात्क्षणिक वेग: x–t वक्र की स्पर्शरेखा","त्वरण: बदलता हुआ वेग सदिश","एकसमान गति: समान समय में समान दूरी","स्थिति–समय ग्राफ: विराम, आगे और पीछे की गति","वेग–समय ग्राफ: ढाल और चिह्न सहित क्षेत्रफल","वेग–समय समलंब से गति के समीकरण","परिवर्ती त्वरण: वक्र वेग ग्राफ","मुक्त पतन और ऊर्ध्वाधर प्रक्षेप","सापेक्ष गति: दो प्रेक्षक और वेग","औसत चाल: समान दूरी और समान समय वाले मामले","x–t, v–t और a–t ग्राफ के ढाल और क्षेत्रफल","गति के तीन समीकरणों की व्युत्पत्ति","ऊँचाई से ऊर्ध्वाधर गति","सापेक्ष गति: समान और विपरीत दिशाएँ","खंडित गति: रुकना, चलना और दिशा बदलना","प्रतिक्रिया समय और ब्रेक लगाने की दूरी","ग्राफ की सही और गलत व्याख्याएँ"];
+ var entries=[
+  [/reference frame/i,'referenceFrame',0],
+  [/distance.*displacement/i,'distanceDisplacement',1],
+  [/average speed and average velocity/i,'averageSpeed',2],
+  [/instantaneous velocity/i,'instantVelocity',3],
+  [/acceleration/i,'acceleration',4],
+  [/uniform motion/i,'uniformMotion',5],
+  [/position.time graphs/i,'positionTime',6],
+  [/velocity.time graphs/i,'velocityTime',7],
+  [/equations of uniformly accelerated motion|kinematic equations/i,'kinematicEquations',8],
+  [/variable acceleration/i,'variableAcceleration',9],
+  [/free fall|vertical throw/i,'freeFall',10],
+  [/relative motion cases/i,'relativeCases',16],
+  [/relative motion/i,'relativeMotion',11],
+  [/average speed cases/i,'averageCases',12],
+  [/slope and area/i,'slopeArea',13],
+  [/derivation.*kinematic|three equations/i,'derivation',14],
+  [/vertical motion from a height/i,'verticalHeight',15],
+  [/piecewise motion/i,'piecewise',17],
+  [/stopping distance|reaction time|braking distance/i,'stopping',18],
+  [/common errors|graph interpretations/i,'commonErrors',19]
+ ];
+ c.sections.forEach(function(s){
+  var h=(s.h&&s.h.en)||'';
+  if(/practice exercise/i.test(h))return;
+  for(var i=0;i<entries.length;i++){
+   if(!entries[i][0].test(h))continue;
+   var n=entries[i][1],j=entries[i][2];
+   s.dg='c2_'+n;s.d3='c2_'+n;s.cap=B(en[j],hi[j]);
+   s.cap3=B(en[j]+' — rotate, zoom and adjust the controls to explore the motion model.',hi[j]+' — मॉडल को घुमाएँ, ज़ूम करें और कंट्रोल बदलकर गति समझें।');
+   break;
+  }
+ });
+ var D3=window.VENU_D3;
+ if(D3.c2_referenceFrame){D3.c2_referenceFrame.roadScene=true;D3.c2_referenceFrame.objectPicker=true;}
+ if(D3.c2_freeFall)D3.c2_freeFall.houseScene=true;
+})();
 
 /* Matching position-time / piecewise models: rest first, then uniform motion. */
 (function(){
