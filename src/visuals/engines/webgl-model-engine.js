@@ -419,6 +419,6 @@
     setMotion: setMotion,
     rescan: () => scan(document),
     isReady: key => !!assetFor(key),
-    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length } : null; }
+    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, wheelNodes: state.wheelNodes.length, animationClips: state.animationClips.length, activeClip: state.activeClipName } : null; }
   };
 })();
