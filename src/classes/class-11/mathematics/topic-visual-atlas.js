@@ -51,9 +51,9 @@ function authoredKey(ch,t){
   if(/ways of writing|roster|set.builder/.test(t))return 'math1_roster';
   if(/types of sets/.test(t))return 'math1_types';
   if(/quick visual proof/.test(t))return 'math1_power_tree';
+  if(/interval/.test(t))return 'math1_intervals';
   if(/subsets/.test(t)&&/counting|power set/.test(t))return 'math1_power_set';
   if(/subsets/.test(t))return 'math1_subsets';
-  if(/interval/.test(t))return 'math1_intervals';
   if(/universal set|venn/.test(t))return 'math1_venn';
   if(/operations on sets/.test(t))return 'math1_operations';
   if(/laws of set algebra/.test(t))return 'math1_laws';
