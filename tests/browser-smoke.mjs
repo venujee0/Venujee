@@ -148,7 +148,11 @@ try {
     const en = window.VENU_DG.c2_positionTime("en");
     const hi = window.VENU_DG.c2_positionTime("hi");
     const piece = window.VENU_DG.c2_piecewise("en");
-    const model = window.VENU_D3.piecewise3d;
+    const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
+    const positionTopic = chapter.sections.find(s => /Position–time graph/i.test(s.h.en));
+    const piecewiseTopic = chapter.sections.find(s => /Piecewise motion/i.test(s.h.en));
+    const models = [positionTopic,piecewiseTopic].map(s => s && window.VENU_D3[s.d3]);
+    if (models.some(m => !m)) throw new Error("The displayed position-time and piecewise topics must have 3D models");
     if (!en.includes("Rest: 0–2 s") || !en.includes("Motion: 2–8 s") || !en.includes("M92 258H202L532 98")) {
       throw new Error("Position-time 2D graph must show rest from 0–2 s and motion from 2–8 s");
     }
@@ -158,16 +162,18 @@ try {
     if (!piece.includes("M100 250H220L500 90") || !piece.includes("Motion: 2–8 s")) {
       throw new Error("Piecewise graph must start at zero position and move after the two-second rest");
     }
-    const rest = model.params.find(p => p.k === "rest"), speed = model.params.find(p => p.k === "speed");
-    if (model.duration !== 8 || !rest || rest.val !== 2 || !speed || speed.val !== 2) {
-      throw new Error("3D model defaults do not match the 2D graph's 2 s rest and 2 m/s motion");
+    for (const model of models) {
+      const rest = model.params.find(p => p.k === "rest"), speed = model.params.find(p => p.k === "speed");
+      if (model.duration !== 8 || !rest || rest.val !== 2 || !speed || speed.val !== 2) {
+        throw new Error("Displayed 3D model defaults do not match the 2D graph's 2 s rest and 2 m/s motion");
+      }
+      const labels = [], S = new Proxy({}, {get: (_, key) => key === "text" ? (...args) => labels.push(args[1]) : () => {}});
+      model.frame(S, 4, Object.fromEntries(model.params.map(p => [p.k,p.val])), "hi");
+      if (!labels.includes("समय (सेकंड)") || !labels.includes("स्थिति (मीटर)")) {
+        throw new Error("Hindi 3D graph axes are not translated");
+      }
     }
-    const labels = [], S = new Proxy({}, {get: (_, key) => key === "text" ? (...args) => labels.push(args[1]) : () => {}});
-    model.frame(S, 4, Object.fromEntries(model.params.map(p => [p.k,p.val])), "hi");
-    if (!labels.includes("समय (सेकंड)") || !labels.includes("स्थिति (मीटर)")) {
-      throw new Error("Hindi 3D graph axes are not translated");
-    }
-    return {restSeconds:rest.val, speedMetresPerSecond:speed.val, durationSeconds:model.duration, bilingualAxes:true};
+    return {displayedModels:models.length,restSeconds:2,speedMetresPerSecond:2,durationSeconds:8,bilingualAxes:true};
   });
   console.log("PASS: 2D/3D piecewise motion consistency " + JSON.stringify(piecewiseAudit));
 
