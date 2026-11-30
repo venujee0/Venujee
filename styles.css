@@ -430,3 +430,33 @@ svg text{font-family:inherit}
 .d3zoom{display:flex;align-items:center;gap:8px;padding:4px 12px 8px}
 .d3zoom input{flex:1;min-width:0;accent-color:var(--accent)}
 @media(max-width:420px){.d3time label{grid-template-columns:auto minmax(0,1fr) 4.2em;gap:6px;font-size:.78rem}.d3hint{width:100%;margin-left:0}}
+
+
+/* Mobile-first layout for interactive 3D learning controls. */
+.d3object{display:flex;flex-direction:column;gap:9px;padding:12px 14px;border-top:1px solid var(--line);background:var(--paper)}
+.d3object>b{font-size:.92rem;color:var(--ink)}
+.d3object-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.d3object-options button{min-width:0;min-height:46px;padding:8px 6px;border:1px solid var(--line);border-radius:11px;background:var(--soft);color:var(--ink);font-weight:700;font-size:.94rem;cursor:pointer}
+.d3object-options button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:#fff;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 18%,transparent)}
+.d3pars{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.d3control{min-width:0;width:100%;box-sizing:border-box}
+.d3p{grid-template-columns:minmax(0,1fr);gap:7px;align-items:stretch}
+.d3p span{overflow-wrap:anywhere;line-height:1.35}
+.d3p input{min-width:0;width:100%}
+.d3p output{text-align:left}
+.d3stepper{justify-content:space-between}
+.d3stepper span{white-space:nowrap}
+@media(max-width:480px){
+ .d3c{height:auto}
+ .d3object-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .d3object-options button{font-size:.84rem;padding:7px 3px}
+ .d3pars{grid-template-columns:minmax(0,1fr);gap:8px;padding:10px}
+ .d3control{padding:10px}
+ .d3bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .d3bar .d3hint{grid-column:1/-1;margin:0;width:100%}
+ .d3camera{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:8px 10px}
+ .d3camera .btn{min-width:0;padding:6px 4px}
+ .d3zoom{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center}
+ .d3zoom output{grid-column:1/-1;text-align:center}
+ .d3time label{grid-template-columns:auto minmax(0,1fr) 4.2em}
+}
