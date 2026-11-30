@@ -1,3 +1,3 @@
-# mathematics
+# Class 11 Mathematics
 
-This directory is part of the Venujee modular architecture. Keep only the files and resources belonging to this scope here. Content migration into this directory is performed in verified, incremental steps.
+Every mathematics chapter owns its topic files, worked examples, formulas, exercises, 2D diagrams, 3D model modules, and supporting assets. Use interactive 3D only when it clarifies spatial or geometric reasoning (vectors, conic sections, solid geometry, transformations). Keep plots and diagrams topic-specific and label axes, intercepts, angles, and units correctly.
