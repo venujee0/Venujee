@@ -8,8 +8,8 @@ function add(id,title,hiTitle,key,en,hi,formulaEn,formulaHi){
  var ch=CH.filter(function(x){return x.id===id;})[0];
  if(!ch)throw new Error('Missing chapter for syllabus addition '+id);
  DG[key]=svg(title,hiTitle,shapes[key]);
- var boxEn='<div style="border:1px solid #94a3b8;border-left:5px solid #2563eb;border-radius:10px;padding:12px;margin:12px 0;background:#f8fafc"><b>Formula box</b><p>'+formulaEn+'</p></div>';
- var boxHi='<div style="border:1px solid #94a3b8;border-left:5px solid #2563eb;border-radius:10px;padding:12px;margin:12px 0;background:#f8fafc"><b>सूत्र बॉक्स</b><p>'+formulaHi+'</p></div>';
+ var boxEn='<div class="fbox"><div class="frow"><div class="fl">Formula box</div><div class="fx">'+formulaEn+'</div></div></div>';
+ var boxHi='<div class="fbox"><div class="frow"><div class="fl">सूत्र बॉक्स</div><div class="fx">'+formulaHi+'</div></div></div>';
  ch.sections.push({h:B(title,hiTitle),dg:key,body:B(en+boxEn,hi+boxHi)});
 }
 var shapes={
