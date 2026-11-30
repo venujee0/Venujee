@@ -10,7 +10,7 @@ function add(id,title,hiTitle,groups){
  if(!ch)throw new Error('Missing chapter for enhanced practice: '+id);
  var htmlEn='<p><b>How to use this bank:</b> First identify the concept, then write the applicable formula, substitute values, show the calculation and check the answer. Questions 31–40 are challenging JEE Advanced-style practice patterns; they are original practice questions, not copied official PYQs.</p>';
  var htmlHi='<p><b>इस अभ्यास-संग्रह का उपयोग:</b> पहले अवधारणा पहचानें, फिर सही सूत्र लिखें, मान रखें, गणना के चरण दिखाएँ और उत्तर की जाँच करें। प्रश्न 31–40 कठिन JEE Advanced-शैली के मौलिक अभ्यास प्रश्न हैं; इन्हें आधिकारिक PYQ बताकर प्रस्तुत नहीं किया गया है।</p>';
- var labels=[['NCERT / CBSE','एनसीईआरटी / सीबीएसई'],['NCERT / CBSE','एनसीईआरटी / सीबीएसई'],['JEE Main','जेईई मेन'],['JEE Advanced style','जेईई एडवांस्ड शैली']];
+ var labels=[['NCERT','एनसीईआरटी'],['CBSE / ISC','सीबीएसई / आईएससी'],['JEE Main','जेईई मेन'],['JEE Advanced style','जेईई एडवांस्ड शैली']];
  groups.forEach(function(g,gi){
   for(var i=1;i<=10;i++){
    var n=(gi*10)+i, d=g(i);
