@@ -4,7 +4,8 @@ import { spawnSync } from "node:child_process";
 const loaderPath = "src/classes/class-11/content-loader.js";
 const motionModules = [
   "src/visuals/models-3d/physics/motion-objects/shared/model-manifest.js",
-  "src/visuals/models-3d/physics/motion-objects/shared/motion-kinematics.js"
+  "src/visuals/models-3d/physics/motion-objects/shared/motion-kinematics.js",
+  "src/visuals/engines/webgl-model-engine.js"
 ];
 const loader = fs.readFileSync(loaderPath, "utf8");
 const match = loader.match(/var files=(\[[\s\S]*?\]);/);
