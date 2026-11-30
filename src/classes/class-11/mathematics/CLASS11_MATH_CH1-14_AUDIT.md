@@ -77,6 +77,7 @@ External diagrams were used as reference material, not copied into the site.
 ### Follow-up validation performed
 - Parsed the modified JavaScript modules successfully.
 - Executed the practice-bank generator in a mock chapter registry: all 14 chapters generated 40 base questions plus 10 additional challenge questions (700 total); each additional set contained 10 distinct prompts with worked-step and answer blocks; no undefined, NaN or Infinity tokens were found.
+- Independently recalculated the mathematical answers for all 140 additional challenge items (sets inclusion–exclusion, function composition, trigonometric identity values, De Moivre powers, linear-programming vertices, circular permutations, binomial coefficients, AM–GM, triangle centres, hyperbola parameters, skew-line distance, stationary points, coefficient of variation and Bayes' theorem): 140/140 matched.
 - Executed the visual atlas against representative topic titles from all 14 chapters. Relevant titles received chapter/topic-matched visuals; “Common mistakes” topics were intentionally left without a graph.
 - Executed the chapter-opener renderer with a mock chapter and verified all five tabs render with valid in-book page hashes.
 - These are targeted runtime checks, not a full live browser or Android visual test. The repository's earlier Physics motion-kinematics test failure remains outside the Mathematics scope and has not been represented as fixed.
