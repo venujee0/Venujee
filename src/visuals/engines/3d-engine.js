@@ -239,6 +239,11 @@ var D3R=window.VENU_D3R;
       }
       if(m.drive&&m.drive.mode==='manual'&&obj!=='man'){
         var vv=m.drive.speed,aa=m.drive.acceleration,base=[ox,.28,.72];
+        if(Math.abs(m.drive.displacement)>.02){
+          S.line([-5,-1.02,1.05],[ox,-1.02,1.05],'gold',3);
+          S.arrow([-5,-.78,1.05],[ox,-.78,1.05],'phys',2);
+          S.text([(ox-5)/2,-.55,1.12],'Δx  '+m.drive.displacement.toFixed(1)+' m','phys',9,'center',true);
+        }
         if(Math.abs(vv)>.08)S.arrow(base,[ox+(vv>0?1:-1)*Math.min(1.35,.45+Math.abs(vv)*.035),.28,.72],'good',4);
         if(Math.abs(aa)>.08)S.arrow([ox,.72,.72],[ox+(aa>0?1:-1)*Math.min(1.1,.35+Math.abs(aa)*.08),.72,.72],'gold',3);
         S.text([ox,.55,1.05],'v  '+vv.toFixed(1)+' m/s','good',9,'center',true);
