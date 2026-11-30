@@ -24,9 +24,24 @@ for (const key of keys) {
   const S = {grid:noop,axes:noop,line:noop,ball:noop,arrow:noop,text:noop,hud:noop,path:noop,box:noop};
   model.frame(S, 1.25, params, "en");
 }
-const topicFile = base+"topics/13a-acceleration-time-graph.js";
-assert.ok(fs.existsSync(topicFile), "Missing section 2.13 content file");
-const topicSource = fs.readFileSync(topicFile,"utf8");
-assert.match(topicSource,/2\.13 Acceleration-time graph/);
-assert.match(topicSource,/Δv = ∫ a\(t\) dt/);
-console.log("Motion topic visual audit passed: "+keys.length+" topics each have a working 2D SVG and executable 3D frame.");
+const topicFiles = [
+ "01-reference-frame.js","02-distance-displacement.js","03-average-speed-velocity.js",
+ "04-instantaneous-velocity.js","05-acceleration.js","06-uniform-motion.js",
+ "07-position-time-graphs.js","08-velocity-time-graphs.js","09-equations-uniform-acceleration.js",
+ "10-variable-acceleration.js","11-free-fall-vertical-throw.js","12-relative-motion.js",
+ "13a-acceleration-time-graph.js","13-average-speed-cases.js","14-slope-and-area-graphs.js",
+ "15-derivation-kinematic-equations.js","16-vertical-motion-from-height.js",
+ "17-relative-motion-cases.js","18-piecewise-motion.js","19-stopping-distance-reaction.js",
+ "20-common-errors-strategy.js"
+];
+const loader = fs.readFileSync("src/classes/class-11/content-loader.js","utf8");
+for (const file of topicFiles) {
+  const full = base+"topics/"+file;
+  assert.ok(fs.existsSync(full), "Missing topic content file "+file);
+  assert.ok(loader.includes(full), "Topic is not loaded by content-loader: "+file);
+  assert.match(fs.readFileSync(full,"utf8"),/ch\\.sections\\.push/,"Topic has no chapter section: "+file);
+}
+const topicSource = fs.readFileSync(base+"topics/13a-acceleration-time-graph.js","utf8");
+assert.match(topicSource,/2\\.13 Acceleration-time graph/);
+assert.match(topicSource,/Δv = ∫ a\\(t\\) dt/);
+console.log("Motion topic visual audit passed: "+keys.length+" 2D/3D visual pairs and "+topicFiles.length+" loaded topic sections.");
