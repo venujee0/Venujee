@@ -53,22 +53,39 @@
       grass.position.y = -0.035;
       grass.receiveShadow = true;
       segment.add(grass);
-      const road = new THREE.Mesh(new THREE.PlaneGeometry(5.6, length), roadMat);
+      // Match the supplied reference: a broad two-lane asphalt road,
+      // crisp white lane/edge markings and alternating black-white curbs.
+      const roadWidth = 8.6;
+      const road = new THREE.Mesh(new THREE.PlaneGeometry(roadWidth, length), roadMat);
       road.rotation.x = -Math.PI / 2;
       road.position.y = -0.02;
       road.receiveShadow = true;
       segment.add(road);
-      [-2.86, 2.86].forEach(x => {
-        const edge = new THREE.Mesh(new THREE.PlaneGeometry(0.12, length), edgeMat);
+      [-4.02, 4.02].forEach(x => {
+        const edge = new THREE.Mesh(new THREE.PlaneGeometry(0.12, length), lineMat);
         edge.rotation.x = -Math.PI / 2;
-        edge.position.set(x, -0.018, 0);
+        edge.position.set(x, 0.003, 0);
         segment.add(edge);
       });
       for (let z = -48; z < 50; z += 5) {
-        const dash = new THREE.Mesh(new THREE.PlaneGeometry(0.09, 2.3), lineMat);
+        const dash = new THREE.Mesh(new THREE.PlaneGeometry(0.12, 2.5), lineMat);
         dash.rotation.x = -Math.PI / 2;
-        dash.position.set(0, 0.002, z);
+        dash.position.set(0, 0.004, z);
         segment.add(dash);
+      }
+      const curbBlack = new THREE.MeshStandardMaterial({ color: 0x20252b, roughness: 0.95 });
+      const curbWhite = new THREE.MeshStandardMaterial({ color: 0xf1f1ec, roughness: 0.95 });
+      for (const side of [-1, 1]) {
+        for (let z = -49; z < 50; z += 2.5) {
+          const curb = new THREE.Mesh(
+            new THREE.BoxGeometry(0.34, 0.22, 2.48),
+            (Math.round((z + 49) / 2.5) % 2) ? curbWhite : curbBlack
+          );
+          curb.position.set(side * 4.52, 0.075, z);
+          curb.castShadow = true;
+          curb.receiveShadow = true;
+          segment.add(curb);
+        }
       }
       world.add(segment);
       segments.push(segment);
@@ -505,6 +522,7 @@
         state.motionSpeed = 0;
         state.scene.add(state.model);
         fitModel(state, state.model, item);
+        if (key === 'car') state.model.scale.multiplyScalar(1.24);
         state.motionOrigin = state.model.position.clone();
         state.motionOriginRotationY = state.model.rotation.y;
         state.animationClips = gltf.animations || [];
