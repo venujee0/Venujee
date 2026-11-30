@@ -1,6 +1,6 @@
 import { chromium } from "playwright";
 
-const browser = await chromium.launch({ headless: true });
+const browser = await chromium.launch({ headless: true, args: ["--enable-webgl", "--ignore-gpu-blocklist", "--use-gl=angle", "--use-angle=swiftshader"] });
 const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
 const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
@@ -169,15 +169,33 @@ try {
     return hash>>>0;
   });
   const carFingerprint = await canvasFingerprint();
+  const waitForRealModel = async (expectedKey) => {
+    await page.waitForFunction((key) => {
+      const el = document.querySelector("#app .fig3 .d3");
+      const status = el && window.VENU_WEBGL_MODELS && window.VENU_WEBGL_MODELS.getStatus(el);
+      return status && status.key === key && (status.loaded || status.modelState === "error");
+    }, expectedKey, { timeout: 45000 });
+    const status = await page.evaluate(() => window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
+    if (!status.loaded) throw new Error("Real 3D " + expectedKey + " GLB failed to load: " + JSON.stringify(status));
+    if (!await page.locator("#app .fig3 .d3-webgl-host").isVisible()) throw new Error("Real 3D WebGL model host is not visible for " + expectedKey);
+    return status;
+  };
+  const carModelStatus = await waitForRealModel("car");
+  if (carModelStatus.wheelNodes !== 4) throw new Error("Muscle car must load four separate wheel pivots: " + JSON.stringify(carModelStatus));
   await page.locator('#app .fig3 [data-object="man"]').click();
   if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
+  const manModelStatus = await waitForRealModel("man");
+  if (manModelStatus.animationClips < 1) throw new Error("Man model loaded without any walk/run animation clips: " + JSON.stringify(manModelStatus));
   const manFingerprint = await canvasFingerprint();
   if (carFingerprint === manFingerprint) throw new Error("Selecting the man did not change the rendered 3D scene");
   await page.locator('#app .fig3 [data-object="bike"]').click();
   if (await page.locator('#app .fig3 [data-object="bike"]').getAttribute("aria-pressed") !== "true") throw new Error("Bike selection did not activate");
+  const bikeModelStatus = await waitForRealModel("bike");
+  if (bikeModelStatus.wheelNodes !== 2) throw new Error("Rider-free motorcycle must load two separate wheel pivots: " + JSON.stringify(bikeModelStatus));
   const bikeFingerprint = await canvasFingerprint();
   if (bikeFingerprint === manFingerprint) throw new Error("Selecting the bike did not change the rendered 3D scene");
   await page.locator('#app .fig3 [data-object="car"]').click();
+  await waitForRealModel("car");
   if (await page.locator('#app .fig3 [data-object="car"]').getAttribute("aria-pressed") !== "true") throw new Error("Car selection did not reactivate");
 
   // Manual driving mode: accelerator, brake and reverse must update signed kinematics.
