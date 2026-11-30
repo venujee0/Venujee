@@ -84,17 +84,31 @@ function confirmationView(isGuest){
 }
 function dashboard(u){
  markScreen('dashboard');
- app.innerHTML='<section class="in admin-wrap"><div class="admin-head"><div><p class="auth-kicker">VENU JEE · ADMIN</p><h1>Admin Dashboard</h1><p class="auth-lead">'+esc(u.email||'Admin')+'</p></div><button class="btn" id="venu-admin-logout">Logout</button></div><div class="admin-grid"><article class="admin-stat"><span>Total registered users</span><strong id="admin-user-count">…</strong></article><article class="admin-stat"><span>Feedback</span><strong id="admin-feedback-count">…</strong></article><article class="admin-stat"><span>Help requests</span><strong id="admin-help-count">…</strong></article><article class="admin-stat"><span>Reports</span><strong id="admin-report-count">…</strong></article></div><section class="admin-panel admin-users"><div class="admin-user-head"><div><h2>All User Details</h2><p>Naam search karo aur user par click karke complete history dekho.</p></div><input id="admin-user-search" type="search" placeholder="Search name, email or phone"></div><div id="admin-user-list">Users load ho rahe hain…</div><div id="admin-user-detail"></div></section><div class="admin-columns"><section class="admin-panel"><h2>Recent feedback / comments</h2><div id="admin-feedback-list">Loading…</div></section><section class="admin-panel"><h2>Help requests</h2><div id="admin-help-list">Loading…</div></section><section class="admin-panel"><h2>Reports</h2><div id="admin-report-list">Loading…</div></section></div></section>';
+ app.innerHTML='<section class="in admin-wrap"><div class="admin-head"><div><p class="auth-kicker">VENU JEE · ADMIN</p><h1>Admin Dashboard</h1><p class="auth-lead">'+esc(u.email||'Admin')+'</p></div><button class="btn" id="venu-admin-logout">Logout</button></div><div class="admin-grid"><article class="admin-stat"><span>Total registered users</span><strong id="admin-user-count">…</strong></article><article class="admin-stat"><span>Registered users today</span><strong id="admin-today-count">…</strong><small>Unique accounts with a session started today</small></article><article class="admin-stat"><span>Active users now</span><strong id="admin-active-count">…</strong><small>Seen within the last 10 minutes</small></article><article class="admin-stat"><span>Feedback</span><strong id="admin-feedback-count">…</strong></article><article class="admin-stat"><span>Help requests</span><strong id="admin-help-count">…</strong></article><article class="admin-stat"><span>Reports</span><strong id="admin-report-count">…</strong></article></div><section class="admin-panel admin-users"><div class="admin-user-head"><div><h2>All User Details</h2><p>Naam search karo aur user par click karke complete history dekho.</p></div><input id="admin-user-search" type="search" placeholder="Search name, email or phone"></div><div id="admin-user-list">Users load ho rahe hain…</div><div id="admin-user-detail"></div></section><div class="admin-columns"><section class="admin-panel"><h2>Recent feedback / comments</h2><div id="admin-feedback-list">Loading…</div></section><section class="admin-panel"><h2>Help requests</h2><div id="admin-help-list">Loading…</div></section><section class="admin-panel"><h2>Reports</h2><div id="admin-report-list">Loading…</div></section></div></section>';
  d.getElementById('venu-admin-logout').onclick=logout;
  loadAdminData();
 }
 var adminUsers=[];
 function loadAdminData(){
- db.collection('users').limit(500).get().then(function(s){adminUsers=s.docs.map(function(x){return Object.assign({uid:x.id},x.data());}).sort(function(a,b){return String(a.name||'').localeCompare(String(b.name||''));});renderUserList();d.getElementById('admin-user-count').textContent=adminUsers.length;}).catch(function(e){d.getElementById('admin-user-list').textContent=friendly(e);});
+ db.collection('users').get().then(function(s){adminUsers=s.docs.map(function(x){return Object.assign({uid:x.id},x.data());}).sort(function(a,b){return String(a.name||'').localeCompare(String(b.name||''));});renderUserList();d.getElementById('admin-user-count').textContent=adminUsers.length;}).catch(function(e){d.getElementById('admin-user-list').textContent=friendly(e);});
+ loadAdminActivityStats();
  loadAdminCollection('feedback','admin-feedback-count','admin-feedback-list',true);
  loadAdminCollection('helpRequests','admin-help-count','admin-help-list',false);
  loadAdminCollection('reports','admin-report-count','admin-report-list',false);
  d.getElementById('admin-user-search').oninput=renderUserList;
+}
+function loadAdminActivityStats(){
+ var today=new Date();today.setHours(0,0,0,0);
+ var start=w.firebase.firestore.Timestamp.fromDate(today);
+ db.collectionGroup('sessions').where('startedAt','>=',start).get().then(function(s){
+  var seen={};s.docs.forEach(function(doc){var owner=doc.ref.parent.parent;if(owner)seen[owner.id]=true;});
+  var el=d.getElementById('admin-today-count');if(el)el.textContent=Object.keys(seen).length;
+ }).catch(function(e){var el=d.getElementById('admin-today-count');if(el)el.textContent='—';console.warn('Daily user metric unavailable',e);});
+ db.collectionGroup('sessions').where('active','==',true).get().then(function(s){
+  var cutoff=Date.now()-10*60*1000,seen={};
+  s.docs.forEach(function(doc){var x=doc.data(),last=x.lastSeenAt&&x.lastSeenAt.toDate?x.lastSeenAt.toDate().getTime():0,owner=doc.ref.parent.parent;if(owner&&last>=cutoff)seen[owner.id]=true;});
+  var el=d.getElementById('admin-active-count');if(el)el.textContent=Object.keys(seen).length;
+ }).catch(function(e){var el=d.getElementById('admin-active-count');if(el)el.textContent='—';console.warn('Active user metric unavailable',e);});
 }
 function renderUserList(){
  var q=(d.getElementById('admin-user-search').value||'').trim().toLowerCase(),items=adminUsers.filter(function(x){return [x.name,x.email,x.phoneNumber,x.class].join(' ').toLowerCase().indexOf(q)>-1;});
