@@ -611,6 +611,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-14-probability/examples/examples.js",
   "src/classes/class-11/mathematics/chapter-14-probability/exercises/practice.js",
   "src/classes/class-11/mathematics/enhanced-practice-banks.js",
+  "src/classes/class-11/mathematics/chapter-specific-advanced-banks.js",
   "src/classes/class-11/mathematics/syllabus-depth-additions.js",
   "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/models-3d/space-coordinate-models.js",
   "src/classes/class-11/mathematics/chapter-10-conic-sections/models-3d/conic-section-models.js",
@@ -645,7 +646,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=80';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=81';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
