@@ -119,7 +119,7 @@ try {
     window.mount3d(audit);
     return audit.querySelectorAll("canvas.d3c").length;
   });
-  if (renderedModels !== 40) throw new Error("Expected 40 real 3D canvases to mount, got " + renderedModels);
+  if (renderedModels !== 41) throw new Error("Expected 41 real 3D canvases to mount, got " + renderedModels);
   await page.waitForTimeout(700);
   const paintedModels = await page.evaluate(() => {
     const canvases = Array.from(document.querySelectorAll("#venu-visual-audit canvas.d3c"));
