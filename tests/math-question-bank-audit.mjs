@@ -17,7 +17,8 @@ for (const path of [
   "src/classes/class-11/mathematics/chapter-specific-advanced-banks.js",
   "src/classes/class-11/mathematics/chapter-specific-advanced-banks-extension.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/exercises/jee-advanced-challenge.js",
-  "src/classes/class-11/mathematics/chapter-10-conic-sections/exercises/jee-advanced-challenge.js"
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/exercises/jee-advanced-challenge.js",
+  "src/classes/class-11/mathematics/enhanced-practice-banks.js"
 ]) {
   vm.runInContext(fs.readFileSync(path, "utf8"), context, { filename: path, timeout: 5000 });
 }
@@ -70,4 +71,20 @@ for (const q of all) {
 }
 if (duplicates.length) throw new Error("Duplicate original challenge prompts: " + JSON.stringify(duplicates));
 if (all.length !== 144) throw new Error("Expected 144 individually authored challenge questions, found " + all.length);
-console.log(JSON.stringify({ status:"PASS", chapters:byChapter, totalOriginalQuestions:all.length, exactDuplicatePrompts:0 }, null, 2));
+
+const drillSummary = {};
+for (const chapter of chapters) {
+  const section = chapter.sections.find(s => /40-question foundation and mixed concept drills/i.test((s.h&&s.h.en)||""));
+  if (!section) throw new Error(chapter.id + ": missing 40-question concept-drill section");
+  for (const [language,html] of [["en",section.body.en],["hi",section.body.hi]]) {
+    if (!/<details class="practice-bank-collapsed">/.test(html)) throw new Error(chapter.id + ": " + language + " concept drills are not collapsed by default");
+    const articles = [...html.matchAll(/<article class="practice-question" data-level="([^"]+)"/g)];
+    if (articles.length !== 40) throw new Error(chapter.id + ": " + language + " concept-drill count is " + articles.length + ", expected 40");
+    const counts = articles.reduce((out,m) => { out[m[1]]=(out[m[1]]||0)+1; return out; },{});
+    if (counts.foundation!==20 || counts.main!==10 || counts.mixed!==10 || counts.advanced) {
+      throw new Error(chapter.id + ": " + language + " drill levels are misclassified: " + JSON.stringify(counts));
+    }
+  }
+  drillSummary[chapter.id] = { conceptDrills:40, originalAdvanced:byChapter[chapter.id] };
+}
+console.log(JSON.stringify({ status:"PASS", chapters:byChapter, totalOriginalQuestions:all.length, exactDuplicatePrompts:0, generatedDrills:drillSummary }, null, 2));
