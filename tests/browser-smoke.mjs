@@ -182,6 +182,18 @@ try {
   };
   const carModelStatus = await waitForRealModel("car");
   if (carModelStatus.wheelNodes !== 4) throw new Error("Muscle car must load four separate wheel pivots: " + JSON.stringify(carModelStatus));
+  const visualOrder = await page.evaluate(() => {
+    const d=document.querySelector("#app .fig3 .d3");
+    const canvas=d&&d.querySelector("canvas.d3c"),host=d&&d.querySelector(".d3-webgl-host");
+    const drive=d&&d.querySelector(".d3drive"),picker=d&&d.querySelector(".d3object");
+    return {legacyCanvasHidden:!!canvas&&(getComputedStyle(canvas).display==="none"||getComputedStyle(canvas).visibility==="hidden"),hostVisible:!!host&&getComputedStyle(host).display!=="none",driveBeforePicker:!!drive&&!!picker&&!!(drive.compareDocumentPosition(picker)&Node.DOCUMENT_POSITION_FOLLOWING)};
+  });
+  if(!visualOrder.legacyCanvasHidden||!visualOrder.hostVisible||!visualOrder.driveBeforePicker)throw new Error("Real-world 3D layout must hide the duplicate canvas and place driving controls immediately below the WebGL viewer: "+JSON.stringify(visualOrder));
+  await page.evaluate(()=>{const el=document.querySelector("#app .fig3 .d3");window.VENU_WEBGL_MODELS.setMotion(el,10000,12,1);});
+  const longRoadStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
+  const roadCenters=longRoadStatus.roadSegmentCenters.slice().sort((a,b)=>a-b);
+  if(roadCenters.length!==3||roadCenters.some((z,i)=>i>0&&Math.abs((z-roadCenters[i-1])-100)>0.01))throw new Error("Road/grass segments must remain contiguous after long-distance travel: "+JSON.stringify(roadCenters));
+  await page.evaluate(()=>window.VENU_WEBGL_MODELS.setMotion(document.querySelector("#app .fig3 .d3"),0,0,0));
   await page.locator('#app .fig3 [data-object="man"]').click();
   if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
   const manModelStatus = await waitForRealModel("man");
