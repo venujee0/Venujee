@@ -318,3 +318,41 @@ D3.c2_commonErrors=model("errors","Common errors and strategy — 3D interactive
  });
  window.VENU_MOTION_TOPIC_VISUALS=topics.slice();
 })();
+
+/* Missing section 2.13: acceleration-time graph and signed velocity change. */
+(function(){
+ 'use strict';
+ var DG=window.VENU_DG||(window.VENU_DG={}),D3=window.VENU_D3||(window.VENU_D3={});
+ var key='accelerationTime';
+ if(window.VENU_MOTION_TOPIC_VISUALS&&window.VENU_MOTION_TOPIC_VISUALS.indexOf(key)<0)window.VENU_MOTION_TOPIC_VISUALS.push(key);
+ DG.c2_accelerationTime=function(l){
+  var h=l==='hi';
+  return '<svg class="diagram2d" viewBox="0 0 640 310" role="img" aria-label="'+(h?'त्वरण-समय ग्राफ':'Acceleration-time graph')+'"><path d="M90 250V45M90 155H560" stroke="#64748b" stroke-width="2"/><path d="M110 85H280V195H500" fill="none" stroke="#2563eb" stroke-width="5"/><path d="M110 155V85H280V155Z" fill="#16a34a" opacity=".2"/><path d="M280 155V195H500V155Z" fill="#dc2626" opacity=".18"/><path d="M280 45V250" stroke="#d97706" stroke-dasharray="5 4"/><text x="195" y="70">+a</text><text x="390" y="220">−a</text><text x="195" y="135">+Δv</text><text x="390" y="180">−Δv</text><text x="565" y="278" text-anchor="end">t (s)</text><text x="65" y="45">a (m/s²)</text><text x="320" y="25" text-anchor="middle">'+(h?'क्षेत्रफल = वेग में परिवर्तन':'Signed area = change in velocity')+'</text></svg>';
+ };
+ D3.c2_accelerationTime={
+  en:'Acceleration-time graph: signed area gives change in velocity',
+  hi:'त्वरण-समय ग्राफ: चिह्न सहित क्षेत्रफल वेग में परिवर्तन देता है',
+  h:1.02,duration:8,view:{yaw:-.58,pitch:.28,zoom:1},
+  params:[
+   {k:'u',en:'Initial velocity (m/s)',hi:'प्रारंभिक वेग (m/s)',min:-10,max:10,val:5,step:.5},
+   {k:'a1',en:'First acceleration (m/s²)',hi:'पहला त्वरण (m/s²)',min:-5,max:5,val:2,step:.25},
+   {k:'a2',en:'Second acceleration (m/s²)',hi:'दूसरा त्वरण (m/s²)',min:-5,max:5,val:-1,step:.25},
+   {k:'switchTime',en:'Switch time (s)',hi:'परिवर्तन समय (s)',min:1,max:7,val:3,step:.25},
+   {k:'T',en:'Total time (s)',hi:'कुल समय (s)',min:2,max:10,val:8,step:.5}
+  ],
+  frame:function(S,t,P,l){
+   var T=P.T||8,sw=Math.min(T,Math.max(0,P.switchTime||3)),u=P.u||0,a1=P.a1||0,a2=P.a2||0,tt=Math.min(T,t%T);
+   var v=tt<=sw?u+a1*tt:u+a1*sw+a2*(tt-sw),ptsA=[],ptsV=[];
+   S.grid(-1.6,2.5,9,'line');S.axes(2.55,['t','a','v']);
+   for(var i=0;i<=40;i++){var q=T*i/40,aa=q<=sw?a1:a2,vv=q<=sw?u+a1*q:u+a1*sw+a2*(q-sw);ptsA.push([-2+4*q/T,aa*.18,-.65]);ptsV.push([-2+4*q/T,Math.max(-1.3,Math.min(1.3,vv*.12)),.65]);}
+   S.path(ptsA,'bad',3,false);S.path(ptsV,'good',3,false);
+   var aNow=tt<=sw?a1:a2;
+   S.ball([-2+4*tt/T,aNow*.18,-.65],.12,'gold');
+   S.ball([-2+4*tt/T,Math.max(-1.3,Math.min(1.3,v*.12)),.65],.12,'gold');
+   S.line([-2+4*sw/T,-1.2,-.65],[-2+4*sw/T,1.2,-.65],'muted',1,true);
+   S.hud(.5,.82,'Δv = '+(v-u).toFixed(2)+' m/s','accent',11,'center',true);
+   S.hud(.5,.88,'v(t) = '+v.toFixed(2)+' m/s  |  a(t) = '+aNow.toFixed(2)+' m/s²','good',10,'center',true);
+   S.hud(.5,.94,l==='hi'?'लाल: a–t  |  हरा: v–t':'Red: a-t  |  Green: v-t','ink',10,'center',true);
+  }
+ };
+})();
