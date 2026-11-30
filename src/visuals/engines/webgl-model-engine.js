@@ -108,32 +108,37 @@
       if (result.status === 'fulfilled') loaded[specs[index].key] = result.value.scene;
       else console.warn('[VenuJEE 3D] Roadside asset unavailable:', specs[index].key, result.reason);
     });
+
+    // Keep the tree kits close enough to the road to be visible in the
+    // mobile camera view. Each kit contains several tree species, so use
+    // moderate scale and alternate them along both road shoulders.
+    const treePlacements = [
+      { key: 'broadleaf', side: -1, z: -34, scale: 0.18 },
+      { key: 'conifer', side: 1, z: -18, scale: 0.20 },
+      { key: 'conifer', side: -1, z: 2, scale: 0.20 },
+      { key: 'broadleaf', side: 1, z: 18, scale: 0.18 },
+      { key: 'broadleaf', side: -1, z: 38, scale: 0.18 },
+      { key: 'conifer', side: 1, z: 42, scale: 0.20 }
+    ];
     state.environment.segments.forEach((segment, index) => {
-      const zOffsets = [-28, 24];
-      zOffsets.forEach((z, copyIndex) => {
-        if (loaded.broadleaf) {
-          const trees = loaded.broadleaf.clone(true);
-          trees.scale.setScalar(0.30);
-          trees.position.set(-18 - (copyIndex % 2) * 2, 0, z);
-          trees.rotation.y = (index + copyIndex) * 0.42;
-          markFoliage(trees);
-          segment.add(trees);
-        }
-        if (loaded.conifer) {
-          const trees = loaded.conifer.clone(true);
-          trees.scale.setScalar(0.30);
-          trees.position.set(14 + (copyIndex % 2) * 1.5, 0, z + 9);
-          trees.rotation.y = (index + copyIndex) * -0.36;
-          markFoliage(trees);
-          segment.add(trees);
-        }
+      treePlacements.forEach((placement, placementIndex) => {
+        const source = loaded[placement.key];
+        if (!source) return;
+        const treeGroup = source.clone(true);
+        treeGroup.scale.setScalar(placement.scale);
+        const sideJitter = ((index + placementIndex) % 2) * 0.7;
+        treeGroup.position.set(placement.side * (11.8 + sideJitter), 0, placement.z);
+        treeGroup.rotation.y = (index * 0.31 + placementIndex * 0.67) % (Math.PI * 2);
+        markFoliage(treeGroup);
+        segment.add(treeGroup);
       });
+
       if (loaded.grass) {
-        for (let side of [-1, 1]) {
-          for (let z = -42; z <= 42; z += 21) {
+        for (const side of [-1, 1]) {
+          for (let z = -42; z <= 42; z += 14) {
             const patch = loaded.grass.clone(true);
-            patch.scale.setScalar(1.25);
-            patch.position.set(side * (6.8 + ((index + z) % 2) * 0.5), 0.015, z);
+            patch.scale.setScalar(0.9 + ((index + z) % 3) * 0.12);
+            patch.position.set(side * (5.9 + ((index + z) % 2) * 0.45), 0.015, z);
             patch.rotation.y = (index * 0.7 + z * 0.03) % (Math.PI * 2);
             markFoliage(patch);
             segment.add(patch);
@@ -146,6 +151,8 @@
       broadleafTrees: !!loaded.broadleaf,
       coniferTrees: !!loaded.conifer
     };
+    state.host.dataset.vegetationLoaded = String(Object.values(state.vegetationStatus).some(Boolean));
+    state.host.dataset.vegetationStatus = JSON.stringify(state.vegetationStatus);
   }
 
   function addSky(scene) {
