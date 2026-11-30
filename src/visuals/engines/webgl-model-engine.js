@@ -652,7 +652,7 @@
         container.dataset.modelKey = key;
         state.host.dataset.modelState = 'error';
         state.statusNode.hidden = false;
-        state.statusNode.textContent = '3D model could not load (' + String(error && error.message || error).slice(0, 180) + '). Check the connection and tap the object again to retry.';
+        state.statusNode.textContent = key === 'man' ? 'The supplied Man FBX could not be decoded. Please replace it with a valid GLB or re-exported FBX; no substitute character is being shown.' : '3D model could not load (' + String(error && error.message || error).slice(0, 180) + '). Check the connection and tap the object again to retry.';
         container.dataset.modelError = String(error && error.message || error);
         state.host.style.display = 'block';
         state.originalCanvas.style.display = 'none';
