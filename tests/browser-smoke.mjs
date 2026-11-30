@@ -281,7 +281,7 @@ try {
       const html = bodies.join("");
       return (html.match(/class="practice-question" data-level="advanced"/g) || []).length >= 10;
     });
-  }, { timeout: 60000 });
+  }, null, { timeout: 60000 });
   const mathsAudit = await page.evaluate(() => {
     const specs = [
       ["maths-sets",23],
