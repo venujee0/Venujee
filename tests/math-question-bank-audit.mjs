@@ -42,7 +42,7 @@ const byChapter = {};
 const all = [];
 for (const chapter of chapters) {
   const sections = chapter.sections || [];
-  const advanced = sections.filter(s => /Original JEE Advanced challenge set|Additional original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set/i.test((s.h&&s.h.en)||""));
+  const advanced = sections.filter(s => /Original JEE Advanced challenge set|Additional original JEE Advanced challenge set/i.test((s.h&&s.h.en)||""));
   let en = [], hi = [];
   for (const section of advanced) {
     en.push(...questionsFrom(section.body.en, chapter.id, "en"));
