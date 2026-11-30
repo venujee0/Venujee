@@ -12,7 +12,14 @@ if not os.path.isfile(src) or os.path.getsize(src) < 1024:
     raise RuntimeError("Original user-supplied Man FBX is missing or unexpectedly small")
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.import_scene.fbx(filepath=src, use_anim=True, automatic_bone_orientation=False)
+fbx_op = bpy.ops.import_scene.fbx
+fbx_props = {p.identifier for p in fbx_op.get_rna_type().properties}
+fbx_kwargs = {"filepath": src}
+if "use_anim" in fbx_props:
+    fbx_kwargs["use_anim"] = True
+if "automatic_bone_orientation" in fbx_props:
+    fbx_kwargs["automatic_bone_orientation"] = False
+fbx_op(**fbx_kwargs)
 meshes = [o for o in bpy.context.scene.objects if o.type == "MESH"]
 armatures = [o for o in bpy.context.scene.objects if o.type == "ARMATURE"]
 if not meshes:
