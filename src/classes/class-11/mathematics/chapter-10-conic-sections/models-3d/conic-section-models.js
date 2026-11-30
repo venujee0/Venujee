@@ -72,7 +72,7 @@ D3.conicHyperbola=base('Vertical plane: hyperbola section','ऊर्ध्व�
 D3.conicOverview=base('Compare all four conic sections on a double cone','द्विशंकु पर चारों शंकु परिच्छेदों की तुलना',function(S,t,P,l){
  cone(S);axes(S);
  S.ring([0,0,0.78],0.78,'xy','accent',2.4);
- var parabola=[];for(var j=0;j<=70;j++){var py=-1.05+2.1*j/70,px=(py*py-0.64)/1.6;pz=0.8+px;parabola.push([px,py,pz]);}S.path(parabola,'ink',2.6,false,false);
+ var parabola=[];for(var j=0;j<=70;j++){var py=-1.05+2.1*j/70,px=(py*py-0.64)/1.6,pz=0.8+px;parabola.push([px,py,pz]);}S.path(parabola,'ink',2.6,false,false);
  S.poly([[-0.4,-1.05,0.4],[0.8,-1.05,1.6],[0.8,1.05,1.6],[-0.4,1.05,0.4]],'ink',0.08,'ink');
  S.poly([[-0.66,-0.95,0.67],[1.25,-0.95,1.34],[1.25,0.95,1.34],[-0.66,0.95,0.67]],'gold',0.12,'gold');
  S.poly([[0.55,-1.4,-1.55],[0.55,1.4,-1.55],[0.55,1.4,1.55],[0.55,-1.4,1.55]],'chem',0.1,'chem');
