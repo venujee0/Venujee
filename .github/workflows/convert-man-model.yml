@@ -1,11 +1,5 @@
-name: Convert original Man FBX with Blender
+name: Convert original Man FBX with Godot ufbx
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/convert-man-model.yml"
-      - "scripts/convert-man-fbx.py"
-      - "src/visuals/models-3d/physics/motion-objects/assets/man-base-character-rigged.fbx"
   workflow_dispatch:
 permissions:
   contents: write
