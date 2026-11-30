@@ -170,3 +170,8 @@ This correction supersedes any stronger completion claim in the preceding follow
 - The ten new challenge questions in each of Chapters 9 and 10 have not yet passed a full independent solution audit or browser rendering test. The authored derivations were checked during preparation, and one angle calculation and one reflection explanation were corrected, but final academic sign-off is pending.
 - The live website has not yet been visually checked topic-by-topic on desktop and Android.
 - The latest known GitHub Actions validation before these additions failed at the separate Physics motion assertion `tests/motion-kinematics.mjs:14` (actual bike wheel-node count 0, expected 4). The new Maths work does not alter Physics motion assets and this failure remains separate.
+
+
+- Removed the shared Q41–Q50 loop that had simply called the same fourth generator again with shifted indices. The shared generated banks are now honestly labelled as concept drills rather than independently authored JEE Advanced problems.
+- Added ten individually written, multi-concept challenge questions each for Straight Lines and Conic Sections. Other twelve chapters still need their own independently authored advanced sets; the shared generated drills are not considered a replacement.
+- The Hindi SVG-label dictionary is now applied centrally to all chapter-authored visual functions, including common labels such as undefined/zero, tangent/normal, focus/directrix, circle/parabola/ellipse/hyperbola, axes and distances.
