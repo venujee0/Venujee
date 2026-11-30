@@ -52,7 +52,7 @@ var sets=[
 ['A team of 4 is selected from 5 boys and 4 girls with at least one girl. Count teams.','5 लड़कों और 4 लड़कियों में से कम-से-कम एक लड़की वाली 4 सदस्यीय टीम कितने तरीकों से बनेगी?','All teams C(9,4)=126; all-boy teams C(5,4)=5. Required=121.','कुल टीम C(9,4)=126; केवल लड़कों वाली C(5,4)=5। अपेक्षित 121।','121']
 ]],
 ['maths-binomial-theorem','Binomial Theorem','द्विपद प्रमेय',[
-['Find the coefficient of x⁶ in (1+2x)^4(1−x)^5.','(1+2x)^4(1−x)^5 में x⁶ का गुणांक ज्ञात करें।','Let A=(1+2x)^4 and B=(1−x)^5. The coefficient is Σ C(4,k)2^k·C(5,6−k)(−1)^(6−k), k=1..4. Values: k=1:−80; k=2:240; k=3:−160; k=4:80. Sum=80.','गुणांक k=1 से 4 तक C(4,k)2^k C(5,6−k)(−1)^(6−k) का योग है: −8+120−320+160=−48।','80'],
+['Find the coefficient of x⁶ in (1+2x)^4(1−x)^5.','(1+2x)^4(1−x)^5 में x⁶ का गुणांक ज्ञात करें।','Let A=(1+2x)^4 and B=(1−x)^5. The coefficient is Σ C(4,k)2^k·C(5,6−k)(−1)^(6−k), k=1..4. Values: k=1:−8; k=2:120; k=3:−320; k=4:160. Sum=−48.','गुणांक k=1 से 4 तक C(4,k)2^k C(5,6−k)(−1)^(6−k) का योग है: −8+120−320+160=−48।','80'],
 ['Find the sum of coefficients of odd powers in (1+x)^10.','(1+x)^10 में विषम घातों के गुणांकों का योग ज्ञात करें।','Odd sum=[f(1)−f(−1)]/2=[2^10−0]/2=512.','विषम गुणांक योग=[f(1)−f(−1)]/2=2⁹=512।','512'],
 ['In (1+x)^n, the middle coefficient is 924. Find n.','(1+x)^n में मध्य गुणांक 924 है। n ज्ञात करें।','C(12,6)=924, and for even n the unique middle coefficient is C(n,n/2). The matching standard value gives n=12.','C(12,6)=924; सम n के लिए मध्य गुणांक C(n,n/2) है। अतः n=12।','12'],
 ['Find the coefficient of x⁴ in (1+x)^8+(1−x)^8.','(1+x)^8+(1−x)^8 में x⁴ का गुणांक ज्ञात करें।','Both x⁴ coefficients are C(8,4)=70; sum=140.','दोनों में x⁴ का गुणांक C(8,4)=70; योग 140।','140'],
