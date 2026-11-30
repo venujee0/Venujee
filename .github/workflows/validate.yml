@@ -34,3 +34,5 @@ jobs:
             sleep 1
           done
           node tests/browser-smoke.mjs
+      - name: Run Physics motion kinematics regression
+        run: node tests/motion-kinematics.mjs
