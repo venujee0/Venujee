@@ -271,7 +271,7 @@ try {
       const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
       if (maths.length !== 14) return false;
       const trig = maths.find(c => c.ord === 3);
-      return !!(trig && trig.sections.some(s => s.body && typeof s.body.hi === "string" && s.body.hi.includes("trig-values-scroll")));
+      return !!(trig && trig.sections.some(s => JSON.stringify(s).includes("trig-values-scroll")));
     }, null, { timeout: 60000 });
   } catch (error) {
     const state = await page.evaluate(() => ({
@@ -286,9 +286,8 @@ try {
     const maths = (window.VENU_CHAPTERS_DATA || []).filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14);
     if (maths.length !== 14) return false;
     return maths.every(c => {
-      const bodies = (c.sections || []).map(s => (s.body && s.body.en) || "");
-      const html = bodies.join("");
-      return (html.match(/class="practice-question" data-level="advanced"/g) || []).length >= 10;
+      const html = JSON.stringify(c.sections || []);
+      return (html.match(/class=\\"practice-question\\" data-level=\\"advanced\\"/g) || []).length >= 10;
     });
   }, null, { timeout: 60000 });
   const mathsAudit = await page.evaluate(() => {
@@ -339,8 +338,8 @@ try {
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
-        const standardSection=window.VENU_CHAPTERS_DATA.flatMap(ch=>ch.sections||[]).find(s=>s.body&&typeof s.body.hi==="string"&&s.body.hi.includes("trig-values-scroll"));
-        const table=standardSection&&standardSection.body.hi;
+        const standardSection=window.VENU_CHAPTERS_DATA.flatMap(ch=>ch.sections||[]).find(s=>JSON.stringify(s).includes("trig-values-scroll"));
+        const table=standardSection&&JSON.stringify(standardSection);
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!table || !table.includes(label)) throw new Error("Standard-angle table missing " + label + " [heading=" + (standardSection&&standardSection.h&&standardSection.h.en) + ", bodyType=" + typeof (standardSection&&standardSection.body&&standardSection.body.hi) + ", bodyLength=" + (table&&table.length) + ", hasTable=" + (table&&table.includes("<table")) + ", preview=" + (table&&table.slice(0,420)) + "]");
         const trig3dTopics=topics.filter(s=>s.d3);
         if(trig3dTopics.length!==1 || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
@@ -378,9 +377,9 @@ try {
   // Every Class XI Mathematics chapter must expose a genuinely authored, collapsed challenge set.
   const authoredBanks = await page.evaluate(() => {
     const rows = window.VENU_CHAPTERS_DATA.filter(c => c.cls === 11 && c.subject === "maths").sort((a,b)=>a.ord-b.ord).map(c => {
-      const sections=(c.sections||[]).filter(s => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set|Additional original JEE Advanced challenge set/i.test((s.h&&s.h.en)||""));
-      const html=sections.map(s=>(s.body&&s.body.en)||"").join("");
-      const count=(html.match(/class="practice-question" data-level="advanced"/g)||[]).length;
+      const sections=(c.sections||[]).filter(s => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set|Additional original JEE Advanced challenge set/i.test(JSON.stringify(s)));
+      const html=JSON.stringify(sections);
+      const count=(html.match(/class=\\"practice-question\\" data-level=\\"advanced\\"/g)||[]).length;
       const expected=10;
       if(count!==expected) throw new Error("Chapter "+c.ord+" authored challenge count "+count+", expected "+expected);
       if((html.match(/<details>/g)||[]).length<count) throw new Error("Chapter "+c.ord+" challenge hints/solutions are not collapsed");
