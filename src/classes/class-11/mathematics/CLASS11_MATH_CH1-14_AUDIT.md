@@ -175,3 +175,12 @@ This correction supersedes any stronger completion claim in the preceding follow
 - Removed the shared Q41–Q50 loop that had simply called the same fourth generator again with shifted indices. The shared generated banks are now honestly labelled as concept drills rather than independently authored JEE Advanced problems.
 - Added ten individually written, multi-concept challenge questions each for Straight Lines and Conic Sections. Other twelve chapters still need their own independently authored advanced sets; the shared generated drills are not considered a replacement.
 - The Hindi SVG-label dictionary is now applied centrally to all chapter-authored visual functions, including common labels such as undefined/zero, tangent/normal, focus/directrix, circle/parabola/ellipse/hyperbola, axes and distances.
+
+
+## Latest validation result for the current main commit
+
+- GitHub Actions path/manifest validation: **passed** — 14 chapter index references and 625 sequentially loaded modules.
+- JavaScript syntax validation: **passed** — 625 active loader modules and 3 Physics motion 3D modules.
+- The combined validation job then failed at the separate Physics motion assertion `tests/motion-kinematics.mjs:14`: actual bike wheel-node count 0, expected 4. This is not a Mathematics parser or conic-model syntax failure.
+- Because the job stops at that assertion, Chromium installation and browser smoke tests are skipped. Android/device visual QA is also still pending.
+- The duplicated Q41–Q50 generator has been removed. The remaining shared Q1–Q40 are still parameterized concept drills, not a finished bank of 40 independently authored hard questions. Chapters 9 and 10 now have 10 additional original challenge questions each; the other 12 chapters still need their own independently authored advanced sets.
