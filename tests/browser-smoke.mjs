@@ -382,7 +382,7 @@ try {
       const html=JSON.stringify(sections);
       const bilingualCount=(html.match(/class=\\"practice-question\\" data-level=\\"advanced\\"/g)||[]).length;
       const count=bilingualCount/2;
-      const expected=10;
+      const expected=(c.ord===9||c.ord===10)?12:10;
       if(count!==expected) throw new Error("Chapter "+c.ord+" authored challenge count "+count+", expected "+expected);
       if((html.match(/<details>/g)||[]).length<count) throw new Error("Chapter "+c.ord+" challenge hints/solutions are not collapsed");
       return {chapter:c.ord,questions:count};
@@ -390,7 +390,25 @@ try {
     if(rows.length!==14) throw new Error("Expected 14 maths challenge banks");
     return rows;
   });
-  if(authoredBanks.reduce((n,x)=>n+x.questions,0)!==140) throw new Error("Expected 140 individually authored challenge questions");
+  if(authoredBanks.reduce((n,x)=>n+x.questions,0)!==144) throw new Error("Expected 144 individually authored challenge questions");
+
+  const coordinateGeometryAudit = await page.evaluate(() => {
+    const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
+    const checks=[
+      [get("maths-straight-lines"),"9.13 Centroid, orthocentre, circumcentre and incentre","line_triangle_centres","Euler line","एउलर रेखा"],
+      [get("maths-conic-sections"),"10.20 Parametric equation of a circle","circle_parametric","tangent","स्पर्शरेखा"],
+      [get("maths-conic-sections"),"10.21 Intersection of two circles","circle_circle_intersections","radical axis","मूलाक्ष"]
+    ];
+    for(const [chapter,title,key,enLabel,hiLabel] of checks){
+      const section=chapter&&chapter.sections.find(s=>(s.h&&s.h.en||"").includes(title));
+      if(!section||section.dg!==key||!section.body||!section.body.en||!section.body.hi)throw new Error("Missing bilingual geometry topic "+title);
+      const en=window.VENU_DG[key]("en"),hi=window.VENU_DG[key]("hi");
+      if(!en.includes("<svg")||!hi.includes("<svg")||!en.includes(enLabel)||!hi.includes(hiLabel))throw new Error("Topic-specific bilingual geometry diagram failed for "+title);
+    }
+    return checks.map(x=>x[1]);
+  });
+  if(coordinateGeometryAudit.length!==3)throw new Error("Coordinate geometry syllabus audit incomplete");
+
 
   await page.goto(baseURL + "#b11-maths-toc", { waitUntil: "domcontentloaded" });
   for (const title of ["Sets","Relations and Functions","Trigonometric Functions","Complex Numbers","Linear Inequalities"]) {
