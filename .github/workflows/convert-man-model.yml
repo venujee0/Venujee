@@ -17,7 +17,7 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update
-          sudo apt-get install -y blender
+          sudo apt-get install -y blender python3-numpy
       - name: Import the exact supplied FBX and export its rigged GLB
         run: |
           blender --background --factory-startup --python scripts/convert-man-fbx.py
