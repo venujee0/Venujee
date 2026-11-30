@@ -474,3 +474,28 @@ svg text{font-family:inherit}
 .chapter-tabs .btn{flex:1 1 auto;min-width:88px;text-align:center;text-decoration:none}
 .chapter-tabs .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(max-width:480px){.chapter-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:8px}.chapter-tabs .btn{min-width:0;padding:9px 6px;font-size:.82rem}.chapter-tabs .btn:last-child{grid-column:1/-1}}
+
+
+/* Manual driving controls for the motion chapter's 3D road scene. */
+.d3drive{border-top:1px solid var(--line);padding:12px;background:var(--paper);display:flex;flex-direction:column;gap:12px}
+.d3drive-mode{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.d3drive-mode>b{font-size:.92rem;color:var(--ink)}
+.d3drive-mode>div{display:flex;gap:7px;flex-wrap:wrap}
+.d3drive-mode button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.d3drive-ui{display:none}
+.d3[data-drive-mode="manual"] .d3drive-ui{display:block}
+.d3[data-drive-mode="manual"] .d3time{display:none}
+.d3[data-drive-mode="manual"] .d3bar [data-d3a="play"]{display:none}
+.d3drive-readings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.d3drive-readings>div{min-width:0;display:flex;flex-direction:column;gap:3px;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+.d3drive-readings small{font-size:.72rem;color:var(--muted);line-height:1.25}
+.d3drive-readings strong{font-size:.88rem;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.d3drive-pedals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.d3pedal{min-height:54px;border:1px solid var(--line);border-radius:13px;font-weight:800;font-size:.95rem;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.d3pedal[aria-pressed="true"]{filter:brightness(.88);transform:translateY(1px);box-shadow:inset 0 2px 5px #0002}
+.d3reverse{background:#e9edf2;color:#273444}
+.d3brake{background:#fce3e3;border-color:#e5a3a3;color:#9b2020}
+.d3accelerator{grid-column:1/-1;min-height:62px;background:#dff3e5;border-color:#8cc9a0;color:#176333;font-size:1rem}
+.d3drive-note,.d3drive-unavailable{margin:0;color:var(--muted);font-size:.8rem;line-height:1.45}
+.d3drive-unavailable{display:none;padding:9px;border-radius:9px;background:var(--soft)}
+@media(max-width:420px){.d3drive-readings{grid-template-columns:repeat(2,minmax(0,1fr))}.d3drive-mode{align-items:flex-start;flex-direction:column}.d3drive-mode>div{width:100%}.d3drive-mode button{flex:1}}
