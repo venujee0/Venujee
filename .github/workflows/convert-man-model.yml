@@ -14,14 +14,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install Blender 4.2 LTS
+      - name: Install Godot 4.7.2 (ufbx importer)
         run: |
-          curl --fail --location https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz -o /tmp/blender.tar.xz
-          tar -xJf /tmp/blender.tar.xz -C /tmp
-      - name: Import the exact supplied FBX and export its rigged GLB
+          curl --fail --location https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip -o /tmp/godot.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          chmod +x /tmp/godot/Godot_v4.7.2-stable_linux.x86_64
+      - name: Import original FBX with Godot ufbx and export its rigged GLB
         run: |
-          /tmp/blender-4.2.5-linux-x64/blender --background --factory-startup --python scripts/convert-man-fbx.py
+          mkdir -p /tmp/godot-man
+          cp src/visuals/models-3d/physics/motion-objects/assets/man-base-character-rigged.fbx /tmp/godot-man/man-base-character-rigged.fbx
+          cat > /tmp/godot-man/project.godot <<'EOF'
+          config_version=5
+          [application]
+          config/name="VenuJEE Man FBX Conversion"
+          [rendering]
+          renderer/rendering_method="gl_compatibility"
+          EOF
+          /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --headless --editor --path /tmp/godot-man --import --quit
+          cp scripts/convert-man-fbx.gd /tmp/godot-man/convert-man-fbx.gd
+          /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path /tmp/godot-man --script res://convert-man-fbx.gd
+          cp /tmp/godot-man/man-base-character-rigged.glb src/visuals/models-3d/physics/motion-objects/assets/man-base-character-rigged.glb
           test -s src/visuals/models-3d/physics/motion-objects/assets/man-base-character-rigged.glb
+      - name: Switch catalog to converted original model
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("src/visuals/models-3d/physics/motion-objects/shared/model-manifest.js")
+          s=p.read_text()
+          old="asset:assets+'man-base-character-rigged.fbx',format:'fbx',"
+          new="asset:assets+'man-base-character-rigged.glb',format:'glb',"
+          if old not in s:
+              raise SystemExit("Expected original Man FBX catalog entry was not found")
+          p.write_text(s.replace(old,new,1))
+          PY
       - name: Commit converted original model and manifest
         run: |
           git config user.name "github-actions[bot]"
