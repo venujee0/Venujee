@@ -426,6 +426,7 @@ function choose(ch,title,index){
  return null;
 }
 CH.forEach(function(ch){
+ if(ch.subject!=='maths')return;
  var n=Number(ch.ord),count=0,keyCounts={};
  (ch.sections||[]).forEach(function(s){if(s.dg&&DG[s.dg])keyCounts[s.dg]=(keyCounts[s.dg]||0)+1;});
  (ch.sections||[]).forEach(function(s,i){
