@@ -1,3 +1,3 @@
-# physics
+# Class 12 Physics — organized workspace
 
-This directory is part of the Venujee modular architecture. Keep only the files and resources belonging to this scope here. Content migration into this directory is performed in verified, incremental steps.
+Dedicated destination for Class 12 Physics chapters. Create one folder per syllabus chapter; keep topics, examples, formulas, exercises, 2D diagrams, 3D models, photos, and assets inside that chapter. This README establishes folder boundaries only; it does not claim content has been migrated or completed.
