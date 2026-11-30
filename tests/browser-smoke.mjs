@@ -186,6 +186,8 @@ try {
   if (await page.locator('#app .fig3 [data-object="man"]').getAttribute("aria-pressed") !== "true") throw new Error("Man selection did not activate");
   const manModelStatus = await waitForRealModel("man");
   if (manModelStatus.animationClips < 1) throw new Error("Man model loaded without any walk/run animation clips: " + JSON.stringify(manModelStatus));
+  // Start the character moving before asserting the walk gait; the initial scene is at rest.
+  await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
   await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
   await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
   await page.waitForFunction(() => { const el=document.querySelector("#app .fig3 .d3"); const s=window.VENU_WEBGL_MODELS.getStatus(el); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
