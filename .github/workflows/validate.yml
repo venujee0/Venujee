@@ -76,6 +76,9 @@ jobs:
       - name: Audit Class XI Waves topic content and visuals
         if: always()
         run: node tests/waves-audit.mjs
+      - name: Audit Physics core chapters 1 to 3 ten times
+        if: always()
+        run: node tests/physics-core-ten-pass-audit.mjs
       - name: Run Physics motion kinematics regression
         if: always()
         run: node tests/motion-kinematics.mjs
