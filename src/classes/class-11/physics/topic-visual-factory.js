@@ -7,10 +7,6 @@ var targetIds=['physics-laws-of-motion','physics-work-energy-power','physics-sys
 function esc(v){return String(v||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function kindFor(cid,title){
  var t=String(title||'').toLowerCase();
- if(cid==='physics-thermodynamics')return 'thermo';
- if(cid==='physics-kinetic-theory')return 'gas';
- if(cid==='physics-oscillations')return 'oscillation';
- if(cid==='physics-waves')return 'wave';
  if(cid==='physics-gravitation'){if(/escape/.test(t))return 'escape';if(/potential/.test(t))return 'potential';if(/field/.test(t))return 'field';if(/altitude|depth|latitude|weight/.test(t))return 'gvariation';return 'gravitation';}
  if(cid==='physics-mechanical-solids'){if(/stress|strain|elastic limit|plasticity/.test(t))return 'stressstrain';if(/young|wire|stretching wire/.test(t))return 'wire';if(/bulk/.test(t))return 'bulk';if(/shear/.test(t))return 'shear';if(/poisson/.test(t))return 'poisson';if(/elastic energy/.test(t))return 'energy';return 'solid';}
  if(cid==='physics-mechanical-fluids'){if(/pascal|hydraulic|pressure/.test(t))return 'hydraulic';if(/buoyancy|archimedes/.test(t))return 'buoyancy';if(/viscosity|stokes|terminal/.test(t))return 'viscosity';if(/bernoulli|venturi|atomizer|dynamic lift|magnus/.test(t))return 'bernoulli';if(/poiseuille/.test(t))return 'poiseuille';if(/surface tension|surface energy|capillary|drop pressure|bubble pressure|contact angle/.test(t))return 'surface';return 'fluid';}
