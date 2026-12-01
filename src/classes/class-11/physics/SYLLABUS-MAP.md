@@ -20,7 +20,7 @@ The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE an
 | 14 | Waves | 33 | 33 | 33 |
 | **Total** | **14 chapters** | **378** | **352** | **350** |
 
-Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. The 378 topic modules are accompanied by two separately loaded practice-exercise sections in Chapters 1 and 2, so the current loader exposes 380 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
+Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. The 378 topic modules are accompanied by two practice-exercise sections and one additional loaded Motion section, so the current loader exposes 381 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
 
 ## QA coverage
 
