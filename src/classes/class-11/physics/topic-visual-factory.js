@@ -150,6 +150,30 @@ function frame(S,kind,s,l,t,P){
  else if(kind==='oscillation'){S.line([0,1,0],[0,.55,0],'muted',3);for(var q=0;q<5;q++)S.line([-.28,.55-q*.2,0],[.28,.45-q*.2,0],'phys',3);S.box([0,-.55+.12*Math.sin(t*2),0],[.55,.45,.55],'gold');}
  else if(kind==='wave'){var pts=[];for(var q=0;q<=30;q++){var xx=-1.3+q*.087;pts.push([xx,amp*Math.sin(xx*4-t*2),0]);}S.path(pts,'accent',3,false,false);S.line([-1.3,0,0],[1.3,0,0],'muted',2);}
  else if(kind==='thermal'){S.box([0,-.1,0],[1.1,1.3,.9],'phys');S.ball([0,.6,0],.12,'warn');S.line([0,.5,0],[0,-.6,0],'accent',3);}
+ else if(kind==='escape'){S.ball([0,0,0],.48,'phys');var pts=[];for(var q=0;q<=24;q++){var z=q/24;pts.push([-.25+2*z,.4+1.15*z-.55*z*z,0]);}S.path(pts,'accent',3,false,false);S.ball([1.65,.95,0],.12,'warn');}
+ else if(kind==='potential'||kind==='field'){S.ball([0,0,0],.42,'phys');for(var q=0;q<8;q++){var a=q*Math.PI/4;S.arrow([.55*Math.cos(a),.55*Math.sin(a),0],[1.25*Math.cos(a),1.25*Math.sin(a),0],kind==='field'?'accent':'warn',2);}if(kind==='potential'){for(var q=1;q<=3;q++){var pts=[];for(var z=0;z<=32;z++){var a=z/32*Math.PI*2;pts.push([q*.36*Math.cos(a),q*.36*Math.sin(a),.02]);}S.path(pts,'muted',1,false,true);}}}
+ else if(kind==='gvariation'){S.ball([0,0,0],.5,'phys');S.line([0,.5,0],[0,1.5,0],'accent',3);S.ball([0,1.5,0],.1,'gold');}
+ else if(kind==='stressstrain'||kind==='wire'||kind==='poisson'){S.box([0,0,0],[2,.35,.35],'gold');S.arrow([-1.4,0,0],[-.55,0,0],'warn',3);S.arrow([1.4,0,0],[.55,0,0],'accent',3);S.line([-.7,.4,0],[.7,.4,0],'phys',2);}
+ else if(kind==='bulk'){S.box([0,0,0],[1.4,1.4,1],'muted');S.box([0,.55,0],[1.3,.12,.9],'gold');S.arrow([0,1.3,0],[0,.75,0],'accent',3);}
+ else if(kind==='shear'){S.box([0,0,0],[1.4,1,.8],'phys');S.box([.25,.55,0],[1.4,.12,.8],'gold');S.arrow([-.8,1,0],[.25,1,0],'accent',2);}
+ else if(kind==='hydraulic'){S.box([-.75,-.05,0],[.55,1.1,.55],'phys');S.box([.75,.2,0],[.55,1.6,.55],'gold');S.line([-.75,-.65,0],[.75,-.65,0],'accent',5);S.arrow([-.75,.6,0],[-.75,1.1,0],'warn',2);S.arrow([.75,1,0],[.75,1.5,0],'warn',2);}
+ else if(kind==='buoyancy'){S.box([0,-.15,0],[2.2,1.6,1.2],'muted');S.box([0,.45,0],[.8,.55,.7],'gold');S.arrow([0,.2,0],[0,1.2,0],'accent',3);S.arrow([0,.75,0],[0,-.55,0],'warn',3);}
+ else if(kind==='bernoulli'||kind==='poiseuille'||kind==='fluid'){S.box([0,0,0],[2.6,.7,.8],'muted');S.box([.25,0,0],[.55,.38,.85],'phys');for(var q=0;q<4;q++)S.arrow([-1.1+q*.6,.05,0],[-.65+q*.6,.05,0],'accent',2);}
+ else if(kind==='viscosity'){S.box([0,0,0],[1.2,2,.9],'muted');S.ball([0,.65,0],.2,'gold');S.arrow([0,.4,0],[0,-.35,0],'accent',2);S.line([-.45,.85,0],[-.45,-.85,0],'phys',2);}
+ else if(kind==='surface'){S.box([0,0,0],[.7,2,.7],'muted');S.box([0,-.45,0],[.6,.8,.6],'phys');S.arrow([0,.05,0],[0,.95,0],'accent',2);}
+ else if(kind==='convection'){S.box([0,0,0],[1.5,1.5,1],'muted');var pts=[];for(var q=0;q<=24;q++){var a=q/24*Math.PI*2;pts.push([.55*Math.cos(a),.55*Math.sin(a),.1]);}S.path(pts,'accent',3,false,true);}
+ else if(kind==='cooling'||kind==='calorimetry'||kind==='thermal'){S.box([0,-.1,0],[1.3,1.1,1],'phys');S.line([0,.45,0],[0,1.1,0],'warn',4);S.ball([0,-.4,0],.14,'gold');}
+ else if(kind==='expansion'){S.box([0,0,0],[2.5,.3,.5],'gold');S.arrow([-1.4,0,0],[-.65,0,0],'accent',2);S.arrow([1.4,0,0],[.65,0,0],'accent',2);}
+ else if(kind==='radiation'){S.box([0,0,0],[1.3,1.1,1.1],'muted');for(var q=0;q<5;q++)S.arrow([.7,-.4+q*.2,0],[1.35,-.4+q*.2,0],'warn',2);}
+ else if(kind==='engine'||kind==='thermo'||kind==='heatcapacity'){S.box([0,0,0],[1.5,1.3,1],'muted');S.box([0,.55,0],[1.35,.12,.9],'gold');S.arrow([-1,.5,0],[-.3,.5,0],'warn',2);S.arrow([.3,-.5,0],[1,-.5,0],'accent',2);}
+ else if(kind==='moleculespeed'||kind==='meanfree'||kind==='equipartition'||kind==='gas'||kind==='gaspressure'){S.box([0,0,0],[2.3,1.6,1.2],'muted');for(var q=0;q<7;q++){var xx=-.8+(q%3)*.75,yy=-.45+Math.floor(q/3)*.45;S.ball([xx,yy,.12*Math.sin(q+t)],.09,'gold');S.arrow([xx,yy,0],[xx+.25*Math.sin(q+t),yy+.25*Math.cos(q+t),0],'accent',1);}}
+ else if(kind==='pendulum'){S.line([0,1,0],[.45*Math.sin(t),-.35,0],'phys',3);S.ball([.45*Math.sin(t),-.35,0],.2,'gold');}
+ else if(kind==='spring'||kind==='oscillation'){S.line([0,1,0],[0,.55,0],'muted',3);for(var q=0;q<5;q++)S.line([-.25,.55-q*.2,0],[.25,.45-q*.2,0],'phys',3);S.box([0,-.55+.12*Math.sin(t*2),0],[.55,.4,.55],'gold');}
+ else if(kind==='damping'||kind==='forced'||kind==='angular'){S.ball([0,0,0],.45,'gold');S.line([-.9,0,0],[.9,0,0],'muted',2);S.arrow([.4,.4,0],[1,.8,0],'accent',2);}
+ else if(kind==='standing'||kind==='string'||kind==='wave'||kind==='beats'||kind==='doppler'||kind==='sound'||kind==='interference'||kind==='reflection'||kind==='pipes'){var pts=[];for(var q=0;q<=32;q++){var xx=-1.3+q*2.6/32;pts.push([xx,.35*Math.sin(xx*4-t*2),0]);}S.path(pts,'accent',3,false,false);S.line([-1.3,0,0],[1.3,0,0],'muted',2);S.box([-1.4,0,0],[.12,.8,.7],'phys');S.box([1.4,0,0],[.12,.8,.7],'phys');}
+ else if(kind==='pulley'){S.ball([0,.75,0],.35,'muted');S.line([-.35,.75,0],[-.35,-.75,0],'phys',3);S.line([.35,.75,0],[.35,-.75,0],'phys',3);S.box([-.35,-.9,0],[.45,.45,.45],'gold');S.box([.35,-.9,0],[.45,.45,.45],'accent');}
+ else if(kind==='pseudo'||kind==='actionreaction'||kind==='momentum'||kind==='workgraph'||kind==='verticalcircle'||kind==='power'){S.box([0,0,0],[.9,.7,.7],'gold');S.arrow([-1,.3,0],[1,.3,0],'accent',2);S.line([-1,-.5,0],[1,-.5,0],'muted',2);}
+ else if(kind==='inertia'||kind==='rolling'||kind==='balance'||kind==='rotation'){S.ball([0,0,0],.6,'gold');S.line([0,-1,0],[0,1,0],'muted',3);S.arrow([.4,.3,0],[1,.8,0],'accent',2);}
  else{S.box([0,0,0],[1.2,.8,.8],'gold');S.arrow([-1,0,0],[1,0,0],'accent',2);}
 }
 chapters.forEach(function(ch){
