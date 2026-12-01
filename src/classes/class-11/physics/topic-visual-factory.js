@@ -5,6 +5,8 @@ var DG=window.VENU_DG=window.VENU_DG||{};
 var D3=window.VENU_D3=window.VENU_D3||{};
 var targetIds=['physics-laws-of-motion','physics-work-energy-power','physics-system-particles-rotation','physics-gravitation','physics-mechanical-solids','physics-mechanical-fluids','physics-thermal-properties','physics-thermodynamics','physics-kinetic-theory','physics-oscillations','physics-waves'];
 function esc(v){return String(v||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function normalizeHindi(v){return String(v||'').replace(/\bVery important\b/gi,'अत्यंत महत्वपूर्ण').replace(/\bCommon mistakes\b/gi,'सामान्य गलतियाँ').replace(/\bCommon mistake\b/gi,'सामान्य गलती').replace(/\bCore concept\b/gi,'मुख्य अवधारणा').replace(/\bCore idea\b/gi,'मुख्य विचार').replace(/\bWorked example\b/gi,'हल किया हुआ उदाहरण').replace(/\bQuestion[- ]solving steps\b/gi,'प्रश्न हल करने के चरण').replace(/\bExam depth\b/gi,'परीक्षा के लिए गहराई').replace(/\bProcedure\b/gi,'विधि').replace(/\balong\b/gi,'के अनुदिश');}
+chapters.forEach(function(ch){ch.sections.forEach(function(s){if(s.body&&s.body.hi)s.body.hi=normalizeHindi(s.body.hi);if(s.h&&s.h.hi)s.h.hi=normalizeHindi(s.h.hi);if(s.cap&&s.cap.hi)s.cap.hi=normalizeHindi(s.cap.hi);if(s.cap3&&s.cap3.hi)s.cap3.hi=normalizeHindi(s.cap3.hi);});});
 function kindFor(cid,title){
  var t=String(title||'').toLowerCase();
  if(cid==='physics-gravitation'){if(/escape/.test(t))return 'escape';if(/potential/.test(t))return 'potential';if(/field/.test(t))return 'field';if(/altitude|depth|latitude|weight/.test(t))return 'gvariation';return 'gravitation';}
