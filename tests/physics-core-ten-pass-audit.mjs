@@ -2,8 +2,8 @@ import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:asser
 const loader=fs.readFileSync('src/classes/class-11/content-loader.js','utf8');
 const manifest=[...loader.matchAll(/^\s*"([^"]+)",?\s*$/gm)].map(x=>x[1]);
 const specs=[
- ['src/classes/class-11/physics/chapter-01-units-dimensions/','physics-units-dimensions',40],
- ['src/classes/class-11/physics/chapter-02-motion-straight-line/','physics-motion-straight-line',20],
+ ['src/classes/class-11/physics/chapter-01-units-dimensions/','physics-units-dimensions',41],
+ ['src/classes/class-11/physics/chapter-02-motion-straight-line/','physics-motion-straight-line',21],
  ['src/classes/class-11/physics/chapter-03-motion-in-a-plane/','physics-motion-in-a-plane',22]
 ];
 const window={VENU_CHAPTERS_DATA:[],VENU_DG:{},VENU_D3:{},VENU_D3ATT:{},VENU_PHOTOS:{}};
@@ -11,7 +11,7 @@ const c={window,Math,Number,String,Array,Object,JSON,console};vm.createContext(c
 const run=p=>vm.runInContext(fs.readFileSync(p,'utf8'),c,{filename:p});
 for(const [root] of specs){
  const wanted=manifest.filter(p=>p.startsWith(root)&&p.endsWith('.js')&&(
-  p.endsWith('/index.js')||p.includes('/topics/')||p.includes('/diagrams-2d/')||p.includes('/models-3d/')||
+  p.endsWith('/index.js')||p.includes('/topics/')||p.includes('/diagrams-2d/')||p.includes('/models-3d/')||p.includes('/exercises/')||
   p.endsWith('/visuals.js')||p.endsWith('/topic-visuals.js')||p.endsWith('/deep-dive.js')||
   p.endsWith('/supplement.js')||p.endsWith('/advanced-topic-visuals.js')
  ));
