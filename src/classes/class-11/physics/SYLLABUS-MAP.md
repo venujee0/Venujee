@@ -28,7 +28,7 @@ Counts are repository topic-module files and registered visual keys, not officia
 
 - Chapter 3: the 20 existing core topics are retained; two explicit additions are Motion in three dimensions and Projectile motion on an inclined plane.
 - Chapters 4–14: dedicated automated topic audits run ten passes over each topic in English and Hindi, checking topic content, worked-example/steps sections, unique 2D registry keys, 3D frame availability and frame execution.
-- Chapter 1 and Chapter 2 have existing visual and browser audits; their older topic content still needs the same ten-pass bilingual depth review for consistent sign-off.
+- Chapters 1–3 run the dedicated ten-pass bilingual content audit; Chapter 1 also checks unique 2D/3D keys per teaching section. Chapters 2–3 execute their registered topic diagrams/models in both languages. Chapters 4–14 and practical modules are checked by the full browser coverage audit; semantic visual review and Android touch testing remain separate gates.
 - The full repository browser and deployment workflows must pass before release. Headless browser checks are not a substitute for final Android-device testing.
 
 ## Completion standard
