@@ -477,7 +477,7 @@ try {
     }
     if(!seq.sections.slice(-3).every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("HP/AGP/misc topic visuals are not paired 2D/3D");
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
-    if(!seq.examples.some(x=>String(x.q.hi).includes("हरात्मक"))||!seq.examples.some(x=>String(x.q.hi).includes("AGP")))throw new Error("HP/AGP bilingual solved examples missing");
+    if(!seq.examples.some(x=>String(x.q.hi).includes("1/2,1/4,1/6"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
     if(!calculus||calculus.sections.length<16||calculus.examples.length<8)throw new Error("Limits and Derivatives topic/examples coverage incomplete");
     if(calculus.examples.some(x=>!x.q||!x.a||String(x.q.hi).length<12||String(x.a.hi).length<18))throw new Error("Calculus contains a one-word or incomplete Hindi worked example");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
