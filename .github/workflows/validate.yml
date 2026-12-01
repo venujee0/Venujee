@@ -73,6 +73,9 @@ jobs:
       - name: Audit Class XI Oscillations topic content and visuals
         if: always()
         run: node tests/oscillations-audit.mjs
+      - name: Audit Class XI Physics practical experimental skills
+        if: always()
+        run: node tests/physics-practical-skills-audit.mjs
       - name: Audit Class XI Waves topic content and visuals
         if: always()
         run: node tests/waves-audit.mjs
