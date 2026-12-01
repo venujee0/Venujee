@@ -64,6 +64,9 @@ jobs:
       - name: Audit Class XI Thermal Properties topic content and visuals
         if: always()
         run: node tests/thermal-audit.mjs
+      - name: Audit Class XI Thermodynamics topic content and visuals
+        if: always()
+        run: node tests/thermodynamics-audit.mjs
       - name: Run Physics motion kinematics regression
         if: always()
         run: node tests/motion-kinematics.mjs

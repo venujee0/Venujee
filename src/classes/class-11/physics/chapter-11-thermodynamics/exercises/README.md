@@ -1,3 +1,3 @@
-# Practice and assessment
+# Chapter 11 practice
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+Add graded bilingual questions on first law, process work, P-V diagrams, specific heats, second law, engines, refrigerators and Carnot efficiency with checked solutions.
