@@ -1,3 +1,3 @@
-# Practice and assessment
+# Chapter 12 practice
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+Add graded bilingual problems on molecular pressure, RMS speed, equipartition, degrees of freedom, gas heat capacities and mean free path with checked solutions.
