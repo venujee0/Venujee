@@ -712,7 +712,8 @@ try {
       ["physics-waves",33,33],
       ["physics-experimental-skills",28,28]
     ];
-    const report=[];
+    const report=[],languageFlags=[];
+    const englishLeak=/\\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\\b/gi;
     for (const [id,sectionCount,topicCount] of expected) {
       const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
       if(!ch) throw new Error("Physics chapter was not loaded: "+id);
@@ -723,6 +724,9 @@ try {
       for(const s of topics){
         if(!s.h?.en||!s.h?.hi||!s.body?.en||!s.body?.hi) throw new Error(id+": missing bilingual title/body at "+(s.h?.en||"unknown topic"));
         if(s.body.en.length<150||s.body.hi.length<150) throw new Error(id+": shallow or missing bilingual explanation at "+s.h.en);
+        if(/[\\u0900-\\u097F]/.test(s.body.en)) languageFlags.push({id,topic:s.h.en,type:"Devanagari text inside English body"});
+        const leaks=s.body.hi.replace(/<[^>]*>/g," ").match(englishLeak);
+        if(leaks) languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi body",phrases:[...new Set(leaks.map(x=>x.toLowerCase()))]});
         if(!s.dg||!s.d3) throw new Error(id+": missing 2D/3D mapping at "+s.h.en);
         if(d2.has(s.dg)||d3.has(s.d3)) throw new Error(id+": reused topic visual key at "+s.h.en+" (2D "+s.dg+", 3D "+s.d3+")");
         d2.add(s.dg);d3.add(s.d3);
@@ -737,9 +741,10 @@ try {
       }
       report.push({id,sections:ch.sections.length,topics:topics.length,unique2D:d2.size,unique3D:d3.size});
     }
-    return report;
+    return {chapters:report,languageFlags};
   });
-  console.log("PASS: complete Class XI Physics coverage audit "+JSON.stringify(fullPhysicsAudit));
+  console.log("PASS: complete Class XI Physics coverage audit "+JSON.stringify(fullPhysicsAudit.chapters));
+  console.log("PHYSICS LANGUAGE SCAN: "+JSON.stringify(fullPhysicsAudit.languageFlags));
 
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
