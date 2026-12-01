@@ -118,6 +118,7 @@ var files=[
   "src/classes/class-11/chemistry/chapter-01-mole-concept/models-3d/titration.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/models-3d/eudio.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/models-3d/dissoc.js",
+  "src/classes/class-11/chemistry/chapter-01-mole-concept/models-3d/topic-models.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/models-3d/solidangle.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/models-3d/parsec.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/models-3d/drop.js",
@@ -380,6 +381,7 @@ var files=[
   "src/classes/class-11/chemistry/chapter-01-mole-concept/diagrams-2d/limitingflow.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/diagrams-2d/concentration.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/diagrams-2d/solutionprep.js",
+  "src/classes/class-11/chemistry/chapter-01-mole-concept/diagrams-2d/topic-visuals.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/siunits.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/physdims.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/physigfig.js",
@@ -1106,7 +1108,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=112';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=113';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
