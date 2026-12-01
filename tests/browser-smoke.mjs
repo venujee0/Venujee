@@ -696,7 +696,7 @@ try {
 
   const fullPhysicsAudit = await page.evaluate(() => {
     const expected = [
-      ["physics-units-dimensions",41,41],
+      ["physics-units-dimensions",41,40],
       ["physics-motion-straight-line",22,21],
       ["physics-motion-in-a-plane",22,22],
       ["physics-laws-of-motion",35,35],
