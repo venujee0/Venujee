@@ -1005,6 +1005,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/14-lhopital.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/15-higher-derivatives.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/16-advanced-derivatives.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/models-3d/calculus-models.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/visuals.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/formulas/formulas.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/examples/examples.js",
@@ -1089,7 +1090,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=107';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=108';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
