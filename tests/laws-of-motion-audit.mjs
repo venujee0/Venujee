@@ -17,17 +17,19 @@ run(path.join(chapter,'diagrams-2d/topic-diagrams.js'));
 run(path.join(chapter,'models-3d/topic-models.js'));
 run(path.join(chapter,'visuals.js'));
 run(path.join(chapter,'topic-metadata.js'));
+run(path.join(root,'src/classes/class-11/physics/physics-math-typography.js'));
 const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id==='physics-laws-of-motion');
 assert.ok(ch,'chapter metadata must register');
 assert.equal(ch.sections.length,34,'all 34 topics must load');
 const dgKeys=new Set(),d3Keys=new Set();
-for(let pass=1;pass<=10;pass++){for(const s of ch.sections){
+for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.sections){
  assert.ok(s.h?.en&&s.h?.hi,'both topic headings must be present');
  assert.ok(s.body?.en?.length>500&&s.body?.hi?.length>500,'both language explanations must be substantial');
  assert.match(s.body.en,/Worked example/);
  assert.match(s.body.hi,/हल किया हुआ उदाहरण/);
  assert.match(s.body.en,/Question-solving steps/);
  assert.ok(!s.body.en.match(/_[A-Za-z]+/),'English mathematical subscripts should be rendered with sub tags');
+ assert.ok(!s.body.hi.match(/_[A-Za-z]+/),'Hindi mathematical subscripts should be rendered with sub tags');
  assert.match(s.body.hi,/प्रश्न हल करने के चरण/);
  assert.ok(s.importance,'importance label required');
  assert.ok(Array.isArray(s.examTags),'exam tags must be an array');
