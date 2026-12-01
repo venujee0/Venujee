@@ -183,6 +183,20 @@ try {
   };
   const carModelStatus = await waitForRealModel("car");
   if (carModelStatus.wheelNodes !== 4) throw new Error("Muscle car must load four separate wheel pivots: " + JSON.stringify(carModelStatus));
+  // Verify the user-provided engine recordings are wired to the visible sound toggle.
+  const soundButton = page.locator("#app .fig3 [data-d3-sound]");
+  if (await soundButton.count() !== 1 || await soundButton.getAttribute("aria-pressed") !== "false") {
+    throw new Error("Motion scene must expose a single sound toggle, off by default");
+  }
+  await soundButton.click();
+  if (await soundButton.getAttribute("aria-pressed") !== "true") throw new Error("Sound toggle did not turn on");
+  await page.waitForFunction(() => {
+    const el=document.querySelector("#app .fig3 .d3");
+    const mount=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el);
+    return mount&&mount.sampleAudio&&mount.sampleAudio.src.includes("mustang-gt.mp3");
+  }, null, {timeout:8000});
+  await soundButton.click();
+  if (await soundButton.getAttribute("aria-pressed") !== "false") throw new Error("Sound toggle did not turn off");
   const visualOrder = await page.evaluate(() => {
     const d=document.querySelector("#app .fig3 .d3");
     const canvas=d&&d.querySelector("canvas.d3c"),host=d&&d.querySelector(".d3-webgl-host");
@@ -267,8 +281,8 @@ try {
     return s && s.key==="man" && (s.loaded || s.modelState==="error");
   }, null, {timeout:45000});
   const manModelStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(manModelStatus.loaded && manModelStatus.animationClips<2)throw new Error("Ninja GLB loaded without both animation clips or a usable rig: "+JSON.stringify(manModelStatus));
-  if(!manModelStatus.loaded && !manModelStatus.error)throw new Error("Ninja GLB failed without a diagnostic: "+JSON.stringify(manModelStatus));
+  if(!manModelStatus.loaded)throw new Error("Ninja GLB must load as a real 3D character: "+JSON.stringify(manModelStatus));
+  if(manModelStatus.animationClips<2)throw new Error("Ninja GLB loaded without both animation clips or a usable rig: "+JSON.stringify(manModelStatus));
   await driveCard.locator('[data-drive-mode="manual"]').click();
   const joystick=driveCard.locator('[data-man-joystick]');
   if(await joystick.isHidden())throw new Error("Man manual mode must show the circular game joystick");
@@ -310,6 +324,15 @@ try {
   if (await page.locator('#app .fig3 [data-object="bike"]').getAttribute("aria-pressed") !== "true") throw new Error("Bike selection did not activate");
   const bikeModelStatus = await waitForRealModel("bike");
   if (bikeModelStatus.wheelNodes !== 2) throw new Error("Rider-free motorcycle must load two separate wheel pivots: " + JSON.stringify(bikeModelStatus));
+  await soundButton.click();
+  await page.waitForFunction(() => {
+    const el=document.querySelector("#app .fig3 .d3");
+    const mount=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el);
+    return mount&&mount.sampleAudio&&mount.sampleAudio.src.includes("continental-gt650.mp3");
+  }, null, {timeout:8000});
+  if (await soundButton.getAttribute("aria-pressed") !== "true") throw new Error("Bike sound toggle did not remain enabled");
+  await soundButton.click();
+  if (await soundButton.getAttribute("aria-pressed") !== "false") throw new Error("Bike sound toggle did not turn off");
   const bikeFingerprint = await canvasFingerprint();
   if (bikeFingerprint === manFingerprint) throw new Error("Selecting the bike did not change the rendered 3D scene");
   await page.locator('#app .fig3 [data-object="car"]').click();
