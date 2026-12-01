@@ -1,3 +1,3 @@
-# Interactive and cinematic-realistic models
+# Chapter 7 — 3D models
 
-Use accurate interactive models only where they aid learning. Photoreal scenes require licensed assets, PBR materials, plausible lighting, optimized textures, verified mesh/node names and mobile testing. Canvas primitives are not cinematic realism.
+25 topic keys share an interactive central-body/satellite scene with mass and orbital-radius controls. Add specialized visualizations for field variation with depth/altitude, equipotential surfaces, escape trajectories, geostationary and polar orbits before final sign-off.

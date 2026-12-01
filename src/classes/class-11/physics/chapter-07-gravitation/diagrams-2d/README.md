@@ -1,3 +1,3 @@
-# 2D diagrams and graphs
+# Chapter 7 — 2D diagrams
 
-Create accurate, topic-specific diagrams. Record labels, axes, units, scales, language keys, alt text and source topic ID. Check all graph behavior and intercepts.
+25 bilingual SVG entries are registered with a central mass, satellite, radial line and gravity/orbit labels. Refine field-line, potential, escape, satellite and Kepler-specific geometry per topic.
