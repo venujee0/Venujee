@@ -16,6 +16,6 @@ D3.limiting={en:'Limiting reagent',hi:'सीमांत अभिकर्म�
   if(used){particle(0.1,0.55,'good','NH₃');particle(0.1,-0.55,'good','NH₃');particle(1.45,0.8,'phys','N₂');particle(1.45,-0.8,'phys','N₂')}
   else{S.arrow([-1.0,0,0],[0.4,0,0],'gold',2)}
   S.hud(0.5,0.91,'2 N₂ + 3 H₂ → 2 NH₃ + N₂ left over','accent',12,'center',true);
-  S.hud(0.5,0.97,'H₂ is limiting: it is consumed first; N₂ remains in excess','ink',11,'center',true);
+  S.hud(0.5,0.97,T(l,'H₂ is limiting: it is consumed first; N₂ remains in excess','H₂ सीमांत है: यह पहले समाप्त होता है; N₂ अधिक मात्रा में बचता है'),'ink',11,'center',true);
  }};
 })();
