@@ -713,7 +713,7 @@ try {
       ["physics-experimental-skills",28,28]
     ];
     const report=[],languageFlags=[];
-    const englishLeak=/\\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\\b/gi;
+    const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;
     for (const [id,sectionCount,topicCount] of expected) {
       const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
       if(!ch) throw new Error("Physics chapter was not loaded: "+id);
