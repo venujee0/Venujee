@@ -74,6 +74,7 @@ Existing practical modules also cover Young's modulus (including Searle's two-wi
 
 ### Theory
 - Thermodynamics: separate gas bulk modulus topic, deriving isothermal (B_T=P) and adiabatic (B_S=\gamma P), with the sound-speed connection.
+- Laws of Motion: added the ISC pulling/pushing-roller derivation, including the force-height-dependent friction direction and no-slip condition.
 - Laws of Motion: expanded momentum-rate form (\Sigma F=dp/dt), impulse, component method, and a carefully qualified high-speed note.
 - Gravitation: geostationary orbit conditions, sidereal period, orbital radius, altitude and speed.
 - Thermal Properties: spectral radiancy curves, peak shift, area under the curve, emissivity and Kirchhoff-law connection.
