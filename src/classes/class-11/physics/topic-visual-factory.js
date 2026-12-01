@@ -7,6 +7,13 @@ var targetIds=['physics-laws-of-motion','physics-work-energy-power','physics-sys
 function esc(v){return String(v||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function kindFor(cid,title){
  var t=String(title||'').toLowerCase();
+ if(cid==='physics-thermodynamics')return 'thermo';
+ if(cid==='physics-kinetic-theory')return 'gas';
+ if(cid==='physics-oscillations')return 'oscillation';
+ if(cid==='physics-waves')return 'wave';
+ if(cid==='physics-gravitation')return 'gravitation';
+ if(cid==='physics-mechanical-solids')return 'solid';
+ if(cid==='physics-mechanical-fluids')return 'fluid';
  if(/collision|recoil|explosion/.test(t))return 'collision';
  if(/friction|inclined plane|rough plane|rolling resistance|lubrication|repose/.test(t))return 'friction';
  if(/centripetal|circular motion|banked road|vertical circle/.test(t))return 'circular';
