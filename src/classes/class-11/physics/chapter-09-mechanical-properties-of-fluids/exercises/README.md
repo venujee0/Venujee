@@ -1,3 +1,3 @@
-# Practice and assessment
+# Chapter 9 practice
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+Add a graded bilingual question bank for hydrostatics, buoyancy, viscosity, Reynolds number, continuity, Bernoulli, Poiseuille flow and surface tension with fully checked solutions.
