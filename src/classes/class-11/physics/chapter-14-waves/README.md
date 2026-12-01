@@ -1,5 +1,3 @@
-# Chapter workspace
+# Chapter 14 — Waves
 
-This directory is the independent content boundary for this Class 11 chapter. Keep its topic notes, examples, formulas, exercises, 2D diagrams, 3D models, reference photographs and supporting assets inside this directory. Use the chapter title and number from the parent subject syllabus map. Separate NCERT/Board, JEE Main and JEE Advanced coverage explicitly.
-
-**Status:** folder structure only. This README does not mean chapter content or visuals are complete. Each topic must pass content accuracy, solution verification, asset licensing and mobile visual testing before being marked complete.
+33 bilingual topic modules are registered, each with a unique 2D diagram key and interactive 3D wave-model key. Current 3D geometry is a shared travelling-wave scene with amplitude, wavelength and frequency controls. Specialized standing-wave, string, organ-pipe and Doppler scenes, graded practice bank, academic proofread and browser/mobile QA remain pending.

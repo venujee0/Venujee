@@ -73,6 +73,9 @@ jobs:
       - name: Audit Class XI Oscillations topic content and visuals
         if: always()
         run: node tests/oscillations-audit.mjs
+      - name: Audit Class XI Waves topic content and visuals
+        if: always()
+        run: node tests/waves-audit.mjs
       - name: Run Physics motion kinematics regression
         if: always()
         run: node tests/motion-kinematics.mjs
