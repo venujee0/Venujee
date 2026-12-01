@@ -1013,6 +1013,13 @@ var files=[
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/22-trigonometric-integrals.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/23-definite-integral-ftc.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/24-definite-integral-properties-area.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/25-implicit-differentiation.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/26-logarithmic-differentiation.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/27-parametric-differentiation.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/28-tangent-normal-lines.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/29-monotonicity-extrema.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/30-rolle-mean-value-theorem.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/models-3d/advanced-derivative-models.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/models-3d/integration-models.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/models-3d/calculus-models.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/visuals.js",
@@ -1099,7 +1106,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=110';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=111';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
