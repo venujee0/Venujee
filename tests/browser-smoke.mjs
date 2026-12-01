@@ -292,6 +292,7 @@ try {
   await page.waitForTimeout(900);
   const releasedManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
   if(Math.abs(releasedManStatus.motionSpeed)>0.001||(manModelStatus.loaded&&releasedManStatus.activeClip!=="idle"))throw new Error("Releasing the joystick must stop Man: "+JSON.stringify(releasedManStatus));
+  let manFingerprint = carFingerprint;
   if(manModelStatus.loaded){
     // Test the animation clips through the normal automatic timeline loop.
     await driveCard.locator('[data-drive-mode="auto"]').click();
@@ -300,7 +301,7 @@ try {
     await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
     await page.waitForFunction(() => { const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
     await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
-    const manFingerprint = await canvasFingerprint();
+    manFingerprint = await canvasFingerprint();
     if (carFingerprint === manFingerprint) throw new Error("Selecting the Ninja model did not change the rendered 3D scene");
   } else {
     console.warn("KNOWN ASSET BLOCKER: supplied Ninja GLB cannot be parsed; joystick controls and signed motion telemetry were tested, but no substitute character was shown.");
