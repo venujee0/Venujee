@@ -80,7 +80,7 @@ try {
   const registryCheck = await page.evaluate(() => {
     const specs = [
       ["physics-motion-straight-line", "c2_", 21],
-      ["physics-motion-in-a-plane", "c3_", 20]
+      ["physics-motion-in-a-plane", "c3_", 22]
     ];
     const report = [];
     for (const [id, prefix, expectedTopics] of specs) {
