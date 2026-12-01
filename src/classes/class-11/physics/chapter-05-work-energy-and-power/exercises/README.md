@@ -1,3 +1,3 @@
-# Practice and assessment
+# Practice exercises
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+A graded bilingual practice bank is pending. Add conceptual, numerical, single-correct, multi-correct and JEE Advanced questions with fully worked solutions and validated answer keys.

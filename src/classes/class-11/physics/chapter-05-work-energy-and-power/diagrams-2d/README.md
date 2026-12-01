@@ -1,3 +1,3 @@
-# 2D diagrams and graphs
+# Chapter 5 — 2D diagrams
 
-Create accurate, topic-specific diagrams. Record labels, axes, units, scales, language keys, alt text and source topic ID. Check all graph behavior and intercepts.
+26 bilingual SVG registry entries are provided. The current common layout shows force/displacement and energy stores; refine force-position graphs, spring diagrams, energy bars and collision vectors per topic.

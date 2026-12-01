@@ -1,5 +1,5 @@
-# Chapter workspace
+# Chapter 5 — Work, Energy and Power
 
-This directory is the independent content boundary for this Class 11 chapter. Keep its topic notes, examples, formulas, exercises, 2D diagrams, 3D models, reference photographs and supporting assets inside this directory. Use the chapter title and number from the parent subject syllabus map. Separate NCERT/Board, JEE Main and JEE Advanced coverage explicitly.
+26 bilingual topic modules are registered in the Class XI loader. Each has a distinct 2D SVG key and an interactive 3D work-energy model key with mass, speed and height controls and K/U/E feedback. Current 3D geometry is a shared teaching scene, not 26 unique physical scenes.
 
-**Status:** folder structure only. This README does not mean chapter content or visuals are complete. Each topic must pass content accuracy, solution verification, asset licensing and mobile visual testing before being marked complete.
+A full graded practice bank, derivation sheets, specialized geometry, academic proofread and browser/mobile QA remain pending.

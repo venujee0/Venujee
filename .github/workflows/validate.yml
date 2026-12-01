@@ -46,6 +46,9 @@ jobs:
       - name: Audit Class XI Motion in a Plane extension
         if: always()
         run: node tests/motion-plane-topic-audit.mjs
+      - name: Audit Class XI Work Energy Power topic content and visuals
+        if: always()
+        run: node tests/work-energy-power-audit.mjs
       - name: Run Physics motion kinematics regression
         if: always()
         run: node tests/motion-kinematics.mjs

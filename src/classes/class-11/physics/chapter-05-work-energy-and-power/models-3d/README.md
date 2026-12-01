@@ -1,3 +1,3 @@
-# Interactive and cinematic-realistic models
+# Chapter 5 — 3D models
 
-Use accurate interactive models only where they aid learning. Photoreal scenes require licensed assets, PBR materials, plausible lighting, optimized textures, verified mesh/node names and mobile testing. Canvas primitives are not cinematic realism.
+26 unique registry keys with mass, speed and height controls and live K/U/E feedback. Current geometry is shared; specialize spring, collision, variable-force and loop scenes before marking complete.
