@@ -3,7 +3,7 @@ import vm from "node:vm";
 import assert from "node:assert/strict";
 
 const sandbox = { window: {} };
-const helperPath = "src/visuals/models-3d/physics/motion-objects/shared/motion-kinematics.js";
+const helperPath = "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/motion-objects/shared/motion-kinematics.js";
 vm.runInNewContext(fs.readFileSync(helperPath, "utf8"), sandbox, { filename: helperPath });
 const stepDrive = sandbox.window.VENU_MOTION_KINEMATICS.stepDrive;
 

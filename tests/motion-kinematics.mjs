@@ -4,8 +4,8 @@ import assert from "node:assert/strict";
 
 const sandbox = { window: {} };
 for (const path of [
-  "src/visuals/models-3d/physics/motion-objects/shared/model-manifest.js",
-  "src/visuals/models-3d/physics/motion-objects/shared/motion-kinematics.js"
+  "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/motion-objects/shared/model-manifest.js",
+  "src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/motion-objects/shared/motion-kinematics.js"
 ]) vm.runInNewContext(fs.readFileSync(path, "utf8"), sandbox, { filename: path });
 
 const catalog = sandbox.window.VENU_MOTION_MODELS;
@@ -24,7 +24,7 @@ assert.match(catalog.audio.car, /assets\/mustang-gt\.mp3$/);
 assert.match(catalog.audio.bike, /assets\/continental-gt650\.mp3$/);
 
 const indexHtml = fs.readFileSync("index.html", "utf8");
-assert.match(indexHtml, /model-manifest\.js\?v=4/, "The Ninja model manifest cache key must be bumped");
+assert.match(indexHtml, /model-manifest\.js\?v=5/, "The Ninja model manifest cache key must be bumped");
 assert.match(indexHtml, /webgl-model-engine\.js\?v=11/, "The updated GLB engine cache key must be bumped");
 
 const webglEngine = fs.readFileSync("src/visuals/engines/webgl-model-engine.js", "utf8");

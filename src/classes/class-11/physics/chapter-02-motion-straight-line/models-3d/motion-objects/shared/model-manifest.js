@@ -1,7 +1,7 @@
 // Motion object catalog. User-provided models/audio are served from the local project assets folder.
 (function(root){
   'use strict';
-  var base='src/visuals/models-3d/physics/motion-objects/';
+  var base='src/classes/class-11/physics/chapter-02-motion-straight-line/models-3d/motion-objects/';
   var assets=base+'assets/';
   root.VENU_MOTION_MODELS={
     version:6,
