@@ -734,7 +734,7 @@ try {
         if(typeof draw!=="function") throw new Error(id+": 2D registry missing "+s.dg+" for "+s.h.en);
         const svgEn=draw("en"),svgHi=draw("hi");
         if(!svgEn.includes("<svg")||!svgHi.includes("<svg")) throw new Error(id+": invalid bilingual SVG for "+s.h.en);
-        shapes2.add(svgEn.replace(/<text[\\s\\S]*?<\\/text>/g,"").replace(/<\\/?svg[^>]*>/g,""));
+        shapes2.add(svgEn.replace(/<text[\s\S]*?<\/text>/g,"").replace(/<\/?svg[^>]*>/g,""));
         const model=window.VENU_D3[s.d3];
         if(!model?.frame) throw new Error(id+": 3D registry missing "+s.d3+" for "+s.h.en);
         const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
