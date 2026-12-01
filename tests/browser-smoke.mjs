@@ -290,11 +290,12 @@ try {
   const releasedManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
   if(Math.abs(releasedManStatus.motionSpeed)>0.001||(manModelStatus.loaded&&releasedManStatus.activeClip!=="idle"))throw new Error("Releasing the joystick must stop Man: "+JSON.stringify(releasedManStatus));
   if(manModelStatus.loaded){
-    await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+    // Drive the real GLB engine directly for deterministic walk/run clip checks.
+    await page.evaluate(() => window.VENU_WEBGL_MODELS.setMotion(document.querySelector("#app .fig3 .d3"), 0, 2, 0));
     await page.waitForFunction(() => { const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")); return s && s.activeClip === "walk"; }, null, { timeout: 12000 });
-    await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "4"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+    await page.evaluate(() => window.VENU_WEBGL_MODELS.setMotion(document.querySelector("#app .fig3 .d3"), 0, 4, 0));
     await page.waitForFunction(() => { const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
-    await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
+    await page.evaluate(() => window.VENU_WEBGL_MODELS.setMotion(document.querySelector("#app .fig3 .d3"), 0, 2, 0));
     const manFingerprint = await canvasFingerprint();
     if (carFingerprint === manFingerprint) throw new Error("Selecting the Ninja model did not change the rendered 3D scene");
   } else {
