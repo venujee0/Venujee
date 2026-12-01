@@ -720,7 +720,7 @@ try {
       if(ch.sections.length!==sectionCount) throw new Error(id+": expected "+sectionCount+" sections, got "+ch.sections.length);
       const topics=ch.sections.filter(s=>!/practice exercise/i.test(s.h?.en||""));
       if(topics.length!==topicCount) throw new Error(id+": expected "+topicCount+" teaching topics, got "+topics.length);
-      const d2=new Set(),d3=new Set();
+      const d2=new Set(),d3=new Set(),shapes2=new Set(),shapes3=new Set();
       for(const s of topics){
         if(!s.h?.en||!s.h?.hi||!s.body?.en||!s.body?.hi) throw new Error(id+": missing bilingual title/body at "+(s.h?.en||"unknown topic"));
         if(s.body.en.length<150||s.body.hi.length<150) throw new Error(id+": shallow or missing bilingual explanation at "+s.h.en);
@@ -732,14 +732,17 @@ try {
         d2.add(s.dg);d3.add(s.d3);
         const draw=window.VENU_DG[s.dg];
         if(typeof draw!=="function") throw new Error(id+": 2D registry missing "+s.dg+" for "+s.h.en);
-        if(!draw("en").includes("<svg")||!draw("hi").includes("<svg")) throw new Error(id+": invalid bilingual SVG for "+s.h.en);
+        const svgEn=draw("en"),svgHi=draw("hi");
+        if(!svgEn.includes("<svg")||!svgHi.includes("<svg")) throw new Error(id+": invalid bilingual SVG for "+s.h.en);
+        shapes2.add(svgEn.replace(/<text[\\s\\S]*?<\\/text>/g,"").replace(/<\\/?svg[^>]*>/g,""));
         const model=window.VENU_D3[s.d3];
         if(!model?.frame) throw new Error(id+": 3D registry missing "+s.d3+" for "+s.h.en);
         const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
-        const S=new Proxy({}, {get:()=>()=>{}});
-        model.frame(S,0,params,"en");model.frame(S,.5,params,"hi");
+        const ops=[];const S=new Proxy({}, {get:(_t,k)=>(...a)=>{if(k!=="hud")ops.push([k,...a]);}});
+        model.frame(S,0,params,"en");shapes3.add(JSON.stringify(ops));model.frame(S,.5,params,"hi");
       }
-      report.push({id,sections:ch.sections.length,topics:topics.length,unique2D:d2.size,unique3D:d3.size});
+      if(shapes2.size<2||shapes3.size<2) throw new Error(id+": visuals collapse to one repeated geometry (2D "+shapes2.size+", 3D "+shapes3.size+")");
+      report.push({id,sections:ch.sections.length,topics:topics.length,unique2D:d2.size,unique3D:d3.size,distinct2DShapes:shapes2.size,distinct3DScenes:shapes3.size});
     }
     return {chapters:report,languageFlags};
   });
