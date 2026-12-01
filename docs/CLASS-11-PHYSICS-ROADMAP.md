@@ -16,6 +16,16 @@
 
 **Syllabus handling rule:** a topic may be shared across boards but have different exam tags or depth. Do not tag an ISC-only extension as JEE Advanced core, and do not label a JEE Advanced extension as CBSE/ISC core without a syllabus source.
 
+## 1A. Source documents used for the crosswalk
+
+- **CBSE Class XI Physics 2026–27 (official):** https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf
+- **JEE Main 2027 syllabus (official NTA PDF):** https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf
+- **JEE Advanced 2026 syllabus (official IIT PDF):** https://jeeadv.ac.in/documents/jee-advanced-2026-syllabus.pdf
+- **ISC Physics 2027 syllabus (official CISCE PDF):** https://cisce.org/wp-content/uploads/2025/04/18.-ISC-Physics-1.pdf
+- **ISC Class XI Physics Year 2028 syllabus text (CISCE January 2026 issue, mirrored for reading):** https://docs.aglasem.com/view/a08fc2f8-aa95-4a81-8fde-c91a5222a0d5
+
+The official ISC Year 2027 booklet is the CISCE-hosted source; the Year 2028 Class XI text is used to check the current 2026–27 teaching cycle. Do not confuse **ICSE** (Class X examination) with **ISC** (Class XI–XII programme).
+
 ## 2. Class XI Physics chapter inventory
 
 | # | Chapter | Topic modules | 2D keys | 3D keys |
