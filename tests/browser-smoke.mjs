@@ -413,12 +413,12 @@ try {
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
 
   // Audit the other active Class 11 science chapters without assuming every topic needs a diagram.
-  await page.waitForFunction(() => ["physics-units-dimensions","chemistry-mole-concept"].every(id => {
+  await page.waitForFunction(() => ["physics-units-dimensions","chemistry-mole-concept","chemistry-structure-of-atom"].every(id => {
     const chapter = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === id);
     return chapter && chapter.sections && chapter.sections.length > 0;
   }), null, { timeout: 30000 });
   const scienceVisualAudit = await page.evaluate(() => {
-    const ids = ["physics-units-dimensions","chemistry-mole-concept"];
+    const ids = ["physics-units-dimensions","chemistry-mole-concept","chemistry-structure-of-atom"];
     const report = [];
     for (const id of ids) {
       const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
@@ -455,6 +455,38 @@ try {
     return report;
   });
   console.log("PASS: additional science chapter visual audit " + JSON.stringify(scienceVisualAudit));
+
+  const deepSubjectAudit = await page.evaluate(() => {
+    const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
+    const atom=get("chemistry-structure-of-atom");
+    if(!atom||atom.sections.length!==16)throw new Error("Chemistry Structure of Atom must expose all 16 topic modules");
+    for(const section of atom.sections){
+      if(!section.body||!section.body.en||!section.body.hi)throw new Error("Atom topic has incomplete bilingual content: "+section.h.en);
+      if(!section.dg||typeof window.VENU_DG[section.dg]!=="function")throw new Error("Atom topic missing 2D visual: "+section.h.en);
+      const draw=window.VENU_DG[section.dg];
+      if(!draw("en").includes("<svg")||!draw("hi").includes("<svg"))throw new Error("Atom topic has invalid bilingual 2D diagram: "+section.h.en);
+      const model=section.d3&&window.VENU_D3[section.d3];
+      if(!model||typeof model.frame!=="function")throw new Error("Atom topic missing matching 3D model: "+section.h.en);
+      const S=new Proxy({}, {get:()=>()=>{}});
+      model.frame(S,1.1,{}, "en");model.frame(S,1.1,{}, "hi");
+    }
+    const seq=get("maths-sequences-series"),calculus=get("maths-limits-derivatives");
+    if(!seq||seq.sections.length<17)throw new Error("Sequence and Series missing HP, AGP or miscellaneous methods");
+    for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
+      if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
+    }
+    if(!seq.sections.slice(-3).every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("HP/AGP/misc topic visuals are not paired 2D/3D");
+    if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
+    if(!seq.examples.some(x=>String(x.q.hi).includes("हरात्मक"))||!seq.examples.some(x=>String(x.q.hi).includes("AGP")))throw new Error("HP/AGP bilingual solved examples missing");
+    if(!calculus||calculus.sections.length<16||calculus.examples.length<8)throw new Error("Limits and Derivatives topic/examples coverage incomplete");
+    if(calculus.examples.some(x=>!x.q||!x.a||String(x.q.hi).length<12||String(x.a.hi).length<18))throw new Error("Calculus contains a one-word or incomplete Hindi worked example");
+    if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
+    if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
+    if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")))throw new Error("Textbook lim subscript formatting was not applied");
+    return {atomTopics:atom.sections.length,atom2d3dPairs:atom.sections.length,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
+  });
+  console.log("PASS: deep Chemistry/Math coverage and notation audit "+JSON.stringify(deepSubjectAudit));
+
 
   // Audit all five Class 11 Mathematics chapters: unique 2D diagrams, bilingual topic content and real 3D models.
   try {
