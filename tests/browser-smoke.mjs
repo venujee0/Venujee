@@ -282,9 +282,12 @@ try {
   const walkStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
   if(!(walkStatus.motionDistance>0.05)||!(walkStatus.motionSpeed>0)||(manModelStatus.loaded&&walkStatus.activeClip!=="walk"))throw new Error("Upward joystick drag must advance Man: "+JSON.stringify(walkStatus));
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.82,{steps:5});
-  await page.waitForTimeout(1800);
+  await page.waitForFunction(() => {
+    const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3"));
+    return s && s.motionSpeed < -2.7 && s.activeClip === "run";
+  }, null, { timeout: 8000, polling: 50 });
   const reverseManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(!(reverseManStatus.motionDistance<walkStatus.motionDistance)||!(reverseManStatus.motionSpeed<0)||(manModelStatus.loaded&&reverseManStatus.activeClip!=="run"))throw new Error("Downward joystick drag must reverse Man movement: "+JSON.stringify(reverseManStatus));
+  if(!(reverseManStatus.motionDistance<walkStatus.motionDistance)||!(reverseManStatus.motionSpeed<0)||(manModelStatus.loaded&&reverseManStatus.activeClip!=="run"))throw new Error("Downward joystick drag must reverse and run Man: "+JSON.stringify(reverseManStatus));
   await page.mouse.up();
   await page.waitForTimeout(900);
   const releasedManStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
