@@ -735,11 +735,14 @@ try {
         const svgEn=draw("en"),svgHi=draw("hi");
         if(!svgEn.includes("<svg")||!svgHi.includes("<svg")) throw new Error(id+": invalid bilingual SVG for "+s.h.en);
         shapes2.add(svgEn.replace(/<text[\s\S]*?<\/text>/g,"").replace(/<\/?svg[^>]*>/g,""));
+        const svgHindiWords=svgHi.replace(/<[^>]*>/g," ").match(englishLeak);
+        if(svgHindiWords) languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi diagram",phrases:[...new Set(svgHindiWords.map(x=>x.toLowerCase()))]});
         const model=window.VENU_D3[s.d3];
         if(!model?.frame) throw new Error(id+": 3D registry missing "+s.d3+" for "+s.h.en);
         const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
-        const ops=[];const S=new Proxy({}, {get:(_t,k)=>(...a)=>{if(k!=="hud")ops.push([k,...a]);}});
-        model.frame(S,0,params,"en");shapes3.add(JSON.stringify(ops));model.frame(S,.5,params,"hi");
+        const ops=[],hudTexts=[];const S=new Proxy({}, {get:(_t,k)=>(...a)=>{if(k==="hud")hudTexts.push(String(a[2]||""));else if(k==="text")hudTexts.push(String(a[1]||""));ops.push([k,...a]);}});
+        model.frame(S,0,params,"en");shapes3.add(JSON.stringify(ops.filter(x=>x[0]!=="hud"&&x[0]!=="text")));model.frame(S,.5,params,"hi");
+        const hudLeaks=hudTexts.join(" ").match(englishLeak);if(hudLeaks)languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi 3D labels",phrases:[...new Set(hudLeaks.map(x=>x.toLowerCase()))]});
       }
       if(shapes2.size<2||shapes3.size<2) throw new Error(id+": visuals collapse to one repeated geometry (2D "+shapes2.size+", 3D "+shapes3.size+")");
       report.push({id,sections:ch.sections.length,topics:topics.length,unique2D:d2.size,unique3D:d3.size,distinct2DShapes:shapes2.size,distinct3DScenes:shapes3.size});
