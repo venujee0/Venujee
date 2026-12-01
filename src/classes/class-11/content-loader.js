@@ -486,6 +486,7 @@ var files=[
   "src/classes/class-11/physics/chapter-04-laws-of-motion/models-3d/topic-models.js",
   "src/classes/class-11/physics/chapter-04-laws-of-motion/visuals.js",
   "src/classes/class-11/physics/chapter-04-laws-of-motion/topic-metadata.js",
+  "src/classes/class-11/physics/physics-math-typography.js",
   "src/classes/class-11/content-extensions.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/01-ordered-pairs.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/02-cartesian-product.js",

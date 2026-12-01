@@ -21,15 +21,17 @@ const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id==='physics-laws-of-motion');
 assert.ok(ch,'chapter metadata must register');
 assert.equal(ch.sections.length,34,'all 34 topics must load');
 const dgKeys=new Set(),d3Keys=new Set();
-for(const s of ch.sections){
+for(let pass=1;pass<=10;pass++){for(const s of ch.sections){
  assert.ok(s.h?.en&&s.h?.hi,'both topic headings must be present');
  assert.ok(s.body?.en?.length>500&&s.body?.hi?.length>500,'both language explanations must be substantial');
  assert.match(s.body.en,/Worked example/);
  assert.match(s.body.hi,/हल किया हुआ उदाहरण/);
  assert.match(s.body.en,/Question-solving steps/);
+ assert.ok(!s.body.en.match(/_[A-Za-z]+/),'English mathematical subscripts should be rendered with sub tags');
  assert.match(s.body.hi,/प्रश्न हल करने के चरण/);
  assert.ok(s.importance,'importance label required');
  assert.ok(Array.isArray(s.examTags),'exam tags must be an array');
+ assert.ok(s.examTags.length>0,'exam tags must be populated from the syllabus label');
  assert.ok(s.dg&&window.VENU_DG[s.dg],'2D registry key must resolve');
  assert.ok(s.d3&&window.VENU_D3[s.d3],'3D registry key must resolve');
  assert.ok(!dgKeys.has(s.dg),'2D key must be unique per topic');
@@ -44,7 +46,7 @@ for(const s of ch.sections){
  const S=new Proxy({}, {get(_t,k){return (...args)=>calls.push([k,...args]);}});
  model.frame(S,1,{F:12,m:3,mu:.25},'en');
  assert.ok(calls.length>=8,'3D frame must draw a visible scene');
-}
+}}
 assert.equal(dgKeys.size,34);
 assert.equal(d3Keys.size,34);
-console.log('Laws of Motion audit passed: 34 bilingual topics, 34 unique 2D SVG entries, 34 unique 3D model frames, examples/steps/importance/exam tags.');
+console.log('Laws of Motion audit passed: 10 passes over 34 bilingual topics, 34 unique 2D SVG entries, 34 unique 3D model frames, examples/steps/importance/exam tags.');
