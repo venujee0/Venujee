@@ -712,7 +712,7 @@ try {
       ["physics-waves",33,33],
       ["physics-experimental-skills",30,30]
     ];
-    const report=[],languageFlags=[];
+    const report=[],languageFlags=[],globalD2=new Set(),globalD3=new Set();
     const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;
     for (const [id,sectionCount,topicCount] of expected) {
       const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
@@ -746,6 +746,8 @@ try {
         model.frame(S,0,params,"en");shapes3.add(JSON.stringify(ops.filter(x=>x[0]!=="hud"&&x[0]!=="text")));hudTexts.length=0;model.frame(S,.5,params,"hi");
         const hudLeaks=hudTexts.join(" ").match(englishLeak);if(hudLeaks)languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi 3D labels",phrases:[...new Set(hudLeaks.map(x=>x.toLowerCase()))]});
       }
+      for(const key of d2){if(globalD2.has(key))throw new Error("Cross-chapter 2D key collision: "+key);globalD2.add(key);}
+      for(const key of d3){if(globalD3.has(key))throw new Error("Cross-chapter 3D key collision: "+key);globalD3.add(key);}
       if(shapes2.size<2||shapes3.size<2) throw new Error(id+": visuals collapse to one repeated geometry (2D "+shapes2.size+", 3D "+shapes3.size+")");
       report.push({id,sections:ch.sections.length,topics:topics.length,unique2D:d2.size,unique3D:d3.size,distinct2DShapes:shapes2.size,distinct3DScenes:shapes3.size});
     }
