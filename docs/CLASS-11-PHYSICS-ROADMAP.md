@@ -52,7 +52,7 @@ Chapter 1 has 40 topic modules that currently expose 41 teaching sections; every
 
 ## 3. Practical and experimental coverage
 
-The practical section contains 30 modules:
+The practical section contains 30 teaching modules. This is a content catalogue, not a claim that schools must perform 30 separate experiments. CBSE's record requires at least 8 experiments (4 from each section), 6 activities (3 from each section) and a project; ISC separates theory, practical, project work and practical file marks. The website maps the prescribed experiments and activities so teachers can select the required record work.
 
 - The first 19 modules cover the 18 JEE Main 2027 Experimental Skills items; metre bridge and resistivity are split into separate teaching modules.
 - Eleven additional modules cover CBSE, ISC and JEE Advanced gaps:
