@@ -480,6 +480,8 @@ try {
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
     if(!seq.examples.some(x=>String(x.q.hi).includes("1/2,1/4,1/6"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
     if(!calculus||calculus.sections.length<16||calculus.examples.length<8)throw new Error("Limits and Derivatives topic/examples coverage incomplete");
+    if(!calculus.sections.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]&&x.cap3&&x.cap3.en&&x.cap3.hi))throw new Error("A calculus topic is missing a matched 2D/3D model or bilingual caption");
+    for(const section of calculus.sections){const model=window.VENU_D3[section.d3];const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.15,{}, "en");model.frame(S,1.15,{}, "hi");}
     if(calculus.examples.some(x=>!x.q||!x.a||String(x.q.hi).length<12||String(x.a.hi).length<18))throw new Error("Calculus contains a one-word or incomplete Hindi worked example");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
     if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
