@@ -119,7 +119,7 @@ try {
     window.mount3d(audit);
     return audit.querySelectorAll("canvas.d3c").length;
   });
-  if (renderedModels !== 41) throw new Error("Expected 41 real 3D canvases to mount, got " + renderedModels);
+  if (renderedModels !== 43) throw new Error("Expected 43 real 3D canvases to mount, got " + renderedModels);
   await page.waitForTimeout(700);
   const paintedModels = await page.evaluate(() => {
     const canvases = Array.from(document.querySelectorAll("#venu-visual-audit canvas.d3c"));
@@ -130,7 +130,7 @@ try {
       return false;
     }).length;
   });
-  if (paintedModels !== 41) throw new Error("Only " + paintedModels + "/40 topic-specific 3D models actually painted to canvas");
+  if (paintedModels !== 43) throw new Error("Only " + paintedModels + "/43 topic-specific 3D models actually painted to canvas");
   await page.evaluate(() => document.getElementById("venu-visual-audit").remove());
 
   await page.goto(baseURL + "#b11-physics-toc", { waitUntil: "domcontentloaded" });
