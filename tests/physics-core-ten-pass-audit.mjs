@@ -22,12 +22,16 @@ for(const [root,id,count] of specs){
  const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);assert.ok(ch,'chapter loaded: '+id);assert.equal(ch.sections.length,count,id+' section count');
  let visual2d=0,visual3d=0;
  for(let pass=0;pass<10;pass++){
+  const unique2d=new Set(),unique3d=new Set();
   for(const s of ch.sections){
    assert.ok(s.h?.en&&s.h?.hi,'bilingual heading: '+s.h?.en);
    assert.ok(typeof s.body?.en==='string'&&typeof s.body?.hi==='string','bilingual body: '+s.h.en);
    assert.ok(s.body.en.length>150&&s.body.hi.length>150,'substantive body: '+s.h.en);
+   if(root===specs[0][0]){assert.ok(s.dg,'Chapter 1 missing 2D mapping: '+s.h.en);assert.ok(s.d3,'Chapter 1 missing 3D mapping: '+s.h.en);assert.ok(!unique2d.has(s.dg),'Chapter 1 reused 2D key: '+s.dg);assert.ok(!unique3d.has(s.d3),'Chapter 1 reused 3D key: '+s.d3);unique2d.add(s.dg);unique3d.add(s.d3);}
    if(s.dg){const draw=window.VENU_DG[s.dg];assert.equal(typeof draw,'function','2D key exists: '+s.dg);assert.match(draw('en'),/<svg/);assert.match(draw('hi'),/<svg/);if(pass===0)visual2d++;}
    if(s.d3){const model=window.VENU_D3[s.d3];assert.ok(model?.frame,'3D frame exists: '+s.d3);const p=Object.fromEntries((model.params||[]).map(x=>[x.k,x.val]));const S=new Proxy({}, {get:(_t,k)=>(...a)=>{}});model.frame(S,0,p,'en');model.frame(S,.5,p,'hi');if(pass===0)visual3d++;}
+  }
+  if(root===specs[0][0]){assert.equal(unique2d.size,ch.sections.length,'Chapter 1 unique 2D topic coverage');assert.equal(unique3d.size,ch.sections.length,'Chapter 1 unique 3D topic coverage');}
   }
  }
  console.log(id+': '+count+' topics; 10 bilingual passes; visual mappings '+visual2d+' 2D / '+visual3d+' 3D.');
