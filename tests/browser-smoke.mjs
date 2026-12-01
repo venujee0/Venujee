@@ -493,6 +493,50 @@ try {
   });
   console.log("PASS: deep Chemistry/Math coverage and notation audit "+JSON.stringify(deepSubjectAudit));
 
+  const twentyPassAudit = await page.evaluate(() => {
+    const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11);
+    const physics=all.filter(c=>c.subject==="physics");
+    const maths=all.filter(c=>c.subject==="maths");
+    const chemistry=all.filter(c=>c.subject==="chemistry");
+    if(physics.length!==14)throw new Error("Expected 14 active Class XI Physics chapters, found "+physics.length);
+    if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
+    if(chemistry.length<2)throw new Error("Chemistry chapter implementation has not reached Structure of Atom");
+    const S=new Proxy({}, {get:()=>()=>{}});
+    let topics=0,visual2d=0,visual3d=0;
+    for(let pass=1;pass<=20;pass++){
+      for(const ch of all){
+        for(const section of (ch.sections||[])){
+          if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
+          if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
+          if(/undefined|null|null\s+undefined/i.test(String(section.body.en)+" "+String(section.body.hi)))throw new Error("Pass "+pass+": placeholder found in "+ch.id+" / "+section.h.en);
+          if(section.dg){
+            const draw=window.VENU_DG[section.dg];
+            if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
+            if(!String(draw("en")).includes("<svg")||!String(draw("hi")).includes("<svg"))throw new Error("Pass "+pass+": broken bilingual 2D diagram "+section.dg);
+            visual2d++;
+          }
+          if(section.d3){
+            const model=window.VENU_D3[section.d3];
+            if(!model||typeof model.frame!=="function")throw new Error("Pass "+pass+": unresolved 3D model "+section.d3);
+            if(model.params&&!Array.isArray(model.params))throw new Error("Pass "+pass+": invalid 3D parameter schema "+section.d3);
+            const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
+            model.frame(S,pass*.17,params,"en");model.frame(S,pass*.17,params,"hi");
+            visual3d++;
+          }
+          topics++;
+        }
+      }
+    }
+    const mole=all.find(c=>c.id==="chemistry-mole-concept");
+    if(!mole||mole.examples.length<33)throw new Error("Chemistry Mole Concept worked examples are incomplete");
+    for(const ex of mole.examples){
+      if(!ex.q||!ex.a||String(ex.q.en).length<10||String(ex.q.hi).length<10||String(ex.a.en).length<25||String(ex.a.hi).length<25)throw new Error("Chemistry example has a short or missing bilingual solution");
+    }
+    return {passes:20,chapters:all.length,topicsChecked:topics,physicsChapters:physics.length,mathsChapters:maths.length,chemistryChapters:chemistry.length,diagram2dExecutions:visual2d,model3dExecutions:visual3d,moleExamples:mole.examples.length};
+  });
+  console.log("PASS: 20-pass Class XI subject content/visual audit "+JSON.stringify(twentyPassAudit));
+
+
 
   // Audit all five Class 11 Mathematics chapters: unique 2D diagrams, bilingual topic content and real 3D models.
   try {
