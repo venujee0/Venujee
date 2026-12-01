@@ -724,8 +724,8 @@ try {
       for(const s of topics){
         if(!s.h?.en||!s.h?.hi||!s.body?.en||!s.body?.hi) throw new Error(id+": missing bilingual title/body at "+(s.h?.en||"unknown topic"));
         if(s.body.en.length<150||s.body.hi.length<150) throw new Error(id+": shallow or missing bilingual explanation at "+s.h.en);
-        if(/\bundefined\b/i.test(s.body.en)||/\\bundefined\\b/i.test(s.body.hi)) throw new Error(id+": undefined placeholder in topic body at "+s.h.en);
-        if(/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(s.body.en)||/<h[1-6][^>]*>\\s*<\\/h[1-6]>/i.test(s.body.hi)) throw new Error(id+": empty heading in topic body at "+s.h.en);
+        if(/\bundefined\b/i.test(s.body.en)||/\bundefined\b/i.test(s.body.hi)) throw new Error(id+": undefined placeholder in topic body at "+s.h.en);
+        if(/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(s.body.en)||/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(s.body.hi)) throw new Error(id+": empty heading in topic body at "+s.h.en);
         if(/[\u0900-\u097F]/.test(s.body.en)) languageFlags.push({id,topic:s.h.en,type:"Devanagari text inside English body"});
         const leaks=s.body.hi.replace(/<[^>]*>/g," ").match(englishLeak);
         if(leaks) languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi body",phrases:[...new Set(leaks.map(x=>x.toLowerCase()))]});
