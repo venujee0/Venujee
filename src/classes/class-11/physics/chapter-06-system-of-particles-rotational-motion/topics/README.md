@@ -29,3 +29,5 @@
 27. Rolling motion and energy / लुढ़कन गति और ऊर्जा — Very important — 2D + 3D registry
 
 Each topic has bilingual explanation, key relation, numerical/example interpretation, five solving steps, common mistake and exam-depth label. The current 3D registry shares a rotating-body teaching scene with adjustable mass, radius and angular speed; specialize COM, pulley, axis-theorem and rolling geometry before marking complete.
+
+28. Equilibrium of rigid bodies — ΣF=0 and Στ=0 — dedicated beam-support 2D and 3D scene.
