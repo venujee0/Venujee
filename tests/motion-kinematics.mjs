@@ -24,8 +24,8 @@ assert.match(catalog.audio.car, /assets\/mustang-gt\.mp3$/);
 assert.match(catalog.audio.bike, /assets\/continental-gt650\.mp3$/);
 
 const indexHtml = fs.readFileSync("index.html", "utf8");
-assert.match(indexHtml, /model-manifest\\.js\\?v=4/, "The Ninja model manifest cache key must be bumped");
-assert.match(indexHtml, /webgl-model-engine\\.js\\?v=11/, "The updated GLB engine cache key must be bumped");
+assert.match(indexHtml, /model-manifest\.js\?v=4/, "The Ninja model manifest cache key must be bumped");
+assert.match(indexHtml, /webgl-model-engine\.js\?v=11/, "The updated GLB engine cache key must be bumped");
 
 const webglEngine = fs.readFileSync("src/visuals/engines/webgl-model-engine.js", "utf8");
 assert.match(webglEngine, /KTX2Loader/, "Compressed KTX2 textures must be decoded");
@@ -34,7 +34,7 @@ assert.match(webglEngine, /setMeshoptDecoder/, "GLTFLoader must use the Meshopt 
 assert.match(webglEngine, /getStatus/, "The real-model load status must be testable");
 assert.match(webglEngine, /modelState = 'error'/, "A failed model load must not silently fall back to the 2D canvas");
 assert.match(webglEngine, /function addSky\(scene\)/, "The roadside scene must include a sky dome, sun and clouds");
-assert.match(webglEngine, /function collectRigBones\(root\)/, "Rigged FBX characters need a procedural animation fallback");
+assert.match(webglEngine, /function collectRigBones\(root\)/, "Rigged characters need a procedural animation fallback");
 assert.match(webglEngine, /rigBones: \(state\.rigBones \|\| \[\]\)\.length/, "Character rig status must be testable");
 
 assert.equal(k.wheelAngle(10, 0.5), 20);

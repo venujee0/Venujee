@@ -213,22 +213,28 @@ try {
     if (!rect) throw new Error("Driving pedal is not visible");
     const point={x:rect.x+rect.width/2,y:rect.y+rect.height/2};
     const hit=await page.evaluate(({x,y})=>{let el=document.elementFromPoint(x,y),chain=[];for(let n=el;n&&n!==document.body;n=n.parentElement){const s=getComputedStyle(n);chain.push({tag:n.tagName,cls:typeof n.className==="string"?n.className:"",text:(n.innerText||"").slice(0,50),pointerEvents:s.pointerEvents,display:s.display});}return chain;},point);
+    const kind = await button.getAttribute("data-drive-hold");
+    const startingSpeed = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
     await page.mouse.move(point.x,point.y);
     await page.mouse.down();
-    await page.waitForTimeout(Math.min(150, durationMs));
     const pressedWhileHeld = await button.getAttribute("aria-pressed");
-    // Wait for the animation-frame physics loop to advance before sampling.
-    // A fixed 150 ms snapshot was flaky on a cold mobile/WebGL startup.
-    await page.waitForFunction(() => {
+    const targetSpeed = kind === "brake" ? Math.max(0, startingSpeed - 0.1) : Math.max(0.5, startingSpeed + 0.2);
+    // Wait for the live telemetry to reflect the correct action, not a fixed
+    // early snapshot. Braking must reduce speed; throttle must increase it.
+    await page.waitForFunction(({kind, target}) => {
       const el = document.querySelector("#app .fig3 .d3");
       const node = el && el.querySelector('[data-drive="speed"]');
-      return node && Number.parseFloat(node.textContent) > 0.5;
-    }, null, { timeout: Math.max(2500, durationMs), polling: 50 });
+      if (!node) return false;
+      const speed = Number.parseFloat(node.textContent);
+      return kind === "brake" ? speed < target : speed > target;
+    }, {kind, target: targetSpeed}, { timeout: Math.max(4000, durationMs), polling: 50 });
     const speedWhileHeld = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
     const internalDriveState=await driveCard.evaluate(el=>{const m=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el);return m?{mode:m.drive.mode,object:m.object,throttle:m.drive.throttle,brake:m.drive.brake,speed:m.drive.speed,mounts:window.VENU_D3R.mounts.length}:null;});
     await page.mouse.up();
     if (pressedWhileHeld !== "true") throw new Error("Pedal pointerdown did not latch while held: " + pressedWhileHeld + "; hit target=" + JSON.stringify(hit) + "; rect=" + JSON.stringify(rect));
-    if (!(speedWhileHeld > 0)) throw new Error("Pedal did not accelerate while pointer was held: " + speedWhileHeld + "; internal=" + JSON.stringify(internalDriveState));
+    if (kind === "brake" ? !(speedWhileHeld < startingSpeed) : !(speedWhileHeld > startingSpeed)) {
+      throw new Error("Pedal did not change speed in the expected direction: " + speedWhileHeld + "; started=" + startingSpeed + "; kind=" + kind + "; internal=" + JSON.stringify(internalDriveState));
+    }
   }
   const accelerator = driveCard.locator('[data-drive-hold="throttle"]');
   await holdRealPedal(accelerator, 700);
@@ -261,8 +267,8 @@ try {
     return s && s.key==="man" && (s.loaded || s.modelState==="error");
   }, null, {timeout:45000});
   const manModelStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(manModelStatus.loaded && manModelStatus.animationClips<1 && manModelStatus.rigBones<1)throw new Error("Original Man model loaded without a usable rig: "+JSON.stringify(manModelStatus));
-  if(!manModelStatus.loaded && !manModelStatus.error)throw new Error("Original Man FBX failed without a diagnostic: "+JSON.stringify(manModelStatus));
+  if(manModelStatus.loaded && manModelStatus.animationClips<2)throw new Error("Ninja GLB loaded without both animation clips or a usable rig: "+JSON.stringify(manModelStatus));
+  if(!manModelStatus.loaded && !manModelStatus.error)throw new Error("Ninja GLB failed without a diagnostic: "+JSON.stringify(manModelStatus));
   await driveCard.locator('[data-drive-mode="manual"]').click();
   const joystick=driveCard.locator('[data-man-joystick]');
   if(await joystick.isHidden())throw new Error("Man manual mode must show the circular game joystick");
@@ -290,9 +296,9 @@ try {
     await page.waitForFunction(() => { const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")); return s && s.activeClip === "run"; }, null, { timeout: 12000 });
     await page.locator("#app .fig3 .d3 input[data-k='v']").evaluate(el => { el.value = "2"; el.dispatchEvent(new Event("input", { bubbles: true })); });
     const manFingerprint = await canvasFingerprint();
-    if (carFingerprint === manFingerprint) throw new Error("Selecting the original Man model did not change the rendered 3D scene");
+    if (carFingerprint === manFingerprint) throw new Error("Selecting the Ninja model did not change the rendered 3D scene");
   } else {
-    console.warn("KNOWN ASSET BLOCKER: original supplied Man FBX cannot be parsed; joystick controls and signed motion telemetry were tested, but no substitute character was shown.");
+    console.warn("KNOWN ASSET BLOCKER: supplied Ninja GLB cannot be parsed; joystick controls and signed motion telemetry were tested, but no substitute character was shown.");
   }
   await page.locator('#app .fig3 [data-object="bike"]').click();
   if (await page.locator('#app .fig3 [data-object="bike"]').getAttribute("aria-pressed") !== "true") throw new Error("Bike selection did not activate");
