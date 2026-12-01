@@ -1,3 +1,3 @@
-# Practice and assessment
+# Chapter 13 practice
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+Add graded bilingual questions on SHM equations, phase, velocity/acceleration, spring and pendulum periods, energy graphs, damping and resonance with fully checked solutions.
