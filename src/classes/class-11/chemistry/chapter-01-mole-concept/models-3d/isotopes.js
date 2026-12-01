@@ -24,7 +24,7 @@ D3.isotopes={en:'Isotopes of chlorine',hi:'क्लोरीन के सम�
     for(var n=0;n<neut;n++){var an=n*2.399+0.4;S.ball([cx+0.22*Math.cos(an),0.22*Math.sin(an),-0.15],0.045,'muted')}
     S.text([cx,1.15,0],label,'ink',13,'center',true);S.text([cx,-1.05,0],'17 p · '+neut+' n · 17 e⁻','ink',10,'center',true)}
   atom(-1.25,18,'³⁵Cl');atom(1.25,20,'³⁷Cl');
-  S.hud(0.5,0.91,'Same atomic number (17), different neutron count','accent',12,'center',true);
-  S.hud(0.5,0.97,'Isotopes: same element · different mass number','ink',11,'center',true);
+  S.hud(0.5,0.91,T(l,'Same atomic number (17), different neutron count','परमाणु क्रमांक समान (17), न्यूट्रॉन संख्या अलग'),'accent',12,'center',true);
+  S.hud(0.5,0.97,T(l,'Isotopes: same element · different mass number','समस्थानिक: तत्व समान · द्रव्यमान संख्या अलग'),'ink',11,'center',true);
  }};
 })();
