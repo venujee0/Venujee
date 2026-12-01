@@ -23,6 +23,10 @@ assert.equal(catalog.models.man.defaultClip, "walk", "The Ninja rig must use a r
 assert.match(catalog.audio.car, /assets\/mustang-gt\.mp3$/);
 assert.match(catalog.audio.bike, /assets\/continental-gt650\.mp3$/);
 
+const indexHtml = fs.readFileSync("index.html", "utf8");
+assert.match(indexHtml, /model-manifest\\.js\\?v=4/, "The Ninja model manifest cache key must be bumped");
+assert.match(indexHtml, /webgl-model-engine\\.js\\?v=11/, "The updated GLB engine cache key must be bumped");
+
 const webglEngine = fs.readFileSync("src/visuals/engines/webgl-model-engine.js", "utf8");
 assert.match(webglEngine, /KTX2Loader/, "Compressed KTX2 textures must be decoded");
 assert.match(webglEngine, /setKTX2Loader/, "GLTFLoader must use the KTX2 decoder");
