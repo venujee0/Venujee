@@ -16,8 +16,10 @@ assert.deepEqual(Array.from(catalog.models.bike.wheelNodes), ["wheel_F", "wheel_
 assert.equal("riderAsset" in catalog.models.bike, false, "Bike catalog must not load a separate rider asset");
 assert.match(catalog.models.car.asset, /assets\/lod0-1\.glb$/);
 assert.match(catalog.models.bike.asset, /assets\/lod0-2\.glb$/);
-assert.match(catalog.models.man.asset, /assets\/man-base-character-rigged\.fbx$/);
-assert.equal(catalog.models.man.format, "fbx");
+assert.match(catalog.models.man.asset, /assets\/ninja-rigged\.glb$/);
+assert.equal(catalog.models.man.format, "glb");
+assert.deepEqual(Array.from(catalog.models.man.clips), ["walk", "run"], "Ninja GLB exposes walk and run clips");
+assert.equal(catalog.models.man.defaultClip, "walk", "The Ninja rig must use a real available movement clip as its configured default");
 assert.match(catalog.audio.car, /assets\/mustang-gt\.mp3$/);
 assert.match(catalog.audio.bike, /assets\/continental-gt650\.mp3$/);
 

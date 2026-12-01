@@ -217,9 +217,15 @@ try {
     await page.mouse.down();
     await page.waitForTimeout(Math.min(150, durationMs));
     const pressedWhileHeld = await button.getAttribute("aria-pressed");
+    // Wait for the animation-frame physics loop to advance before sampling.
+    // A fixed 150 ms snapshot was flaky on a cold mobile/WebGL startup.
+    await page.waitForFunction(() => {
+      const el = document.querySelector("#app .fig3 .d3");
+      const node = el && el.querySelector('[data-drive="speed"]');
+      return node && Number.parseFloat(node.textContent) > 0.5;
+    }, null, { timeout: Math.max(2500, durationMs), polling: 50 });
     const speedWhileHeld = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
     const internalDriveState=await driveCard.evaluate(el=>{const m=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el);return m?{mode:m.drive.mode,object:m.object,throttle:m.drive.throttle,brake:m.drive.brake,speed:m.drive.speed,mounts:window.VENU_D3R.mounts.length}:null;});
-    await page.waitForTimeout(Math.max(0, durationMs - 150));
     await page.mouse.up();
     if (pressedWhileHeld !== "true") throw new Error("Pedal pointerdown did not latch while held: " + pressedWhileHeld + "; hit target=" + JSON.stringify(hit) + "; rect=" + JSON.stringify(rect));
     if (!(speedWhileHeld > 0)) throw new Error("Pedal did not accelerate while pointer was held: " + speedWhileHeld + "; internal=" + JSON.stringify(internalDriveState));
