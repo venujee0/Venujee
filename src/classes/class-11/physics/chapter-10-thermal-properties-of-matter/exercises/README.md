@@ -1,3 +1,3 @@
-# Practice and assessment
+# Chapter 10 practice
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+Add bilingual graded questions on expansion, calorimetry, phase change, conduction, convection, radiation, Wien and Stefan-Boltzmann laws, with checked solutions.
