@@ -363,6 +363,7 @@ var files=[
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/screw.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/concepts.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/visuals.js",
+  "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/parsec.js",
   "src/classes/class-11/physics/chapter-02-motion-straight-line/topics/01-reference-frame.js",
   "src/classes/class-11/physics/chapter-02-motion-straight-line/topics/02-distance-displacement.js",
   "src/classes/class-11/physics/chapter-02-motion-straight-line/topics/03-average-speed-velocity.js",

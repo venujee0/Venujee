@@ -4,7 +4,7 @@ The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE an
 
 | No. | Chapter | Topic modules | 2D diagram keys | 3D model keys |
 |---:|---|---:|---:|---:|
-| 1 | Units and Measurements | 40 | 10 | 11 |
+| 1 | Units and Measurements | 40 | 11 | 11 |
 | 2 | Motion in a Straight Line | 20 | 21 | 21 |
 | 3 | Motion in a Plane | 22 | 22 | 22 |
 | 4 | Laws of Motion | 34 | 34 | 34 |
@@ -18,7 +18,7 @@ The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE an
 | 12 | Kinetic Theory | 17 | 17 | 17 |
 | 13 | Oscillations | 28 | 28 | 28 |
 | 14 | Waves | 33 | 33 | 33 |
-| **Total** | **14 chapters** | **378** | **349** | **350** |
+| **Total** | **14 chapters** | **378** | **350** | **350** |
 
 Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
 
