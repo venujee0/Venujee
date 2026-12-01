@@ -142,7 +142,7 @@ function frame(S,kind,s,l,t,P){
  else if(kind==='collision'){S.ball([-1+.18*Math.sin(t*2),0,0],.22,'phys');S.ball([1-.18*Math.sin(t*2),0,0],.3,'gold');S.arrow([-1.3,.5,0],[-.55,.5,0],'accent',2);S.arrow([1.3,.5,0],[.55,.5,0],'warn',2);}
  else if(kind==='energy'){S.box([0,-.6,0],[2.5,.12,1.4],'muted');S.line([-1,.2,0],[.3,-.6,0],'phys',4);S.ball([.3,-.45,0],.2,'gold');S.arrow([.3,-.15,0],[.3,.5,0],'accent',2);}
  else if(kind==='com'){S.line([-1.2,0,0],[1.2,0,0],'muted',3);S.ball([-.8,0,0],.24,'phys');S.ball([.8,0,0],.35,'gold');S.ball([-.05,0,0],.1,'accent');S.line([-.05,-.6,0],[-.05,.6,0],'accent',2);}
- else if(kind==='rotation'){S.ball([0,0,0],.62,'gold');S.line([0,-1,0],[0,1,0],'muted',3);S.arrow([.45,.2,0],[1,.8,0],'accent',3);S.line([-.9,0,0],[.9,0,0],'phys',2);}
+ else if(kind==='rotation'){S.ring([0,0,0],.85,'xy','gold',3);S.ball([0,0,0],.14,'muted');S.path([[-.85,0,0],[.85,0,0]],'phys',2,false,false);S.arrow([.55,.55,0],[.95,.95,0],'accent',3);S.arrow([0,0,0],[0,0,1.25],'warn',3);S.text([.95,1.05,0],'τ','ink',11,'left',true);}
  else if(kind==='solid'){S.box([0,0,0],[1.8,.45,.5],'gold');S.arrow([-1.5,0,0],[-.7,0,0],'warn',2);S.arrow([1.5,0,0],[.7,0,0],'accent',2);S.line([-.8,.4,0],[.8,.4,0],'phys',2);}
  else if(kind==='fluid'){S.box([0,0,0],[2.5,.65,.7],'muted');for(var q=0;q<4;q++)S.arrow([-1.2+q*.65,0,0],[-.7+q*.65,0,0],'accent',2);S.box([.45,0,0],[.55,.35,.75],'phys');}
  else if(kind==='radiation'){S.box([0,0,0],[1.4,1.1,1.1],'muted');for(var q=0;q<5;q++)S.arrow([.75,-.4+q*.2,0],[1.35,-.4+q*.2,0],'warn',2);S.ball([0,0,0],.2,'gold');}
@@ -185,8 +185,17 @@ function frame(S,kind,s,l,t,P){
  else if(kind==='reflection'){S.box([1.3,0,0],[.12,1.5,1],'muted');var a=[],b=[];for(var q=0;q<=16;q++){var xx=-1.2+q*1.2/16;a.push([xx,.3*Math.sin(xx*4-t),0]);b.push([1.2-q*1.2/16,.3*Math.sin(xx*4+t),.08]);}S.path(a,'accent',3,false,false);S.path(b,'warn',3,false,false);}
  else if(kind==='wave'){var pts=[];for(var q=0;q<=32;q++){var xx=-1.3+q*2.6/32;pts.push([xx,.35*Math.sin(xx*4-t*2),0]);}S.path(pts,'accent',3,false,false);S.line([-1.3,0,0],[1.3,0,0],'muted',2);}
  else if(kind==='pulley'){S.ball([0,.75,0],.35,'muted');S.line([-.35,.75,0],[-.35,-.75,0],'phys',3);S.line([.35,.75,0],[.35,-.75,0],'phys',3);S.box([-.35,-.9,0],[.45,.45,.45],'gold');S.box([.35,-.9,0],[.45,.45,.45],'accent');}
- else if(kind==='pseudo'||kind==='actionreaction'||kind==='momentum'||kind==='workgraph'||kind==='verticalcircle'||kind==='power'){S.box([0,0,0],[.9,.7,.7],'gold');S.arrow([-1,.3,0],[1,.3,0],'accent',2);S.line([-1,-.5,0],[1,-.5,0],'muted',2);}
- else if(kind==='inertia'||kind==='rolling'||kind==='balance'||kind==='rotation'){S.ball([0,0,0],.6,'gold');S.line([0,-1,0],[0,1,0],'muted',3);S.arrow([.4,.3,0],[1,.8,0],'accent',2);}
+ else if(kind==='pseudo'){S.box([0,-.55,0],[2.6,.12,1.1],'muted');S.box([0,-.05,0],[.65,.55,.65],'gold');S.arrow([0,.38,0],[-1.15,.38,0],'warn',3);S.arrow([0,-.8,0],[1.15,-.8,0],'accent',3);S.text([-1.2,.6,0],'F pseudo','ink',10,'left',true);S.text([.75,-1,0],'a frame','ink',10,'left',true);}
+ else if(kind==='actionreaction'){S.box([-.55,0,0],[.65,.55,.65],'phys');S.box([.55,0,0],[.65,.55,.65],'gold');S.arrow([-.2,.45,0],[-1.2,.45,0],'accent',3);S.arrow([.2,-.45,0],[1.2,-.45,0],'warn',3);S.hud(.5,.92,l==='hi'?'क्रिया और प्रतिक्रिया बराबर व विपरीत हैं':'Action and reaction are equal and opposite','accent',10,'center',true);}
+ else if(kind==='momentum'){S.ball([-.85+.15*Math.sin(t),0,0],.2,'phys');S.ball([.85-.12*Math.sin(t),0,0],.28,'gold');S.arrow([-1.2,.5,0],[-.35,.5,0],'accent',3);S.arrow([1.2,-.5,0],[.45,-.5,0],'warn',3);S.text([-1.2,.75,0],'p₁=m₁v₁','ink',10,'left',true);S.text([.35,-.75,0],'p₂=m₂v₂','ink',10,'left',true);}
+ else if(kind==='workgraph'){S.path([[-1.6,0,0],[1.6,0,0]],'muted',1.5,false,false);S.path([[-1.6,0,0],[-1.6,1.1,0],[1.25,1.1,0],[1.25,0,0]],'accent',2.4,false,false);S.poly([[-1.6,0,0],[-1.6,1.1,0],[1.25,1.1,0],[1.25,0,0]],'chem',.25,'chem');S.text([-1.5,1.35,0],'W = area under F-x graph','ink',10,'left',true);}
+ else if(kind==='verticalcircle'){S.ring([0,0,0],1.05,'xz','accent',2.5);S.ball([0,1.05,0],.14,'gold');S.arrow([0,1.05,0],[0,.48,0],'warn',3);S.arrow([0,1.05,0],[.75,1.05,0],'chem',3);S.text([.8,1.25,0],'v','ink',11,'left',true);S.text([-.25,.55,0],'Fᶜ','ink',10,'left',true);}
+ else if(kind==='power'){S.box([0,-.15,0],[.75,.6,.7],'gold');S.path([[-1.4,-.65,0],[1.4,-.65,0]],'muted',2,false,false);S.arrow([.4,.3,0],[1.35,.3,0],'accent',3);S.arrow([0,.75,0],[.85,.75,0],'warn',3);S.text([-.2,1.05,0],'P = F · v','ink',12,'left',true);}
+
+ else if(kind==='inertia'){S.ring([0,0,0],1.05,'xy','phys',3);S.ball([0,0,0],.18,'muted');for(var q=0;q<8;q++){var aa=q*Math.PI/4;S.ball([.95*Math.cos(aa),.95*Math.sin(aa),0],.09,'gold');}S.arrow([.7,.7,0],[1.1,1.1,0],'accent',3);S.text([-1.3,1.35,0],'I = Σmr²','ink',11,'left',true);}
+ else if(kind==='rolling'){S.path([[-1.7,-.72,0],[1.7,-.72,0]],'muted',3,false,false);S.ring([0,0,0],.72,'xy','gold',3);S.ball([0,0,0],.12,'muted');S.arrow([.4,-.72,0],[1.35,-.72,0],'accent',3);S.arrow([0,.5,0],[.55,1.05,0],'warn',2);S.text([-1.3,1.25,0],'v = Rω','ink',11,'left',true);}
+ else if(kind==='balance'){S.path([[-1.45,.15,0],[1.45,.15,0]],'muted',6,false,false);S.poly([[-.35,-.7,0],[.35,-.7,0],[0,.12,0]],'gold',.9,'gold');S.box([-.95,.55,0],[.42,.42,.42],'phys');S.box([.95,.55,0],[.42,.42,.42],'warn');S.arrow([-.95,1,0],[-.95,.72,0],'accent',2);S.arrow([.95,1,0],[.95,.72,0],'accent',2);S.text([-1.3,-1,0],'Στ = 0','ink',11,'left',true);}
+
  else{S.box([0,0,0],[1.2,.8,.8],'gold');S.arrow([-1,0,0],[1,0,0],'accent',2);}
 }
 chapters.forEach(function(ch){
