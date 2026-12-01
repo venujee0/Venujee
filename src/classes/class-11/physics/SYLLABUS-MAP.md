@@ -1,33 +1,34 @@
-# Class 11 Physics — CBSE/NCERT 2026–27 syllabus map
+# Class 11 Physics — combined CBSE/NCERT/ISC/JEE coverage map
 
-1. Units and Measurements
-2. Motion in a Straight Line
-3. Motion in a Plane
-4. Laws of Motion
-5. Work, Energy and Power
-6. System of Particles and Rotational Motion
-7. Gravitation
-8. Mechanical Properties of Solids
-9. Mechanical Properties of Fluids
-10. Thermal Properties of Matter
-11. Thermodynamics
-12. Kinetic Theory
-13. Oscillations
-14. Waves
+The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE and JEE-only extensions remain explicitly tagged inside the relevant chapter topics; they are not presented as compulsory CBSE topics.
 
-This records chapter boundaries only; it is not a content-completion claim. Add JEE Main and Advanced extensions as separately tagged topics.
+| No. | Chapter | Topic modules | 2D diagram keys | 3D model keys |
+|---:|---|---:|---:|---:|
+| 1 | Units and Measurements | 40 | 10 | 11 |
+| 2 | Motion in a Straight Line | 20 | 21 | 21 |
+| 3 | Motion in a Plane | 22 | 22 | 22 |
+| 4 | Laws of Motion | 34 | 34 | 34 |
+| 5 | Work, Energy and Power | 26 | 26 | 26 |
+| 6 | System of Particles and Rotational Motion | 28 | 28 | 28 |
+| 7 | Gravitation | 25 | 25 | 25 |
+| 8 | Mechanical Properties of Solids | 17 | 17 | 17 |
+| 9 | Mechanical Properties of Fluids | 36 | 36 | 36 |
+| 10 | Thermal Properties of Matter | 26 | 26 | 26 |
+| 11 | Thermodynamics | 26 | 26 | 26 |
+| 12 | Kinetic Theory | 17 | 17 | 17 |
+| 13 | Oscillations | 28 | 28 | 28 |
+| 14 | Waves | 33 | 33 | 33 |
+| **Total** | **14 chapters** | **378** | **349** | **350** |
 
+Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
 
-## Chapter 4 — Laws of Motion
+## QA coverage
 
-- 34 bilingual topic modules created and registered in the Class XI content loader.
-- Each topic has its own 2D diagram key and 3D model key.
-- First content build only: academic, visual and mobile QA pending; do not mark chapter complete yet.
+- Chapter 3: the 20 existing core topics are retained; two explicit additions are Motion in three dimensions and Projectile motion on an inclined plane.
+- Chapters 4–14: dedicated automated topic audits run ten passes over each topic in English and Hindi, checking topic content, worked-example/steps sections, unique 2D registry keys, 3D frame availability and frame execution.
+- Chapter 1 and Chapter 2 have existing visual and browser audits; their older topic content still needs the same ten-pass bilingual depth review for consistent sign-off.
+- The full repository browser and deployment workflows must pass before release. Headless browser checks are not a substitute for final Android-device testing.
 
+## Completion standard
 
-## Chapter 3 — Motion in a Plane: coverage update
-
-- 20 core topic modules retained.
-- Added 3.21 Motion in three dimensions and 3.22 Projectile motion on an inclined plane as explicit extensions.
-- New topics have dedicated bilingual 2D SVG and interactive 3D scenes.
-- Chapter 4 Laws of Motion: 34 topic modules, 34 2D registry keys and 34 3D registry keys; geometry review and academic QA remain pending.
+A topic is not complete merely because it has a title or diagram key. It must have an accurate bilingual explanation, assumptions, definitions, correctly typeset formulas/subscripts, a worked example, step-by-step question method, common mistakes, exam tags, a topic-appropriate 2D visual and a matching 3D visual. Add graded practice questions and independently verify answer keys before final chapter sign-off.
