@@ -529,6 +529,7 @@ try {
     }
     const mole=all.find(c=>c.id==="chemistry-mole-concept");
     if(!mole||mole.examples.length<33)throw new Error("Chemistry Mole Concept worked examples are incomplete");
+    if(mole.sections.length!==28||!mole.sections.every(x=>x.dg&&x.d3)||new Set(mole.sections.map(x=>x.dg)).size!==28||new Set(mole.sections.map(x=>x.d3)).size!==28)throw new Error("Chemistry Mole Concept must have 28 unique topic-matched 2D/3D diagrams");
     for(const ex of mole.examples){
       if(!ex.q||!ex.a||String(ex.q.en).length<10||String(ex.q.hi).length<10||String(ex.a.en).length<25||String(ex.a.hi).length<25)throw new Error("Chemistry example has a short or missing bilingual solution");
     }
