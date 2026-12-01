@@ -20,14 +20,14 @@ CH.forEach(function(ch){
  (ch.sections||[]).forEach(function(section){
   if(section.h){section.h.en=notation(section.h.en);section.h.hi=notation(section.h.hi);}
   if(section.body){section.body.en=notation(section.body.en);section.body.hi=notation(section.body.hi);}
-  if(section.cap){section.cap.en=notation(section.cap.en);section.cap.hi=notation(section.cap.hi);}
-  if(section.cap3){section.cap3.en=notation(section.cap3.en);section.cap3.hi=notation(section.cap3.hi);}
+  if(section.cap&&typeof section.cap==='object'){section.cap.en=notation(section.cap.en);section.cap.hi=notation(section.cap.hi);}
+  if(section.cap3&&typeof section.cap3==='object'){section.cap3.en=notation(section.cap3.en);section.cap3.hi=notation(section.cap3.hi);}
  });
  (ch.formulas||[]).forEach(function(row){
   if(Array.isArray(row)){if(row[0]){row[0].en=notation(row[0].en);row[0].hi=notation(row[0].hi);}if(typeof row[1]==='string')row[1]=notation(row[1]);}
  });
  (ch.examples||[]).forEach(function(example){
-  ['q','a','solution','explain'].forEach(function(k){if(example[k]){example[k].en=notation(example[k].en);example[k].hi=notation(example[k].hi);}});
+  ['q','a','solution','explain'].forEach(function(k){if(example[k]&&typeof example[k]==='object'){example[k].en=notation(example[k].en);example[k].hi=notation(example[k].hi);}});
  });
 });
 })();
