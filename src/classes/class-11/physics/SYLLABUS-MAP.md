@@ -9,18 +9,18 @@ The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE an
 | 3 | Motion in a Plane | 22 | 22 | 22 |
 | 4 | Laws of Motion | 35 | 35 | 35 |
 | 5 | Work, Energy and Power | 26 | 26 | 26 |
-| 6 | System of Particles and Rotational Motion | 29 | 29 | 29 |
+| 6 | System of Particles and Rotational Motion | 30 | 30 | 30 |
 | 7 | Gravitation | 25 | 25 | 25 |
 | 8 | Mechanical Properties of Solids | 17 | 17 | 17 |
 | 9 | Mechanical Properties of Fluids | 36 | 36 | 36 |
 | 10 | Thermal Properties of Matter | 27 | 27 | 27 |
 | 11 | Thermodynamics | 26 | 26 | 26 |
 | 12 | Kinetic Theory | 17 | 17 | 17 |
-| 13 | Oscillations | 28 | 28 | 28 |
+| 13 | Oscillations | 29 | 29 | 29 |
 | 14 | Waves | 33 | 33 | 33 |
-| **Total** | **14 chapters** | **381** | **355** | **353** |
+| **Total** | **14 chapters** | **384** | **358** | **356** |
 
-Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. The 381 topic modules are accompanied by two practice-exercise sections and one additional loaded Motion section, so the current loader exposes 384 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
+Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. The 384 topic modules are accompanied by two practice-exercise sections and one additional loaded Motion section, so the current loader exposes 387 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
 
 ## QA coverage
 
