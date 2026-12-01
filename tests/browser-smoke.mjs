@@ -475,7 +475,8 @@ try {
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
       if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
     }
-    if(!seq.sections.slice(-3).every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("HP/AGP/misc topic visuals are not paired 2D/3D");
+    if(!seq.sections.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A Sequence and Series topic is missing its matched 2D/3D visual");
+    for(const section of seq.sections){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
     if(!seq.examples.some(x=>String(x.q.hi).includes("1/2,1/4,1/6"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
     if(!calculus||calculus.sections.length<16||calculus.examples.length<8)throw new Error("Limits and Derivatives topic/examples coverage incomplete");
