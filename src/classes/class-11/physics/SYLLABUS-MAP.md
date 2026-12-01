@@ -20,7 +20,9 @@ The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE an
 | 14 | Waves | 33 | 33 | 33 |
 | **Total** | **14 chapters** | **383** | **357** | **355** |
 
-Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. The 383 topic modules are accompanied by two practice-exercise sections and one additional loaded Motion section, so the current loader exposes 386 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
+Counts are repository topic-module files and registered visual keys, not official board-prescribed counts.
+
+**Separate practical section (not an NCERT chapter):** Experimental Skills and Practical Physics contains 12 individual modules: Vernier calipers, screw gauge, simple pendulum (including T²–L graph and damping), metre-scale moments, Young modulus, surface tension, viscosity, resonance tube, specific heat capacity, Ohm's law, metre bridge and resistivity. Each has its own bilingual explanation, worked example, procedure, 2D diagram and 3D model. Including this separate practical section, the repository contains 395 topic modules, 369 2D keys and 367 3D keys; with two exercise sections and the additional loaded Motion section, the loader exposes 398 sections. The 383 topic modules are accompanied by two practice-exercise sections and one additional loaded Motion section, so the current loader exposes 386 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
 
 ## QA coverage
 
