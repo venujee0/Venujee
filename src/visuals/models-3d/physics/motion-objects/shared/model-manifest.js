@@ -4,7 +4,7 @@
   var base='src/visuals/models-3d/physics/motion-objects/';
   var assets=base+'assets/';
   root.VENU_MOTION_MODELS={
-    version:5,
+    version:6,
     base:base,
     coordinateSystem:{up:'+Y',forward:'+Z',units:'meters',origin:'ground-contact-center'},
     environment:{id:'roadside-grass',asset:base+'environments/roadside-grass.glb',roadTexture:assets+'Road008A_1K-JPG_Color.jpg',fallback:'built-in-road-and-grass'},
@@ -23,10 +23,10 @@
       man:{
         id:'user-rigged-man',
         label:{en:'Man',hi:'आदमी'},
-        asset:assets+'man-base-character-rigged.fbx',format:'fbx',
-        sourceDescription:'User supplied rigged FBX character; available animation clips are read from the FBX at load time.',
-        scale:1,displayHeight:2.2,rootNode:'character_root',
-        clips:['idle','walk','run'],defaultClip:'idle',status:'ready'
+        asset:assets+'ninja-rigged.glb',format:'glb',
+        sourceDescription:'User supplied rigged Ninja GLB character with walk and run animation clips.',
+        scale:1,displayHeight:2.2,rootNode:'',
+        clips:['walk','run'],defaultClip:'walk',status:'ready'
       },
       bike:{
         id:'user-gt650',

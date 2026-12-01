@@ -440,23 +440,46 @@
   function setCharacterGait(state, speed) {
     if (!state || state.objectKey !== 'man') return;
     const gait = Math.abs(speed) < 0.15 ? 'idle' : Math.abs(speed) > 2.7 ? 'run' : 'walk';
-    if (!state.mixer || !state.animationClips.length) { state.proceduralGait = gait; state.activeClipName = state.rigBones && state.rigBones.length ? gait : ''; return; }
-    if (state.activeClipName === gait) { if (state.activeAction) state.activeAction.setEffectiveTimeScale(gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35))); return; }
+    if (!state.mixer || !state.animationClips.length) {
+      state.proceduralGait = gait;
+      state.activeClipName = state.rigBones && state.rigBones.length ? gait : '';
+      return;
+    }
+    // The Ninja GLB has walk/run clips but no idle clip. At rest, stop the
+    // current action and keep the mixer alive so walk/run can resume normally.
+    if (gait === 'idle') {
+      if (state.activeAction) {
+        state.activeAction.fadeOut(0.12);
+        state.activeAction = null;
+      }
+      state.activeClipName = 'idle';
+      state.proceduralGait = 'idle';
+      return;
+    }
+    if (state.activeClipName === gait) {
+      if (state.activeAction) state.activeAction.setEffectiveTimeScale(
+        gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) :
+          Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35)
+        )
+      );
+      return;
+    }
     const clip = state.animationClips.find(item => new RegExp(gait, 'i').test(item.name || ''));
     if (!clip) {
-      if (state.mixer) state.mixer.stopAllAction();
-      state.mixer = null;
+      if (state.activeAction) state.activeAction.stop();
       state.activeAction = null;
       state.proceduralGait = gait;
       state.activeClipName = state.rigBones && state.rigBones.length ? gait : '';
       return;
     }
     const next = state.mixer.clipAction(clip);
-    const rate = gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) : (gait === 'walk' ? Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35)) : 1);
+    const rate = gait === 'run' ? Math.max(0.8, Math.min(1.9, Math.abs(speed) / 3.2)) :
+      Math.max(0.65, Math.min(1.55, Math.abs(speed) / 1.35));
     next.reset().setEffectiveTimeScale(rate).fadeIn(0.18).play();
     if (state.activeAction && state.activeAction !== next) state.activeAction.fadeOut(0.18);
     state.activeAction = next;
     state.activeClipName = gait;
+    state.proceduralGait = gait;
   }
 
   function setMotion(container, distance, speed, acceleration) {
@@ -618,12 +641,17 @@
         state.animationClips = loadedAnimations;
         if (state.animationClips.length && item.playAnimations !== false) {
           state.mixer = new THREE.AnimationMixer(state.model);
-          const preferred = item.defaultClip || (key === 'man' ? 'idle' : '');
-          const clip = state.animationClips.find(a => new RegExp(preferred, 'i').test(a.name || '')) || state.animationClips[0];
-          const action = state.mixer.clipAction(clip);
-          action.play();
-          state.activeAction = action;
-          state.activeClipName = /run/i.test(clip.name || '') ? 'run' : (/walk/i.test(clip.name || '') ? 'walk' : 'idle');
+          if (key === 'man') {
+            // Start standing still: this rig supplies walk/run, not an idle clip.
+            setCharacterGait(state, 0);
+          } else {
+            const preferred = item.defaultClip || '';
+            const clip = state.animationClips.find(a => preferred && new RegExp(preferred, 'i').test(a.name || '')) || state.animationClips[0];
+            const action = state.mixer.clipAction(clip);
+            action.play();
+            state.activeAction = action;
+            state.activeClipName = /run/i.test(clip.name || '') ? 'run' : (/walk/i.test(clip.name || '') ? 'walk' : 'idle');
+          }
         }
         state.modelState = 'loaded';
         if (key === 'man' && !state.animationClips.length && !state.rigBones.length) console.warn('[VenuJEE 3D] Character loaded without animation clips or recognizable limb bones.');
