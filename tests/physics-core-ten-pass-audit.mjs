@@ -32,7 +32,6 @@ for(const [root,id,count] of specs){
    if(s.d3){const model=window.VENU_D3[s.d3];assert.ok(model?.frame,'3D frame exists: '+s.d3);const p=Object.fromEntries((model.params||[]).map(x=>[x.k,x.val]));const S=new Proxy({}, {get:(_t,k)=>(...a)=>{}});model.frame(S,0,p,'en');model.frame(S,.5,p,'hi');if(pass===0)visual3d++;}
   }
   if(root===specs[0][0]){assert.equal(unique2d.size,ch.sections.length,'Chapter 1 unique 2D topic coverage');assert.equal(unique3d.size,ch.sections.length,'Chapter 1 unique 3D topic coverage');}
-  }
  }
  console.log(id+': '+count+' topics; 10 bilingual passes; visual mappings '+visual2d+' 2D / '+visual3d+' 3D.');
 }
