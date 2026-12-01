@@ -73,7 +73,7 @@ function svgFor(s,kind,i,l){
  var label=l==='hi'?'विषय के अनुसार भौतिक मॉडल':'Physics model matched to the topic';
  return '<svg class="diagram2d topic-specific" viewBox="0 0 640 300" role="img" aria-label="'+esc(title)+'"><text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#172033">'+esc(title)+'</text>'+shape(kind,l)+'<text x="320" y="286" text-anchor="middle" font-size="12" fill="#64748b">'+label+'</text><text x="610" y="18" text-anchor="end" font-size="10" fill="#94a3b8">'+(i+1)+'</text></svg>';
 }
-function frame(kind,s,l,t,P){
+function frame(S,kind,s,l,t,P){
  var x=P&&P.x||.5, amp=P&&P.A||.35;
  if(kind==='force'){S.box([0,-.1,0],[.8,.65,.7],'gold');S.arrow([0,.35,0],[0,1.1,0],'accent',3);S.arrow([0,-.4,0],[0,-1.1,0],'warn',3);S.arrow([.45,0,0],[1.25,0,0],'phys',3);}
  else if(kind==='friction'){S.box([0,-.45,0],[2.5,.15,1.3],'muted');S.box([-.1,.05,0],[.65,.55,.65],'gold');S.arrow([-.1,.2,0],[.8,.65,0],'accent',2);S.arrow([-.1,-.1,0],[-.95,-.45,0],'warn',2);}
@@ -103,7 +103,7 @@ chapters.forEach(function(ch){
   s.dg=dk;s.d3=mk;
   DG[dk]=function(l){return svgFor(s,kind,i,l==='hi'?'hi':'en');};
   var params=kind==='oscillation'||kind==='wave'?[{k:'A',en:'Amplitude',hi:'आयाम',min:.1,max:1,val:.35,step:.05}]:[];
-  D3[mk]={en:s.h.en,hi:s.h.hi,h:1.25,duration:8,view:{yaw:-.42,pitch:.14,zoom:1},params:params,frame:function(S,t,P,l){frame(kind,s,l,t,P||{});S.hud(.5,.9,l==='hi'?s.h.hi:s.h.en,'accent',10,'center',true);S.hud(.5,.96,l==='hi'?'विषय-विशिष्ट त्रि-विमीय मॉडल':'Topic-specific 3D model','ink',10,'center',true);}};
+  D3[mk]={en:s.h.en,hi:s.h.hi,h:1.25,duration:8,view:{yaw:-.42,pitch:.14,zoom:1},params:params,frame:function(S,t,P,l){frame(S,kind,s,l,t,P||{});S.hud(.5,.9,l==='hi'?s.h.hi:s.h.en,'accent',10,'center',true);S.hud(.5,.96,l==='hi'?'विषय-विशिष्ट त्रि-विमीय मॉडल':'Topic-specific 3D model','ink',10,'center',true);}};
   s.cap={en:'Topic-specific 2D schematic: '+s.h.en,hi:'विषय-विशिष्ट द्वि-विमीय चित्र: '+s.h.hi};
   s.cap3={en:'Topic-specific 3D schematic: '+s.h.en,hi:'विषय-विशिष्ट त्रि-विमीय मॉडल: '+s.h.hi};
  });
