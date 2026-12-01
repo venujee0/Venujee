@@ -3,6 +3,27 @@
 'use strict';
 var files=[
   "src/classes/class-11/chemistry/chapter-01-mole-concept/index.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/index.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/01-subatomic-particles.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/02-cathode-rays.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/03-positive-rays.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/04-thomson-model.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/05-rutherford-scattering.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/06-electromagnetic-radiation.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/07-bohr-postulates.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/08-hydrogen-spectrum.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/09-de-broglie-duality.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/10-heisenberg-uncertainty.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/11-quantum-mechanical-model.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/12-quantum-numbers.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/13-orbital-shapes-nodes.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/14-electron-filling-rules.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/15-electronic-configuration.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/topics/16-electronic-stability-exceptions.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/diagrams-2d/visuals.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/models-3d/atom-models.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/formulas/formulas.js",
+  "src/classes/class-11/chemistry/chapter-02-structure-of-atom/examples/examples.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/index.js",
   "src/classes/class-11/physics/chapter-02-motion-straight-line/index.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/index.js",
@@ -1068,7 +1089,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=102';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=103';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
