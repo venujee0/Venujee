@@ -40,6 +40,9 @@ jobs:
       - name: Audit Class XI Motion topic visuals
         if: always()
         run: node tests/motion-topic-visuals-audit.mjs
+      - name: Audit Class XI Laws of Motion topic content and visuals
+        if: always()
+        run: node tests/laws-of-motion-audit.mjs
       - name: Run Physics motion kinematics regression
         if: always()
         run: node tests/motion-kinematics.mjs
