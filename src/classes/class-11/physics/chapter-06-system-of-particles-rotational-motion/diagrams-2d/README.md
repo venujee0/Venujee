@@ -1,3 +1,3 @@
-# 2D diagrams and graphs
+# Chapter 6 — 2D diagrams
 
-Create accurate, topic-specific diagrams. Record labels, axes, units, scales, language keys, alt text and source topic ID. Check all graph behavior and intercepts.
+28 bilingual SVG entries are registered with a labelled rotation axis, radius and angular direction. Refine each topic-specific geometry and verify axis definitions and signs.
