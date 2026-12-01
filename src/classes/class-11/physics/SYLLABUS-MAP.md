@@ -18,9 +18,9 @@ The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE an
 | 12 | Kinetic Theory | 17 | 17 | 17 |
 | 13 | Oscillations | 29 | 29 | 29 |
 | 14 | Waves | 33 | 33 | 33 |
-| **Total** | **14 chapters** | **384** | **358** | **356** |
+| **Total** | **14 chapters** | **383** | **357** | **355** |
 
-Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. The 384 topic modules are accompanied by two practice-exercise sections and one additional loaded Motion section, so the current loader exposes 387 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
+Counts are repository topic-module files and registered visual keys, not official board-prescribed counts. The 383 topic modules are accompanied by two practice-exercise sections and one additional loaded Motion section, so the current loader exposes 386 total sections. A 3D registry key does not necessarily mean a unique sculpted model: several new chapter registries currently share a reusable teaching scene with topic-specific labels/controls. Geometry specialization and full visual proofing remain in progress.
 
 ## QA coverage
 
