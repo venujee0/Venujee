@@ -1,3 +1,3 @@
-# Practice and assessment
+# Practice exercises
 
-Organize topic-linked questions by difficulty and exam level. Include verified answers and explanations. Do not duplicate or modify Mock Test content.
+A graded chapter practice bank with fully worked solutions remains to be added. Include conceptual, single-correct, numerical, multi-correct and advanced reasoning formats; validate every answer independently.

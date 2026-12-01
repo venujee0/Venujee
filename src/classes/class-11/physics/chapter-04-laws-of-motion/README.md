@@ -1,5 +1,5 @@
-# Chapter workspace
+# Chapter 4 — Laws of Motion
 
-This directory is the independent content boundary for this Class 11 chapter. Keep its topic notes, examples, formulas, exercises, 2D diagrams, 3D models, reference photographs and supporting assets inside this directory. Use the chapter title and number from the parent subject syllabus map. Separate NCERT/Board, JEE Main and JEE Advanced coverage explicitly.
+34 bilingual topic modules covering Newton's laws, momentum, impulse, conservation, equilibrium, FBDs, tension, normal reaction, connected bodies, friction, inclined planes and circular dynamics. Every topic is assigned its own 2D SVG diagram key and 3D interactive force-model key. The 3D scene currently uses a shared force-balance teaching geometry with topic-specific registry entries; it is not yet a photorealistic unique geometry per topic.
 
-**Status:** folder structure only. This README does not mean chapter content or visuals are complete. Each topic must pass content accuracy, solution verification, asset licensing and mobile visual testing before being marked complete.
+Do not mark complete until content proofread, all diagrams/models visually checked, practice bank expanded, mobile touch testing and repeated QA have passed.

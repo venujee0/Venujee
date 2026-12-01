@@ -1,3 +1,3 @@
-# 2D diagrams and graphs
+# Chapter 4 — 2D diagrams
 
-Create accurate, topic-specific diagrams. Record labels, axes, units, scales, language keys, alt text and source topic ID. Check all graph behavior and intercepts.
+`topic-diagrams.js` registers one distinct bilingual SVG key for each of the 34 topics. Verify labels, arrows, directions, language switching and mobile scaling. Expand specialized geometry for pulleys, inclined planes, banked roads and vertical circles in the visual review.

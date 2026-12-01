@@ -1,3 +1,3 @@
 # Worked examples
 
-Create topic-linked, step-by-step examples. Tag Board/NCERT, JEE Main, or JEE Advanced level; include reasoning, final answer and units where applicable. Independently verify each solution.
+Each topic currently includes one bilingual worked numerical example. Expand with additional NCERT/Board, JEE Main and JEE Advanced variants, each with independently checked full solutions.

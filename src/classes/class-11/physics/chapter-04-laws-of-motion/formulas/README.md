@@ -1,3 +1,3 @@
-# Formula reference
+# Formula index
 
-Record verified formulas, symbol definitions, units/dimensions, assumptions, validity conditions, and worked applications. Keep notation and bilingual labels consistent.
+Key relations are included in each topic. A consolidated sheet with symbol definitions, derivation conditions, dimensions and sign conventions remains to be added.
