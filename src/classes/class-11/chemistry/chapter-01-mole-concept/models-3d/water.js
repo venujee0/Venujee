@@ -25,6 +25,6 @@ D3.water={en:'Water molecule H₂O',hi:'जल अणु H₂O',h:0.7,spin:true,
   S.ring(O,0.6,'xz','muted',1,true);S.text([0,0.58,0],'O','white',11,'center',true);
   S.text([A[0]-0.1,A[1]-0.25,A[2]],'H','ink',11,'center',true);S.text([B[0]+0.1,B[1]-0.25,B[2]],'H','ink',11,'center',true);
   S.hud(0.5,0.91,'H–O–H bond angle = 104.5°','accent',13,'center',true);
-  S.hud(0.5,0.97,'Bent molecule · 2 O–H bonds · oxygen has 2 lone pairs','ink',11,'center',true);
+  S.hud(0.5,0.97,T(l,'Bent molecule · 2 O–H bonds · oxygen has 2 lone pairs','वक्र अणु · 2 O–H बंध · ऑक्सीजन पर 2 एकाकी इलेक्ट्रॉन युग्म'),'ink',11,'center',true);
  }};
 })();
