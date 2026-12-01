@@ -14,15 +14,15 @@ The 14 NCERT/CBSE chapter folders are used as the common structure. ISC/CISCE an
 | 8 | Mechanical Properties of Solids | 17 | 17 | 17 |
 | 9 | Mechanical Properties of Fluids | 36 | 36 | 36 |
 | 10 | Thermal Properties of Matter | 27 | 27 | 27 |
-| 11 | Thermodynamics | 26 | 26 | 26 |
+| 11 | Thermodynamics | 27 | 27 | 27 |
 | 12 | Kinetic Theory | 17 | 17 | 17 |
 | 13 | Oscillations | 29 | 29 | 29 |
 | 14 | Waves | 33 | 33 | 33 |
-| **Total** | **14 chapters** | **384** | **357** | **355** |
+| **Total** | **14 chapters** | **385** | **358** | **356** |
 
 Counts are repository topic-module files and registered visual keys, not official board-prescribed counts.
 
-**Separate practical section (not an NCERT chapter):** Experimental Skills and Practical Physics now contains 28 individual modules. The first 19 cover all 18 items in the JEE Main 2027 Experimental Skills list (with metre bridge and resistivity split into separate teaching modules). Nine further modules close syllabus gaps across ISC and JEE Advanced: spherometer radius of curvature; equilibrium of three concurrent forces and parallelogram law; inclined-plane force/friction graphs; spring constant and mass–period relation; Boyle's law; Newton cooling curve; tuning-fork frequency by sonometer; focal length by the u–v method; and Post Office Box. Existing modules also cover the ISC Searle, pendulum, calorimetry, surface-tension and viscosity demonstrations. Including this separate practical section and the new gas bulk-modulus topic in Thermodynamics, the repository contains 412 topic modules, 385 registered 2D keys and 383 registered 3D keys; with two exercise sections and the additional loaded Motion section, the loader exposes 415 sections. A registered 3D key guarantees a topic-linked model frame, but not always a unique sculpted CAD-quality object; some practical and theory scenes are schematic teaching models. Automated checks verify that each registered scene mounts and paints, while detailed visual review on physical Android devices remains a separate final QA task.
+**Separate practical section (not an NCERT chapter):** Experimental Skills and Practical Physics now contains 28 individual modules. The first 19 cover all 18 items in the JEE Main 2027 Experimental Skills list (with metre bridge and resistivity split into separate teaching modules). Nine further modules close syllabus gaps across ISC and JEE Advanced: spherometer radius of curvature; equilibrium of three concurrent forces and parallelogram law; inclined-plane force/friction graphs; spring constant and mass–period relation; Boyle's law; Newton cooling curve; tuning-fork frequency by sonometer; focal length by the u–v method; and Post Office Box. Existing modules also cover the ISC Searle, pendulum, calorimetry, surface-tension and viscosity demonstrations. Including this separate practical section and the new gas bulk-modulus topic in Thermodynamics, the repository contains 413 topic modules, 386 registered 2D keys and 384 registered 3D keys; with two exercise sections and the additional loaded Motion section, the loader exposes 416 sections. A registered 3D key guarantees a topic-linked model frame, but not always a unique sculpted CAD-quality object; some practical and theory scenes are schematic teaching models. Automated checks verify that each registered scene mounts and paints, while detailed visual review on physical Android devices remains a separate final QA task.
 
 ## QA coverage
 
