@@ -87,13 +87,27 @@ Existing practical modules also cover Young's modulus (including Searle's two-wi
 - Added seconds-pendulum length, mass independence of period, both sonometer laws, both Boyle graph forms, and molten-wax cooling activity.
 - Extended Vernier and screw-gauge modules to cover beaker volume and irregular lamina volume/error propagation.
 
+## 4A. Second-pass syllabus gaps checked and closed
+
+A second content-level pass against the detailed ISC Year 2028 Class XI scope and the current CBSE/JEE documents found these omissions or incomplete bilingual treatments. The existing chapter count did not by itself prove that these sub-points were taught.
+
+- **Chapter 2 — Motion in a Straight Line:** completed the Hindi point-particle/rest-and-motion explanation; added the elementary differentiation and integration formulae used in kinematics, including power, trigonometric, exponential and logarithmic examples.
+- **Chapter 3 — Motion in a Plane:** completed coplanar vectors, scalar multiplication, zero-vector identity and vector-addition properties in Hindi; made the parallelogram resultant/difference formulae and special cases explicit in both languages.
+- **Chapter 4 — Laws of Motion:** added the three-coplanar-force rigid-body equilibrium/ladder treatment and repaired empty common-mistake headings. The separate pseudo-force and uniformly accelerated-frame topic remains included.
+- **Chapter 5 — Work, Energy and Power:** added the ISC rest-mass energy equivalence E₀=mc² as a no-derivation scope note, clearly separated from classical mechanical kinetic energy.
+- **Chapter 11 — Thermodynamics:** added the 1 cal = 4.186 J conversion and the requirement to use a consistent unit system.
+- **Chapter 3 technical repair:** the vector deep-dive script previously appended the literal word “undefined” when its optional enrichment arrays were shorter than the loaded topic list. It now appends only defined non-empty enrichment text.
+
+These are additions/repairs to existing topic modules; they do not increase the 415-module catalogue count. Chapter XI topic files remain split into separate files and are loaded through the Class XI manifest.
+
 ## 5. Syllabus-specific labels and exclusions
 
-- Poiseuille's equation is retained as an **ISC extension**, not labelled JEE Advanced core.
+- Poiseuille's equation is included in the ISC Class XI scope with numericals; it is explicitly excluded from JEE Advanced 2026. Keep the exam tags separate.
 - Projectile motion on an inclined plane is an enrichment topic, not an ISC core requirement.
 - Lee's Disc method is not listed as an ISC Class XI requirement.
 - Geostationary, polar and parking orbits must remain distinguishable.
 - Use the official JEE Advanced 2026 syllabus until a later official syllabus is published.
+- Class XI under CISCE is **ISC**, not ICSE (ICSE is the Class X examination). For the 2026–27 Class XI teaching year, compare the Class XI portion of the ISC Year 2028 syllabus, issued January 2026.
 
 ## 6. Visual requirements
 
