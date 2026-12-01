@@ -75,7 +75,8 @@ try {
   await page.waitForFunction(() => {
     const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
     const p = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-in-a-plane");
-    return c && p && c.sections.length >= 20 && p.sections.length >= 20;
+    const lab = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
+    return c && p && lab && c.sections.length >= 20 && p.sections.length >= 20 && lab.sections.length === 12;
   }, null, { timeout: 20000 });
   const registryCheck = await page.evaluate(() => {
     const specs = [
@@ -107,6 +108,35 @@ try {
     return report;
   });
   if (registryCheck.length !== 2) throw new Error("Chapter visual registry check failed");
+
+  const practicalModels = await page.evaluate(() => {
+    const lab = window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
+    if (!lab || lab.sections.length !== 12) throw new Error("Expected 12 practical experimental-skill topics");
+    const dg = lab.sections.map(x => x.dg), d3 = lab.sections.map(x => x.d3);
+    if (new Set(dg).size !== 12 || new Set(d3).size !== 12) throw new Error("Practical visual keys are not unique");
+    for (const section of lab.sections) {
+      if (typeof window.VENU_DG[section.dg] !== "function" || !window.VENU_DG[section.dg]("en").includes("<svg")) throw new Error("Missing practical 2D SVG: " + section.h.en);
+      if (!window.VENU_D3[section.d3]?.frame) throw new Error("Missing practical 3D model: " + section.h.en);
+    }
+    const audit = document.createElement("div");
+    audit.id = "venu-practical-3d-audit";
+    audit.style.cssText = "position:fixed;left:-10000px;top:0;width:390px;display:block";
+    audit.innerHTML = lab.sections.map(x => window.d3HTML(x.d3)).join("");
+    document.body.appendChild(audit);
+    window.mount3d(audit);
+    return audit.querySelectorAll("canvas.d3c").length;
+  });
+  if (practicalModels !== 12) throw new Error("Expected 12 practical 3D canvases to mount, got " + practicalModels);
+  await page.waitForTimeout(500);
+  const practicalPainted = await page.evaluate(() => Array.from(document.querySelectorAll("#venu-practical-3d-audit canvas.d3c")).filter(cv => {
+    if (!cv.width || !cv.height) return false;
+    const data = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
+    for (let i=3;i<data.length;i+=4) if (data[i]>0) return true;
+    return false;
+  }).length);
+  if (practicalPainted !== 12) throw new Error("Only " + practicalPainted + "/12 practical 3D models painted");
+  await page.evaluate(() => document.getElementById("venu-practical-3d-audit").remove());
+  console.log("PASS: all 12 practical experimental skills and their 2D/3D visuals loaded in Chromium");
 
   // Mount every topic's real canvas model in Chromium, not just syntax-check the frame functions.
   const renderedModels = await page.evaluate(() => {
