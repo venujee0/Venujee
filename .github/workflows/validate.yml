@@ -55,6 +55,9 @@ jobs:
       - name: Audit Class XI Gravitation topic content and visuals
         if: always()
         run: node tests/gravitation-audit.mjs
+      - name: Audit Class XI Solids topic content and visuals
+        if: always()
+        run: node tests/solids-audit.mjs
       - name: Run Physics motion kinematics regression
         if: always()
         run: node tests/motion-kinematics.mjs
