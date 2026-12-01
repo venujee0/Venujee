@@ -110,7 +110,7 @@ Existing practical modules also cover Young's modulus (including Searle's two-wi
 - Formula symbols, SI units, accepted acronyms (SI, SHM, CBSE, ISC, JEE) and proper names may remain where scientifically necessary.
 - Do not leave ordinary English phrases such as “Very important”, “Core concept”, “Question-solving steps”, “Common mistakes” or “along” in Hindi paragraphs.
 - Diagrams and model HUD labels must use the selected language.
-- The browser smoke test scans for common English phrase leaks in Hindi bodies and Devanagari text in English bodies; every reported item must be reviewed, not blindly auto-translated.
+- The browser smoke test scans for common English phrase leaks in Hindi bodies and diagrams, Devanagari text in English bodies, undefined placeholders and empty headings. A load-time Hindi normalizer translates a small set of repeated legacy labels (for example “Very important” and “Common mistakes”); source modules with mixed-language sentences are corrected directly rather than relying on that normalizer.
 
 ## 8. Final QA gates
 
