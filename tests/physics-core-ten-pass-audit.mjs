@@ -6,7 +6,7 @@ const specs=[
  ['src/classes/class-11/physics/chapter-02-motion-straight-line/','physics-motion-straight-line',21],
  ['src/classes/class-11/physics/chapter-03-motion-in-a-plane/','physics-motion-in-a-plane',22]
 ];
-const window={VENU_CHAPTERS_DATA:[],VENU_DG:{},VENU_D3:{},VENU_D3ATT:{},VENU_PHOTOS:{}};
+const window={VENU_CHAPTERS_DATA:[],VENU_DG:{},VENU_D3:{},VENU_D3ATT:{},VENU_PHOTOS:{},VENU_RUNTIME:{esc:s=>String(s).replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[ch]))}};
 const c={window,Math,Number,String,Array,Object,JSON,console};vm.createContext(c);
 const run=p=>vm.runInContext(fs.readFileSync(p,'utf8'),c,{filename:p});
 for(const [root] of specs){
