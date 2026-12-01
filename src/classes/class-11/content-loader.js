@@ -849,6 +849,8 @@ var files=[
   "src/classes/class-11/physics/experimental-skills/topics/26-sonometer-tuning-fork.js",
   "src/classes/class-11/physics/experimental-skills/topics/27-focal-length-uv-method.js",
   "src/classes/class-11/physics/experimental-skills/topics/28-post-office-box.js",
+  "src/classes/class-11/physics/experimental-skills/topics/29-beam-balance.js",
+  "src/classes/class-11/physics/experimental-skills/topics/30-cbse-practical-activities.js",
   "src/classes/class-11/physics/experimental-skills/diagrams-2d/topic-diagrams.js",
   "src/classes/class-11/physics/experimental-skills/models-3d/topic-models.js",
   "src/classes/class-11/physics/experimental-skills/visuals.js",
