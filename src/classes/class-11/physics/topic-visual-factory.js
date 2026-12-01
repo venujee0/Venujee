@@ -195,7 +195,7 @@ chapters.forEach(function(ch){
   if(!s.h||/practice exercise/i.test(s.h.en||''))return;
   var kind=kindFor(ch.id,s.h.en);
   var id=String(s.id||('topic-'+i)).replace(/[^A-Za-z0-9_]/g,'_');
-  var dk='physics_topic2d_'+id,mk='physics_topic3d_'+id;
+  var chapterKey=String(ch.id).replace(/[^A-Za-z0-9_]/g,'_');var dk='physics_topic2d_'+chapterKey+'_'+id,mk='physics_topic3d_'+chapterKey+'_'+id;
   s.dg=dk;s.d3=mk;
   DG[dk]=function(l){return svgFor(s,kind,i,l==='hi'?'hi':'en');};
   var params=kind==='oscillation'||kind==='wave'?[{k:'A',en:'Amplitude',hi:'आयाम',min:.1,max:1,val:.35,step:.05}]:[];
