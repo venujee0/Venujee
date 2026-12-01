@@ -6,11 +6,11 @@ function notation(value){
  if(typeof value!=='string')return value;
  var s=value;
  /* Convert simple radicals to a true overbarred radical instead of a bare √ character. */
- s=s.replace(/√\\(([^()<>]+)\\)/g,function(_,inside){
+ s=s.replace(/√\(([^()<>]+)\)/g,function(_,inside){
   return '<span class="math-radical" role="math" aria-label="square root of '+inside+'"><span class="math-root-sign">√</span><span class="math-radicand">'+inside+'</span></span>';
  });
  /* Textbook limit layout: lim with x→a directly underneath. */
- s=s.replace(/\\blim\\s*\\(\\s*([^()]+?)\\s*\\)/g,function(_,sub){
+ s=s.replace(/\blim\s*\(\s*([^()]+?)\s*\)/g,function(_,sub){
   return '<span class="math-limit" role="math" aria-label="limit as '+sub+'"><span>lim</span><span class="math-limit-sub">'+sub+'</span></span>';
  });
  return s;
