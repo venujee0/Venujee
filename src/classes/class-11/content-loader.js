@@ -157,6 +157,7 @@ var files=[
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/03-1-2-measurement.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/04-1-3-laws-of-chemical-combination.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/05-1-3-1-gay-lussac-avogadro-and-dalton-s-theory.js",
+  "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/23-1-3-2-dalton-s-atomic-theory-postulates-and-limitation.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/06-1-4-atomic-and-molecular-mass.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/07-1-5-the-mole-concept.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/08-1-5-1-counting-with-moles-water.js",
@@ -335,7 +336,6 @@ var files=[
   "src/classes/class-11/mathematics/chapter-01-sets/formulas/06-formula-6.js",
   "src/classes/class-11/mathematics/chapter-01-sets/formulas/07-formula-7.js",
   "src/classes/class-11/mathematics/chapter-01-sets/formulas/08-formula-8.js",
-  "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/23-1-3-2-dalton-s-atomic-theory-postulates-and-limitation.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/24-1-6-1-empirical-and-molecular-formula-a-reliable-metho.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/25-1-15-significant-figures-and-rounding.js",
   "src/classes/class-11/chemistry/chapter-01-mole-concept/topics/26-1-16-balanced-equations-and-stoichiometry-workflow.js",
@@ -1108,7 +1108,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=113';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=114';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
