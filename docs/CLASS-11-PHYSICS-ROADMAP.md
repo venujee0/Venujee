@@ -96,6 +96,9 @@ A second content-level pass against the detailed ISC Year 2028 Class XI scope an
 - **Chapter 4 — Laws of Motion:** added the three-coplanar-force rigid-body equilibrium/ladder treatment and repaired empty common-mistake headings. The separate pseudo-force and uniformly accelerated-frame topic remains included.
 - **Chapter 5 — Work, Energy and Power:** added the ISC rest-mass energy equivalence E₀=mc² as a no-derivation scope note, clearly separated from classical mechanical kinetic energy.
 - **Chapter 11 — Thermodynamics:** added the 1 cal = 4.186 J conversion and the requirement to use a consistent unit system.
+- **Chapter 7 — Gravitation:** added the ISC radial integration for gravitational potential difference, with the sign checked against V(r)=−GM/r.
+- **Chapter 9 — Mechanical Properties of Fluids:** completed terminal-speed coverage for a rising hollow sphere, parachutist and the asymptotic velocity–time graph.
+- **Chapter 12 — Kinetic Theory:** added the pressure derivation P=⅓ρc², clarified that pV=nRT is an experimental gas law, and added the RMS-speed comparison of air and hydrogen.
 - **Chapter 3 technical repair:** the vector deep-dive script previously appended the literal word “undefined” when its optional enrichment arrays were shorter than the loaded topic list. It now appends only defined non-empty enrichment text.
 
 These are additions/repairs to existing topic modules; they do not increase the 415-module catalogue count. Chapter XI topic files remain split into separate files and are loaded through the Class XI manifest.
