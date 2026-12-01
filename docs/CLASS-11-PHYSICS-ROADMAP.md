@@ -99,6 +99,7 @@ A second content-level pass against the detailed ISC Year 2028 Class XI scope an
 - **Chapter 7 — Gravitation:** added the ISC radial integration for gravitational potential difference, with the sign checked against V(r)=−GM/r.
 - **Chapter 9 — Mechanical Properties of Fluids:** completed terminal-speed coverage for a rising hollow sphere, parachutist and the asymptotic velocity–time graph.
 - **Chapter 12 — Kinetic Theory:** added the pressure derivation P=⅓ρc², clarified that pV=nRT is an experimental gas law, and added the RMS-speed comparison of air and hydrogen.
+- Updated the exam tags on the newly completed ISC scope points so the added material is discoverable under the correct board/exam filters.
 - **Chapter 3 technical repair:** the vector deep-dive script previously appended the literal word “undefined” when its optional enrichment arrays were shorter than the loaded topic list. It now appends only defined non-empty enrichment text.
 
 These are additions/repairs to existing topic modules; they do not increase the 415-module catalogue count. Chapter XI topic files remain split into separate files and are loaded through the Class XI manifest.
