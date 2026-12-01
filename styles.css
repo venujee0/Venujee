@@ -546,3 +546,6 @@ svg text{font-family:inherit}
 .d3joy-knob{position:absolute;left:50%;top:50%;width:58px;height:58px;border-radius:50%;transform:translate(-50%,-50%);background:linear-gradient(145deg,#f7fbff,#a9bdce);border:3px solid #e5edf4;box-shadow:0 4px 10px #0007;pointer-events:none}
 .d3man-joystick small{color:var(--muted,#64748b);text-align:center}
 @media(max-width:520px){.d3joy-base{width:132px;height:132px}}
+
+/* Class XI mathematics notation: book-style radicals and limit subscripts. */
+.math-radical{display:inline-flex;align-items:flex-start;white-space:nowrap;vertical-align:middle}.math-radical .math-root-sign{font-size:1.28em;line-height:1;transform:translateY(.02em);margin-right:.02em}.math-radical .math-radicand{border-top:1px solid currentColor;padding:0 .08em;line-height:1.12;margin-top:.12em}.math-limit{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.95;margin:0 .08em}.math-limit .math-limit-sub{font-size:.66em;white-space:nowrap;line-height:1.05}
