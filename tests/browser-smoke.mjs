@@ -694,6 +694,53 @@ try {
   await page.evaluate(()=>document.getElementById("venu-math-3d-audit").remove());
   console.log("PASS: all new Maths 3D scenes mounted and painted");
 
+  const fullPhysicsAudit = await page.evaluate(() => {
+    const expected = [
+      ["physics-units-dimensions",41,41],
+      ["physics-motion-straight-line",22,21],
+      ["physics-motion-in-a-plane",22,22],
+      ["physics-laws-of-motion",35,35],
+      ["physics-work-energy-power",26,26],
+      ["physics-system-particles-rotation",30,30],
+      ["physics-gravitation",25,25],
+      ["physics-mechanical-solids",17,17],
+      ["physics-mechanical-fluids",36,36],
+      ["physics-thermal-properties",27,27],
+      ["physics-thermodynamics",27,27],
+      ["physics-kinetic-theory",17,17],
+      ["physics-oscillations",29,29],
+      ["physics-waves",33,33],
+      ["physics-experimental-skills",28,28]
+    ];
+    const report=[];
+    for (const [id,sectionCount,topicCount] of expected) {
+      const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
+      if(!ch) throw new Error("Physics chapter was not loaded: "+id);
+      if(ch.sections.length!==sectionCount) throw new Error(id+": expected "+sectionCount+" sections, got "+ch.sections.length);
+      const topics=ch.sections.filter(s=>!/practice exercise/i.test(s.h?.en||""));
+      if(topics.length!==topicCount) throw new Error(id+": expected "+topicCount+" teaching topics, got "+topics.length);
+      const d2=new Set(),d3=new Set();
+      for(const s of topics){
+        if(!s.h?.en||!s.h?.hi||!s.body?.en||!s.body?.hi) throw new Error(id+": missing bilingual title/body at "+(s.h?.en||"unknown topic"));
+        if(s.body.en.length<150||s.body.hi.length<150) throw new Error(id+": shallow or missing bilingual explanation at "+s.h.en);
+        if(!s.dg||!s.d3) throw new Error(id+": missing 2D/3D mapping at "+s.h.en);
+        if(d2.has(s.dg)||d3.has(s.d3)) throw new Error(id+": reused topic visual key at "+s.h.en+" (2D "+s.dg+", 3D "+s.d3+")");
+        d2.add(s.dg);d3.add(s.d3);
+        const draw=window.VENU_DG[s.dg];
+        if(typeof draw!=="function") throw new Error(id+": 2D registry missing "+s.dg+" for "+s.h.en);
+        if(!draw("en").includes("<svg")||!draw("hi").includes("<svg")) throw new Error(id+": invalid bilingual SVG for "+s.h.en);
+        const model=window.VENU_D3[s.d3];
+        if(!model?.frame) throw new Error(id+": 3D registry missing "+s.d3+" for "+s.h.en);
+        const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
+        const S=new Proxy({}, {get:()=>()=>{}});
+        model.frame(S,0,params,"en");model.frame(S,.5,params,"hi");
+      }
+      report.push({id,sections:ch.sections.length,topics:topics.length,unique2D:d2.size,unique3D:d3.size});
+    }
+    return report;
+  });
+  console.log("PASS: complete Class XI Physics coverage audit "+JSON.stringify(fullPhysicsAudit));
+
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
     (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));
