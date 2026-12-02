@@ -218,7 +218,7 @@ var extra12=[
 {n:2,en:'Hund rule, maximum spin multiplicity and orbital occupancy',hi:'हुंड नियम, अधिकतम स्पिन बहुलता एवं कक्षक अधिभोग'},
 {n:2,en:'Isoelectronic species and electron-count comparisons',hi:'समइलेक्ट्रॉनी प्रजातियाँ एवं इलेक्ट्रॉन संख्या की तुलना'}
 ];
-function normalTitle(value){return String(value||'').toLowerCase().replace(/^\\s*(?:chapter\\s*)?\\d+(?:\\.\\d+)*[.)\\s:-]*/,'').replace(/&/g,' and ').replace(/[^a-z0-9\\u0900-\\u097f]+/g,' ').replace(/\\s+/g,' ').trim();}
+function normalTitle(value){return String(value||'').toLowerCase().replace(/^\s*(?:chapter\s*)?\d+(?:\.\d+)*[.)\s:-]*/,'').replace(/&/g,' and ').replace(/[^a-z0-9\u0900-\u097f]+/g,' ').replace(/\s+/g,' ').trim();}
 function hasTitle(ch,en,hi){var a=normalTitle(en),b=normalTitle(hi);return ch.sections.some(function(x){var h=x.h||{};return (a&&normalTitle(h.en)===a)||(b&&normalTitle(h.hi)===b);});}
 function addSection(ch,n,titleEn,titleHi,bodyEn,bodyHi,level){
  if(hasTitle(ch,titleEn,titleHi))return false;
