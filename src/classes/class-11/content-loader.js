@@ -1091,6 +1091,27 @@ var files=[
   "mock-test-engine.js",
   "src/features/auth/auth.js",
   "src/classes/class-11/physics/topic-visual-factory.js"
+,
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/24-1-14-sperner.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/25-1-15-ekr.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/26-1-16-unionclosed.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/27-1-17-sunflower.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/28-1-18-stirling.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/29-1-19-bell.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/30-1-20-relcount.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/31-1-21-booleanvec.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/32-1-22-hypercube.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/33-1-23-aleph.js",
+  "src/classes/class-11/mathematics/chapter-01-sets/topics/34-1-24-vitali.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/14-2-14-warshall.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/15-2-15-lattice.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/16-2-16-galois.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/17-2-17-cantorbernstein.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/18-2-18-choice.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/19-2-19-modfibres.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/20-2-20-quotient.js",
+  "src/classes/class-11/mathematics/advanced-set-systems-visuals.js",
+  "src/classes/class-11/mathematics/deep-set-relations-bilingual.js"
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
