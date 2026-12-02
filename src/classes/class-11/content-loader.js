@@ -1098,9 +1098,9 @@ var files=[
   "src/classes/class-11/physics/topic-visual-factory.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-complete-pack.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-visuals.js",
+  "src/classes/class-11/chemistry/missing-topic-additions.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-expanded-topics.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-visual-registry.js",
-  "src/classes/class-11/chemistry/missing-topic-additions.js",
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -1118,7 +1118,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=124';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=125';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
