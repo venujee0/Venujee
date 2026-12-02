@@ -26,14 +26,14 @@ const allIds = new Set();
 const allTitles = new Set();
 const allD2 = new Set();
 const allD3 = new Set();
-const scene = {
-  ball(){}, path(){}, arrow(){}, ring(){}, text(){}, hud(){}, poly(){}, line(){}, box(){}
-};
+const shapesByChapter = [];
 chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
   assert.equal(chapter.ord, i + 1);
   assert.equal(chapter.sections.length, counts[i], "wrong topic count in chapter " + (i + 1));
   assert.ok(chapter.formulas.length >= 2, "formula page missing in chapter " + (i + 1));
   assert.ok(chapter.examples.length >= 2, "worked examples missing in chapter " + (i + 1));
+  const distinct2D = new Set();
+  const distinct3D = new Set();
   for (const section of chapter.sections) {
     total++;
     assert.ok(section.topicId && !allIds.has(section.topicId), "duplicate or missing topic id");
@@ -51,9 +51,16 @@ chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
     allD3.add(section.d3);
     const svg = w.VENU_DG[section.dg]("en");
     assert.ok(svg.includes("<svg") && svg.includes("</svg>"), "invalid 2D SVG for " + section.topicId);
+    distinct2D.add(svg.replace(/<text[\\s\\S]*?<\\/text>/g, "").replace(/<\\/?svg[^>]*>/g, ""));
+    const operations = [];
+    const scene = new Proxy({}, { get: (_target, key) => (...args) => { if (key !== "hud" && key !== "text") operations.push([key, ...args]); } });
     w.VENU_D3[section.d3].frame(scene, 0.75, {}, "en");
     w.VENU_D3[section.d3].frame(scene, 0.75, {}, "hi");
+    distinct3D.add(JSON.stringify(operations));
   }
+  assert.ok(distinct2D.size >= 4, "chapter " + chapter.ord + " must use multiple distinct 2D diagram geometries");
+  assert.ok(distinct3D.size >= 4, "chapter " + chapter.ord + " must use multiple distinct 3D scene geometries");
+  shapesByChapter.push({chapter:chapter.ord,distinct2D:distinct2D.size,distinct3D:distinct3D.size});
 });
 assert.equal(total, 850);
 assert.equal(allD2.size, 850);
@@ -66,4 +73,4 @@ const manifest = JSON.parse(match[1].replace(/,\s*\]/g, "]"));
 const chemistry = manifest.filter((p) => p.includes("/chemistry/"));
 assert.equal(chemistry.length, 10, "only the new engine and nine chapter files may be active");
 assert.ok(chemistry.every((p) => p.includes("/chemistry/master-850/")), "legacy Chemistry topic packs are still active");
-console.log("Chemistry master audit passed: 850 unique bilingual topics, 850 unique 2D diagrams, 850 unique 3D scenes, exact chapter counts, formulas and examples.");
+console.log("Chemistry master audit passed: 850 unique bilingual topics, 850 unique 2D keys, 850 unique 3D keys, multiple distinct 2D/3D geometries per chapter, exact counts, formulas and examples. " + JSON.stringify(shapesByChapter));
