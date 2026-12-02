@@ -19,3 +19,58 @@ var guide={1:['Use balanced equations and mole ratios. Convert all quantities to
 8:['Identify the parent skeleton and principal functional group. Apply IUPAC rules, then explain electron movement and intermediate stability using induction, resonance and hyperconjugation.','मूल कंकाल एवं मुख्य क्रियात्मक समूह पहचानें। IUPAC नियम लगाएँ और प्रेरण, अनुनाद एवं अतिसंयुग्मन से इलेक्ट्रॉन प्रवाह तथा मध्यवर्ती स्थिरता समझाएँ।','DBE = (2C + 2 + N − H − X)/2'],
 9:['Identify the hydrocarbon class and reaction conditions. Choose radical, electrophilic-addition or aromatic-substitution pathway and check regioselectivity and stereochemistry.','हाइड्रोकार्बन वर्ग एवं अभिक्रिया शर्तें पहचानें। मूलक, इलेक्ट्रॉनस्नेही योग या एरोमैटिक प्रतिस्थापन मार्ग चुनें और क्षेत्र-चयन तथा त्रिविम रसायन जाँचें।','DBE = (2C + 2 − H)/2']
 };packs.forEach(function(p){var ch=CH.find(function(x){return x.id===p[1];});if(!ch)throw new Error('Missing chapter '+p[0]);var g=guide[p[0]],seen={};ch.sections.forEach(function(s){var t=s.h&&s.h.en||'';seen[t.toLowerCase().replace(/[^a-z0-9]+/g,'')]=1;});p[2].forEach(function(t,i){var k=t[0].toLowerCase().replace(/[^a-z0-9]+/g,'');if(seen[k])return;var en='<p><b>Core idea.</b> '+t[0]+'. '+g[0]+'</p><h3>Step-by-step method</h3><ol><li>Identify the species, formula or molecular structure.</li><li>Write all given conditions, charge, phase and known quantities.</li><li>Select the governing principle and state assumptions.</li><li>Show each calculation or mechanism step with units and electron movement.</li><li>Check atom/charge conservation and chemical feasibility.</li></ol><h3>Key relation</h3><p>'+g[2]+'</p><h3>Exam application</h3><p>Board: definition and reasoning. JEE Main: direct application and numerical work. JEE Advanced: linked concepts, exceptions and multi-step reasoning.</p>';var hi='<p><b>मुख्य विचार।</b> '+t[1]+'। '+g[1]+'</p><h3>चरणबद्ध विधि</h3><ol><li>प्रजाति, सूत्र या आणविक संरचना पहचानें।</li><li>दी गई शर्तें, आवेश, अवस्था एवं ज्ञात राशियाँ लिखें।</li><li>लागू सिद्धांत चुनें और मान्यताएँ बताएँ।</li><li>हर गणना या क्रियाविधि का चरण इकाइयों एवं इलेक्ट्रॉन प्रवाह सहित दिखाएँ।</li><li>परमाणु/आवेश संरक्षण एवं रासायनिक संभवता जाँचें।</li></ol><h3>मुख्य संबंध</h3><p>'+g[2]+'</p><h3>परीक्षा में उपयोग</h3><p>Board: परिभाषा एवं तर्क। JEE Main: सीधा अनुप्रयोग एवं संख्यात्मक प्रश्न। JEE Advanced: जुड़ी अवधारणाएँ, अपवाद एवं बहु-चरणीय तर्क।</p>';ch.sections.push({topicId:'chem-'+p[0]+'-extra-'+(i+1),h:B(t[0],t[1]),body:B(en,hi),sourceTags:['NCERT','JEE Main','JEE Advanced'],level:'Concept + application'});seen[k]=1;});});window.VENU_CHEMISTRY_SUPPLEMENT_AUDIT=packs.map(function(p){var c=CH.find(function(x){return x.id===p[1];});return {chapter:p[0],supplementTopics:p[2].length,totalSections:c.sections.length};});})();
+
+/* Final same-chapter duplicate-title audit.
+   Runs after every Chemistry chapter/topic script in content-loader.js. */
+(function(){
+ 'use strict';
+ var CH=window.VENU_CHAPTERS_DATA||[];
+ var ids=['chemistry-mole-concept','chemistry-structure-of-atom','chemistry-periodicity','chemistry-chemical-bonding','chemistry-thermodynamics','chemistry-equilibrium','chemistry-redox','chemistry-organic-basics','chemistry-hydrocarbons'];
+ function clean(value){
+  return String(value||'').toLowerCase()
+   .replace(/^\\s*(?:chapter\\s*)?\\d+(?:\\.\\d+)*[.)\\s:-]*/,'')
+   .replace(/&/g,' and ')
+   .replace(/[^a-z0-9\\u0900-\\u097f]+/g,' ')
+   .replace(/\\b(the|a|an)\\b/g,' ')
+   .replace(/\\s+/g,' ').trim();
+ }
+ function tokens(value){
+  return clean(value).split(' ').filter(Boolean).map(function(w){
+   if(w.length>4&&/^[a-z]+$/.test(w)&&w.slice(-3)==='ies')return w.slice(0,-3)+'y';
+   if(w.length>4&&/^[a-z]+$/.test(w)&&w.slice(-1)==='s')return w.slice(0,-1);
+   return w;
+  }).sort();
+ }
+ function sameTitle(a,b){
+  var ea=clean(a&&a.en), eb=clean(b&&b.en), ha=clean(a&&a.hi), hb=clean(b&&b.hi);
+  if(ea&&eb&&ea===eb)return true;
+  if(ha&&hb&&ha===hb)return true;
+  var A=tokens(a&&a.en), B=tokens(b&&b.en);
+  if(A.length<3||B.length<3)return false;
+  var setA=Object.create(null),setB=Object.create(null),common=0;
+  A.forEach(function(x){setA[x]=1;});B.forEach(function(x){setB[x]=1;});
+  Object.keys(setA).forEach(function(x){if(setB[x])common++;});
+  var min=Math.min(Object.keys(setA).length,Object.keys(setB).length);
+  var max=Math.max(Object.keys(setA).length,Object.keys(setB).length);
+  return min>=3&&common/min>=0.96&&common/max>=0.88;
+ }
+ var report=[];
+ ids.forEach(function(id){
+  var ch=CH.find(function(x){return x.id===id;});
+  if(!ch||!Array.isArray(ch.sections))return;
+  var kept=[],removed=[];
+  ch.sections.forEach(function(section){
+   var title=section&&section.h||{};
+   var duplicate=kept.find(function(old){return sameTitle(old.h||{},title);});
+   if(duplicate){removed.push({topicId:section.topicId||'',title:title.en||title.hi||''});}
+   else kept.push(section);
+  });
+  ch.sections=kept;
+  ch.topicDuplicateAudit=Object.assign({},ch.topicDuplicateAudit||{},{
+   sameChapterDuplicateTitlesRemoved:removed.length,
+   duplicateTitlesRemoved:removed
+  });
+  report.push({chapter:ch.ord||id,chapterId:id,topicsAfterDeduplication:kept.length,duplicatesRemoved:removed.length});
+ });
+ window.VENU_CHEMISTRY_DUPLICATE_AUDIT={chapters:report,totalDuplicatesRemoved:report.reduce(function(n,x){return n+x.duplicatesRemoved;},0)};
+})();
