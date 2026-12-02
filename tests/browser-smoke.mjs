@@ -456,6 +456,40 @@ try {
   });
   console.log("PASS: additional science chapter visual audit " + JSON.stringify(scienceVisualAudit));
 
+  // Wait for the sequential content loader to finish its final batch before auditing
+  // later mathematics chapters. Chemistry can appear before Sequence & Series modules.
+  await page.waitForFunction(() => {
+    const deep=window.VENU_DEEP_SET_RELATIONS;
+    const seq=window.VENU_CHAPTERS_DATA&&window.VENU_CHAPTERS_DATA.find(c=>c.id==="maths-sequences-series");
+    return deep&&deep.lessonCount===19&&seq&&seq.sections.length>=17;
+  }, null, {timeout:60000});
+
+  const deepSetsRelationsAudit = await page.evaluate(() => {
+    const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
+    const sets=get("maths-sets"), rel=get("maths-relations-functions");
+    if(!sets||!rel)throw new Error("Sets or Relations chapter missing after loader completion");
+    const setLessons=sets.sections.filter(x=>x.deepBilingual);
+    const relationLessons=rel.sections.filter(x=>x.deepBilingual);
+    if(setLessons.length!==11)throw new Error("Expected 11 expanded Sets lessons, got "+setLessons.length);
+    if(relationLessons.length!==7)throw new Error("Expected 7 expanded Relations lessons, got "+relationLessons.length);
+    const S=new Proxy({}, {get:()=>()=>{}});
+    for(const section of setLessons.concat(relationLessons)){
+      if(!section.body||!section.body.en||!section.body.hi)throw new Error("Deep bilingual body missing: "+section.h.en);
+      if(!section.dg||typeof window.VENU_DG[section.dg]!=="function")throw new Error("Deep lesson 2D registry missing: "+section.h.en+" ["+section.dg+"]");
+      const svgEn=window.VENU_DG[section.dg]("en"),svgHi=window.VENU_DG[section.dg]("hi");
+      if(!svgEn.includes("<svg")||!svgHi.includes("<svg"))throw new Error("Invalid bilingual 2D SVG: "+section.h.en);
+      const model=section.d3&&window.VENU_D3[section.d3];
+      if(!model||typeof model.frame!=="function")throw new Error("Deep lesson 3D frame missing: "+section.h.en+" ["+section.d3+"]");
+      model.frame(S,1.25,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");
+      model.frame(S,1.25,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");
+    }
+    const ramsey=rel.sections.find(x=>(x.h.en||"").includes("Erdős–Rado Infinite Ramsey"));
+    if(!ramsey||!ramsey.body.en.includes("(2^κ)^+")||!ramsey.body.hi.includes("(2^κ)^+"))throw new Error("Exact infinite Erdős–Rado partition lesson missing or incomplete");
+    if(typeof window.VENU_DG[ramsey.dg]!=="function"||!window.VENU_D3[ramsey.d3]||typeof window.VENU_D3[ramsey.d3].frame!=="function")throw new Error("Infinite Ramsey 2D/3D registration missing");
+    return {sets:setLessons.length,relations:relationLessons.length,additionalInfiniteRamsey:1,allBilingualAndVisual:true};
+  });
+  console.log("PASS: deep Sets & Relations lesson audit "+JSON.stringify(deepSetsRelationsAudit));
+
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
     const atom=get("chemistry-structure-of-atom");
