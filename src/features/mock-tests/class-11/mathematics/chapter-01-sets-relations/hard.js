@@ -134,4 +134,134 @@
       }
     ]
   }
-];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
+,{
+  "id": "Q077",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "On ℝ×ℝ, define (a,b) R (c,d) if and only if a²+b²=c²+d². The equivalence class of (3,4) is:",
+    "hi": "ℝ×ℝ पर (a,b) R (c,d) तभी है जब a²+b²=c²+d²। (3,4) का तुल्यता वर्ग क्या है?"
+  },
+  "options": [
+    {
+      "en": "A circle centered at (0,0) with radius 5",
+      "hi": "(0,0) केंद्र और 5 त्रिज्या वाला वृत्त"
+    },
+    {
+      "en": "The line y=4x/3",
+      "hi": "रेखा y=4x/3"
+    },
+    {
+      "en": "The single point (3,4)",
+      "hi": "एकल बिंदु (3,4)"
+    },
+    {
+      "en": "An ellipse",
+      "hi": "दीर्घवृत्त"
+    }
+  ]
+},{
+  "id": "Q078",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A,B,C be sets such that A∩B⊆C and A∩B≠∅. Which statement is always true?",
+    "hi": "मान लें A,B,C ऐसे समुच्चय हैं कि A∩B⊆C और A∩B≠∅। कौन-सा कथन हमेशा सत्य है?"
+  },
+  "options": [
+    {
+      "en": "(A\\C)∩(B\\C)=∅",
+      "hi": "(A\\C)∩(B\\C)=∅"
+    },
+    {
+      "en": "A\\C=B\\C",
+      "hi": "A\\C=B\\C"
+    },
+    {
+      "en": "A∪B⊆C",
+      "hi": "A∪B⊆C"
+    },
+    {
+      "en": "A∩C=B∩C",
+      "hi": "A∩C=B∩C"
+    }
+  ]
+},{
+  "id": "Q079",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let S={1,2,3,4,5,6}. The number of subsets of S having at least 3 elements and containing no consecutive integers is:",
+    "hi": "मान लें S={1,2,3,4,5,6}। कम-से-कम 3 अवयवों वाले और कोई दो क्रमागत पूर्णांक न रखने वाले उपसमुच्चयों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "7",
+      "hi": "7"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "9",
+      "hi": "9"
+    }
+  ]
+},{
+  "id": "Q080",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If R₁ and R₂ are equivalence relations on a set A, then R₁∩R₂ is always:",
+    "hi": "यदि R₁ और R₂ समुच्चय A पर तुल्यता संबंध हैं, तो R₁∩R₂ हमेशा क्या होगा?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Symmetric only",
+      "hi": "केवल सममित"
+    },
+    {
+      "en": "Not transitive",
+      "hi": "संक्रामक नहीं"
+    },
+    {
+      "en": "The empty set",
+      "hi": "रिक्त समुच्चय"
+    }
+  ]
+},{
+  "id": "Q081",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If R₁ and R₂ are equivalence relations on A, then R₁∪R₂ is:",
+    "hi": "यदि R₁ और R₂, A पर तुल्यता संबंध हैं, तो R₁∪R₂ कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Not necessarily an equivalence relation",
+      "hi": "आवश्यक नहीं कि तुल्यता संबंध हो"
+    },
+    {
+      "en": "Always an equivalence relation",
+      "hi": "हमेशा तुल्यता संबंध"
+    },
+    {
+      "en": "Never reflexive",
+      "hi": "कभी स्वतुल्य नहीं"
+    },
+    {
+      "en": "Always transitive",
+      "hi": "हमेशा संक्रामक"
+    }
+  ]
+}];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
