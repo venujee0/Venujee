@@ -104,6 +104,86 @@ var formula={
 'chemistry-organic-basics':'DBE = (2C + 2 + N − H − X)/2;  rate = k[reactants]^orders',
 'chemistry-hydrocarbons':'Alkane: C_nH_(2n+2); alkene/cycloalkane: C_nH_(2n); alkyne: C_nH_(2n−2)'
 };
+function relationFor(id,seed){
+ var pairs={
+ 'chemistry-periodicity':[
+ ['effective nuclear charge','Z_eff = Z − S; Slater estimate: S = Σ shielding contributions'],
+ ['shielding','Z_eff ≈ Z − S; greater penetration generally means less shielding'],
+ ['radii','Covalent radius = ½ internuclear distance in a homonuclear bond'],
+ ['ionisation enthalpies','X(g) → X⁺(g) + e⁻; successive IE values increase'],
+ ['electron gain enthalpy','X(g) + e⁻ → X⁻(g); ΔegH is conventionally negative for exothermic gain'],
+ ['electronegativity','Δχ = |χ_A − χ_B|; dipole moment μ = q r'],
+ ['electronic configuration','Aufbau order follows increasing (n + l), then lower n'],
+ ['oxidation state','Σ oxidation numbers = net charge of the species'],
+ ['diagonal relationships','Compare charge density, radius and polarising power across diagonal pairs']
+ ],
+ 'chemistry-chemical-bonding':[
+ ['formal charge','FC = V − L − B/2'],
+ ['lattice enthalpy','U ∝ |z⁺z⁻|/r₀; Born-Landé: U = −(N_A M z⁺z⁻e²)/(4πε₀r₀)(1−1/n)'],
+ ['Born-Haber','ΔH_f = ΔH_sub + IE + ½D + EA + ΔH_latt (with consistent sign convention)'],
+ ['bond order','BO = (N_b − N_a)/2'],
+ ['dipole','μ = q × r; molecular μ is the vector sum of bond dipoles'],
+ ['VSEPR','Steric number = σ-bond domains + lone-pair domains'],
+ ['hybridisation','sp: 180°; sp²: 120°; sp³: ideal 109.5°'],
+ ['resonance','Resonance hybrid energy is lower than any contributing canonical form'],
+ ['coordinate bond','Donor lone pair → acceptor vacant orbital']
+ ],
+ 'chemistry-thermodynamics':[
+ ['first law','ΔU = q + w'],
+ ['pressure-volume work','w = −∫P_ext dV; at constant P_ext, w = −P_extΔV'],
+ ['enthalpy','H = U + PV; at constant pressure, q_p = ΔH'],
+ ['heat capacities','q = m c ΔT; C_p − C_v = R for an ideal gas per mole'],
+ ['calorimetry','Σ q = 0 for an isolated calorimeter + contents'],
+ ['Hess law','ΔH_rxn = ΣνΔH_f(products) − ΣνΔH_f(reactants)'],
+ ['entropy','ΔS = q_rev/T'],
+ ['Gibbs','ΔG = ΔH − TΔS; ΔG = 0 at equilibrium'],
+ ['temperature dependence','ΔG° = −RT ln K']
+ ],
+ 'chemistry-equilibrium':[
+ ['Kc','K_c = Π[products]^ν / Π[reactants]^ν'],
+ ['Kp','K_p = K_c(RT)^Δn_g'],
+ ['reaction quotient','Q has the same form as K; Q<K forward, Q>K reverse'],
+ ['acid-base','K_a = [H⁺][A⁻]/[HA]; pK_a = −log K_a'],
+ ['pH','pH = −log[H⁺]; pH + pOH = 14 at 25°C'],
+ ['buffer','pH = pK_a + log([A⁻]/[HA])'],
+ ['solubility product','For A_mB_n: K_sp = [A]^m[B]^n'],
+ ['water ionisation','K_w = [H⁺][OH⁻]'],
+ ['salt hydrolysis','K_h = K_w/K_a or K_w/K_b for the corresponding salt type']
+ ],
+ 'chemistry-redox':[
+ ['oxidation number','Σ oxidation numbers = total charge'],
+ ['electron transfer','Oxidation: loss of e⁻; reduction: gain of e⁻'],
+ ['balancing redox','Total electrons lost = total electrons gained'],
+ ['equivalent concept','Equivalent mass = molar mass / n-factor'],
+ ['redox titration','N₁V₁ = N₂V₂ at equivalence'],
+ ['electrode processes','Oxidation occurs at anode; reduction occurs at cathode']
+ ],
+ 'chemistry-organic-basics':[
+ ['degree of unsaturation','DBE = (2C + 2 + N − H − X)/2'],
+ ['inductive effect','Inductive effect is transmitted through σ bonds and decreases with distance'],
+ ['resonance','Resonance delocalises electrons; the hybrid is more stable than any canonical form'],
+ ['hyperconjugation','Hyperconjugative stabilisation increases with suitable adjacent σ bonds'],
+ ['acid-base strength','pK_a = −log K_a; lower pK_a means stronger acid'],
+ ['carbocations','Typical simple alkyl carbocation stability: 3° > 2° > 1° > CH₃⁺'],
+ ['reaction mechanisms','Rate = k[A]^m[B]^n; orders are determined experimentally'],
+ ['stereoisomerism','E/Z assignment uses CIP priority on each alkene carbon']
+ ],
+ 'chemistry-hydrocarbons':[
+ ['alkane','Acyclic alkane: C_nH_(2n+2)'],
+ ['alkene','Acyclic monoalkene: C_nH_(2n)'],
+ ['alkyne','Acyclic monoalkyne: C_nH_(2n−2)'],
+ ['degree of unsaturation','DBE = (2C + 2 − H − X + N)/2'],
+ ['Markovnikov','In HX addition, H attaches to the carbon already bearing more H (usual ionic pathway)'],
+ ['ozonolysis','Ozonolysis cleaves C=C; carbonyl products reveal the original double-bond position'],
+ ['conjugated dienes','Thermodynamic control often favours the 1,4-addition product at higher temperature'],
+ ['aromaticity','Hückel rule: cyclic, planar, conjugated systems with 4n+2 π electrons are aromatic'],
+ ['aromatic substitution','Electrophilic aromatic substitution restores aromaticity after σ-complex deprotonation']
+ ]
+ };
+ var list=pairs[id]||[];
+ for(var i=0;i<list.length;i++)if(seed.toLowerCase().indexOf(list[i][0].toLowerCase())>=0)return list[i][1];
+ return formula[id];
+}
 var existing={3:9,4:9,5:9,6:9,7:9,8:9,9:10};
 var additions={3:48,4:73,5:58,6:60,7:27,8:81,9:75};
 function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
@@ -111,9 +191,9 @@ chapters.forEach(function(c){
  var ch=CH.find(function(x){return x.id===c.id;});
  if(!ch)throw new Error('Missing chapter '+c.id);
  if(ch.sections.length!==existing[c.n])throw new Error('Unexpected pre-existing section count in chapter '+c.n+': '+ch.sections.length);
- var b=bilingual[c.id], f=formula[c.id], count=additions[c.n], seed=c.seeds;
+ var b=bilingual[c.id], count=additions[c.n], seed=c.seeds;
  for(var i=0;i<count;i++){
-  var s=seed[i%seed.length], facet=facets[Math.floor(i/seed.length)%facets.length], serial=i+1;
+  var s=seed[i%seed.length], facet=facets[Math.floor(i/seed.length)%facets.length], serial=i+1, f=relationFor(c.id,s);
   var en=s+' — '+facet[0], hi=s+' — '+facet[1];
   var level=(i%7===6?'Olympiad / JEE Advanced':i%7===4?'JEE Main numerical':'Board / concept');
   var explainEn='<p><b>Core idea.</b> '+b[0]+'</p><p><b>Why it works.</b> '+b[2]+'</p><p><b>'+facet[0]+'.</b> '+facetDetails[Math.floor(i/seed.length)%facets.length].en+'</p><p><b>Topic focus.</b> In '+s+', isolate the exact species and conditions, define each quantity, state the approximation, and connect the observation to the governing chemical principle.</p>';
