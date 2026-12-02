@@ -172,11 +172,13 @@ function svgFor(def,t,index,lang){
  function text(x,y,v,size){s+='<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="'+(size||15)+'" fill="#172033">'+esc(v)+'</text>';}
  function ball(x,y,r,c,label){s+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="#334155" stroke-width="2"/>';if(label)text(x,y+5,label,12);}
  if(kind==='periodic-table'){
-  var data=window.VENU_PERIODIC_TABLE_DATA||[],grid='<div class="vj-periodic-scroll" style="overflow-x:auto;padding:4px 0"><div role="grid" aria-label="'+(hi?'118 तत्वों की आवर्त सारणी':'Periodic table of 118 elements')+'" style="display:grid;grid-template-columns:repeat(18,minmax(36px,1fr));gap:3px;min-width:760px">';
-  for(var g=1;g<=18;g++)grid+='<span style="grid-column:'+g+';grid-row:1;text-align:center;font-size:10px;color:#475569">'+g+'</span>';
+  var data=window.VENU_PERIODIC_TABLE_DATA||[],grid='<div class="vj-periodic-scroll" style="overflow-x:auto;padding:4px 0"><div role="grid" aria-label="'+(hi?'118 तत्वों की आवर्त सारणी':'Periodic table of 118 elements')+'" style="display:grid;grid-template-columns:28px repeat(18,minmax(36px,1fr));gap:3px;min-width:800px">';
+  for(var g=1;g<=18;g++)grid+='<span style="grid-column:'+(g+1)+';grid-row:1;text-align:center;font-size:10px;color:#475569">'+g+'</span>';
+  for(var p=1;p<=7;p++)grid+='<span style="grid-column:1;grid-row:'+(p+1)+';display:flex;align-items:center;justify-content:center;font-size:10px;color:#475569">'+p+'</span>';
+  grid+='<span title="Lanthanides" style="grid-column:1;grid-row:10;display:flex;align-items:center;justify-content:center;font-size:10px;color:#475569">Ln</span><span title="Actinides" style="grid-column:1;grid-row:11;display:flex;align-items:center;justify-content:center;font-size:10px;color:#475569">An</span>';
   var fills={'alkali metal':'#fca5a5','alkaline earth metal':'#fdba74','transition metal':'#fde68a','post-transition metal':'#d9f99d','metalloid':'#a7f3d0','diatomic nonmetal':'#93c5fd','polyatomic nonmetal':'#bfdbfe','noble gas':'#c4b5fd','lanthanide':'#fbcfe8','actinide':'#f9a8d4'};
   data.forEach(function(e){
-   var color=fills[e.category]||'#e2e8f0',x=e.xpos,y=e.ypos+1;
+   var color=fills[e.category]||'#e2e8f0',x=e.xpos+1,y=e.ypos+1;
    grid+='<button type="button" role="gridcell" data-pt-element="'+e.number+'" aria-label="'+esc(e.name+' ('+e.symbol+'), atomic number '+e.number)+'" title="'+esc(e.name+' · Z='+e.number+' · '+e.category)+'" style="grid-column:'+x+';grid-row:'+y+';min-width:0;min-height:43px;padding:2px 1px;border:1px solid #64748b;border-radius:5px;background:'+color+';color:#172033;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;cursor:pointer"><small style="font-size:9px">'+e.number+'</small><b style="font-size:14px">'+esc(e.symbol)+'</b></button>';
   });
   grid+='</div></div>';

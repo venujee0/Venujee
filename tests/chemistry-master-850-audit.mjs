@@ -21,6 +21,8 @@ assert.equal(chapters.length, 9, "exactly nine active Class XI Chemistry chapter
 assert.equal(w.VENU_CHEMISTRY_TOPIC_AUDIT.total, 850, "master audit must total 850");
 assert.equal(w.VENU_PERIODIC_TABLE_DATA.length, 118, "periodic table must contain all 118 confirmed elements");
 assert.equal(JSON.stringify(w.VENU_PERIODIC_TABLE_DATA.map(e => e.number)), JSON.stringify(Array.from({length:118}, (_,i)=>i+1)), "periodic table atomic numbers must be complete and ordered");
+assert.equal(new Set(w.VENU_PERIODIC_TABLE_DATA.map(e => e.xpos + ":" + e.ypos)).size, 118, "periodic table element positions must be unique");
+assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => e.atomicMass !== null && e.atomicMass !== undefined && e.xpos >= 1 && e.xpos <= 18 && e.ypos >= 1 && e.ypos <= 10), "periodic table mass or placement data is incomplete");
 assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => e.symbol && e.name && e.group && e.period && e.configuration), "periodic table element details are incomplete");
 assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => ["atomicMass","atomicRadiusPm","atomicRadiusMethod","electronDetachmentEnergy","firstIonizationEnergy","meltingPointK","boilingPointK","density","densityUnit","densityGcm3","molarHeat","appearance","discoveredBy","configurationConfirmed"].every(k => Object.prototype.hasOwnProperty.call(e,k))), "periodic table property fields are incomplete");
 assert.ok(w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.timelineTopics > 0 && w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.timelineTopics < w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.threeD, "time controls should appear only on time-dependent 3D topics");
