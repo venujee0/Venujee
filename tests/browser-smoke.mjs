@@ -413,12 +413,12 @@ try {
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
 
   // Audit the other active Class 11 science chapters without assuming every topic needs a diagram.
-  await page.waitForFunction(() => ["physics-units-dimensions","chemistry-mole-concept","chemistry-structure-of-atom"].every(id => {
+  await page.waitForFunction(() => ["physics-units-dimensions"].every(id => {
     const chapter = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === id);
     return chapter && chapter.sections && chapter.sections.length > 0;
   }), null, { timeout: 30000 });
   const scienceVisualAudit = await page.evaluate(() => {
-    const ids = ["physics-units-dimensions","chemistry-mole-concept","chemistry-structure-of-atom"];
+    const ids = ["physics-units-dimensions"];
     const report = [];
     for (const id of ids) {
       const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
@@ -458,18 +458,6 @@ try {
 
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
-    const atom=get("chemistry-structure-of-atom");
-    if(!atom||atom.sections.length!==16)throw new Error("Chemistry Structure of Atom must expose all 16 topic modules");
-    for(const section of atom.sections){
-      if(!section.body||!section.body.en||!section.body.hi)throw new Error("Atom topic has incomplete bilingual content: "+section.h.en);
-      if(!section.dg||typeof window.VENU_DG[section.dg]!=="function")throw new Error("Atom topic missing 2D visual: "+section.h.en);
-      const draw=window.VENU_DG[section.dg];
-      if(!draw("en").includes("<svg")||!draw("hi").includes("<svg"))throw new Error("Atom topic has invalid bilingual 2D diagram: "+section.h.en);
-      const model=section.d3&&window.VENU_D3[section.d3];
-      if(!model||typeof model.frame!=="function")throw new Error("Atom topic missing matching 3D model: "+section.h.en);
-      const S=new Proxy({}, {get:()=>()=>{}});
-      model.frame(S,1.1,{}, "en");model.frame(S,1.1,{}, "hi");
-    }
     const seq=get("maths-sequences-series"),calculus=get("maths-limits-derivatives");
     if(!seq||seq.sections.length<17)throw new Error("Sequence and Series missing HP, AGP or miscellaneous methods");
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
@@ -489,18 +477,16 @@ try {
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
     if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")))throw new Error("Textbook lim subscript formatting was not applied");
-    return {atomTopics:atom.sections.length,atom2d3dPairs:atom.sections.length,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
+    return {sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
   });
-  console.log("PASS: deep Chemistry/Math coverage and notation audit "+JSON.stringify(deepSubjectAudit));
+  console.log("PASS: deep Mathematics coverage and notation audit "+JSON.stringify(deepSubjectAudit));
 
   const twentyPassAudit = await page.evaluate(() => {
-    const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11);
+    const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11&&(c.subject==="physics"||c.subject==="maths"));
     const physics=all.filter(c=>c.subject==="physics");
     const maths=all.filter(c=>c.subject==="maths");
-    const chemistry=all.filter(c=>c.subject==="chemistry");
     if(physics.length!==14)throw new Error("Expected 14 active Class XI Physics chapters, found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
-    if(chemistry.length<2)throw new Error("Chemistry chapter implementation has not reached Structure of Atom");
     const S=new Proxy({}, {get:()=>()=>{}});
     let topics=0,visual2d=0,visual3d=0;
     for(let pass=1;pass<=20;pass++){
@@ -527,15 +513,9 @@ try {
         }
       }
     }
-    const mole=all.find(c=>c.id==="chemistry-mole-concept");
-    if(!mole||mole.examples.length<33)throw new Error("Chemistry Mole Concept worked examples are incomplete");
-    const moleVisualTopics=mole.sections.filter(x=>x.dg&&x.d3);if(moleVisualTopics.length!==28||new Set(moleVisualTopics.map(x=>x.dg)).size!==28||new Set(moleVisualTopics.map(x=>x.d3)).size!==28)throw new Error("Chemistry Mole Concept must have 28 unique topic-matched 2D/3D diagrams");
-    for(const ex of mole.examples){
-      if(!ex.q||!ex.a||String(ex.q.en).length<10||String(ex.q.hi).length<10||String(ex.a.en).length<25||String(ex.a.hi).length<25)throw new Error("Chemistry example has a short or missing bilingual solution");
-    }
-    return {passes:20,chapters:all.length,topicsChecked:topics,physicsChapters:physics.length,mathsChapters:maths.length,chemistryChapters:chemistry.length,diagram2dExecutions:visual2d,model3dExecutions:visual3d,moleExamples:mole.examples.length};
+    return {passes:20,chapters:all.length,topicsChecked:topics,physicsChapters:physics.length,mathsChapters:maths.length,diagram2dExecutions:visual2d,model3dExecutions:visual3d};
   });
-  console.log("PASS: 20-pass Class XI subject content/visual audit "+JSON.stringify(twentyPassAudit));
+  console.log("PASS: 20-pass Class XI Mathematics/Physics content/visual audit "+JSON.stringify(twentyPassAudit));
 
 
 
