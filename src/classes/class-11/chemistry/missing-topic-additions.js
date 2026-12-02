@@ -84,7 +84,7 @@ packs.forEach(function(p){var ch=CH.find(function(x){return x.id===p[1];});if(!c
    sameChapterDuplicateTitlesRemoved:removed.length,
    duplicateTitlesRemoved:removed
   });
-  var supp=supplementAudit.find(function(x){return x.chapterId===id;});
+  var supp=supplementAudit.find(function(x){return x.chapter===ch.ord;});
   var supplementRemovedCount=supp?supp.duplicateTopicsRemoved:0;
   var generatedRemovedCount=ch.topicDuplicateAudit&&ch.topicDuplicateAudit.duplicateTopicsRemoved||0;
   report.push({chapter:ch.ord||id,chapterId:id,topicsAfterDeduplication:kept.length,duplicatesRemoved:removed.length+supplementRemovedCount+generatedRemovedCount,sameTitleDuplicatesRemoved:removed.length,supplementDuplicatesRemoved:supplementRemovedCount,generatedDuplicatesRemoved:generatedRemovedCount});
