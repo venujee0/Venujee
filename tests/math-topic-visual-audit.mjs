@@ -161,6 +161,26 @@ for (const [i,example] of statisticsChapter.examples.entries()) {
     if (!example.a?.[lang] || example.a[lang].length < 70) throw new Error("Statistics example " + (i+1) + " has an incomplete " + lang + " worked solution");
   }
 }
+
+const incompleteExamples = [];
+for (const chapter of mathChapters) {
+  const examples = chapter.examples || [];
+  if (!examples.length) incompleteExamples.push(chapter.ord + ": no worked examples registered");
+  for (const [index,example] of examples.entries()) {
+    for (const lang of ["en","hi"]) {
+      const question = example.q && example.q[lang];
+      const answer = example.a && example.a[lang];
+      if (typeof question !== "string" || question.trim().length < 15) {
+        incompleteExamples.push(chapter.ord + " example " + (index+1) + ": incomplete " + lang + " question");
+      }
+      if (typeof answer !== "string" || answer.trim().length < 30) {
+        incompleteExamples.push(chapter.ord + " example " + (index+1) + ": incomplete " + lang + " worked solution");
+      }
+    }
+  }
+}
+if (incompleteExamples.length) throw new Error("Incomplete Mathematics worked examples: " + incompleteExamples.slice(0,40).join(" | "));
+
 const sequenceChapter = mathChapters.find((c) => c.ord === 8);
 const sequenceRequirements = ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous series"];
 for (const required of sequenceRequirements) {
