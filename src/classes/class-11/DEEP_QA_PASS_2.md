@@ -6,7 +6,7 @@
 - In scope: Class XI Mathematics and Class XI Physics only.
 - Explicitly excluded: Chemistry, Class XII and Mock Test.
 - No changes have been merged to `main`.
-- One Physics source cleanup was added after the 20-pass audit found an unrelated Math graph details block contaminating the Scalars and Vectors lesson. The cleanup runs after all chapter modules load and removes only that unrelated details block. Other chapter-level Physics checks have passed.
+- One Physics source cleanup was added after the 20-pass audit found unrelated Math graph details blocks contaminating motion-in-a-plane lessons. The cleanup runs after all chapter modules load and removes only details blocks referencing straight-line asymptotes. Other chapter-level Physics checks have passed.
 
 ## Source inventory
 - Mathematics: 14 chapter areas, 239 topic JavaScript modules registered in the active loader.
