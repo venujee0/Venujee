@@ -1,20 +1,19 @@
-# Class 11 Chemistry — CBSE 2026–27 syllabus map
+# Class 11 Chemistry — master syllabus map
 
-1. Some Basic Concepts of Chemistry
-2. Structure of Atom
-3. Classification of Elements and Periodicity in Properties
-4. Chemical Bonding and Molecular Structure
-5. Chemical Thermodynamics
-6. Equilibrium
-7. Redox Reactions
-8. Organic Chemistry: Some Basic Principles and Techniques
-9. Hydrocarbons
+1. Some Basic Concepts of Chemistry — **84 topics**
+2. Structure of Atom — **102 topics**
+3. Classification of Elements and Periodicity in Properties — **78 topics**
+4. Chemical Bonding and Molecular Structure — **108 topics**
+5. Chemical Thermodynamics — **120 topics**
+6. Equilibrium — **80 topics**
+7. Redox Reactions — **48 topics**
+8. Organic Chemistry — Some Basic Principles and Techniques — **121 topics**
+9. Hydrocarbons — **109 topics**
 
-CBSE separately identifies s- and p-block elements and gaseous state as formative-only topics in 2026–27; retain that label if included. Organize practical work separately. This map does not claim content completion.
+**Total: 850 topics.**
 
+The active teaching material is the replacement set in `master-850/`. The sequential Class XI loader loads its shared engine followed by the nine chapter modules; the former Chemistry packs are not part of the active notes load.
 
-## Implementation status (verified in the active loader)
-- Chapter 1 — Some Basic Concepts of Chemistry: existing active module set; requires the same detailed 20-pass content and visual review.
-- Chapter 2 — Structure of Atom: 16 topic modules, 16 matching 2D keys and 16 topic-specific 3D scene keys are now registered in the Class XI loader. This is a first content pass, not a final syllabus sign-off.
-- Chapters 3–9: folder workspaces exist but do not yet contain active teaching modules; they remain pending implementation.
-- Formative-only CBSE extensions (s/p block and gaseous state) must retain that assessment label rather than being represented as summative units.
+Each topic is bilingual (Hindi and English) and carries a topic-specific 2D diagram and 3D scene registration. The chapter note pages also include formula sheets, worked examples, revision points, and Board/JEE Main/JEE Advanced/Olympiad guidance.
+
+The count and visual registry are checked by `tests/chemistry-master-850-audit.mjs`. This count audit verifies completeness and unique registrations; academic correctness and visual usefulness still require chapter-wise expert review.
