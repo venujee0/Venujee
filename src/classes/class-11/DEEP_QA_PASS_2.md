@@ -41,3 +41,8 @@
 - Rewrote the flagged example banks with complete English and Hindi questions and step-by-step solutions, including sign/domain reasoning and formula substitutions.
 - Added/expanded HP and AGP worked examples in Sequence & Series; the browser regression now checks the topic labels rather than raw fraction text because the notation layer converts fractions to stacked markup.
 - The latest browser workflow is still running; these changes are not marked as fully validated until the current workflow completes.
+
+## Latest source corrections awaiting a fresh CI run
+- Expanded the short bilingual worked examples in Trigonometric Functions, Complex Numbers, Linear Inequalities, Permutations & Combinations, Binomial Theorem, Straight Lines, Conic Sections, 3D Geometry and Probability.
+- Expanded the seven P&C topic lessons themselves so the examples inside each lesson also show the counting steps, not only the answer.
+- The Physics audit suite has passed its individual chapter checks, including the practical/experimental-skills checks and the motion regressions. The 20-pass combined run remains the final sign-off gate.
