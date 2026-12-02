@@ -15,6 +15,7 @@
 
 ## Progress
 - 20 Easy questions (Q001–Q020) have been transcribed into Hindi and English with four translated options and worked explanations.
+- The Part 1 PDF answer key omits Q1–Q9. Q11's printed key says option (a), but the relation as printed is reflexive, symmetric and transitive; the bank records the mathematically correct option (b) and flags the source-key discrepancy.
 - Medium and Hard banks are not populated yet; remaining source questions are pending transcription, translation and answer verification.
 - This is a work-in-progress branch, not live content. Do not describe the intended 500-question bank as complete.
 
