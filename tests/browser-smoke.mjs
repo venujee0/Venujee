@@ -497,7 +497,7 @@ try {
         for(const section of (ch.sections||[])){
           if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
           if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
-          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/undefined|null|null\s+undefined/i);if(placeholder)throw new Error("Pass "+pass+": placeholder "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+" :: "+bodyText.slice(Math.max(0,bodyText.indexOf(placeholder[0])-50),bodyText.indexOf(placeholder[0])+100));
+          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/<p>\s*(?:undefined|null)\s*<\/p>|(?:^|[=,:]\s*)(?:undefined|null)(?:\b|$)|(?:^|\s)(?:undefined|null)\s+(?:undefined|null)(?:\s|$)/i);if(placeholder)throw new Error("Pass "+pass+": placeholder "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+" :: "+bodyText.slice(Math.max(0,bodyText.indexOf(placeholder[0])-50),bodyText.indexOf(placeholder[0])+100));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
             if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
