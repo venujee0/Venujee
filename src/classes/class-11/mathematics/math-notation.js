@@ -14,7 +14,7 @@ function notation(value){
   return '<span class="math-limit" role="math" aria-label="limit as '+sub+'"><span>lim</span><span class="math-limit-sub">'+sub+'</span></span>';
  });
  /* Render compact algebraic fractions as stacked textbook numerator/denominator. */
- s=s.replace(/(^|[=,(;\s])([−-]?\\d+[A-Za-z0-9₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|[A-Za-z][₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|\\([^()<>]+\\)|\\[[^\\[\\]<>]+\\])\\s*\\/\\s*([−-]?\\d+[A-Za-z0-9₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|[A-Za-z][₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|\\([^()<>]+\\)|\\[[^\\[\\]<>]+\\])/g,
+ s=s.replace(/(^|[=,(;\s])([−-]?\d+[A-Za-z0-9₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|[A-Za-z][₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|\([^()<>]+\)|\[[^\[\]<>]+\])\s*\/\s*([−-]?\d+[A-Za-z0-9₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|[A-Za-z][₀-₉⁰-⁹²³⁴⁵⁶⁷⁸⁹_]*|\([^()<>]+\)|\[[^\[\]<>]+\])/g,
   function(_,prefix,num,den){return prefix+'<span class="math-frac" role="math"><span class="math-frac-num">'+num+'</span><span class="math-frac-den">'+den+'</span></span>';});
  return s;
 }
