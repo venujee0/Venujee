@@ -1459,4 +1459,394 @@
       "hi": "{4}"
     }
   ]
+},{
+  "id": "Q121",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,2,3,4,5} and B={4,5,6,7}, then n(AΔB) is:",
+    "hi": "यदि A={1,2,3,4,5} और B={4,5,6,7} हैं, तो n(AΔB) कितना है?"
+  },
+  "options": [
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "7",
+      "hi": "7"
+    }
+  ]
+},{
+  "id": "Q122",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A∩B′=∅, then:",
+    "hi": "यदि A∩B′=∅ है, तो:"
+  },
+  "options": [
+    {
+      "en": "A⊆B",
+      "hi": "A⊆B"
+    },
+    {
+      "en": "B⊆A",
+      "hi": "B⊆A"
+    },
+    {
+      "en": "A=∅",
+      "hi": "A=∅"
+    },
+    {
+      "en": "B=∅",
+      "hi": "B=∅"
+    }
+  ]
+},{
+  "id": "Q123",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Which of the following sets is infinite?",
+    "hi": "निम्नलिखित में से कौन-सा समुच्चय अनंत है?"
+  },
+  "options": [
+    {
+      "en": "The set of circles passing through the origin",
+      "hi": "मूलबिंदु से गुजरने वाले वृत्तों का समुच्चय"
+    },
+    {
+      "en": "Prime numbers less than 10⁶",
+      "hi": "10⁶ से छोटी अभाज्य संख्याएँ"
+    },
+    {
+      "en": "Letters in the English alphabet",
+      "hi": "अंग्रेज़ी वर्णमाला के अक्षर"
+    },
+    {
+      "en": "Roots of x⁵−1=0",
+      "hi": "x⁵−1=0 के मूल"
+    }
+  ]
+},{
+  "id": "Q124",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,2} and B={3,4}, then A×(B∩∅) is:",
+    "hi": "यदि A={1,2} और B={3,4} हैं, तो A×(B∩∅) क्या है?"
+  },
+  "options": [
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "{(1,3),(2,4)}",
+      "hi": "{(1,3),(2,4)}"
+    },
+    {
+      "en": "{(1,4),(2,3)}",
+      "hi": "{(1,4),(2,3)}"
+    },
+    {
+      "en": "{∅}",
+      "hi": "{∅}"
+    }
+  ]
+},{
+  "id": "Q125",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The complement of the universal set U is:",
+    "hi": "सार्वत्रिक समुच्चय U का पूरक क्या है?"
+  },
+  "options": [
+    {
+      "en": "The empty set",
+      "hi": "रिक्त समुच्चय"
+    },
+    {
+      "en": "The universal set U",
+      "hi": "सार्वत्रिक समुच्चय U"
+    },
+    {
+      "en": "{0}",
+      "hi": "{0}"
+    },
+    {
+      "en": "Undefined",
+      "hi": "अपरिभाषित"
+    }
+  ]
+},{
+  "id": "Q126",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(P(A))=64, then n(A) is:",
+    "hi": "यदि n(P(A))=64 है, तो n(A) कितना है?"
+  },
+  "options": [
+    {
+      "en": "6",
+      "hi": "6"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "7",
+      "hi": "7"
+    }
+  ]
+},{
+  "id": "Q127",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "For any two sets A and B, A∩(A′∪B) is equal to:",
+    "hi": "किन्हीं दो समुच्चयों A और B के लिए A∩(A′∪B) किसके बराबर है?"
+  },
+  "options": [
+    {
+      "en": "A∩B",
+      "hi": "A∩B"
+    },
+    {
+      "en": "A∪B",
+      "hi": "A∪B"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "A",
+      "hi": "A"
+    }
+  ]
+},{
+  "id": "Q128",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The range of R={(x,x²):x is a prime number less than 10} is:",
+    "hi": "R={(x,x²):x, 10 से छोटी अभाज्य संख्या है} का परिसर क्या है?"
+  },
+  "options": [
+    {
+      "en": "{4,9,25,49}",
+      "hi": "{4,9,25,49}"
+    },
+    {
+      "en": "{2,3,5,7}",
+      "hi": "{2,3,5,7}"
+    },
+    {
+      "en": "{1,4,9,25,49}",
+      "hi": "{1,4,9,25,49}"
+    },
+    {
+      "en": "{4,9,16,25,49}",
+      "hi": "{4,9,16,25,49}"
+    }
+  ]
+},{
+  "id": "Q129",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,3} and B={2,4}, how many elements does (A×B)∪(B×A) have?",
+    "hi": "यदि A={1,3} और B={2,4} हैं, तो (A×B)∪(B×A) में कितने अवयव हैं?"
+  },
+  "options": [
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "6",
+      "hi": "6"
+    }
+  ]
+},{
+  "id": "Q130",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A⊆B, then B′⊆A′ is:",
+    "hi": "यदि A⊆B है, तो B′⊆A′ कैसा कथन है?"
+  },
+  "options": [
+    {
+      "en": "Always true",
+      "hi": "हमेशा सत्य"
+    },
+    {
+      "en": "Always false",
+      "hi": "हमेशा असत्य"
+    },
+    {
+      "en": "True only if A=∅",
+      "hi": "केवल A=∅ होने पर सत्य"
+    },
+    {
+      "en": "True only if B=U",
+      "hi": "केवल B=U होने पर सत्य"
+    }
+  ]
+},{
+  "id": "Q131",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={2n:n∈ℕ} and B={3n:n∈ℕ}, then A∩B is:",
+    "hi": "यदि A={2n:n∈ℕ} और B={3n:n∈ℕ} हैं, तो A∩B क्या है?"
+  },
+  "options": [
+    {
+      "en": "{6n:n∈ℕ}",
+      "hi": "{6n:n∈ℕ}"
+    },
+    {
+      "en": "{5n:n∈ℕ}",
+      "hi": "{5n:n∈ℕ}"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "{n:n∈ℕ}",
+      "hi": "{n:n∈ℕ}"
+    }
+  ]
+},{
+  "id": "Q132",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The relation R={(a,a),(b,b),(c,c)} on A={a,b,c} is:",
+    "hi": "A={a,b,c} पर R={(a,a),(b,b),(c,c)} संबंध कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Both the identity and an equivalence relation",
+      "hi": "तादात्म्य और तुल्यता दोनों संबंध"
+    },
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "Symmetric only",
+      "hi": "केवल सममित"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    }
+  ]
+},{
+  "id": "Q133",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=3, the number of non-empty proper subsets of P(A) is:",
+    "hi": "यदि n(A)=3 है, तो P(A) के अशून्य उचित उपसमुच्चयों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "254",
+      "hi": "254"
+    },
+    {
+      "en": "255",
+      "hi": "255"
+    },
+    {
+      "en": "256",
+      "hi": "256"
+    },
+    {
+      "en": "127",
+      "hi": "127"
+    }
+  ]
+},{
+  "id": "Q134",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,2,3,4}, the maximum number of elements in a relation R on A is:",
+    "hi": "यदि A={1,2,3,4} है, तो A पर किसी संबंध R में अवयवों की अधिकतम संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "12",
+      "hi": "12"
+    }
+  ]
+},{
+  "id": "Q135",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If (A\\B)∪(B\\A)=A∪B, then A∩B is equal to:",
+    "hi": "यदि (A\\B)∪(B\\A)=A∪B है, तो A∩B किसके बराबर है?"
+  },
+  "options": [
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "A",
+      "hi": "A"
+    },
+    {
+      "en": "B",
+      "hi": "B"
+    },
+    {
+      "en": "A∪B",
+      "hi": "A∪B"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).easy=bank;})(typeof globalThis!=='undefined'?globalThis:this);
