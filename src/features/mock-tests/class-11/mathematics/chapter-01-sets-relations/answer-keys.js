@@ -2095,5 +2095,75 @@
       "en": "For each of the C(4,2)=6 distinct unordered pairs, choose neither direction or exactly one direction: 3⁶.",
       "hi": "C(4,2)=6 प्रत्येक अव्यवस्थित जोड़े के लिए कोई दिशा या केवल एक दिशा चुनें: 3⁶।"
     }
+  },
+  "Q301": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Sperner's theorem gives max C(10,⌊10/2⌋)=C(10,5)=252.",
+      "hi": "स्पर्नर प्रमेय से अधिकतम C(10,5)=252 होता है।"
+    }
+  },
+  "Q302": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Possible block-size patterns are 6, 4+2, 3+3 and 2+2+2. Counts: 1+15+10+15=41.",
+      "hi": "संभव आकार 6, 4+2, 3+3, 2+2+2 हैं। गणना 1+15+10+15=41।"
+    }
+  },
+  "Q303": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 10 multiples of 3 and 20 nonmultiples. Product divisible by 3 requires at least one multiple of 3. Sum divisible by 3 is counted by residue classes: total 1360 such triples, minus triples with no residue-0 element (240), giving 1120.",
+      "hi": "गुणनफल के 3 से विभाज्य होने के लिए कम-से-कम एक 3 का गुणज चाहिए। अवशेष वर्गों से कुल 3-विभाज्य योग वाले त्रिक 1360 हैं; इनमें बिना 3 के गुणज वाले 240 हटाने पर 1120।"
+    }
+  },
+  "Q304": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each equivalence class has at most c members, while P(ℝ) has 2ᶜ members. Since c<2ᶜ, the quotient has cardinality 2ᶜ.",
+      "hi": "प्रत्येक तुल्यता वर्ग में अधिकतम c सदस्य हैं, जबकि P(ℝ) में 2ᶜ सदस्य हैं। c<2ᶜ होने से भागफल की गणन-शक्ति 2ᶜ है।"
+    }
+  },
+  "Q305": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Every strict total order is a linear arrangement of the 5 elements, so the count is 5!=120.",
+      "hi": "प्रत्येक सख्त पूर्ण क्रम 5 अवयवों की एक रैखिक व्यवस्था है, इसलिए संख्या 5!=120 है।"
+    }
+  },
+  "Q306": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The number of k-element subsets with no consecutive elements is C(8−k+1,k). Summing k=0 to 4 gives 1+8+21+20+5=55.",
+      "hi": "बिना क्रमागत अवयव वाले k-अवयवी उपसमुच्चय C(9−k,k) हैं। k=0 से 4 तक योग 1+8+21+20+5=55 है।"
+    }
+  },
+  "Q307": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Equivalence relations correspond exactly to set partitions. The Bell number B₇=877.",
+      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के बराबर हैं। बेल संख्या B₇=877 है।"
+    }
+  },
+  "Q308": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A fixed-point-free involution pairs all 12 elements: 12!/(2⁶·6!)=10395.",
+      "hi": "स्थिर बिंदु रहित इन्वोल्यूशन 12 अवयवों को 6 जोड़ों में बाँटता है: 12!/(2⁶·6!)=10395।"
+    }
+  },
+  "Q309": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Checking the 4-subsets by prime-exponent parity gives exactly 9 subsets with square product.",
+      "hi": "4-अवयवी उपसमुच्चयों में अभाज्य घातों की सम-विषमता जाँचने पर ठीक 9 पूर्ण-वर्ग गुणनफल मिलते हैं।"
+    }
+  },
+  "Q310": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Squares modulo 5 are 0,1,4; sums of two squares attain residues 0,1,2,4? For integers they attain 0,1,2 only, so there are 3 classes.",
+      "hi": "modulo 5 वर्ग 0,1,4 हैं। दो वर्गों के योग से 0,1,2 प्राप्त होते हैं, इसलिए 3 तुल्यता कक्षाएँ हैं।"
+    }
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
