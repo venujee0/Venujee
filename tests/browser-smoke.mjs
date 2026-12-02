@@ -502,13 +502,13 @@ try {
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
       if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
     }
-    const seqTopics=seq.sections.filter(x=>!/Original JEE Advanced challenge set|Worked example/i.test(x.h&&x.h.en||""));
+    const seqTopics=seq.sections.filter(x=>/^8\.\d+/.test(x.h&&x.h.en||""));
     if(!seqTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A Sequence and Series teaching topic is missing its matched 2D/3D visual");
     for(const section of seqTopics){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
     if(!seq.examples.some(x=>String(x.q.hi).includes("1/2,1/4,1/6"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
     if(!calculus||calculus.sections.length<30||calculus.examples.length<22)throw new Error("Calculus foundation topics/examples coverage incomplete");
-    const calculusTopics=calculus.sections.filter(x=>!/Original JEE Advanced challenge set|Worked example/i.test(x.h&&x.h.en||""));
+    const calculusTopics=calculus.sections.filter(x=>/^\d+\.\d+/.test(x.h&&x.h.en||""));
     if(!calculusTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]&&x.cap3&&x.cap3.en&&x.cap3.hi))throw new Error("A calculus teaching topic is missing a matched 2D/3D model or bilingual caption");
     for(const name of ["antiderivative","standard integral","substitution","integration by parts","partial fractions","trigonometric integral","definite integral","properties of definite"])if(!calculusTopics.some(x=>(x.h.en||"").toLowerCase().includes(name)))throw new Error("Calculus foundation is missing "+name);
     for(const name of ["implicit differentiation","logarithmic differentiation","parametric differentiation","tangent and normal","increasing","Rolle theorem"])if(!calculus.sections.some(x=>(x.h.en||"").toLowerCase().includes(name)))throw new Error("Calculus differentiation extension is missing "+name);
