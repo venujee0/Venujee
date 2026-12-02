@@ -1100,6 +1100,7 @@ var files=[
   "src/classes/class-11/chemistry/chapter-03-to-09-visuals.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-expanded-topics.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-visual-registry.js",
+  "src/classes/class-11/chemistry/missing-topic-additions.js",
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
