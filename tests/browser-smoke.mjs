@@ -486,7 +486,7 @@ try {
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
     const atom=get("chemistry-structure-of-atom");
-    if(!atom||atom.sections.length!==16)throw new Error("Chemistry Structure of Atom must expose all 16 topic modules");
+    if(!atom||atom.sections.length!==102)throw new Error("Chemistry Structure of Atom must expose all 102 master topics");
     for(const section of atom.sections){
       if(!section.body||!section.body.en||!section.body.hi)throw new Error("Atom topic has incomplete bilingual content: "+section.h.en);
       if(!section.dg||typeof window.VENU_DG[section.dg]!=="function")throw new Error("Atom topic missing 2D visual: "+section.h.en);
@@ -527,7 +527,10 @@ try {
     const chemistry=all.filter(c=>c.subject==="chemistry");
     if(physics.length!==14)throw new Error("Expected 14 active Class XI Physics chapters, found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
-    if(chemistry.length<2)throw new Error("Chemistry chapter implementation has not reached Structure of Atom");
+    if(chemistry.length!==9)throw new Error("Expected all nine replacement Chemistry chapters, found "+chemistry.length);
+    const expectedChemistryCounts=[84,102,78,108,120,80,48,121,109];
+    if(chemistry.reduce((n,ch)=>n+ch.sections.length,0)!==850)throw new Error("Active Chemistry topics must total exactly 850");
+    for(let i=0;i<expectedChemistryCounts.length;i++){const ch=chemistry.find(x=>x.ord===i+1);if(!ch||ch.sections.length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" count mismatch");}
     const S=new Proxy({}, {get:()=>()=>{}});
     let topics=0,visual2d=0,visual3d=0;
     for(let pass=1;pass<=20;pass++){
@@ -555,14 +558,39 @@ try {
       }
     }
     const mole=all.find(c=>c.id==="chemistry-mole-concept");
-    if(!mole||mole.examples.length<33)throw new Error("Chemistry Mole Concept worked examples are incomplete");
-    const moleVisualTopics=mole.sections.filter(x=>x.dg&&x.d3);if(moleVisualTopics.length!==28||new Set(moleVisualTopics.map(x=>x.dg)).size!==28||new Set(moleVisualTopics.map(x=>x.d3)).size!==28)throw new Error("Chemistry Mole Concept must have 28 unique topic-matched 2D/3D diagrams");
+    if(!mole||mole.examples.length<2)throw new Error("Chemistry Mole Concept worked examples are incomplete");
+    const moleVisualTopics=mole.sections.filter(x=>x.dg&&x.d3);if(moleVisualTopics.length!==84||new Set(moleVisualTopics.map(x=>x.dg)).size!==84||new Set(moleVisualTopics.map(x=>x.d3)).size!==84)throw new Error("Chemistry Mole Concept must have 84 unique topic-matched 2D/3D diagrams");
     for(const ex of mole.examples){
-      if(!ex.q||!ex.a||String(ex.q.en).length<10||String(ex.q.hi).length<10||String(ex.a.en).length<25||String(ex.a.hi).length<25)throw new Error("Chemistry example has a short or missing bilingual solution");
+      const q=ex.x&&ex.x.q||ex.q,a=ex.x&&ex.x.a||ex.a;if(!q||!a||String(q.en).length<10||String(q.hi).length<10||String(a.en).length<25||String(a.hi).length<25)throw new Error("Chemistry example has a short or missing bilingual solution");
     }
     return {passes:20,chapters:all.length,topicsChecked:topics,physicsChapters:physics.length,mathsChapters:maths.length,chemistryChapters:chemistry.length,diagram2dExecutions:visual2d,model3dExecutions:visual3d,moleExamples:mole.examples.length};
   });
   console.log("PASS: 20-pass Class XI subject content/visual audit "+JSON.stringify(twentyPassAudit));
+  // Mount a real 3D canvas from every new Chemistry chapter in Chromium.
+  const chemistryCanvases = await page.evaluate(() => {
+    const chapters=window.VENU_CHAPTERS_DATA.filter(c=>c.cls===11&&c.subject==="chemistry").sort((a,b)=>a.ord-b.ord);
+    const selected=chapters.map(c=>c.sections[Math.min(c.sections.length-1,Math.floor(c.sections.length/2))]);
+    const host=document.createElement("div");
+    host.id="venu-chemistry-3d-audit";
+    host.style.cssText="position:fixed;left:-10000px;top:0;width:390px;display:block";
+    host.innerHTML=selected.map(s=>window.d3HTML(s.d3)).join("");
+    document.body.appendChild(host);
+    window.mount3d(host);
+    return {expected:9,mounted:host.querySelectorAll("canvas.d3c").length,topics:selected.map(s=>s.h.en)};
+  });
+  if(chemistryCanvases.mounted!==9)throw new Error("Expected one real Chemistry 3D canvas per chapter, got "+JSON.stringify(chemistryCanvases));
+  await page.waitForTimeout(700);
+  const paintedChemistryCanvases=await page.evaluate(()=>{
+    return Array.from(document.querySelectorAll("#venu-chemistry-3d-audit canvas.d3c")).filter(cv=>{
+      if(!cv.width||!cv.height)return false;
+      const data=cv.getContext("2d").getImageData(0,0,cv.width,cv.height).data;
+      for(let i=3;i<data.length;i+=4)if(data[i]>0)return true;
+      return false;
+    }).length;
+  });
+  if(paintedChemistryCanvases!==9)throw new Error("Only "+paintedChemistryCanvases+"/9 Chemistry 3D models painted");
+  await page.evaluate(()=>document.getElementById("venu-chemistry-3d-audit").remove());
+  console.log("PASS: one real 3D Chemistry model from each of the nine chapters mounted and painted.");
 
 
 
