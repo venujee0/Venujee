@@ -14,7 +14,7 @@
 - `watermark.css`: reusable per-question watermark treatment.
 
 ## Progress
-- 55 Easy questions (Q001–Q035 and Q101–Q120), 34 Medium questions (Q036–Q047 and Q049–Q070), and 25 Hard questions (Q071–Q073, Q075–Q082, Q084, Q086–Q087, Q089–Q099) are transcribed bilingually with worked explanations (114 total).
+- 70 Easy questions (Q001–Q035 and Q101–Q135), 34 Medium questions (Q036–Q047 and Q049–Q070), and 25 Hard questions (Q071–Q073, Q075–Q082, Q084, Q086–Q087, Q089–Q099) are transcribed bilingually with worked explanations (129 total).
 - The Part 1 PDF answer key omits Q1–Q9. Q11's printed key says option (a), but the relation as printed is reflexive, symmetric and transitive; the bank records the mathematically correct option (b) and flags the source-key discrepancy.
 - Medium bank contains Q036–Q047 and Q049–Q070; Q048 is held for source-notation verification. Hard bank currently contains Q071–Q073, Q075–Q082, Q084, Q086–Q087 and Q089–Q099. Q074, Q083, Q085, Q088 and Q100 are held for answer/source audit; Q089 and Q090 have corrected answers because the printed key is wrong. Q074 is held because the printed key's 2048 answer conflicts with the known count of preorders on a 4-element labelled set (355), and requires source/page verification. Q044's printed answer assumes all 50 people speak at least one of the two languages; otherwise the data are insufficient.
 - This is a work-in-progress branch, not live content. Do not describe the intended 500-question bank as complete.
