@@ -21,7 +21,7 @@ Counts are registration counts; a topic may have a 2D diagram, a paired 3D scene
 
 ## Periodic Table
 
-The Classification and Periodicity chapter includes an interactive 2D periodic table with all 118 confirmed elements. Selecting an element shows atomic number, symbol, name, atomic mass, group, period, block, family, phase, electron configuration, shell distribution, atomic radius, Pauling electronegativity, first ionisation energy, electron detachment energy, melting/boiling points, density, molar heat capacity, appearance and discovery information. Missing data is displayed as unavailable rather than fabricated. Superheavy-element properties are flagged as predictions.
+The Classification and Periodicity chapter includes an interactive 2D periodic table with all 118 confirmed elements. Selecting an element shows atomic number, symbol, name, atomic mass, group, period, block, family, phase, electron configuration, shell distribution, atomic radius with its measurement method, Pauling electronegativity, first ionisation energy, electron detachment energy, melting/boiling points, density in source and normalized units, molar heat capacity, appearance, discovery information and electron-configuration confirmation status. Missing data is displayed as unavailable rather than fabricated. Superheavy-element properties are flagged as predictions.
 
 Element data is adapted from **Bowserinator/Periodic-Table-JSON** (CC BY-SA 3.0): https://github.com/Bowserinator/Periodic-Table-JSON. The dataset is filtered to atomic numbers 1–118; the source licence and attribution are shown with the table.
 

@@ -22,7 +22,7 @@ assert.equal(w.VENU_CHEMISTRY_TOPIC_AUDIT.total, 850, "master audit must total 8
 assert.equal(w.VENU_PERIODIC_TABLE_DATA.length, 118, "periodic table must contain all 118 confirmed elements");
 assert.equal(JSON.stringify(w.VENU_PERIODIC_TABLE_DATA.map(e => e.number)), JSON.stringify(Array.from({length:118}, (_,i)=>i+1)), "periodic table atomic numbers must be complete and ordered");
 assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => e.symbol && e.name && e.group && e.period && e.configuration), "periodic table element details are incomplete");
-assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => ["atomicMass","atomicRadiusPm","electronDetachmentEnergy","firstIonizationEnergy","meltingPointK","boilingPointK","density","densityUnit","molarHeat","appearance","discoveredBy"].every(k => Object.prototype.hasOwnProperty.call(e,k))), "periodic table property fields are incomplete");
+assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => ["atomicMass","atomicRadiusPm","atomicRadiusMethod","electronDetachmentEnergy","firstIonizationEnergy","meltingPointK","boilingPointK","density","densityUnit","densityGcm3","molarHeat","appearance","discoveredBy","configurationConfirmed"].every(k => Object.prototype.hasOwnProperty.call(e,k))), "periodic table property fields are incomplete");
 assert.ok(w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.timelineTopics > 0 && w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.timelineTopics < w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.threeD, "time controls should appear only on time-dependent 3D topics");
 assert.equal(w.VENU_PERIODIC_TABLE_META.license, "CC BY-SA 3.0", "periodic-table source licence notice missing");
 assert.equal(w.VENU_CHEMISTRY_TOPIC_AUDIT.complete, true, "master audit must be complete");

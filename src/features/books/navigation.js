@@ -229,6 +229,7 @@ app.addEventListener('click',function(e){
       var phase=element.phase||missing;
       var shells=Array.isArray(element.shells)?element.shells.join(' · '):missing;
       var densityText=element.density===null||element.density===undefined?missing:String(element.density)+(element.densityUnit?' '+element.densityUnit:'');
+      var radiusText=element.atomicRadiusPm===null||element.atomicRadiusPm===undefined?missing:String(element.atomicRadiusPm)+' pm'+(element.atomicRadiusMethod?' ('+element.atomicRadiusMethod+')':'');
       var properties=[
         [label('Atomic number','परमाणु क्रमांक'),element.number],
         [label('Atomic mass (u)','परमाणु द्रव्यमान (u)'),element.atomicMass],
@@ -238,14 +239,16 @@ app.addEventListener('click',function(e){
         [label('Element family','तत्व परिवार'),family],
         [label('State at room temperature','कमरे के ताप पर अवस्था'),phase],
         [label('Electron configuration','इलेक्ट्रॉनिक विन्यास'),element.configuration],
+        [label('Configuration status','विन्यास की स्थिति'),element.configurationConfirmed?label('Confirmed','पुष्ट'):label('Not confirmed','पुष्टि नहीं हुई')],
         [label('Shell-wise electrons','कोशवार इलेक्ट्रॉन'),shells],
         [label('Pauling electronegativity','पॉलिंग विद्युतऋणात्मकता'),element.electronegativity],
         [label('First ionisation energy (kJ/mol)','प्रथम आयनीकरण ऊर्जा (kJ/mol)'),element.firstIonizationEnergy],
-        [label('Atomic radius (pm)','परमाणु त्रिज्या (pm)'),element.atomicRadiusPm],
+        [label('Atomic radius','परमाणु त्रिज्या'),radiusText],
         [label('Electron detachment energy from anion (kJ/mol)','ऋणायन से इलेक्ट्रॉन पृथक्करण ऊर्जा (kJ/mol)'),element.electronDetachmentEnergy],
         [label('Melting point (K)','गलनांक (K)'),element.meltingPointK],
         [label('Boiling point (K)','क्वथनांक (K)'),element.boilingPointK],
         [label('Density','घनत्व'),densityText],
+        [label('Density (g/cm³)','घनत्व (g/cm³)'),element.densityGcm3],
         [label('Molar heat capacity (J mol⁻¹ K⁻¹)','मोलर ऊष्मा धारिता (J mol⁻¹ K⁻¹)'),element.molarHeat],
         [label('Appearance','दिखावट'),element.appearance],
         [label('Discovered by','खोजकर्ता'),element.discoveredBy]
