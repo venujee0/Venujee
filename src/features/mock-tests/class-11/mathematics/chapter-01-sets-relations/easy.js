@@ -939,4 +939,264 @@
       "hi": "4"
     }
   ]
+},{
+  "id": "Q101",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Which of the following represents an empty set?",
+    "hi": "निम्नलिखित में से कौन-सा रिक्त समुच्चय दर्शाता है?"
+  },
+  "options": [
+    {
+      "en": "{x∈ℝ:x²+1=0}",
+      "hi": "{x∈ℝ:x²+1=0}"
+    },
+    {
+      "en": "{x∈ℝ:x²−1=0}",
+      "hi": "{x∈ℝ:x²−1=0}"
+    },
+    {
+      "en": "{0}",
+      "hi": "{0}"
+    },
+    {
+      "en": "{ }",
+      "hi": "{ }"
+    }
+  ]
+},{
+  "id": "Q102",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A is the set of distinct letters in “COLLEGE” and B is the set of distinct letters in “LUGGAGE”, then n(A∩B) is:",
+    "hi": "यदि A, “COLLEGE” के अलग-अलग अक्षरों और B, “LUGGAGE” के अलग-अलग अक्षरों का समुच्चय है, तो n(A∩B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    }
+  ]
+},{
+  "id": "Q103",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=8 and n(B)=5, the minimum possible value of n(A∪B) is:",
+    "hi": "यदि n(A)=8 और n(B)=5 है, तो n(A∪B) का न्यूनतम संभव मान कितना है?"
+  },
+  "options": [
+    {
+      "en": "13",
+      "hi": "13"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    }
+  ]
+},{
+  "id": "Q104",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The set of all even prime numbers is:",
+    "hi": "सभी सम अभाज्य संख्याओं का समुच्चय कैसा है?"
+  },
+  "options": [
+    {
+      "en": "A singleton set",
+      "hi": "एक अवयव वाला समुच्चय"
+    },
+    {
+      "en": "An empty set",
+      "hi": "रिक्त समुच्चय"
+    },
+    {
+      "en": "An infinite set",
+      "hi": "अनंत समुच्चय"
+    },
+    {
+      "en": "A universal set",
+      "hi": "सार्वत्रिक समुच्चय"
+    }
+  ]
+},{
+  "id": "Q105",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,2,3} and B={2,3,4}, then (A×B)∩(B×A) is:",
+    "hi": "यदि A={1,2,3} और B={2,3,4} हैं, तो (A×B)∩(B×A) क्या है?"
+  },
+  "options": [
+    {
+      "en": "{(2,2),(2,3),(3,2),(3,3)}",
+      "hi": "{(2,2),(2,3),(3,2),(3,3)}"
+    },
+    {
+      "en": "{(1,4),(4,1)}",
+      "hi": "{(1,4),(4,1)}"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "{(1,1),(2,2),(3,3)}",
+      "hi": "{(1,1),(2,2),(3,3)}"
+    }
+  ]
+},{
+  "id": "Q106",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "For any two sets A and B, A\\(A\\B) is equal to:",
+    "hi": "किन्हीं दो समुच्चयों A और B के लिए A\\(A\\B) किसके बराबर है?"
+  },
+  "options": [
+    {
+      "en": "A∩B",
+      "hi": "A∩B"
+    },
+    {
+      "en": "A∪B",
+      "hi": "A∪B"
+    },
+    {
+      "en": "A\\B",
+      "hi": "A\\B"
+    },
+    {
+      "en": "B\\A",
+      "hi": "B\\A"
+    }
+  ]
+},{
+  "id": "Q107",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={x∈ℤ:0<x<5}, the number of non-empty subsets of A is:",
+    "hi": "यदि A={x∈ℤ:0<x<5} है, तो A के अशून्य उपसमुच्चयों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "15",
+      "hi": "15"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "31",
+      "hi": "31"
+    },
+    {
+      "en": "7",
+      "hi": "7"
+    }
+  ]
+},{
+  "id": "Q108",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The relation R on A={1,2,3} defined by R={(1,2),(2,1)} is:",
+    "hi": "A={1,2,3} पर R={(1,2),(2,1)} द्वारा परिभाषित संबंध कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Symmetric only",
+      "hi": "केवल सममित"
+    },
+    {
+      "en": "Reflexive",
+      "hi": "स्वतुल्य"
+    },
+    {
+      "en": "Transitive",
+      "hi": "संक्रामक"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    }
+  ]
+},{
+  "id": "Q109",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A is the set of natural-number factors of 12, then the cardinality of A is:",
+    "hi": "यदि A, 12 के प्राकृतिक संख्या वाले गुणनखंडों का समुच्चय है, तो A की गणनसंख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "6",
+      "hi": "6"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    }
+  ]
+},{
+  "id": "Q110",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A and B are disjoint sets, then A\\B equals:",
+    "hi": "यदि A और B असंयुक्त समुच्चय हैं, तो A\\B किसके बराबर है?"
+  },
+  "options": [
+    {
+      "en": "A",
+      "hi": "A"
+    },
+    {
+      "en": "B",
+      "hi": "B"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "A∪B",
+      "hi": "A∪B"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).easy=bank;})(typeof globalThis!=='undefined'?globalThis:this);
