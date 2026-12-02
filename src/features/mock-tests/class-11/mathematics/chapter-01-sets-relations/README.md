@@ -13,7 +13,12 @@
 - `test-generator.js`: validation and random sampling.
 - `watermark.css`: reusable per-question watermark treatment.
 
-## Source audit status
-The five supplied PDFs cover the intended Q1–Q500 numbering, but they are not yet a verified 500-question bank. At least Q289 (Part 3) and Q456 (Part 5) have missing question bodies in extracted text. Several later pages have broken question/answer-key layout and require visual verification. Do not invent a missing question or claim 499/500 verified until every candidate and answer has been checked. If the user-approved replacement question is needed, give it a new ID and mark it as VenuJEE-authored.
+## Progress
+- 20 Easy questions (Q001–Q020) have been transcribed into Hindi and English with four translated options and worked explanations.
+- Medium and Hard banks are not populated yet; remaining source questions are pending transcription, translation and answer verification.
+- This is a work-in-progress branch, not live content. Do not describe the intended 500-question bank as complete.
 
-Question arrays intentionally remain empty until source text, translations, difficulty and answers are verified. This prevents placeholder or unverified questions from appearing in live tests.
+## Source audit
+The five supplied PDFs cover the intended Q1–Q500 numbering. Part 3 clearly omits the Q289 question body and the Q289 answer-key entry; Q300 appears twice in the extracted answer-key text, which needs visual verification. Some question labels and answer-key columns in Parts 2, 4 and 5 are disrupted by PDF layout/OCR, so their apparent gaps must be checked against page images before declaring any additional question missing. The user authorized one VenuJEE-authored replacement question for the missing item; it must be clearly marked as original and independently verified.
+
+Question data must not be invented to fill source gaps or claimed as verified until every question and answer has been checked.
