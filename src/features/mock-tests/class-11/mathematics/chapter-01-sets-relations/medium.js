@@ -368,4 +368,264 @@
       "hi": "8"
     }
   ]
+},{
+  "id": "Q051",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If R is defined on ℝ by a R b ⇔ |a − b| ≤ 1, then R is:",
+    "hi": "यदि ℝ पर R संबंध a R b ⇔ |a − b| ≤ 1 से परिभाषित है, तो R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive and symmetric",
+      "hi": "स्वतुल्य और सममित"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Transitive",
+      "hi": "संक्रामक"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q052",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If A = {1,2,3,4} and B = {a,b}, the number of surjective functions from A to B is:",
+    "hi": "यदि A = {1,2,3,4} और B = {a,b} हैं, तो A से B पर आच्छादक फलनों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "14",
+      "hi": "14"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "12",
+      "hi": "12"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    }
+  ]
+},{
+  "id": "Q053",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let S = {1,2,3,4,5}. The number of subsets of S containing at least one odd number is:",
+    "hi": "मान लें S = {1,2,3,4,5}। कम-से-कम एक विषम संख्या वाले उपसमुच्चयों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "32",
+      "hi": "32"
+    },
+    {
+      "en": "28",
+      "hi": "28"
+    },
+    {
+      "en": "24",
+      "hi": "24"
+    },
+    {
+      "en": "30",
+      "hi": "30"
+    }
+  ]
+},{
+  "id": "Q054",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The relation R = {(a,b): a,b ∈ ℤ and a−b is even} is:",
+    "hi": "संबंध R = {(a,b): a,b ∈ ℤ और a−b सम है} कैसा है?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "A partial order",
+      "hi": "आंशिक क्रम"
+    },
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "Symmetric only",
+      "hi": "केवल सममित"
+    }
+  ]
+},{
+  "id": "Q055",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "For any two sets A and B, A ∩ (A ∪ B)′ is equal to:",
+    "hi": "किन्हीं दो समुच्चयों A और B के लिए A ∩ (A ∪ B)′ किसके बराबर है?"
+  },
+  "options": [
+    {
+      "en": "A",
+      "hi": "A"
+    },
+    {
+      "en": "B",
+      "hi": "B"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "A ∩ B",
+      "hi": "A ∩ B"
+    }
+  ]
+},{
+  "id": "Q056",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(A)=4, the number of antisymmetric relations on A is:",
+    "hi": "यदि n(A)=4 है, तो A पर प्रतिसममित संबंधों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "2⁴ × 3⁶",
+      "hi": "2⁴ × 3⁶"
+    },
+    {
+      "en": "2¹⁶",
+      "hi": "2¹⁶"
+    },
+    {
+      "en": "3¹⁶",
+      "hi": "3¹⁶"
+    },
+    {
+      "en": "2⁶ × 3⁴",
+      "hi": "2⁶ × 3⁴"
+    }
+  ]
+},{
+  "id": "Q057",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If A and B have 3 and 6 elements respectively, the maximum possible number of elements in A ∪ B is:",
+    "hi": "यदि A और B में क्रमशः 3 और 6 अवयव हैं, तो A ∪ B में अवयवों की अधिकतम संख्या कितनी हो सकती है?"
+  },
+  "options": [
+    {
+      "en": "9",
+      "hi": "9"
+    },
+    {
+      "en": "6",
+      "hi": "6"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "18",
+      "hi": "18"
+    }
+  ]
+},{
+  "id": "Q058",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let R = {(x,y): x²+y² ≤ 4, x,y ∈ ℤ}. The number of ordered pairs in R is:",
+    "hi": "मान लें R = {(x,y): x²+y² ≤ 4, x,y ∈ ℤ}। R में क्रमित युग्मों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "9",
+      "hi": "9"
+    },
+    {
+      "en": "13",
+      "hi": "13"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "12",
+      "hi": "12"
+    }
+  ]
+},{
+  "id": "Q059",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If A is the set of multiples of 3 and B is the set of multiples of 5, then A ∩ B is the set of multiples of:",
+    "hi": "यदि A, 3 के गुणजों का समुच्चय और B, 5 के गुणजों का समुच्चय है, तो A ∩ B किसके गुणजों का समुच्चय है?"
+  },
+  "options": [
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "15",
+      "hi": "15"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "30",
+      "hi": "30"
+    }
+  ]
+},{
+  "id": "Q060",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A={1,2,3}. The smallest equivalence relation on A is:",
+    "hi": "मान लें A={1,2,3}। A पर सबसे छोटा तुल्यता संबंध कौन-सा है?"
+  },
+  "options": [
+    {
+      "en": "{(1,1),(2,2),(3,3)}",
+      "hi": "{(1,1),(2,2),(3,3)}"
+    },
+    {
+      "en": "A × A",
+      "hi": "A × A"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "{(1,1),(1,2),(2,1)}",
+      "hi": "{(1,1),(1,2),(2,1)}"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
