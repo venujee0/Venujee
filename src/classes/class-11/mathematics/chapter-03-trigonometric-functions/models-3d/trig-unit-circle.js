@@ -48,7 +48,7 @@ if(!D3)throw new Error('VENU_D3 renderer is unavailable');
 D3.trigSixFunctions3D={
  en:'Six trigonometric functions on separate, labelled 3D graph planes',
  hi:'अलग-अलग नामांकित 3D तलों पर छह त्रिकोणमितीय फलन',
- h:0.95,view:{yaw:-0.62,pitch:0.42,zoom:1.05},params:[],
+ h:0.95,view:{yaw:-0.62,pitch:0.42,zoom:1.05},params:[{k:'phase',en:'Probe angle x',hi:'जाँच कोण x',min:0,max:360,step:5,val:45,unit:'°'}],
  frame:function(S,t,P,l){
   var specs=[
    {n:'sin x',f:Math.sin,z:-1.55,c:'accent'},
@@ -71,7 +71,8 @@ D3.trigSixFunctions3D={
    S.line([-2.4,0,q.z],[2.4,0,q.z],'muted',.7);
    S.text([-2.35,1.72,q.z],q.n,q.c,10,'left',true);
   });
-  S.hud(.5,.94,l==='hi'?'हर तल पर अलग फलन है; लाल तल में अनंतस्पर्शी के पास वक्र रोका गया है।':'Each plane is one function; curves break at undefined values near asymptotes.','accent',10,'center',true);
+  var phase=(P&&P.phase!==undefined?P.phase:45)*Math.PI/180,probeX=-2.4+phase/(2*Math.PI)*4.8;specs.forEach(function(q){var probeY=q.f(phase);if(isFinite(probeY)&&Math.abs(probeY)<=1.55)S.ball([probeX,probeY,q.z],.075,q.c);});
+  S.hud(.5,.94,l==='hi'?'हर तल पर अलग फलन है; स्लाइडर कोण बदलने पर उसी x पर बिंदु दिखता है।':'Each plane is one function; move the angle slider to compare all six values at the same x.','accent',10,'center',true);
  }
 };
 D3.trigEquationSolutions3D={
