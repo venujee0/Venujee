@@ -80,12 +80,12 @@ D3.trigEquationSolutions3D={
  h:.9,view:{yaw:-.55,pitch:.38,zoom:1.08},
  params:[{k:'level',en:'Target value',hi:'लक्षित मान',min:-1,max:1,step:.1,val:.5,unit:''}],
  frame:function(S,t,P,l){
-  var level=P&&P.level!==undefined?P.level:.5,curve=[],roots=[Math.asin(level),Math.PI-Math.asin(level)];
+  var level=P&&P.level!==undefined?P.level:.5,curve=[],a0=Math.asin(level),roots=[(a0+2*Math.PI)%(2*Math.PI),(Math.PI-a0+2*Math.PI)%(2*Math.PI)];
   S.line([-2.5,0,0],[2.5,0,0],'ink',1.5);S.line([0,-1.35,0],[0,1.35,0],'muted',1.2);
   for(var i=0;i<=240;i++){var x=2*Math.PI*i/240;curve.push([-2.4+x/(2*Math.PI)*4.8,Math.sin(x),0]);}
   S.path(curve,'accent',2.8,false,false);
   S.line([-2.4,level,.08],[2.4,level,.08],'gold',1.8,true);
-  roots.forEach(function(x){if(x>=0&&x<=Math.PI){var p=[-2.4+x/(2*Math.PI)*4.8,level,.12];S.ball(p,.085,'bad');S.text([p[0],p[1]+.18,.12],(x/Math.PI).toFixed(3)+'π','ink',9,'center',true);}});
+  roots.forEach(function(x){if(x>=0&&x<2*Math.PI){var p=[-2.4+x/(2*Math.PI)*4.8,level,.12];S.ball(p,.085,'bad');S.text([p[0],p[1]+.18,.12],(x/Math.PI).toFixed(3)+'π','ink',9,'center',true);}});
   S.text([-2.35,1.2,0],'y = sin x','accent',11,'left',true);
   S.hud(.5,.94,l==='hi'?'क्षैतिज रेखा और साइन वक्र के प्रतिच्छेद ही हल हैं।':'The intersections of the horizontal level and sine curve are the solutions.','accent',10,'center',true);
  }
