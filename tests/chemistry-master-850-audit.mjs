@@ -60,8 +60,8 @@ chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
     w.VENU_D3[section.d3].frame(scene, 0.75, {}, "hi");
     distinct3D.add(JSON.stringify(operations));
   }
-  assert.ok(distinct2D.size >= 4, "chapter " + chapter.ord + " must use multiple distinct 2D diagram geometries");
-  assert.ok(distinct3D.size >= 4, "chapter " + chapter.ord + " must use multiple distinct 3D scene geometries");
+  assert.equal(distinct2D.size, chapter.sections.length, "chapter " + chapter.ord + " must give every topic its own distinct 2D geometry");
+  assert.equal(distinct3D.size, chapter.sections.length, "chapter " + chapter.ord + " must give every topic its own distinct 3D geometry");
   shapesByChapter.push({chapter:chapter.ord,distinct2D:distinct2D.size,distinct3D:distinct3D.size});
 });
 assert.equal(total, 850);
@@ -75,4 +75,4 @@ const manifest = JSON.parse(match[1].replace(/,\s*\]/g, "]"));
 const chemistry = manifest.filter((p) => p.includes("/chemistry/"));
 assert.equal(chemistry.length, 10, "only the new engine and nine chapter files may be active");
 assert.ok(chemistry.every((p) => p.includes("/chemistry/master-850/")), "legacy Chemistry topic packs are still active");
-console.log("Chemistry master audit passed: 850 unique bilingual topics, 850 unique 2D keys, 850 unique 3D keys, multiple distinct 2D/3D geometries per chapter, exact counts, formulas and examples. " + JSON.stringify(shapesByChapter));
+console.log("Chemistry master audit passed: 850 unique bilingual topics, 850 unique 2D keys, 850 unique 3D keys, one distinct 2D/3D geometry per topic, exact counts, formulas and examples. " + JSON.stringify(shapesByChapter));
