@@ -148,6 +148,10 @@ function svgFor(def,t,index,lang){
  else if(def.n===7){circ(165,170,52,'#fecaca','Ox');circ(515,170,52,'#bfdbfe','Red');line(220,170,460,170,'#16a34a');s+='<text x="340" y="145" text-anchor="middle" fill="#172033">e⁻ →</text><text x="340" y="300" text-anchor="middle" fill="#172033">'+(hi?'ऑक्सीकरण एवं अपचयन अर्ध-अभिक्रियाएँ':'oxidation and reduction half-reactions')+'</text>';}
  else if(def.n===8){circ(340,170,28,'#fde68a','C');var pts=[[340,80],[245,225],[435,225],[340,265]];pts.forEach(function(p,i){line(340,170,p[0],p[1],'#334155');circ(p[0],p[1],20,['#bfdbfe','#bbf7d0','#fecaca','#fde68a'][i],['R','H','X','Y'][i]);});s+='<text x="340" y="320" text-anchor="middle" fill="#172033">'+(hi?'कार्बन कंकाल एवं इलेक्ट्रॉन प्रवाह':'carbon skeleton and electron flow')+'</text>';}
  else{for(var i=0;i<5;i++){var x=150+i*95;circ(x,165,22,'#bfdbfe','C');if(i<4)line(x+22,165,x+73,165,'#334155');}s+='<text x="340" y="300" text-anchor="middle" fill="#172033">'+(hi?'कार्बन शृंखला, बहुबंध एवं अभिक्रिया स्थल':'carbon chain, multiple bond and reaction site')+'</text>';}
+ var visualVariant=index%4;
+ if(visualVariant===1){s+='<g><circle cx="560" cy="78" r="13" fill="#bfdbfe" stroke="#1d4ed8"/><circle cx="610" cy="78" r="13" fill="#bbf7d0" stroke="#15803d"/><path d="M575 78H595M588 71L595 78L588 85" stroke="#334155" stroke-width="3" fill="none"/></g>';}
+ else if(visualVariant===2){s+='<g><path d="M525 92L555 60L585 92L615 60" stroke="#7c3aed" stroke-width="3" fill="none"/><circle cx="525" cy="92" r="5" fill="#7c3aed"/><circle cx="615" cy="60" r="5" fill="#7c3aed"/></g>';}
+ else if(visualVariant===3){s+='<g><rect x="530" y="58" width="32" height="32" rx="4" fill="#fde68a" stroke="#a16207"/><rect x="570" y="58" width="32" height="32" rx="4" fill="#fecaca" stroke="#b91c1c"/><rect x="610" y="58" width="32" height="32" rx="4" fill="#bbf7d0" stroke="#15803d"/></g>';}
  s+='<text x="340" y="345" text-anchor="middle" font-size="12" fill="#475569">'+esc(base)+'</text></svg>';
  return s;
 }
@@ -160,6 +164,11 @@ function frameFor(def,t,index){
   else if(def.n===5){S.path([[-1.2,-.8,0],[1.2,-.8,0],[1.2,.8,0],[-1.2,.8,0],[-1.2,-.8,0]],'muted',2,false,false);S.path([[-1.2,.45,0],[1.2,.45,0]],'bad',3,false,false);for(var i=0;i<8;i++)S.ball([-.85+(i%4)*.55,-.5+Math.floor(i/4)*.55,.1*Math.sin(time+i)],.08,'chem');S.arrow([0,.9,0],[0,1.35,0],'gold',2);}
   else if(def.n===6){S.ball([-1,0,0],.23,'accent');S.ball([1,0,0],.23,'chem');S.arrow([-.65,.25,0],[.65,.25,0],'gold',2);S.arrow([.65,-.25,0],[-.65,-.25,0],'muted',2);for(var i=0;i<5;i++)S.ball([-.8+i*.4,.65,.1*Math.sin(time+i)],.07,'gold');}
   else{S.ball([-1,0,0],.28,'bad');S.ball([1,0,0],.28,'chem');S.arrow([-.55,.25,0],[.55,.25,0],'gold',3);S.text([0,.55,0],'e⁻','gold',12,'center',true);}
+  var modelVariant=index%4;
+  if(modelVariant===0){S.ring([0,-.25,0],.48,'xy','gold',1.5);S.ball([0,-.25,.5],.09,'gold');}
+  else if(modelVariant===1){S.arrow([-.45,.15,.2],[.45,.15,.2],'bad',2.2);S.ball([.45,.15,.2],.11,'bad');}
+  else if(modelVariant===2){S.path([[-.55,-.15,.25],[0,.35,.25],[.55,-.15,.25]],'gold',2,false,false);S.ball([0,.35,.25],.1,'gold');}
+  else{S.ball([-.35,.2,.25],.11,'accent');S.ball([.35,.2,-.25],.11,'chem');S.path([[-.35,.2,.25],[.35,.2,-.25]],'muted',2,false,false);}
   S.hud(.5,.92,lang==='hi'?t.hi:t.en,'accent',10,'center',true);
  };
 }
