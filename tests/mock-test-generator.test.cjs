@@ -2,6 +2,8 @@
 const assert=require('node:assert/strict');
 const generator=require('../src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/test-generator.js');
 const realEasy=require('../src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/easy.js');
+const realMedium=require('../src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/medium.js');
+const realHard=require('../src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/hard.js');
 const realKeys=require('../src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/answer-keys.js');
 function q(id,difficulty){return{id,difficulty,question:{en:'Question '+id,hi:'प्रश्न '+id},options:[0,1,2,3].map(n=>({en:'Option '+n,hi:'विकल्प '+n}))};}
 const bank={easy:[],medium:[],hard:[]},keys={};
@@ -13,7 +15,8 @@ assert.throws(()=>generator.generateTest({easy:[],medium:[],hard:[]},{},()=>0.5)
 assert.throws(()=>generator.validate({easy:[q('dup','easy')],medium:[q('dup','medium')],hard:[]},{dup:{correctOption:0,explanation:{en:'x',hi:'य'}}}),/duplicate question id/);
 const broken=q('bad','easy');broken.options[2].hi='';
 assert.throws(()=>generator.validate({easy:[broken],medium:[],hard:[]},{bad:{correctOption:0,explanation:{en:'x',hi:'य'}}}),/missing a translation/);
-assert.equal(generator.validate({easy:realEasy,medium:[],hard:[]},realKeys).length,20);
-const realTest=generator.generateTest({easy:realEasy,medium:[],hard:[]},realKeys,()=>0.37);
+const realBank={easy:realEasy,medium:realMedium,hard:realHard};
+assert.equal(generator.validate(realBank,realKeys).length,499);
+const realTest=generator.generateTest(realBank,realKeys,()=>0.37);
 assert.equal(realTest.length,20);assert.equal(new Set(realTest.map(x=>x.id)).size,20);
 console.log('Mock test generator tests passed.');
