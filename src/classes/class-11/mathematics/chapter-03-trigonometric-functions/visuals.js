@@ -410,6 +410,9 @@ DG.math3_standard_values=function(lang){
 
 /* Restore matched 3D companions after legacy cleanup blocks removed all d3 bindings. */
 (function(){
+'use strict';
+var B=function(en,hi){return {en:en,hi:hi}};
+(function(){
  var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});
  if(!c)return;
  (c.sections||[]).forEach(function(s){
@@ -428,4 +431,6 @@ DG.math3_standard_values=function(lang){
    s.cap3=B('Adjust a and b and observe the resultant curve and its exact maximum and minimum ±√(a²+b²).','a और b बदलकर परिणामी वक्र तथा उसके सटीक अधिकतम और न्यूनतम ±√(a²+b²) देखें।');
   }
  });
+})();
+
 })();
