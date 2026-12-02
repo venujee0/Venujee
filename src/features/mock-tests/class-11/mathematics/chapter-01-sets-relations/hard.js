@@ -4372,5 +4372,275 @@
         "hi": "2¹²"
       }
     ]
+  },
+  {
+    "id": "Q301",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "By Sperner's theorem, the largest antichain in the power set of a 10-element set has how many members?",
+      "hi": "स्पर्नर प्रमेय के अनुसार 10 अवयवों वाले समुच्चय के घात समुच्चय में अधिकतम एंटिचेन में कितने सदस्य होंगे?"
+    },
+    "options": [
+      {
+        "en": "252",
+        "hi": "252"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "210",
+        "hi": "210"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q302",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "How many partitions of a 6-element set have every block of size at least 2?",
+      "hi": "6 अवयवों वाले समुच्चय के ऐसे कितने विभाजन हैं जिनके प्रत्येक खंड में कम-से-कम 2 अवयव हों?"
+    },
+    "options": [
+      {
+        "en": "41",
+        "hi": "41"
+      },
+      {
+        "en": "31",
+        "hi": "31"
+      },
+      {
+        "en": "52",
+        "hi": "52"
+      },
+      {
+        "en": "67",
+        "hi": "67"
+      }
+    ]
+  },
+  {
+    "id": "Q303",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "How many 3-element subsets of {1,...,30} have both sum and product divisible by 3?",
+      "hi": "{1,...,30} के कितने 3-अवयवी उपसमुच्चयों का योग और गुणनफल दोनों 3 से विभाज्य हैं?"
+    },
+    "options": [
+      {
+        "en": "1120",
+        "hi": "1120"
+      },
+      {
+        "en": "1170",
+        "hi": "1170"
+      },
+      {
+        "en": "1080",
+        "hi": "1080"
+      },
+      {
+        "en": "1240",
+        "hi": "1240"
+      }
+    ]
+  },
+  {
+    "id": "Q304",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "On P(ℝ), define A~B iff A△B is countable. What is the cardinality of P(ℝ)/~?",
+      "hi": "P(ℝ) पर A~B तभी परिभाषित है जब A△B गणनीय हो। P(ℝ)/~ की गणन-शक्ति क्या है?"
+    },
+    "options": [
+      {
+        "en": "2ᶜ",
+        "hi": "2ᶜ"
+      },
+      {
+        "en": "c",
+        "hi": "c"
+      },
+      {
+        "en": "ℵ₀",
+        "hi": "ℵ₀"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      }
+    ]
+  },
+  {
+    "id": "Q305",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "How many strict total orders can be defined on a labelled set of 5 elements?",
+      "hi": "5 नामित अवयवों वाले समुच्चय पर कितने सख्त पूर्ण क्रम परिभाषित किए जा सकते हैं?"
+    },
+    "options": [
+      {
+        "en": "120",
+        "hi": "120"
+      },
+      {
+        "en": "60",
+        "hi": "60"
+      },
+      {
+        "en": "25",
+        "hi": "25"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q306",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "How many subsets of {1,2,...,8} contain no two consecutive integers?",
+      "hi": "{1,2,...,8} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं होते?"
+    },
+    "options": [
+      {
+        "en": "55",
+        "hi": "55"
+      },
+      {
+        "en": "34",
+        "hi": "34"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "21",
+        "hi": "21"
+      }
+    ]
+  },
+  {
+    "id": "Q307",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "How many equivalence relations are there on a 7-element labelled set?",
+      "hi": "7 अवयवों वाले नामित समुच्चय पर कितने तुल्यता संबंध होते हैं?"
+    },
+    "options": [
+      {
+        "en": "877",
+        "hi": "877"
+      },
+      {
+        "en": "4140",
+        "hi": "4140"
+      },
+      {
+        "en": "203",
+        "hi": "203"
+      },
+      {
+        "en": "1440",
+        "hi": "1440"
+      }
+    ]
+  },
+  {
+    "id": "Q308",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "How many fixed-point-free involutions exist on a 12-element set?",
+      "hi": "12 अवयवों वाले समुच्चय पर कितने ऐसे इन्वोल्यूशन हैं जिनमें कोई स्थिर बिंदु नहीं है?"
+    },
+    "options": [
+      {
+        "en": "10395",
+        "hi": "10395"
+      },
+      {
+        "en": "135135",
+        "hi": "135135"
+      },
+      {
+        "en": "945",
+        "hi": "945"
+      },
+      {
+        "en": "4620",
+        "hi": "4620"
+      }
+    ]
+  },
+  {
+    "id": "Q309",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "How many 4-element subsets of {1,...,9} have a product that is a perfect square?",
+      "hi": "{1,...,9} के कितने 4-अवयवी उपसमुच्चयों का गुणनफल पूर्ण वर्ग है?"
+    },
+    "options": [
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      },
+      {
+        "en": "18",
+        "hi": "18"
+      },
+      {
+        "en": "22",
+        "hi": "22"
+      }
+    ]
+  },
+  {
+    "id": "Q310",
+    "difficulty": "hard",
+    "source": "PDF Part 4 (corrected)",
+    "question": {
+      "en": "For integers, define (a,b)~(c,d) iff a²+b²≡c²+d² (mod 5). How many equivalence classes are there?",
+      "hi": "पूर्णांकों के युग्मों पर (a,b)~(c,d) तभी है जब a²+b²≡c²+d² (mod 5)। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      }
+    ]
   }
 ];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
