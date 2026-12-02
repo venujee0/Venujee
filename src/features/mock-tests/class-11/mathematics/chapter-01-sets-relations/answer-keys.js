@@ -1085,4 +1085,60 @@
       "hi": "A×A में 16 क्रमित युग्म हैं। दिया गया युग्म शामिल होना अनिवार्य है, जबकि शेष 15 युग्म स्वतंत्र रूप से शामिल या बाहर हो सकते हैं। संख्या=2¹⁵।"
     }
   }
+,
+  "Q147": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The union is the disjoint union of the symmetric difference and intersection. Thus 50=30+n(A∩B), giving 20.",
+      "hi": "संघ, सममित अंतर और प्रतिच्छेद का असंयुक्त संघ है। अतः 50=30+n(A∩B), इसलिए उत्तर 20 है।"
+    }
+  }
+,
+  "Q148": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For positive natural y, x=12−3y must also be positive. y=1,2,3 gives x=9,6,3. Therefore the domain is {3,6,9}.",
+      "hi": "धनात्मक प्राकृतिक y के लिए x=12−3y भी धनात्मक होना चाहिए। y=1,2,3 पर x=9,6,3 मिलता है। इसलिए प्रांत {3,6,9} है।"
+    }
+  }
+,
+  "Q149": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each product has 9 pairs. Their intersection is (A∩B)×(A∩B)={(3,3)}, with one pair. Hence the difference has 9−1=8 pairs.",
+      "hi": "प्रत्येक गुणनफल में 9 युग्म हैं। उनका प्रतिच्छेद (A∩B)×(A∩B)={(3,3)} है, जिसमें 1 युग्म है। अतः अंतर में 9−1=8 युग्म हैं।"
+    }
+  }
+,
+  "Q150": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "Choose 2 of the 3 even numbers in C(3,2)=3 ways. Any of the 3 odd numbers may be independently included or excluded, giving 2³=8 choices. Total=3×8=24.",
+      "hi": "3 सम संख्याओं में से 2 चुनने के C(3,2)=3 तरीके हैं। 3 विषम संख्याओं में से प्रत्येक को स्वतंत्र रूप से शामिल या बाहर कर सकते हैं, इसलिए 2³=8 तरीके हैं। कुल=3×8=24।"
+    }
+  }
+,
+  "Q151": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For any point on the unit circle, b ranges from −1 to 1 inclusive. Every value in this interval occurs, so the range is [−1,1].",
+      "hi": "इकाई वृत्त पर किसी भी बिंदु के लिए b का मान −1 से 1 तक, दोनों सिरों सहित, होता है। इस अंतराल का प्रत्येक मान संभव है, इसलिए परिसर [−1,1] है।"
+    }
+  }
+,
+  "Q152": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B contains mn ordered pairs, so there are 2^(mn) subsets (relations). Excluding the empty relation gives 2^(mn)−1.",
+      "hi": "A×B में mn क्रमित युग्म हैं, इसलिए इसके 2^(mn) उपसमुच्चय (संबंध) हैं। रिक्त संबंध हटाने पर 2^(mn)−1 बचते हैं।"
+    }
+  }
+,
+  "Q153": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion–exclusion, n(A∪B∪C)=65+45+40−25−15−20+10=100. Therefore none=100−100=0.",
+      "hi": "समावेशन–बहिष्करण से n(A∪B∪C)=65+45+40−25−15−20+10=100। इसलिए कोई भी न पढ़ने वाले=100−100=0।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
