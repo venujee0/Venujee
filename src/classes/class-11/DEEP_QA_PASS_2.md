@@ -6,6 +6,7 @@
 - In scope: Class XI Mathematics and Class XI Physics only.
 - Explicitly excluded: Chemistry, Class XII and Mock Test.
 - No changes have been merged to `main`.
+- No Physics source file has been changed so far: the existing chapter-level Physics checks passed in the earlier full workflow, so fixes are being made only if a Physics audit identifies a reproducible defect.
 
 ## Source inventory
 - Mathematics: 14 chapter areas, 239 topic JavaScript modules registered in the active loader.
