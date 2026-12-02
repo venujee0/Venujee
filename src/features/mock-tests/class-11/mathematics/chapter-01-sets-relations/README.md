@@ -16,7 +16,7 @@
 ## Progress
 - 35 Easy questions (Q001–Q035) and 5 Medium questions (Q036–Q040) have been transcribed into Hindi and English with four translated options and worked explanations (40 total).
 - The Part 1 PDF answer key omits Q1–Q9. Q11's printed key says option (a), but the relation as printed is reflexive, symmetric and transitive; the bank records the mathematically correct option (b) and flags the source-key discrepancy.
-- Medium bank contains Q036–Q047 and Q049–Q060; Q048 is held for source-notation verification. Hard bank and remaining source questions are pending. Q044's printed answer assumes all 50 people speak at least one of the two languages; otherwise the data are insufficient.
+- Medium bank contains Q036–Q047 and Q049–Q070; Q048 is held for source-notation verification. Hard bank and remaining source questions are pending. Q044's printed answer assumes all 50 people speak at least one of the two languages; otherwise the data are insufficient.
 - This is a work-in-progress branch, not live content. Do not describe the intended 500-question bank as complete.
 
 ## Source audit
