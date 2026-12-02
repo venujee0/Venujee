@@ -12,7 +12,7 @@
 
 **Total: 850 topics.**
 
-The active teaching material is the replacement set in `master-850/`. The sequential Class XI loader loads its shared engine, the periodic-table data module and the nine chapter modules; the former Chemistry packs are not part of the active notes load.
+The active teaching material is the replacement set in `master-850/`. The sequential Class XI loader loads its shared engine, the periodic-table data module and the nine chapter modules; the former Chemistry packs are archived under `legacy/class-11-chemistry/` and are not part of the active notes load.
 
 Each topic is bilingual (Hindi and English). Diagrams, interactive 3D models, and real laboratory photographs are assigned selectively according to the concept; no diagram is forced onto a topic that does not need one. Every 3D scene has a related 2D companion. The chapter note pages also include formula sheets, worked examples, revision points, and Board/JEE Main/JEE Advanced/Olympiad guidance.
 

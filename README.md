@@ -21,11 +21,9 @@ src/
       content-extensions.js  chapter metadata/extension wiring
       chemistry/
         master-850/
-          engine.js            bilingual topic and visual policy engine
-          periodic-table-data.js  all 118 element reference records
-          chapter-01.js ... chapter-09.js  active chapter topic sets
-        master-850/              active 850-topic Chemistry content
-        legacy/class-11-chemistry/  archived pre-master Chemistry packs
+          engine.js
+          periodic-table-data.js
+          chapter-01.js ... chapter-09.js
       physics/
         chapter-01-units-dimensions/ (same layout)
       mathematics/
