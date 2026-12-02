@@ -48,12 +48,12 @@ try {
     });
     if (!watermark.content.includes("VenuJEE") || watermark.opacity > 0.08 || watermark.pointerEvents !== "none") throw new Error("Question watermark is missing, too dark, or blocks interaction: "+JSON.stringify(watermark));
     const englishQuestion = await page.locator("#app .vj-question-card h2").first().innerText();
-    const englishOption = await page.locator("#app .vj-option span").first().innerText();
+    const englishOptions = await page.locator("#app .vj-option span").allInnerTexts();
     await page.locator('[data-lang="hi"]').click();
     await page.waitForFunction(() => document.documentElement.lang === "hi");
     const hindiQuestion = await page.locator("#app .vj-question-card h2").first().innerText();
-    const hindiOption = await page.locator("#app .vj-option span").first().innerText();
-    if (englishQuestion === hindiQuestion || englishOption === hindiOption) throw new Error("Question and option did not switch fully between English and Hindi");
+    const hindiOptions = await page.locator("#app .vj-option span").allInnerTexts();
+    if (englishQuestion === hindiQuestion || !englishOptions.some((value,i) => value !== hindiOptions[i])) throw new Error("Question and translated options did not switch between English and Hindi");
     await page.locator('[data-lang="en"]').click();
     await page.waitForFunction(() => document.documentElement.lang === "en");
     await page.locator('#app input[data-vj-answer]').first().check();
