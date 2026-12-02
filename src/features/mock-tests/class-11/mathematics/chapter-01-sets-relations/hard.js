@@ -654,4 +654,264 @@
       "hi": "केवल संक्रामक"
     }
   ]
+},{
+  "id": "Q171",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let S={1,2,3,4,5,6,7,8}. The number of subsets A of S containing no two consecutive integers and containing 1 is:",
+    "hi": "मान लें S={1,2,3,4,5,6,7,8}। ऐसे उपसमुच्चय A की संख्या कितनी है जिनमें कोई दो क्रमागत पूर्णांक न हों और 1 शामिल हो?"
+  },
+  "options": [
+    {
+      "en": "21",
+      "hi": "21"
+    },
+    {
+      "en": "34",
+      "hi": "34"
+    },
+    {
+      "en": "13",
+      "hi": "13"
+    },
+    {
+      "en": "55",
+      "hi": "55"
+    }
+  ]
+},{
+  "id": "Q172",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,3,4,5}. The number of ordered pairs of subsets (X,Y) such that X∩Y={1,2} is:",
+    "hi": "मान लें A={1,2,3,4,5}। ऐसे उपसमुच्चयों के क्रमित युग्म (X,Y) की संख्या कितनी है जिनके लिए X∩Y={1,2} है?"
+  },
+  "options": [
+    {
+      "en": "3³=27",
+      "hi": "3³=27"
+    },
+    {
+      "en": "3⁵=243",
+      "hi": "3⁵=243"
+    },
+    {
+      "en": "2⁵=32",
+      "hi": "2⁵=32"
+    },
+    {
+      "en": "4³=64",
+      "hi": "4³=64"
+    }
+  ]
+},{
+  "id": "Q173",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On P(ℕ), define A R B if and only if A⊆B or B⊆A. Then R is:",
+    "hi": "P(ℕ) पर A R B तभी है जब A⊆B या B⊆A। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive and symmetric but not transitive",
+      "hi": "स्वतुल्य और सममित, लेकिन संक्रामक नहीं"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q174",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,3,4}. The number of antisymmetric relations on A that are also reflexive is:",
+    "hi": "मान लें A={1,2,3,4}। A पर ऐसे प्रतिसममित संबंधों की संख्या कितनी है जो स्वतुल्य भी हों?"
+  },
+  "options": [
+    {
+      "en": "3⁶=729",
+      "hi": "3⁶=729"
+    },
+    {
+      "en": "2⁴×3⁶",
+      "hi": "2⁴×3⁶"
+    },
+    {
+      "en": "2⁶",
+      "hi": "2⁶"
+    },
+    {
+      "en": "3¹²",
+      "hi": "3¹²"
+    }
+  ]
+},{
+  "id": "Q175",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The total number of equivalence relations on a set of 5 elements (the fifth Bell number B₅) is:",
+    "hi": "5 अवयवों वाले समुच्चय पर तुल्यता संबंधों की कुल संख्या (पाँचवीं बेल संख्या B₅) कितनी है?"
+  },
+  "options": [
+    {
+      "en": "52",
+      "hi": "52"
+    },
+    {
+      "en": "15",
+      "hi": "15"
+    },
+    {
+      "en": "64",
+      "hi": "64"
+    },
+    {
+      "en": "125",
+      "hi": "125"
+    }
+  ]
+},{
+  "id": "Q176",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,...,n}. The number of ordered pairs of subsets (X,Y) such that X⊂Y (strict subset) is:",
+    "hi": "मान लें A={1,2,...,n}। ऐसे उपसमुच्चयों के क्रमित युग्म (X,Y) की संख्या कितनी है जिनमें X, Y का उचित उपसमुच्चय है?"
+  },
+  "options": [
+    {
+      "en": "3ⁿ−2ⁿ",
+      "hi": "3ⁿ−2ⁿ"
+    },
+    {
+      "en": "3ⁿ",
+      "hi": "3ⁿ"
+    },
+    {
+      "en": "4ⁿ−3ⁿ",
+      "hi": "4ⁿ−3ⁿ"
+    },
+    {
+      "en": "2²ⁿ−2ⁿ",
+      "hi": "2²ⁿ−2ⁿ"
+    }
+  ]
+},{
+  "id": "Q177",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℝ², define (x₁,y₁) R (x₂,y₂) if and only if x₁²+y₁²≤x₂²+y₂². Then R is:",
+    "hi": "ℝ² पर (x₁,y₁) R (x₂,y₂) तभी है जब x₁²+y₁²≤x₂²+y₂²। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "A preorder (reflexive and transitive) but not symmetric",
+      "hi": "पूर्व-क्रम (स्वतुल्य और संक्रामक), लेकिन सममित नहीं"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Symmetric",
+      "hi": "सममित"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q178",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let S={1,2,...,12}. The number of 4-element subsets of S containing no consecutive elements is:",
+    "hi": "मान लें S={1,2,...,12}। ऐसे 4-अवयवी उपसमुच्चयों की संख्या कितनी है जिनमें कोई दो क्रमागत अवयव नहीं हैं?"
+  },
+  "options": [
+    {
+      "en": "126",
+      "hi": "126"
+    },
+    {
+      "en": "495",
+      "hi": "495"
+    },
+    {
+      "en": "210",
+      "hi": "210"
+    },
+    {
+      "en": "70",
+      "hi": "70"
+    }
+  ]
+},{
+  "id": "Q179",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If AΔB=AΔC for three sets A,B,C, then:",
+    "hi": "यदि तीन समुच्चयों A,B,C के लिए AΔB=AΔC है, तो:"
+  },
+  "options": [
+    {
+      "en": "B=C",
+      "hi": "B=C"
+    },
+    {
+      "en": "A=B",
+      "hi": "A=B"
+    },
+    {
+      "en": "A=C",
+      "hi": "A=C"
+    },
+    {
+      "en": "B∩C=∅",
+      "hi": "B∩C=∅"
+    }
+  ]
+},{
+  "id": "Q180",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let R₁ and R₂ be relations on A. Which statement is always true?",
+    "hi": "मान लें R₁ और R₂, A पर संबंध हैं। कौन-सा कथन हमेशा सत्य है?"
+  },
+  "options": [
+    {
+      "en": "If R₁ and R₂ are transitive, then R₁∩R₂ is transitive",
+      "hi": "यदि R₁ और R₂ संक्रामक हैं, तो R₁∩R₂ संक्रामक है"
+    },
+    {
+      "en": "If R₁ and R₂ are transitive, then R₁∪R₂ is transitive",
+      "hi": "यदि R₁ और R₂ संक्रामक हैं, तो R₁∪R₂ संक्रामक है"
+    },
+    {
+      "en": "If R₁ is transitive, then R₁⁻¹ is not transitive",
+      "hi": "यदि R₁ संक्रामक है, तो R₁⁻¹ संक्रामक नहीं है"
+    },
+    {
+      "en": "R₁\\R₂ is always transitive",
+      "hi": "R₁\\R₂ हमेशा संक्रामक है"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
