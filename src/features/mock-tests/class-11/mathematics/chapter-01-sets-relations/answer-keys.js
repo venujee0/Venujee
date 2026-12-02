@@ -804,4 +804,84 @@
       "hi": "असंयुक्त समुच्चयों में कोई साझा अवयव नहीं होता, इसलिए A\\B निकालते समय A का कोई अवयव नहीं हटता। अतः A\\B=A।"
     }
   }
+,
+  "Q111": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Reflexivity requires (1,1),(2,2) and (3,3). None is currently present, so 3 pairs must be added.",
+      "hi": "स्वतुल्यता के लिए (1,1),(2,2) और (3,3) आवश्यक हैं। इनमें से कोई भी अभी मौजूद नहीं है, इसलिए 3 युग्म जोड़ने होंगे।"
+    }
+  }
+,
+  "Q112": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×A has 3×3=9 ordered pairs. Its number of subsets is 2⁹=512.",
+      "hi": "A×A में 3×3=9 क्रमित युग्म हैं। इसके उपसमुच्चयों की संख्या 2⁹=512 है।"
+    }
+  }
+,
+  "Q113": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Use n(A∪B)=n(A)+n(B)−n(A∩B). Thus 20=10+n(B)−4, so n(B)=14.",
+      "hi": "सूत्र n(A∪B)=n(A)+n(B)−n(A∩B) लगाएँ। 20=10+n(B)−4, इसलिए n(B)=14।"
+    }
+  }
+,
+  "Q114": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The endpoint −3 is included (square bracket), while 5 is excluded (round bracket). Hence [−3,5).",
+      "hi": "−3 शामिल है, इसलिए वर्ग कोष्ठक लगेगा; 5 शामिल नहीं है, इसलिए गोल कोष्ठक लगेगा। अतः [−3,5)।"
+    }
+  }
+,
+  "Q115": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The power set contains every subset: the empty set, the two singleton subsets, and A itself.",
+      "hi": "घात समुच्चय में सभी उपसमुच्चय होते हैं: रिक्त समुच्चय, दो एक-अवयवी उपसमुच्चय और स्वयं A।"
+    }
+  }
+,
+  "Q116": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The inverse relation is obtained by reversing the coordinates in every ordered pair.",
+      "hi": "प्रतिलोम संबंध पाने के लिए प्रत्येक क्रमित युग्म के दोनों निर्देशांकों का स्थान बदल देते हैं।"
+    }
+  }
+,
+  "Q117": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If the union adds no elements beyond A, every element of B must already belong to A. Hence B⊆A.",
+      "hi": "यदि संघ में A से अतिरिक्त कोई अवयव नहीं आता, तो B का प्रत्येक अवयव पहले से A में होगा। अतः B⊆A।"
+    }
+  }
+,
+  "Q118": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The condition is simply a=b. Equality is reflexive, symmetric and transitive, so R is an equivalence relation.",
+      "hi": "यह शर्त केवल a=b है। समानता स्वतुल्य, सममित और संक्रामक होती है, इसलिए R तुल्यता संबंध है।"
+    }
+  }
+,
+  "Q119": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 4×2=8 ordered pairs. Every relation is a subset, so there are 2⁸=256 relations.",
+      "hi": "A×B में 4×2=8 क्रमित युग्म हैं। प्रत्येक संबंध इसका उपसमुच्चय है, इसलिए संबंधों की संख्या 2⁸=256 है।"
+    }
+  }
+,
+  "Q120": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For real x, x² is non-negative, so x²+4 cannot equal zero. There are no real solutions; the set is empty.",
+      "hi": "वास्तविक x के लिए x² ऋणात्मक नहीं हो सकता, इसलिए x²+4 शून्य नहीं हो सकता। कोई वास्तविक हल नहीं है; समुच्चय रिक्त है।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
