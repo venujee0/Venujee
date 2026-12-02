@@ -264,4 +264,160 @@
       "hi": "हमेशा संक्रामक"
     }
   ]
+},{
+  "id": "Q082",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A={1,2,3,...,100}. The number of subsets B of A such that the product of elements in B is even is:",
+    "hi": "मान लें A={1,2,3,...,100}। ऐसे उपसमुच्चय B की संख्या कितनी है जिनके अवयवों का गुणनफल सम है?"
+  },
+  "options": [
+    {
+      "en": "2¹⁰⁰−2⁵⁰",
+      "hi": "2¹⁰⁰−2⁵⁰"
+    },
+    {
+      "en": "2⁵⁰",
+      "hi": "2⁵⁰"
+    },
+    {
+      "en": "2¹⁰⁰−1",
+      "hi": "2¹⁰⁰−1"
+    },
+    {
+      "en": "2⁵⁰−1",
+      "hi": "2⁵⁰−1"
+    }
+  ]
+},{
+  "id": "Q084",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A={1,2,3,4,5}. The number of functions f:A→A such that f(f(x))=x for all x∈A is:",
+    "hi": "मान लें A={1,2,3,4,5}। ऐसे फलनों f:A→A की संख्या कितनी है जिनके लिए प्रत्येक x पर f(f(x))=x है?"
+  },
+  "options": [
+    {
+      "en": "26",
+      "hi": "26"
+    },
+    {
+      "en": "25",
+      "hi": "25"
+    },
+    {
+      "en": "30",
+      "hi": "30"
+    },
+    {
+      "en": "120",
+      "hi": "120"
+    }
+  ]
+},{
+  "id": "Q086",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "For any two sets A and B, P(A)∩P(B) is equal to:",
+    "hi": "किन्हीं दो समुच्चयों A और B के लिए P(A)∩P(B) किसके बराबर है?"
+  },
+  "options": [
+    {
+      "en": "P(A∩B)",
+      "hi": "P(A∩B)"
+    },
+    {
+      "en": "P(A∪B)",
+      "hi": "P(A∪B)"
+    },
+    {
+      "en": "P(A\\B)",
+      "hi": "P(A\\B)"
+    },
+    {
+      "en": "P(A)∪P(B)",
+      "hi": "P(A)∪P(B)"
+    }
+  ]
+},{
+  "id": "Q087",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "For any two sets A and B, P(A)∪P(B) is a subset of:",
+    "hi": "किन्हीं दो समुच्चयों A और B के लिए P(A)∪P(B), किसका उपसमुच्चय है?"
+  },
+  "options": [
+    {
+      "en": "P(A∪B)",
+      "hi": "P(A∪B)"
+    },
+    {
+      "en": "P(A∩B)",
+      "hi": "P(A∩B)"
+    },
+    {
+      "en": "P(A\\B)",
+      "hi": "P(A\\B)"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    }
+  ]
+},{
+  "id": "Q089",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let R={(x,y):x,y∈ℤ and x²+3y²≤8}. The number of ordered pairs in R is:",
+    "hi": "मान लें R={(x,y):x,y∈ℤ और x²+3y²≤8}। R में क्रमित युग्मों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "15",
+      "hi": "15"
+    },
+    {
+      "en": "21",
+      "hi": "21"
+    },
+    {
+      "en": "19",
+      "hi": "19"
+    },
+    {
+      "en": "17",
+      "hi": "17"
+    }
+  ]
+},{
+  "id": "Q090",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A={1,2,3,4,5,6}. The number of subsets of A containing 2 or 3 elements with no two consecutive elements is:",
+    "hi": "मान लें A={1,2,3,4,5,6}। ऐसे उपसमुच्चयों की संख्या कितनी है जिनमें 2 या 3 अवयव हों और कोई दो अवयव क्रमागत न हों?"
+  },
+  "options": [
+    {
+      "en": "10",
+      "hi": "10"
+    },
+    {
+      "en": "14",
+      "hi": "14"
+    },
+    {
+      "en": "11",
+      "hi": "11"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
