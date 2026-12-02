@@ -652,4 +652,76 @@
     },
     "sourceKeyAudit": "The printed answer key is mathematically incorrect; the correct option is recorded after independent verification."
   }
+,
+  "Q091": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For each element, there are four membership patterns consistent with A⊆B⊆C: in none, in C only, in B and C, or in all three. Thus 4⁵=1024.",
+      "hi": "प्रत्येक अवयव के लिए A⊆B⊆C के अनुकूल चार स्थितियाँ हैं: किसी में नहीं, केवल C में, B और C में, या तीनों में। अतः 4⁵=1024।"
+    }
+  }
+,
+  "Q092": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "It is reflexive because a−a+√2=√2 is irrational. It is not symmetric: choose a−b=√2; then the forward expression is 2√2 (irrational), while the reverse expression is 0 (rational). It is not transitive either; choose a−b=√2 and b−c=−2√2.",
+      "hi": "यह स्वतुल्य है क्योंकि a−a+√2=√2 अपरिमेय है। सममित नहीं: a−b=√2 लें; आगे का व्यंजक 2√2 अपरिमेय है, जबकि उलटी दिशा में 0 परिमेय है। संक्रामक भी नहीं: a−b=√2 और b−c=−2√2 लें।"
+    }
+  }
+,
+  "Q093": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The number of k-element subsets of {1,...,n} with no consecutive elements is C(n−k+1,k). Here C(n−2,3)=56=C(8,3), so n−2=8 and n=10.",
+      "hi": "{1,...,n} के ऐसे k-अवयवी उपसमुच्चयों की संख्या C(n−k+1,k) होती है जिनमें क्रमागत अवयव न हों। यहाँ C(n−2,3)=56=C(8,3), इसलिए n−2=8 और n=10।"
+    }
+  }
+,
+  "Q094": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Reflexivity forces (1,1),(2,2),(3,3), and transitivity forces (1,3). The pairs (2,1) and (3,2) may each be independently present or absent, but (3,1) is forced if either reverse pair is present. Checking these cases gives 3 valid non-symmetric relations.",
+      "hi": "स्वतुल्यता से (1,1),(2,2),(3,3) और संक्रामकता से (1,3) अनिवार्य हैं। (2,1) और (3,2) में से प्रत्येक उपस्थित या अनुपस्थित हो सकता है, लेकिन इनमें से कोई उलटा युग्म उपस्थित होने पर (3,1) भी अनिवार्य है। इन स्थितियों की जाँच से 3 वैध असममित संबंध मिलते हैं।"
+    }
+  }
+,
+  "Q095": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The symmetric difference and intersection are disjoint and together form the union. Hence n(A∪B)=24+10=34.",
+      "hi": "सममित अंतर और प्रतिच्छेद असंयुक्त होते हैं और मिलकर संघ बनाते हैं। अतः n(A∪B)=24+10=34।"
+    }
+  }
+,
+  "Q096": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "This relation expresses equality of the ratios a/b and c/d (with positive natural coordinates). Equality is reflexive, symmetric and transitive, so R is an equivalence relation.",
+      "hi": "यह संबंध a/b और c/d के बराबर होने को व्यक्त करता है (धनात्मक प्राकृतिक निर्देशांकों के लिए)। समानता स्वतुल्य, सममित और संक्रामक है, इसलिए R तुल्यता संबंध है।"
+    }
+  }
+,
+  "Q097": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For any non-empty finite set, exactly half of all subsets have odd cardinality. There are 2⁷=128 subsets, so the answer is 64.",
+      "hi": "किसी भी अशून्य परिमित समुच्चय के ठीक आधे उपसमुच्चयों में विषम संख्या में अवयव होते हैं। कुल 2⁷=128 उपसमुच्चय हैं, इसलिए उत्तर 64 है।"
+    }
+  }
+,
+  "Q098": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 4×3=12 ordered pairs. Every relation is a subset of A×B, so there are 2¹² relations; excluding the empty relation gives 2¹²−1=4095.",
+      "hi": "A×B में 4×3=12 क्रमित युग्म हैं। प्रत्येक संबंध A×B का उपसमुच्चय है, इसलिए कुल 2¹² संबंध हैं। रिक्त संबंध हटाने पर 2¹²−1=4095 बचते हैं।"
+    }
+  }
+,
+  "Q099": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Since x−x=0∈ℚ, R is reflexive. If x−y is rational, then y−x=−(x−y) is rational, so it is symmetric. If x−y and y−z are rational, their sum x−z is rational, so it is transitive.",
+      "hi": "क्योंकि x−x=0∈ℚ, इसलिए R स्वतुल्य है। यदि x−y परिमेय है, तो y−x=−(x−y) भी परिमेय है, इसलिए सममित है। यदि x−y और y−z परिमेय हैं, तो उनका योग x−z परिमेय है, इसलिए संक्रामक है।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
