@@ -134,4 +134,134 @@
       }
     ]
   }
-];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
+,{
+  "id": "Q041",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The total number of symmetric relations on a set containing 4 elements is:",
+    "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की कुल संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "2¹⁶",
+      "hi": "2¹⁶"
+    },
+    {
+      "en": "2¹⁰",
+      "hi": "2¹⁰"
+    },
+    {
+      "en": "2⁶",
+      "hi": "2⁶"
+    },
+    {
+      "en": "2¹²",
+      "hi": "2¹²"
+    }
+  ]
+},{
+  "id": "Q042",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If a set A has n elements, the number of relations on A that are both reflexive and symmetric is:",
+    "hi": "यदि समुच्चय A में n अवयव हैं, तो A पर ऐसे संबंधों की संख्या कितनी है जो स्वतुल्य और सममित दोनों हों?"
+  },
+  "options": [
+    {
+      "en": "2^[n(n−1)/2]",
+      "hi": "2^[n(n−1)/2]"
+    },
+    {
+      "en": "2^[n(n+1)/2]",
+      "hi": "2^[n(n+1)/2]"
+    },
+    {
+      "en": "2ⁿ − n",
+      "hi": "2ⁿ − n"
+    },
+    {
+      "en": "2ⁿ",
+      "hi": "2ⁿ"
+    }
+  ]
+},{
+  "id": "Q043",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let R = {(1,3), (4,2), (2,4), (2,3), (3,1)} be a relation on A = {1,2,3,4}. The relation R is:",
+    "hi": "मान लें R = {(1,3), (4,2), (2,4), (2,3), (3,1)}, A = {1,2,3,4} पर एक संबंध है। संबंध R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Symmetric",
+      "hi": "सममित"
+    },
+    {
+      "en": "Transitive",
+      "hi": "संक्रामक"
+    },
+    {
+      "en": "Neither reflexive nor symmetric",
+      "hi": "न तो स्वतुल्य, न सममित"
+    },
+    {
+      "en": "Reflexive",
+      "hi": "स्वतुल्य"
+    }
+  ]
+},{
+  "id": "Q044",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "In a group of 50 people, 35 speak Hindi and 25 speak both English and Hindi. How many speak English only (not Hindi)?",
+    "hi": "50 लोगों के समूह में 35 हिंदी बोलते हैं और 25 अंग्रेज़ी तथा हिंदी दोनों बोलते हैं। कितने लोग केवल अंग्रेज़ी बोलते हैं (हिंदी नहीं)?"
+  },
+  "options": [
+    {
+      "en": "15",
+      "hi": "15"
+    },
+    {
+      "en": "25",
+      "hi": "25"
+    },
+    {
+      "en": "40",
+      "hi": "40"
+    },
+    {
+      "en": "10",
+      "hi": "10"
+    }
+  ]
+},{
+  "id": "Q045",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A = {1,2,3}. The number of equivalence relations on A that contain (1,2) is:",
+    "hi": "मान लें A = {1,2,3}। A पर ऐसे तुल्यता संबंधों की संख्या कितनी है जिनमें (1,2) शामिल है?"
+  },
+  "options": [
+    {
+      "en": "1",
+      "hi": "1"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    }
+  ]
+}];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
