@@ -1122,7 +1122,8 @@ var files=[
   "src/classes/class-11/mathematics/chapter-01-sets/topics/34-1-24-vitali.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/19-2-19-modfibres.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/20-2-20-quotient.js",
-  "src/classes/class-11/mathematics/advanced-set-systems-visuals.js"
+  "src/classes/class-11/mathematics/advanced-set-systems-visuals.js",
+  "src/classes/class-11/mathematics/deep-set-relations-bilingual.js"
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
