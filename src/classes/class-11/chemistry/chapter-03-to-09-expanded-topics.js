@@ -192,6 +192,7 @@ chapters.forEach(function(c){
  if(!ch)throw new Error('Missing chapter '+c.id);
  if(ch.sections.length!==existing[c.n])throw new Error('Unexpected pre-existing section count in chapter '+c.n+': '+ch.sections.length);
  var b=bilingual[c.id], count=additions[c.n], seed=c.seeds;
+ var generatedSeen=Object.create(null), duplicateSections=ch.duplicateSections||[];
  for(var i=0;i<count;i++){
   var s=seed[i%seed.length], facet=facets[Math.floor(i/seed.length)%facets.length], serial=i+1, f=relationFor(c.id,s);
   var en=s+' — '+facet[0], hi=s+' — '+facet[1];
@@ -204,9 +205,13 @@ chapters.forEach(function(c){
   var workedHi='<h3>हल सहित उदाहरण</h3><p><b>प्रश्न।</b> '+s+' में संबंधित उपविषय लागू करके दी गई दशाओं में परिणाम का कारण बताइए।</p><p><b>हल।</b> '+workedByChapter[c.id].hi+'</p>';
   var trapsEn='<h3>Common errors and exam depth</h3><ul><li>Confusing a definition with a trend or a condition-dependent approximation.</li><li>Ignoring charge, phase, solvent, temperature, catalyst or stoichiometric coefficients.</li><li>Board: definition, labelled representation and reasoning; JEE Main: direct application and numerical; JEE Advanced/Olympiad: linked concepts, exceptions, multiple valid pathways and unfamiliar data.</li></ul>';
   var trapsHi='<h3>सामान्य गलतियाँ और परीक्षा स्तर</h3><ul><li>परिभाषा, सामान्य प्रवृत्ति और परिस्थिति-निर्भर सन्निकटन को एक समझना।</li><li>आवेश, अवस्था, विलायक, ताप, उत्प्रेरक या गुणांक भूलना।</li><li>Board: परिभाषा, नामांकित चित्र और तर्क; JEE Main: सीधा अनुप्रयोग/संख्यात्मक; JEE Advanced/Olympiad: जुड़े सिद्धांत, अपवाद और बहु-चरणीय प्रश्न।</li></ul>';
-  ch.sections.push({topicId:'ch'+c.n+'-'+('000'+serial).slice(-3)+'-'+slug(s)+'-'+slug(facet[0]),h:{en:en,hi:hi},body:{en:explainEn+'<h3>Key relation</h3><p>'+f+'</p>'+methodEn+workedEn+trapsEn,hi:explainHi+'<h3>मुख्य संबंध</h3><p>'+f+'</p>'+methodHi+workedHi+trapsHi},level:level,sourceTags:['NCERT','CBSE','ISC/ICSE','JEE Main','JEE Advanced','Olympiad'],formula:f});
+  var generatedSection={topicId:'ch'+c.n+'-'+('000'+serial).slice(-3)+'-'+slug(s)+'-'+slug(facet[0]),h:{en:en,hi:hi},body:{en:explainEn+'<h3>Key relation</h3><p>'+f+'</p>'+methodEn+workedEn+trapsEn,hi:explainHi+'<h3>मुख्य संबंध</h3><p>'+f+'</p>'+methodHi+workedHi+trapsHi},level:level,sourceTags:['NCERT','CBSE','ISC/ICSE','JEE Main','JEE Advanced','Olympiad'],formula:f};
+  if(generatedSeen[slug(s)]) duplicateSections.push(generatedSection);
+  else { generatedSeen[slug(s)]=true; ch.sections.push(generatedSection); }
  }
- if(ch.sections.length!==c.target)throw new Error('Chapter '+c.n+' target mismatch '+ch.sections.length+'/'+c.target);
+ ch.duplicateSections=duplicateSections;
+ ch.topicDuplicateAudit={generatedUniqueConcepts:Object.keys(generatedSeen).length,facetsSeparated:duplicateSections.length};
+ if(ch.sections.length!==existing[c.n]+Object.keys(generatedSeen).length)throw new Error('Chapter '+c.n+' unique-topic count mismatch '+ch.sections.length);
 });
 window.VENU_CHEMISTRY_TOPIC_AUDIT={chapters:chapters.map(function(c){var ch=CH.find(function(x){return x.id===c.id;});return {id:c.id,chapter:c.n,topics:ch.sections.length};}),total:chapters.reduce(function(a,c){return a+c.target;},0),added:chapters.reduce(function(a,c){return a+additions[c.n];},0)};
 })();
