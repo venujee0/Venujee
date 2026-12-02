@@ -1330,4 +1330,368 @@
       "hi": "15"
     }
   ]
+},{
+  "id": "Q154",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={x∈ℤ:x²≤4} and B={x∈ℝ:x²−3x+2=0}, then A\\B is:",
+    "hi": "यदि A={x∈ℤ:x²≤4} और B={x∈ℝ:x²−3x+2=0} हैं, तो A\\B क्या है?"
+  },
+  "options": [
+    {
+      "en": "{−2,−1,0}",
+      "hi": "{−2,−1,0}"
+    },
+    {
+      "en": "{−2,−1,0,1,2}",
+      "hi": "{−2,−1,0,1,2}"
+    },
+    {
+      "en": "{1,2}",
+      "hi": "{1,2}"
+    },
+    {
+      "en": "{−2,2}",
+      "hi": "{−2,2}"
+    }
+  ]
+},{
+  "id": "Q155",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℤ, define a R b if and only if |a²−b²|≤5. Then R is:",
+    "hi": "ℤ पर a R b तभी है जब |a²−b²|≤5। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive and symmetric",
+      "hi": "स्वतुल्य और सममित"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Transitive",
+      "hi": "संक्रामक"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q156",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,3}. The number of equivalence relations on A containing both (1,2) and (2,1) is:",
+    "hi": "मान लें A={1,2,3}। A पर ऐसे तुल्यता संबंधों की संख्या कितनी है जिनमें (1,2) और (2,1) दोनों शामिल हों?"
+  },
+  "options": [
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    }
+  ]
+},{
+  "id": "Q157",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=4 and n(B)=5, the maximum cardinality of AΔB is:",
+    "hi": "यदि n(A)=4 और n(B)=5 है, तो AΔB की अधिकतम गणनसंख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "9",
+      "hi": "9"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    }
+  ]
+},{
+  "id": "Q158",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℤ\\{0}, define a R b if and only if ab>0. Then R is:",
+    "hi": "ℤ\\{0} पर a R b तभी है जब ab>0। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "Symmetric only",
+      "hi": "केवल सममित"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    }
+  ]
+},{
+  "id": "Q159",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The number of elements in P(P(P(∅))) is:",
+    "hi": "P(P(P(∅))) में अवयवों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    }
+  ]
+},{
+  "id": "Q160",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,2,3,4} and R={(1,2),(2,3),(3,4)}, the transitive closure of R contains how many ordered pairs?",
+    "hi": "यदि A={1,2,3,4} और R={(1,2),(2,3),(3,4)} है, तो R के संक्रामक संवरण में कितने क्रमित युग्म होंगे?"
+  },
+  "options": [
+    {
+      "en": "6",
+      "hi": "6"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "10",
+      "hi": "10"
+    }
+  ]
+},{
+  "id": "Q161",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A∪B∪C)=100, n(A)=50, n(B)=40, n(C)=30, n(A∩B)=10, n(B∩C)=8 and n(A∩C)=5, then n(A∩B∩C) is:",
+    "hi": "यदि n(A∪B∪C)=100, n(A)=50, n(B)=40, n(C)=30, n(A∩B)=10, n(B∩C)=8 और n(A∩C)=5 है, तो n(A∩B∩C) कितना है?"
+  },
+  "options": [
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "0",
+      "hi": "0"
+    }
+  ]
+},{
+  "id": "Q162",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,2,3,4,5}, how many subsets of A have an even number of elements?",
+    "hi": "यदि A={1,2,3,4,5} है, तो A के कितने उपसमुच्चयों में सम संख्या में अवयव हैं?"
+  },
+  "options": [
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "32",
+      "hi": "32"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "24",
+      "hi": "24"
+    }
+  ]
+},{
+  "id": "Q163",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℝ, define a R b if and only if a−b+√5∈ℚ. Is R transitive?",
+    "hi": "ℝ पर a R b तभी है जब a−b+√5∈ℚ। क्या R संक्रामक है?"
+  },
+  "options": [
+    {
+      "en": "No",
+      "hi": "नहीं"
+    },
+    {
+      "en": "Yes",
+      "hi": "हाँ"
+    },
+    {
+      "en": "Only for integers",
+      "hi": "केवल पूर्णांकों के लिए"
+    },
+    {
+      "en": "Only for positive real numbers",
+      "hi": "केवल धनात्मक वास्तविक संख्याओं के लिए"
+    }
+  ]
+},{
+  "id": "Q165",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let R={(1,1),(2,2),(3,3),(1,2),(2,3)} on A={1,2,3}. The minimum number of pairs needed to add to make R an equivalence relation is:",
+    "hi": "A={1,2,3} पर R={(1,1),(2,2),(3,3),(1,2),(2,3)} है। इसे तुल्यता संबंध बनाने के लिए न्यूनतम कितने युग्म जोड़ने होंगे?"
+  },
+  "options": [
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    }
+  ]
+},{
+  "id": "Q166",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=7, n(B)=4 and n(A∩B)=2, then n((A∪B)×(A∩B)) is:",
+    "hi": "यदि n(A)=7, n(B)=4 और n(A∩B)=2 है, तो n((A∪B)×(A∩B)) कितना है?"
+  },
+  "options": [
+    {
+      "en": "18",
+      "hi": "18"
+    },
+    {
+      "en": "27",
+      "hi": "27"
+    },
+    {
+      "en": "36",
+      "hi": "36"
+    },
+    {
+      "en": "14",
+      "hi": "14"
+    }
+  ]
+},{
+  "id": "Q167",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let R={(x,y):3x+4y=24, x,y∈ℕ}. How many elements does R have?",
+    "hi": "मान लें R={(x,y):3x+4y=24, x,y∈ℕ}। R में कितने अवयव हैं?"
+  },
+  "options": [
+    {
+      "en": "1",
+      "hi": "1"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    }
+  ]
+},{
+  "id": "Q168",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A=[1,4] and B=[2,6], then AΔB is:",
+    "hi": "यदि A=[1,4] और B=[2,6] हैं, तो AΔB क्या है?"
+  },
+  "options": [
+    {
+      "en": "[1,2)∪(4,6]",
+      "hi": "[1,2)∪(4,6]"
+    },
+    {
+      "en": "(1,2)∪(4,6)",
+      "hi": "(1,2)∪(4,6)"
+    },
+    {
+      "en": "[1,2]∪[4,6]",
+      "hi": "[1,2]∪[4,6]"
+    },
+    {
+      "en": "[2,4]",
+      "hi": "[2,4]"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
