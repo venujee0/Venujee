@@ -14,7 +14,8 @@
 - `watermark.css`: reusable per-question watermark treatment.
 
 ## Progress
-- 70 Easy, 67 Medium, and 172 Hard questions are present: **309 total**. Added corrected bilingual Q301–Q310 from Part 4 and 15 original bilingual questions Q501–Q515.
-- All 309 records currently pass structural validation: unique IDs, English/Hindi prompts, four bilingual options, bilingual explanations, valid answer-key indices, and no orphan keys.
-- The remaining target is **190 additional questions** to reach exactly 499. Source-level mathematical review of the remaining Part 4/Part 5 material is still in progress; do not treat the source PDFs' printed answer letters as authoritative without checking them.
+- 70 Easy, 67 Medium, and 362 Hard question records: **499 total**.
+- Added Q311–Q500 as 190 bilingual original practice questions with four options and bilingual explanations/answer keys.
+- Structural validation passed: 499 unique question IDs, 499 answer keys, four bilingual options per question, bilingual prompts and explanations, valid answer-key indices, and no duplicate IDs.
+- This is a structural/content-schema check, not a full independent mathematical proof audit of every answer. A separate answer-by-answer mathematical review is still recommended before publishing the test to students.
 - Changes are on `feat/class11-sets-relations-mocktest` under PR #4; `main` remains untouched.
