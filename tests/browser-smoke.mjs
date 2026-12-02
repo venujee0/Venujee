@@ -913,7 +913,7 @@ try {
   // Chemistry: interactive 118-element table and a real topic 3D canvas.
   await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
   await page.locator("#app a.tl").filter({ hasText: "Classification of Elements and Periodicity in Properties" }).click();
-  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Modern periodic law and periodic table structure" }).click();
+  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Modern periodic law and periodic-table structure" }).click();
   await page.locator("#app .vj-periodic-table").waitFor({ state: "visible", timeout: 15000 });
   if (await page.locator("#app [data-pt-element]").count() !== 118) throw new Error("Chemistry periodic table does not show all 118 elements");
   await page.locator('#app [data-pt-element="6"]').click();
