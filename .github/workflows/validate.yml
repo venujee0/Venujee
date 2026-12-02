@@ -91,3 +91,6 @@ jobs:
       - name: Audit original bilingual Mathematics challenge banks
         if: always()
         run: node tests/math-question-bank-audit.mjs
+      - name: Run 20-pass Class XI Mathematics and Physics audit
+        if: always()
+        run: node tests/class11-math-physics-20-pass.mjs

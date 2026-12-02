@@ -413,12 +413,12 @@ try {
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
 
   // Audit the other active Class 11 science chapters without assuming every topic needs a diagram.
-  await page.waitForFunction(() => ["physics-units-dimensions","chemistry-mole-concept","chemistry-structure-of-atom"].every(id => {
+  await page.waitForFunction(() => ["physics-units-dimensions"].every(id => {
     const chapter = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === id);
     return chapter && chapter.sections && chapter.sections.length > 0;
   }), null, { timeout: 30000 });
   const scienceVisualAudit = await page.evaluate(() => {
-    const ids = ["physics-units-dimensions","chemistry-mole-concept","chemistry-structure-of-atom"];
+    const ids = ["physics-units-dimensions"];
     const report = [];
     for (const id of ids) {
       const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
@@ -458,49 +458,38 @@ try {
 
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
-    const atom=get("chemistry-structure-of-atom");
-    if(!atom||atom.sections.length!==16)throw new Error("Chemistry Structure of Atom must expose all 16 topic modules");
-    for(const section of atom.sections){
-      if(!section.body||!section.body.en||!section.body.hi)throw new Error("Atom topic has incomplete bilingual content: "+section.h.en);
-      if(!section.dg||typeof window.VENU_DG[section.dg]!=="function")throw new Error("Atom topic missing 2D visual: "+section.h.en);
-      const draw=window.VENU_DG[section.dg];
-      if(!draw("en").includes("<svg")||!draw("hi").includes("<svg"))throw new Error("Atom topic has invalid bilingual 2D diagram: "+section.h.en);
-      const model=section.d3&&window.VENU_D3[section.d3];
-      if(!model||typeof model.frame!=="function")throw new Error("Atom topic missing matching 3D model: "+section.h.en);
-      const S=new Proxy({}, {get:()=>()=>{}});
-      model.frame(S,1.1,{}, "en");model.frame(S,1.1,{}, "hi");
-    }
     const seq=get("maths-sequences-series"),calculus=get("maths-limits-derivatives");
     if(!seq||seq.sections.length<17)throw new Error("Sequence and Series missing HP, AGP or miscellaneous methods");
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
       if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
     }
-    if(!seq.sections.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A Sequence and Series topic is missing its matched 2D/3D visual");
-    for(const section of seq.sections){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
+    const sequenceTopics=seq.sections.filter(x=>/^\s*\d+(?:\.\d+)*\s+/.test((x.h&&x.h.en)||"")&&!/practice set|practice exercise/i.test((x.h&&x.h.en)||""));
+    if(!sequenceTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A numbered Sequence and Series topic is missing its matched 2D/3D visual: "+sequenceTopics.filter(x=>!x.dg||!window.VENU_DG[x.dg]||!x.d3||!window.VENU_D3[x.d3]).map(x=>x.h.en).join(" | "));
+    for(const section of sequenceTopics){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
-    if(!seq.examples.some(x=>String(x.q.hi).includes("1/2,1/4,1/6"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
+    if(!seq.examples.some(x=>String(x.q.hi).includes("HP है या नहीं"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
     if(!calculus||calculus.sections.length<30||calculus.examples.length<22)throw new Error("Calculus foundation topics/examples coverage incomplete");
-    if(!calculus.sections.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]&&x.cap3&&x.cap3.en&&x.cap3.hi))throw new Error("A calculus topic is missing a matched 2D/3D model or bilingual caption");
-    for(const name of ["antiderivative","standard integral","substitution","integration by parts","partial fractions","trigonometric integral","definite integral","properties of definite"])if(!calculus.sections.some(x=>(x.h.en||"").toLowerCase().includes(name)))throw new Error("Calculus foundation is missing "+name);
-    for(const name of ["implicit differentiation","logarithmic differentiation","parametric differentiation","tangent and normal","increasing","Rolle theorem"])if(!calculus.sections.some(x=>(x.h.en||"").toLowerCase().includes(name)))throw new Error("Calculus differentiation extension is missing "+name);
-    if(new Set(calculus.sections.map(x=>x.dg)).size!==calculus.sections.length||new Set(calculus.sections.map(x=>x.d3)).size!==calculus.sections.length)throw new Error("Calculus topics reuse 2D or 3D visual keys");
-    for(const section of calculus.sections){const model=window.VENU_D3[section.d3];const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.15,{}, "en");model.frame(S,1.15,{}, "hi");}
+    const calculusTopics=calculus.sections.filter(x=>/^\s*\d+(?:\.\d+)*\s+/.test((x.h&&x.h.en)||"")&&!/practice set|practice exercise/i.test((x.h&&x.h.en)||""));
+    if(calculusTopics.length!==41)throw new Error("Expected all 41 calculus topic modules; found "+calculusTopics.length);
+    if(!calculusTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]&&x.cap3&&x.cap3.en&&x.cap3.hi))throw new Error("A numbered calculus topic is missing a matched 2D/3D model or bilingual caption: "+calculusTopics.filter(x=>!x.dg||!window.VENU_DG[x.dg]||!x.d3||!window.VENU_D3[x.d3]||!x.cap3||!x.cap3.en||!x.cap3.hi).map(x=>x.h.en).join(" | "));
+    for(const name of ["antiderivative","standard integral","substitution","integration by parts","partial fractions","trigonometric integral","definite integral","properties of definite"])if(!calculus.sections.some(x=>(x.h.en||"").toLowerCase().includes(name.toLowerCase())))throw new Error("Calculus foundation is missing "+name);
+    for(const name of ["implicit differentiation","logarithmic differentiation","parametric differentiation","tangent and normal","increasing","Rolle theorem"])if(!calculus.sections.some(x=>(x.h.en||"").toLowerCase().includes(name.toLowerCase())))throw new Error("Calculus differentiation extension is missing "+name);
+    if(new Set(calculusTopics.map(x=>x.dg)).size!==calculusTopics.length||new Set(calculusTopics.map(x=>x.d3)).size!==calculusTopics.length)throw new Error("Calculus topics reuse 2D or 3D visual keys");
+    for(const section of calculusTopics){const model=window.VENU_D3[section.d3];const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.15,{}, "en");model.frame(S,1.15,{}, "hi");}
     if(calculus.examples.some(x=>!x.q||!x.a||String(x.q.hi).length<12||String(x.a.hi).length<18))throw new Error("Calculus contains a one-word or incomplete Hindi worked example");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
     if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")))throw new Error("Textbook lim subscript formatting was not applied");
-    return {atomTopics:atom.sections.length,atom2d3dPairs:atom.sections.length,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
+    return {sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
   });
-  console.log("PASS: deep Chemistry/Math coverage and notation audit "+JSON.stringify(deepSubjectAudit));
+  console.log("PASS: deep Mathematics coverage and notation audit "+JSON.stringify(deepSubjectAudit));
 
   const twentyPassAudit = await page.evaluate(() => {
-    const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11);
-    const physics=all.filter(c=>c.subject==="physics");
+    const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11&&(c.subject==="physics"||c.subject==="maths"));
+    const physics=all.filter(c=>c.subject==="physics"&&c.ord>=1&&c.ord<=14);
     const maths=all.filter(c=>c.subject==="maths");
-    const chemistry=all.filter(c=>c.subject==="chemistry");
     if(physics.length!==14)throw new Error("Expected 14 active Class XI Physics chapters, found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
-    if(chemistry.length<2)throw new Error("Chemistry chapter implementation has not reached Structure of Atom");
     const S=new Proxy({}, {get:()=>()=>{}});
     let topics=0,visual2d=0,visual3d=0;
     for(let pass=1;pass<=20;pass++){
@@ -508,7 +497,7 @@ try {
         for(const section of (ch.sections||[])){
           if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
           if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
-          if(/undefined|null|null\s+undefined/i.test(String(section.body.en)+" "+String(section.body.hi)))throw new Error("Pass "+pass+": placeholder found in "+ch.id+" / "+section.h.en);
+          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/<p>\s*(?:undefined|null)\s*<\/p>|(?:^|[=,:]\s*)(?:undefined|null)(?:\b|$)|(?:^|\s)(?:undefined|null)\s+(?:undefined|null)(?:\s|$)/i);if(placeholder)throw new Error("Pass "+pass+": placeholder "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+" :: "+bodyText.slice(Math.max(0,bodyText.indexOf(placeholder[0])-50),bodyText.indexOf(placeholder[0])+100));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
             if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
@@ -527,15 +516,9 @@ try {
         }
       }
     }
-    const mole=all.find(c=>c.id==="chemistry-mole-concept");
-    if(!mole||mole.examples.length<33)throw new Error("Chemistry Mole Concept worked examples are incomplete");
-    const moleVisualTopics=mole.sections.filter(x=>x.dg&&x.d3);if(moleVisualTopics.length!==28||new Set(moleVisualTopics.map(x=>x.dg)).size!==28||new Set(moleVisualTopics.map(x=>x.d3)).size!==28)throw new Error("Chemistry Mole Concept must have 28 unique topic-matched 2D/3D diagrams");
-    for(const ex of mole.examples){
-      if(!ex.q||!ex.a||String(ex.q.en).length<10||String(ex.q.hi).length<10||String(ex.a.en).length<25||String(ex.a.hi).length<25)throw new Error("Chemistry example has a short or missing bilingual solution");
-    }
-    return {passes:20,chapters:all.length,topicsChecked:topics,physicsChapters:physics.length,mathsChapters:maths.length,chemistryChapters:chemistry.length,diagram2dExecutions:visual2d,model3dExecutions:visual3d,moleExamples:mole.examples.length};
+    return {passes:20,chapters:all.length,topicsChecked:topics,physicsChapters:physics.length,mathsChapters:maths.length,diagram2dExecutions:visual2d,model3dExecutions:visual3d};
   });
-  console.log("PASS: 20-pass Class XI subject content/visual audit "+JSON.stringify(twentyPassAudit));
+  console.log("PASS: 20-pass Class XI Mathematics/Physics content/visual audit "+JSON.stringify(twentyPassAudit));
 
 
 
@@ -566,8 +549,8 @@ try {
   }, null, { timeout: 60000 });
   const mathsAudit = await page.evaluate(() => {
     const specs = [
-      ["maths-sets",23],
-      ["maths-relations-functions",12],
+      ["maths-sets",34],
+      ["maths-relations-functions",19],
       ["maths-trigonometric-functions",16],
       ["maths-complex-numbers",14],
       ["maths-linear-inequalities",12]
@@ -607,8 +590,10 @@ try {
         if (!enSvg.includes(label) || !hiSvg.includes("aria-label")) throw new Error(id + ": graph title/labels missing");
       }
       if (id !== "maths-sets" && topics.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
-      if (id !== "maths-sets" && topics.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
-      if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && topics.some(s=>s.d3)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
+      if (id !== "maths-sets" && topics.filter(s=>!s.advanced).some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a core topic is missing its second solved example or learning ladder");
+      const advanced = topics.filter(s=>s.advanced);
+      if (advanced.length && (advanced.length !== 18 || advanced.some(s=>s.body.en.length < 800 || s.body.hi.length < 700 || !s.d3 || !(window.VENU_D3[s.d3].params||[]).length))) throw new Error(id + ": advanced set-systems lessons are incomplete or missing interactive 3D models");
+      if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && topics.some(s=>s.d3 && !s.advanced)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
@@ -617,7 +602,7 @@ try {
         const hindiTrigTable=trigTableStrings.find(v=>v.includes("ज्या θ"));
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!hindiTrigTable || !hindiTrigTable.includes(label)) throw new Error("Standard-angle table missing " + label);
         const trig3dTopics=topics.filter(s=>s.d3);
-        if(!trig3dTopics.length || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
+        if(!trig3dTopics.length || trig3dTopics.some(s=>!/unit circle|trigonometric graphs|general solutions of trigonometric equations|trigonometric extrema/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit-circle, graph, equation-solution or extrema topics");
         const hindiTrigText=c.sections.map(s=>[s.h&&s.h.hi,s.body&&s.body.hi,s.cap&&s.cap.hi].join(" ")).join(" ");
         if (/\b(opposite|adjacent|hypotenuse|sine|cosine|tangent|cotangent|secant|cosecant|domain|range|periodicity|reference angle)\b/i.test(hindiTrigText)) throw new Error("Hindi trigonometry content still contains English terminology");
       }

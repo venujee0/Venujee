@@ -407,3 +407,30 @@ DG.math3_standard_values=function(lang){
  {lv:'adv',q:{en:'Solve tan x+cot x=4 for 0≤x<2π.',hi:'0≤x<2π में tan x+cot x=4 हल करो।'},a:{en:'The expression requires sin x≠0 and cos x≠0. Put t=tan x, so t+1/t=4 and t²−4t+1=0. Thus t=2±√3, which are tan(π/12) and tan(5π/12). Including the period π, x=π/12,5π/12,13π/12,17π/12.',hi:'इस व्यंजक के लिए sin x≠0 और cos x≠0 होना चाहिए। t=tan x रखो: t+1/t=4, इसलिए t²−4t+1=0। अतः t=2±√3, जो tan(π/12) और tan(5π/12) हैं। आवर्तकाल π लेने पर x=π/12,5π/12,13π/12,17π/12।'}}
  );
 })();
+
+/* Restore matched 3D companions after legacy cleanup blocks removed all d3 bindings. */
+(function(){
+'use strict';
+var B=function(en,hi){return {en:en,hi:hi}};
+(function(){
+ var c=window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='maths-trigonometric-functions';});
+ if(!c)return;
+ (c.sections||[]).forEach(function(s){
+  var h=s.h&&s.h.en||'';
+  if(/Unit circle/i.test(h)){
+   s.d3='math3unitcircle';
+   s.cap3=B('Rotate the point on the unit circle and compare its x- and y-coordinates with cosine and sine.','एकक वृत्त पर बिंदु घुमाकर उसके x- और y-निर्देशांकों की तुलना cosine और sine से करें।');
+  }else if(/six trigonometric functions|graphs of all six trigonometric functions/i.test(h)){
+   s.d3='trigSixFunctions3D';
+   s.cap3=B('Six separate 3D graph planes show the correct curve, period, range and asymptote behaviour of each function.','छह अलग 3D ग्राफ तल प्रत्येक फलन का सही वक्र, आवर्तकाल, परिसर और अनंतस्पर्शी व्यवहार दिखाते हैं।');
+  }else if(/general solutions of trigonometric equations/i.test(h)){
+   s.d3='trigEquationSolutions3D';
+   s.cap3=B('The 3D model marks the intersections that satisfy the trigonometric equation.','3D मॉडल उन प्रतिच्छेदों को चिह्नित करता है जो त्रिकोणमितीय समीकरण को संतुष्ट करते हैं।');
+  }else if(/product-to-sum, sum-to-product and trigonometric extrema/i.test(h)){
+   s.d3='trigExtrema3D';
+   s.cap3=B('Adjust a and b and observe the resultant curve and its exact maximum and minimum ±√(a²+b²).','a और b बदलकर परिणामी वक्र तथा उसके सटीक अधिकतम और न्यूनतम ±√(a²+b²) देखें।');
+  }
+ });
+})();
+
+})();

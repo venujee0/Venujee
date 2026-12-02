@@ -139,7 +139,86 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
   });
 }
 
+
+const calculusChapter = mathChapters.find((c) => c.ord === 12);
+const statisticsChapter = mathChapters.find((c) => c.ord === 13);
+const calculusTopics = (calculusChapter.sections || []).filter(isTopic);
+const notationSamples = calculusTopics.flatMap(s => [s.body?.en || "", s.body?.hi || ""]).join(" ");
+if (!notationSamples.includes("math-radical")) throw new Error("Class XI radical notation was not rendered with a textbook overbar.");
+if (!notationSamples.includes("math-limit")) throw new Error("Class XI limit notation was not rendered with its subscript.");
+if (!notationSamples.includes("math-frac")) throw new Error("Class XI algebraic fractions were not rendered in stacked form.");
+const statisticsTopics = (statisticsChapter.sections || []).filter(isTopic);
+if (calculusTopics.length !== 41) throw new Error("Calculus chapter must contain all 41 numbered topics; found " + calculusTopics.length);
+if (statisticsTopics.length < 15) throw new Error("Statistics chapter must contain at least the 15 core numbered topics; found " + statisticsTopics.length);
+const statisticsHeadings = statisticsTopics.map(s => ((s.h && s.h.en) || "").trim().toLowerCase());
+if (new Set(statisticsHeadings).size !== statisticsHeadings.length) throw new Error("Statistics chapter contains duplicate numbered topic headings.");
+for (const section of calculusTopics) {
+  if (!section.d3) throw new Error("Calculus topic missing its matching 3D model: " + section.h.en);
+  const model = D3[section.d3];
+  if (!(typeof model === "function" || (model && typeof model.frame === "function"))) {
+    throw new Error("Calculus topic points to an unregistered 3D model: " + section.h.en + " [d3=" + section.d3 + "]");
+  }
+}
+for (const [chapterName, topics] of [["Calculus",calculusTopics],["Statistics",statisticsTopics]]) {
+  for (const section of topics) {
+    const heading = section.h.en;
+    if (!section.body?.en || !section.body?.hi) throw new Error(chapterName + " topic missing bilingual body: " + heading);
+    if (section.body.en.length < 500 || section.body.hi.length < 500) throw new Error(chapterName + " topic explanation is too short: " + heading);
+    if (!/Worked example/i.test(section.body.en) || !/हल किया(?: हुआ)? उदाहरण/i.test(section.body.hi)) throw new Error(chapterName + " topic missing a worked example in both languages: " + heading);
+  }
+}
+if ((statisticsChapter.examples || []).length < 8) throw new Error("Statistics needs at least 8 complete worked examples");
+for (const [i,example] of statisticsChapter.examples.entries()) {
+  for (const lang of ["en","hi"]) {
+    if (!example.q?.[lang] || example.q[lang].length < 18) throw new Error("Statistics example " + (i+1) + " has an incomplete " + lang + " question");
+    if (!example.a?.[lang] || example.a[lang].length < 70) throw new Error("Statistics example " + (i+1) + " has an incomplete " + lang + " worked solution");
+  }
+}
+
+const incompleteExamples = [];
+for (const chapter of mathChapters) {
+  const examples = chapter.examples || [];
+  if (!examples.length) incompleteExamples.push(chapter.ord + ": no worked examples registered");
+  for (const [index,example] of examples.entries()) {
+    for (const lang of ["en","hi"]) {
+      const question = example.q && example.q[lang];
+      const answer = example.a && example.a[lang];
+      if (typeof question !== "string" || question.trim().length < 15) {
+        incompleteExamples.push(chapter.ord + " example " + (index+1) + ": incomplete " + lang + " question");
+      }
+      if (typeof answer !== "string" || answer.trim().length < 30) {
+        incompleteExamples.push(chapter.ord + " example " + (index+1) + ": incomplete " + lang + " worked solution (type=" + typeof answer + ", length=" + String(answer || "").length + ", value=" + String(answer || "").slice(0,140) + ")");
+      }
+    }
+  }
+}
+if (incompleteExamples.length) throw new Error("Incomplete Mathematics worked examples: " + incompleteExamples.slice(0,40).join(" | "));
+
+const sequenceChapter = mathChapters.find((c) => c.ord === 8);
+const sequenceRequirements = ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"];
+for (const required of sequenceRequirements) {
+  if (!(sequenceChapter.sections || []).some(s => ((s.h&&s.h.en)||"").toLowerCase().includes(required.toLowerCase()))) {
+    throw new Error("Sequence & Series missing required topic: " + required);
+  }
+}
+for (let pass=1; pass<=20; pass++) {
+  for (const chapter of mathChapters) {
+    for (const section of (chapter.sections||[]).filter(isTopic)) {
+      if (!section.h?.en || !section.h?.hi || !section.body?.en || !section.body?.hi) throw new Error("Pass "+pass+": incomplete bilingual topic in chapter "+chapter.ord);
+      if (!section.dg || typeof DG[section.dg] !== "function") throw new Error("Pass "+pass+": missing 2D diagram in chapter "+chapter.ord+": "+section.h.en);
+      const svgEn=DG[section.dg]("en");
+      const svgHi=DG[section.dg]("hi");
+      if (!svgEn.includes("<svg") || !svgHi.includes("<svg")) throw new Error("Pass "+pass+": invalid bilingual SVG: "+section.h.en);
+      if (section.d3) {
+        const model=D3[section.d3];
+        if (!(typeof model==="function" || typeof model?.frame==="function")) throw new Error("Pass "+pass+": invalid 3D model: "+section.h.en);
+      }
+    }
+  }
+}
+
 console.log(JSON.stringify({
+  repeatedContentVisualPasses:20,
   mathFilesLoaded:mathFiles.length,
   chapterCount:mathChapters.length,
   totalSections:mathChapters.reduce((n,c)=>n+(c.sections||[]).length,0),

@@ -1021,6 +1021,17 @@ var files=[
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/28-tangent-normal-lines.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/29-monotonicity-extrema.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/30-rolle-mean-value-theorem.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/31-extended-standard-integrals.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/32-trigonometric-substitution.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/33-reduction-formulae.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/34-improper-integrals.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/35-area-between-curves.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/36-average-value-integral.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/37-irreducible-quadratic-integration.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/38-definite-integral-symmetry.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/39-related-rates.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/40-optimization-derivative.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/41-linear-approximation-differentials.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/models-3d/advanced-derivative-models.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/models-3d/integration-models.js",
   "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/models-3d/calculus-models.js",
@@ -1090,7 +1101,11 @@ var files=[
   "src/features/books/navigation.js",
   "mock-test-engine.js",
   "src/features/auth/auth.js",
-  "src/classes/class-11/physics/topic-visual-factory.js"
+  "src/classes/class-11/physics/topic-visual-factory.js",
+  "src/classes/class-11/physics/chapter-03-motion-in-a-plane/cleanup.js",
+  "src/classes/class-11/mathematics/worked-example-final-corrections.js",
+  "src/classes/class-11/mathematics/advanced-set-systems-lessons.js",
+  "src/classes/class-11/mathematics/advanced-set-systems-visuals.js"
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
