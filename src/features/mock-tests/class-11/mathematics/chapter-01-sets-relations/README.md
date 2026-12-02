@@ -14,9 +14,9 @@
 - `watermark.css`: reusable per-question watermark treatment.
 
 ## Progress
-- 30 Easy questions (Q001–Q030) have been transcribed into Hindi and English with four translated options and worked explanations.
+- 35 Easy questions (Q001–Q035) and 5 Medium questions (Q036–Q040) have been transcribed into Hindi and English with four translated options and worked explanations (40 total).
 - The Part 1 PDF answer key omits Q1–Q9. Q11's printed key says option (a), but the relation as printed is reflexive, symmetric and transitive; the bank records the mathematically correct option (b) and flags the source-key discrepancy.
-- Medium and Hard banks are not populated yet; remaining source questions are pending transcription, translation and answer verification.
+- Medium bank currently contains Q036–Q040; Hard bank and all remaining source questions are pending transcription, translation and answer verification.
 - This is a work-in-progress branch, not live content. Do not describe the intended 500-question bank as complete.
 
 ## Source audit
