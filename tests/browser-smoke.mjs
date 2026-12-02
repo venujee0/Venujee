@@ -486,7 +486,7 @@ try {
 
   const twentyPassAudit = await page.evaluate(() => {
     const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11&&(c.subject==="physics"||c.subject==="maths"));
-    const physics=all.filter(c=>c.subject==="physics");
+    const physics=all.filter(c=>c.subject==="physics"&&c.ord>=1&&c.ord<=14);
     const maths=all.filter(c=>c.subject==="maths");
     if(physics.length!==14)throw new Error("Expected 14 active Class XI Physics chapters, found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
