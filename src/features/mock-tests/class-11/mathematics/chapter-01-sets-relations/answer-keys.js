@@ -330,4 +330,36 @@
       "hi": "तुल्यता संबंध एक विभाजन के अनुरूप होता है। (1,2) शामिल होने के लिए 1 और 2 एक ही खंड में होंगे। तीसरा अवयव 3 या तो उसी खंड में आएगा या अपना अलग खंड बनाएगा: कुल 2 संभावनाएँ।"
     }
   }
+,
+  "Q046": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "By De Morgan's law, A′∩B′=(A∪B)′. First n(A∪B)=200+300−100=400. Hence the complement has 700−400=300 elements.",
+      "hi": "डी मॉर्गन के नियम से A′∩B′=(A∪B)′। पहले n(A∪B)=200+300−100=400। इसलिए पूरक में 700−400=300 अवयव हैं।"
+    }
+  }
+,
+  "Q047": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "It is reflexive because 1+a²>0, and symmetric because ab=ba. It is not transitive: take a=2, b=0, c=−2. Then 1+ab>0 and 1+bc>0, but 1+ac=−3 is not positive.",
+      "hi": "यह स्वतुल्य है क्योंकि 1+a²>0, और सममित है क्योंकि ab=ba। यह संक्रामक नहीं है: a=2, b=0, c=−2 लें। तब 1+ab>0 और 1+bc>0, लेकिन 1+ac=−3 धनात्मक नहीं है।"
+    }
+  }
+,
+  "Q049": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "The two elements are ∅ and {∅}; these are distinct sets. A two-element set has 2²=4 subsets.",
+      "hi": "इस समुच्चय के दो अलग अवयव ∅ और {∅} हैं। दो अवयवों वाले समुच्चय के 2²=4 उपसमुच्चय होते हैं।"
+    }
+  }
+,
+  "Q050": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A∪B is the disjoint union of A∩B′, B∩A′ and A∩B. Thus 30=9+14+x, giving x=7.",
+      "hi": "A∪B, A∩B′, B∩A′ और A∩B का असंयुक्त संघ है। अतः 30=9+14+x, जिससे x=7 मिलता है।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
