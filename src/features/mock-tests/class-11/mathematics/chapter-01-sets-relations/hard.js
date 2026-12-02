@@ -4642,5 +4642,5135 @@
         "hi": "4"
       }
     ]
+  },
+  {
+    "id": "Q311",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=8, |B|=6 and |A∪B|=12, find |A∩B|.",
+      "hi": "यदि |A|=8, |B|=6 तथा |A∪B|=12 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      }
+    ]
+  },
+  {
+    "id": "Q312",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=9, |B|=7 and |A∪B|=13, find |A∩B|.",
+      "hi": "यदि |A|=9, |B|=7 तथा |A∪B|=13 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      }
+    ]
+  },
+  {
+    "id": "Q313",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=10, |B|=8 and |A∪B|=14, find |A∩B|.",
+      "hi": "यदि |A|=10, |B|=8 तथा |A∪B|=14 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "18",
+        "hi": "18"
+      }
+    ]
+  },
+  {
+    "id": "Q314",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=11, |B|=9 and |A∪B|=15, find |A∩B|.",
+      "hi": "यदि |A|=11, |B|=9 तथा |A∪B|=15 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "20",
+        "hi": "20"
+      }
+    ]
+  },
+  {
+    "id": "Q315",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=12, |B|=10 and |A∪B|=16, find |A∩B|.",
+      "hi": "यदि |A|=12, |B|=10 तथा |A∪B|=16 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "22",
+        "hi": "22"
+      }
+    ]
+  },
+  {
+    "id": "Q316",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=13, |B|=11 and |A∪B|=22, find |A∩B|.",
+      "hi": "यदि |A|=13, |B|=11 तथा |A∪B|=22 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      },
+      {
+        "en": "24",
+        "hi": "24"
+      }
+    ]
+  },
+  {
+    "id": "Q317",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=14, |B|=12 and |A∪B|=23, find |A∩B|.",
+      "hi": "यदि |A|=14, |B|=12 तथा |A∪B|=23 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "26",
+        "hi": "26"
+      }
+    ]
+  },
+  {
+    "id": "Q318",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=15, |B|=6 and |A∪B|=17, find |A∩B|.",
+      "hi": "यदि |A|=15, |B|=6 तथा |A∪B|=17 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "21",
+        "hi": "21"
+      }
+    ]
+  },
+  {
+    "id": "Q319",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=16, |B|=7 and |A∪B|=18, find |A∩B|.",
+      "hi": "यदि |A|=16, |B|=7 तथा |A∪B|=18 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "23",
+        "hi": "23"
+      }
+    ]
+  },
+  {
+    "id": "Q320",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=17, |B|=8 and |A∪B|=19, find |A∩B|.",
+      "hi": "यदि |A|=17, |B|=8 तथा |A∪B|=19 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "25",
+        "hi": "25"
+      }
+    ]
+  },
+  {
+    "id": "Q321",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=18, |B|=9 and |A∪B|=25, find |A∩B|.",
+      "hi": "यदि |A|=18, |B|=9 तथा |A∪B|=25 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      },
+      {
+        "en": "27",
+        "hi": "27"
+      }
+    ]
+  },
+  {
+    "id": "Q322",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=19, |B|=10 and |A∪B|=26, find |A∩B|.",
+      "hi": "यदि |A|=19, |B|=10 तथा |A∪B|=26 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "29",
+        "hi": "29"
+      }
+    ]
+  },
+  {
+    "id": "Q323",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=20, |B|=11 and |A∪B|=27, find |A∩B|.",
+      "hi": "यदि |A|=20, |B|=11 तथा |A∪B|=27 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "31",
+        "hi": "31"
+      }
+    ]
+  },
+  {
+    "id": "Q324",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=21, |B|=12 and |A∪B|=28, find |A∩B|.",
+      "hi": "यदि |A|=21, |B|=12 तथा |A∪B|=28 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "33",
+        "hi": "33"
+      }
+    ]
+  },
+  {
+    "id": "Q325",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=22, |B|=6 and |A∪B|=22, find |A∩B|.",
+      "hi": "यदि |A|=22, |B|=6 तथा |A∪B|=22 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "28",
+        "hi": "28"
+      }
+    ]
+  },
+  {
+    "id": "Q326",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=23, |B|=7 and |A∪B|=28, find |A∩B|.",
+      "hi": "यदि |A|=23, |B|=7 तथा |A∪B|=28 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      },
+      {
+        "en": "30",
+        "hi": "30"
+      }
+    ]
+  },
+  {
+    "id": "Q327",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=24, |B|=8 and |A∪B|=29, find |A∩B|.",
+      "hi": "यदि |A|=24, |B|=8 तथा |A∪B|=29 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q328",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=25, |B|=9 and |A∪B|=30, find |A∩B|.",
+      "hi": "यदि |A|=25, |B|=9 तथा |A∪B|=30 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "34",
+        "hi": "34"
+      }
+    ]
+  },
+  {
+    "id": "Q329",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "If |A|=26, |B|=10 and |A∪B|=31, find |A∩B|.",
+      "hi": "यदि |A|=26, |B|=10 तथा |A∪B|=31 है, तो |A∩B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "36",
+        "hi": "36"
+      }
+    ]
+  },
+  {
+    "id": "Q330",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 4 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 4 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "15",
+        "hi": "15"
+      }
+    ]
+  },
+  {
+    "id": "Q331",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 5 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 5 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "25",
+        "hi": "25"
+      },
+      {
+        "en": "31",
+        "hi": "31"
+      }
+    ]
+  },
+  {
+    "id": "Q332",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 6 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 6 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "36",
+        "hi": "36"
+      },
+      {
+        "en": "63",
+        "hi": "63"
+      }
+    ]
+  },
+  {
+    "id": "Q333",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 7 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 7 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "128",
+        "hi": "128"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "49",
+        "hi": "49"
+      },
+      {
+        "en": "127",
+        "hi": "127"
+      }
+    ]
+  },
+  {
+    "id": "Q334",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 8 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 8 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "256",
+        "hi": "256"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "255",
+        "hi": "255"
+      }
+    ]
+  },
+  {
+    "id": "Q335",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 9 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 9 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      },
+      {
+        "en": "81",
+        "hi": "81"
+      },
+      {
+        "en": "511",
+        "hi": "511"
+      }
+    ]
+  },
+  {
+    "id": "Q336",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 10 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 10 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "100",
+        "hi": "100"
+      },
+      {
+        "en": "1023",
+        "hi": "1023"
+      }
+    ]
+  },
+  {
+    "id": "Q337",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 11 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 11 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "2048",
+        "hi": "2048"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "121",
+        "hi": "121"
+      },
+      {
+        "en": "2047",
+        "hi": "2047"
+      }
+    ]
+  },
+  {
+    "id": "Q338",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 12 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 12 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      },
+      {
+        "en": "144",
+        "hi": "144"
+      },
+      {
+        "en": "4095",
+        "hi": "4095"
+      }
+    ]
+  },
+  {
+    "id": "Q339",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 13 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 13 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "8192",
+        "hi": "8192"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "169",
+        "hi": "169"
+      },
+      {
+        "en": "8191",
+        "hi": "8191"
+      }
+    ]
+  },
+  {
+    "id": "Q340",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 14 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 14 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      },
+      {
+        "en": "196",
+        "hi": "196"
+      },
+      {
+        "en": "16383",
+        "hi": "16383"
+      }
+    ]
+  },
+  {
+    "id": "Q341",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 15 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 15 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "225",
+        "hi": "225"
+      },
+      {
+        "en": "32767",
+        "hi": "32767"
+      }
+    ]
+  },
+  {
+    "id": "Q342",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 16 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 16 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "65536",
+        "hi": "65536"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      },
+      {
+        "en": "65535",
+        "hi": "65535"
+      }
+    ]
+  },
+  {
+    "id": "Q343",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 17 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 17 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "131072",
+        "hi": "131072"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      },
+      {
+        "en": "289",
+        "hi": "289"
+      },
+      {
+        "en": "131071",
+        "hi": "131071"
+      }
+    ]
+  },
+  {
+    "id": "Q344",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 18 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 18 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "262144",
+        "hi": "262144"
+      },
+      {
+        "en": "131072",
+        "hi": "131072"
+      },
+      {
+        "en": "324",
+        "hi": "324"
+      },
+      {
+        "en": "262143",
+        "hi": "262143"
+      }
+    ]
+  },
+  {
+    "id": "Q345",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 19 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 19 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "524288",
+        "hi": "524288"
+      },
+      {
+        "en": "262144",
+        "hi": "262144"
+      },
+      {
+        "en": "361",
+        "hi": "361"
+      },
+      {
+        "en": "524287",
+        "hi": "524287"
+      }
+    ]
+  },
+  {
+    "id": "Q346",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 20 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 20 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      },
+      {
+        "en": "400",
+        "hi": "400"
+      },
+      {
+        "en": "1048575",
+        "hi": "1048575"
+      }
+    ]
+  },
+  {
+    "id": "Q347",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 21 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 21 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      },
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "441",
+        "hi": "441"
+      },
+      {
+        "en": "2097151",
+        "hi": "2097151"
+      }
+    ]
+  },
+  {
+    "id": "Q348",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "A set has 22 elements. How many subsets does it have?",
+      "hi": "एक समुच्चय में 22 अवयव हैं। उसके कितने उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "4194304",
+        "hi": "4194304"
+      },
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      },
+      {
+        "en": "484",
+        "hi": "484"
+      },
+      {
+        "en": "4194303",
+        "hi": "4194303"
+      }
+    ]
+  },
+  {
+    "id": "Q349",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 2 elements?",
+      "hi": " 2 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      }
+    ]
+  },
+  {
+    "id": "Q350",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 3 elements?",
+      "hi": " 3 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "729",
+        "hi": "729"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q351",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 4 elements?",
+      "hi": " 4 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      },
+      {
+        "en": "531441",
+        "hi": "531441"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      }
+    ]
+  },
+  {
+    "id": "Q352",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 5 elements?",
+      "hi": " 5 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      },
+      {
+        "en": "3486784401",
+        "hi": "3486784401"
+      },
+      {
+        "en": "33554432",
+        "hi": "33554432"
+      }
+    ]
+  },
+  {
+    "id": "Q353",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 6 elements?",
+      "hi": " 6 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1073741824",
+        "hi": "1073741824"
+      },
+      {
+        "en": "536870912",
+        "hi": "536870912"
+      },
+      {
+        "en": "205891132094649",
+        "hi": "205891132094649"
+      },
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      }
+    ]
+  },
+  {
+    "id": "Q354",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 7 elements?",
+      "hi": " 7 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4398046511104",
+        "hi": "4398046511104"
+      },
+      {
+        "en": "2199023255552",
+        "hi": "2199023255552"
+      },
+      {
+        "en": "109418989131512370000",
+        "hi": "109418989131512370000"
+      },
+      {
+        "en": "562949953421312",
+        "hi": "562949953421312"
+      }
+    ]
+  },
+  {
+    "id": "Q355",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 8 elements?",
+      "hi": " 8 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "72057594037927940",
+        "hi": "72057594037927940"
+      },
+      {
+        "en": "36028797018963970",
+        "hi": "36028797018963970"
+      },
+      {
+        "en": "5.233476330273606e+26",
+        "hi": "5.233476330273606e+26"
+      },
+      {
+        "en": "18446744073709552000",
+        "hi": "18446744073709552000"
+      }
+    ]
+  },
+  {
+    "id": "Q356",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 2 elements?",
+      "hi": " 2 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      }
+    ]
+  },
+  {
+    "id": "Q357",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 3 elements?",
+      "hi": " 3 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "729",
+        "hi": "729"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q358",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 4 elements?",
+      "hi": " 4 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      },
+      {
+        "en": "531441",
+        "hi": "531441"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      }
+    ]
+  },
+  {
+    "id": "Q359",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 5 elements?",
+      "hi": " 5 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      },
+      {
+        "en": "3486784401",
+        "hi": "3486784401"
+      },
+      {
+        "en": "33554432",
+        "hi": "33554432"
+      }
+    ]
+  },
+  {
+    "id": "Q360",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 6 elements?",
+      "hi": " 6 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1073741824",
+        "hi": "1073741824"
+      },
+      {
+        "en": "536870912",
+        "hi": "536870912"
+      },
+      {
+        "en": "205891132094649",
+        "hi": "205891132094649"
+      },
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      }
+    ]
+  },
+  {
+    "id": "Q361",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 7 elements?",
+      "hi": " 7 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4398046511104",
+        "hi": "4398046511104"
+      },
+      {
+        "en": "2199023255552",
+        "hi": "2199023255552"
+      },
+      {
+        "en": "109418989131512370000",
+        "hi": "109418989131512370000"
+      },
+      {
+        "en": "562949953421312",
+        "hi": "562949953421312"
+      }
+    ]
+  },
+  {
+    "id": "Q362",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 8 elements?",
+      "hi": " 8 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "72057594037927940",
+        "hi": "72057594037927940"
+      },
+      {
+        "en": "36028797018963970",
+        "hi": "36028797018963970"
+      },
+      {
+        "en": "5.233476330273606e+26",
+        "hi": "5.233476330273606e+26"
+      },
+      {
+        "en": "18446744073709552000",
+        "hi": "18446744073709552000"
+      }
+    ]
+  },
+  {
+    "id": "Q363",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 2 elements?",
+      "hi": " 2 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      }
+    ]
+  },
+  {
+    "id": "Q364",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 3 elements?",
+      "hi": " 3 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "729",
+        "hi": "729"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q365",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 4 elements?",
+      "hi": " 4 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      },
+      {
+        "en": "531441",
+        "hi": "531441"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      }
+    ]
+  },
+  {
+    "id": "Q366",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 5 elements?",
+      "hi": " 5 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      },
+      {
+        "en": "3486784401",
+        "hi": "3486784401"
+      },
+      {
+        "en": "33554432",
+        "hi": "33554432"
+      }
+    ]
+  },
+  {
+    "id": "Q367",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many reflexive relations are possible on a set with 6 elements?",
+      "hi": " 6 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1073741824",
+        "hi": "1073741824"
+      },
+      {
+        "en": "536870912",
+        "hi": "536870912"
+      },
+      {
+        "en": "205891132094649",
+        "hi": "205891132094649"
+      },
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      }
+    ]
+  },
+  {
+    "id": "Q368",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 2 elements?",
+      "hi": " 2 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "27",
+        "hi": "27"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q369",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 3 elements?",
+      "hi": " 3 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "729",
+        "hi": "729"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q370",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 4 elements?",
+      "hi": " 4 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      },
+      {
+        "en": "59049",
+        "hi": "59049"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      }
+    ]
+  },
+  {
+    "id": "Q371",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 5 elements?",
+      "hi": " 5 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "33554432",
+        "hi": "33554432"
+      },
+      {
+        "en": "14348907",
+        "hi": "14348907"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q372",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 6 elements?",
+      "hi": " 6 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      },
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      },
+      {
+        "en": "10460353203",
+        "hi": "10460353203"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      }
+    ]
+  },
+  {
+    "id": "Q373",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 7 elements?",
+      "hi": " 7 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "268435456",
+        "hi": "268435456"
+      },
+      {
+        "en": "562949953421312",
+        "hi": "562949953421312"
+      },
+      {
+        "en": "22876792454961",
+        "hi": "22876792454961"
+      },
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      }
+    ]
+  },
+  {
+    "id": "Q374",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 8 elements?",
+      "hi": " 8 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      },
+      {
+        "en": "18446744073709552000",
+        "hi": "18446744073709552000"
+      },
+      {
+        "en": "150094635296999140",
+        "hi": "150094635296999140"
+      },
+      {
+        "en": "268435456",
+        "hi": "268435456"
+      }
+    ]
+  },
+  {
+    "id": "Q375",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 2 elements?",
+      "hi": " 2 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "27",
+        "hi": "27"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q376",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 3 elements?",
+      "hi": " 3 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "729",
+        "hi": "729"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q377",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 4 elements?",
+      "hi": " 4 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      },
+      {
+        "en": "59049",
+        "hi": "59049"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      }
+    ]
+  },
+  {
+    "id": "Q378",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 5 elements?",
+      "hi": " 5 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "33554432",
+        "hi": "33554432"
+      },
+      {
+        "en": "14348907",
+        "hi": "14348907"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q379",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 6 elements?",
+      "hi": " 6 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      },
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      },
+      {
+        "en": "10460353203",
+        "hi": "10460353203"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      }
+    ]
+  },
+  {
+    "id": "Q380",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 7 elements?",
+      "hi": " 7 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "268435456",
+        "hi": "268435456"
+      },
+      {
+        "en": "562949953421312",
+        "hi": "562949953421312"
+      },
+      {
+        "en": "22876792454961",
+        "hi": "22876792454961"
+      },
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      }
+    ]
+  },
+  {
+    "id": "Q381",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 8 elements?",
+      "hi": " 8 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      },
+      {
+        "en": "18446744073709552000",
+        "hi": "18446744073709552000"
+      },
+      {
+        "en": "150094635296999140",
+        "hi": "150094635296999140"
+      },
+      {
+        "en": "268435456",
+        "hi": "268435456"
+      }
+    ]
+  },
+  {
+    "id": "Q382",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 2 elements?",
+      "hi": " 2 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "27",
+        "hi": "27"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q383",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 3 elements?",
+      "hi": " 3 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "729",
+        "hi": "729"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q384",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 4 elements?",
+      "hi": " 4 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      },
+      {
+        "en": "59049",
+        "hi": "59049"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      }
+    ]
+  },
+  {
+    "id": "Q385",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 5 elements?",
+      "hi": " 5 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "33554432",
+        "hi": "33554432"
+      },
+      {
+        "en": "14348907",
+        "hi": "14348907"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q386",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many symmetric relations are possible on a set with 6 elements?",
+      "hi": " 6 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      },
+      {
+        "en": "68719476736",
+        "hi": "68719476736"
+      },
+      {
+        "en": "10460353203",
+        "hi": "10460353203"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      }
+    ]
+  },
+  {
+    "id": "Q387",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 2-element set A to an 1-element set B?",
+      "hi": " 2 अवयवों वाले A से 1 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q388",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 3-element set A to an 2-element set B?",
+      "hi": " 3 अवयवों वाले A से 2 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q389",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 4-element set A to an 3-element set B?",
+      "hi": " 4 अवयवों वाले A से 3 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q390",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 5-element set A to an 4-element set B?",
+      "hi": " 5 अवयवों वाले A से 4 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "20",
+        "hi": "20"
+      },
+      {
+        "en": "625",
+        "hi": "625"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q391",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 6-element set A to an 1-element set B?",
+      "hi": " 6 अवयवों वाले A से 1 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q392",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 7-element set A to an 2-element set B?",
+      "hi": " 7 अवयवों वाले A से 2 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      },
+      {
+        "en": "49",
+        "hi": "49"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q393",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 2-element set A to an 3-element set B?",
+      "hi": " 2 अवयवों वाले A से 3 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q394",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 3-element set A to an 4-element set B?",
+      "hi": " 3 अवयवों वाले A से 4 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "81",
+        "hi": "81"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q395",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 4-element set A to an 1-element set B?",
+      "hi": " 4 अवयवों वाले A से 1 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q396",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 5-element set A to an 2-element set B?",
+      "hi": " 5 अवयवों वाले A से 2 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "10",
+        "hi": "10"
+      },
+      {
+        "en": "25",
+        "hi": "25"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q397",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 6-element set A to an 3-element set B?",
+      "hi": " 6 अवयवों वाले A से 3 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "262144",
+        "hi": "262144"
+      },
+      {
+        "en": "18",
+        "hi": "18"
+      },
+      {
+        "en": "216",
+        "hi": "216"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q398",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 7-element set A to an 4-element set B?",
+      "hi": " 7 अवयवों वाले A से 4 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "268435456",
+        "hi": "268435456"
+      },
+      {
+        "en": "28",
+        "hi": "28"
+      },
+      {
+        "en": "2401",
+        "hi": "2401"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      }
+    ]
+  },
+  {
+    "id": "Q399",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 2-element set A to an 1-element set B?",
+      "hi": " 2 अवयवों वाले A से 1 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q400",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 3-element set A to an 2-element set B?",
+      "hi": " 3 अवयवों वाले A से 2 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q401",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 4-element set A to an 3-element set B?",
+      "hi": " 4 अवयवों वाले A से 3 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q402",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 5-element set A to an 4-element set B?",
+      "hi": " 5 अवयवों वाले A से 4 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "20",
+        "hi": "20"
+      },
+      {
+        "en": "625",
+        "hi": "625"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q403",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 6-element set A to an 1-element set B?",
+      "hi": " 6 अवयवों वाले A से 1 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q404",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 7-element set A to an 2-element set B?",
+      "hi": " 7 अवयवों वाले A से 2 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      },
+      {
+        "en": "49",
+        "hi": "49"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q405",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many relations are possible from an 2-element set A to an 3-element set B?",
+      "hi": " 2 अवयवों वाले A से 3 अवयवों वाले B तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q406",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 2-element set to an 3-element set?",
+      "hi": " 2 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      }
+    ]
+  },
+  {
+    "id": "Q407",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 3-element set to an 5-element set?",
+      "hi": " 3 अवयवों वाले समुच्चय से 5 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "60",
+        "hi": "60"
+      },
+      {
+        "en": "125",
+        "hi": "125"
+      },
+      {
+        "en": "180",
+        "hi": "180"
+      },
+      {
+        "en": "61",
+        "hi": "61"
+      }
+    ]
+  },
+  {
+    "id": "Q408",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 4-element set to an 7-element set?",
+      "hi": " 4 अवयवों वाले समुच्चय से 7 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "840",
+        "hi": "840"
+      },
+      {
+        "en": "2401",
+        "hi": "2401"
+      },
+      {
+        "en": "3360",
+        "hi": "3360"
+      },
+      {
+        "en": "841",
+        "hi": "841"
+      }
+    ]
+  },
+  {
+    "id": "Q409",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 5-element set to an 6-element set?",
+      "hi": " 5 अवयवों वाले समुच्चय से 6 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "720",
+        "hi": "720"
+      },
+      {
+        "en": "7776",
+        "hi": "7776"
+      },
+      {
+        "en": "3600",
+        "hi": "3600"
+      },
+      {
+        "en": "721",
+        "hi": "721"
+      }
+    ]
+  },
+  {
+    "id": "Q410",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 6-element set to an 8-element set?",
+      "hi": " 6 अवयवों वाले समुच्चय से 8 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "20160",
+        "hi": "20160"
+      },
+      {
+        "en": "262144",
+        "hi": "262144"
+      },
+      {
+        "en": "120960",
+        "hi": "120960"
+      },
+      {
+        "en": "20161",
+        "hi": "20161"
+      }
+    ]
+  },
+  {
+    "id": "Q411",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 2-element set to an 5-element set?",
+      "hi": " 2 अवयवों वाले समुच्चय से 5 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "hi": "20"
+      },
+      {
+        "en": "25",
+        "hi": "25"
+      },
+      {
+        "en": "40",
+        "hi": "40"
+      },
+      {
+        "en": "21",
+        "hi": "21"
+      }
+    ]
+  },
+  {
+    "id": "Q412",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 3-element set to an 4-element set?",
+      "hi": " 3 अवयवों वाले समुच्चय से 4 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "24",
+        "hi": "24"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "72",
+        "hi": "72"
+      },
+      {
+        "en": "25",
+        "hi": "25"
+      }
+    ]
+  },
+  {
+    "id": "Q413",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 4-element set to an 6-element set?",
+      "hi": " 4 अवयवों वाले समुच्चय से 6 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "360",
+        "hi": "360"
+      },
+      {
+        "en": "1296",
+        "hi": "1296"
+      },
+      {
+        "en": "1440",
+        "hi": "1440"
+      },
+      {
+        "en": "361",
+        "hi": "361"
+      }
+    ]
+  },
+  {
+    "id": "Q414",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 5-element set to an 8-element set?",
+      "hi": " 5 अवयवों वाले समुच्चय से 8 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "6720",
+        "hi": "6720"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "33600",
+        "hi": "33600"
+      },
+      {
+        "en": "6721",
+        "hi": "6721"
+      }
+    ]
+  },
+  {
+    "id": "Q415",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 6-element set to an 7-element set?",
+      "hi": " 6 अवयवों वाले समुच्चय से 7 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "5040",
+        "hi": "5040"
+      },
+      {
+        "en": "117649",
+        "hi": "117649"
+      },
+      {
+        "en": "30240",
+        "hi": "30240"
+      },
+      {
+        "en": "5041",
+        "hi": "5041"
+      }
+    ]
+  },
+  {
+    "id": "Q416",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 2-element set to an 4-element set?",
+      "hi": " 2 अवयवों वाले समुच्चय से 4 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "24",
+        "hi": "24"
+      },
+      {
+        "en": "13",
+        "hi": "13"
+      }
+    ]
+  },
+  {
+    "id": "Q417",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 3-element set to an 6-element set?",
+      "hi": " 3 अवयवों वाले समुच्चय से 6 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "120",
+        "hi": "120"
+      },
+      {
+        "en": "216",
+        "hi": "216"
+      },
+      {
+        "en": "360",
+        "hi": "360"
+      },
+      {
+        "en": "121",
+        "hi": "121"
+      }
+    ]
+  },
+  {
+    "id": "Q418",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 4-element set to an 5-element set?",
+      "hi": " 4 अवयवों वाले समुच्चय से 5 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "120",
+        "hi": "120"
+      },
+      {
+        "en": "625",
+        "hi": "625"
+      },
+      {
+        "en": "480",
+        "hi": "480"
+      },
+      {
+        "en": "121",
+        "hi": "121"
+      }
+    ]
+  },
+  {
+    "id": "Q419",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 5-element set to an 7-element set?",
+      "hi": " 5 अवयवों वाले समुच्चय से 7 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "2520",
+        "hi": "2520"
+      },
+      {
+        "en": "16807",
+        "hi": "16807"
+      },
+      {
+        "en": "12600",
+        "hi": "12600"
+      },
+      {
+        "en": "2521",
+        "hi": "2521"
+      }
+    ]
+  },
+  {
+    "id": "Q420",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 6-element set to an 9-element set?",
+      "hi": " 6 अवयवों वाले समुच्चय से 9 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "60480",
+        "hi": "60480"
+      },
+      {
+        "en": "531441",
+        "hi": "531441"
+      },
+      {
+        "en": "362880",
+        "hi": "362880"
+      },
+      {
+        "en": "60481",
+        "hi": "60481"
+      }
+    ]
+  },
+  {
+    "id": "Q421",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 2-element set to an 3-element set?",
+      "hi": " 2 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      }
+    ]
+  },
+  {
+    "id": "Q422",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 3-element set to an 5-element set?",
+      "hi": " 3 अवयवों वाले समुच्चय से 5 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "60",
+        "hi": "60"
+      },
+      {
+        "en": "125",
+        "hi": "125"
+      },
+      {
+        "en": "180",
+        "hi": "180"
+      },
+      {
+        "en": "61",
+        "hi": "61"
+      }
+    ]
+  },
+  {
+    "id": "Q423",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 4-element set to an 7-element set?",
+      "hi": " 4 अवयवों वाले समुच्चय से 7 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "840",
+        "hi": "840"
+      },
+      {
+        "en": "2401",
+        "hi": "2401"
+      },
+      {
+        "en": "3360",
+        "hi": "3360"
+      },
+      {
+        "en": "841",
+        "hi": "841"
+      }
+    ]
+  },
+  {
+    "id": "Q424",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many one-one functions are there from an 5-element set to an 6-element set?",
+      "hi": " 5 अवयवों वाले समुच्चय से 6 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "720",
+        "hi": "720"
+      },
+      {
+        "en": "7776",
+        "hi": "7776"
+      },
+      {
+        "en": "3600",
+        "hi": "3600"
+      },
+      {
+        "en": "721",
+        "hi": "721"
+      }
+    ]
+  },
+  {
+    "id": "Q425",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 2. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 2 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q426",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 3. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 3 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      }
+    ]
+  },
+  {
+    "id": "Q427",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 4. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 4 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q428",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 5. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 5 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "10",
+        "hi": "10"
+      }
+    ]
+  },
+  {
+    "id": "Q429",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 6. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 6 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      }
+    ]
+  },
+  {
+    "id": "Q430",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 7. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 7 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      }
+    ]
+  },
+  {
+    "id": "Q431",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 8. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 8 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      }
+    ]
+  },
+  {
+    "id": "Q432",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 9. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 9 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "10",
+        "hi": "10"
+      },
+      {
+        "en": "18",
+        "hi": "18"
+      }
+    ]
+  },
+  {
+    "id": "Q433",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 10. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 10 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "10",
+        "hi": "10"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "11",
+        "hi": "11"
+      },
+      {
+        "en": "20",
+        "hi": "20"
+      }
+    ]
+  },
+  {
+    "id": "Q434",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 11. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 11 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "11",
+        "hi": "11"
+      },
+      {
+        "en": "10",
+        "hi": "10"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "22",
+        "hi": "22"
+      }
+    ]
+  },
+  {
+    "id": "Q435",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 12. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 12 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "11",
+        "hi": "11"
+      },
+      {
+        "en": "13",
+        "hi": "13"
+      },
+      {
+        "en": "24",
+        "hi": "24"
+      }
+    ]
+  },
+  {
+    "id": "Q436",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 13. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 13 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "hi": "13"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      },
+      {
+        "en": "26",
+        "hi": "26"
+      }
+    ]
+  },
+  {
+    "id": "Q437",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 14. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 14 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "hi": "14"
+      },
+      {
+        "en": "13",
+        "hi": "13"
+      },
+      {
+        "en": "15",
+        "hi": "15"
+      },
+      {
+        "en": "28",
+        "hi": "28"
+      }
+    ]
+  },
+  {
+    "id": "Q438",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 15. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 15 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "15",
+        "hi": "15"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "30",
+        "hi": "30"
+      }
+    ]
+  },
+  {
+    "id": "Q439",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 16. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 16 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "15",
+        "hi": "15"
+      },
+      {
+        "en": "17",
+        "hi": "17"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q440",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 17. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 17 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "17",
+        "hi": "17"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "18",
+        "hi": "18"
+      },
+      {
+        "en": "34",
+        "hi": "34"
+      }
+    ]
+  },
+  {
+    "id": "Q441",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 18. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 18 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "18",
+        "hi": "18"
+      },
+      {
+        "en": "17",
+        "hi": "17"
+      },
+      {
+        "en": "19",
+        "hi": "19"
+      },
+      {
+        "en": "36",
+        "hi": "36"
+      }
+    ]
+  },
+  {
+    "id": "Q442",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 19. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 19 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "19",
+        "hi": "19"
+      },
+      {
+        "en": "18",
+        "hi": "18"
+      },
+      {
+        "en": "20",
+        "hi": "20"
+      },
+      {
+        "en": "38",
+        "hi": "38"
+      }
+    ]
+  },
+  {
+    "id": "Q443",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "On integers define a~b iff a−b is divisible by 20. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर a~b तभी है जब a−b, 20 से विभाज्य हो। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "hi": "20"
+      },
+      {
+        "en": "19",
+        "hi": "19"
+      },
+      {
+        "en": "21",
+        "hi": "21"
+      },
+      {
+        "en": "40",
+        "hi": "40"
+      }
+    ]
+  },
+  {
+    "id": "Q444",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,3} contain no two consecutive integers?",
+      "hi": "{1,2,...,3} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q445",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,4} contain no two consecutive integers?",
+      "hi": "{1,2,...,4} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "hi": "13"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      }
+    ]
+  },
+  {
+    "id": "Q446",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,5} contain no two consecutive integers?",
+      "hi": "{1,2,...,5} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "21",
+        "hi": "21"
+      },
+      {
+        "en": "20",
+        "hi": "20"
+      },
+      {
+        "en": "22",
+        "hi": "22"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q447",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,6} contain no two consecutive integers?",
+      "hi": "{1,2,...,6} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "34",
+        "hi": "34"
+      },
+      {
+        "en": "33",
+        "hi": "33"
+      },
+      {
+        "en": "35",
+        "hi": "35"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      }
+    ]
+  },
+  {
+    "id": "Q448",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,7} contain no two consecutive integers?",
+      "hi": "{1,2,...,7} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "55",
+        "hi": "55"
+      },
+      {
+        "en": "54",
+        "hi": "54"
+      },
+      {
+        "en": "56",
+        "hi": "56"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q449",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,8} contain no two consecutive integers?",
+      "hi": "{1,2,...,8} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "89",
+        "hi": "89"
+      },
+      {
+        "en": "88",
+        "hi": "88"
+      },
+      {
+        "en": "90",
+        "hi": "90"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      }
+    ]
+  },
+  {
+    "id": "Q450",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,9} contain no two consecutive integers?",
+      "hi": "{1,2,...,9} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "144",
+        "hi": "144"
+      },
+      {
+        "en": "143",
+        "hi": "143"
+      },
+      {
+        "en": "145",
+        "hi": "145"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q451",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,10} contain no two consecutive integers?",
+      "hi": "{1,2,...,10} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "233",
+        "hi": "233"
+      },
+      {
+        "en": "232",
+        "hi": "232"
+      },
+      {
+        "en": "234",
+        "hi": "234"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q452",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,11} contain no two consecutive integers?",
+      "hi": "{1,2,...,11} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "377",
+        "hi": "377"
+      },
+      {
+        "en": "376",
+        "hi": "376"
+      },
+      {
+        "en": "378",
+        "hi": "378"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      }
+    ]
+  },
+  {
+    "id": "Q453",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,12} contain no two consecutive integers?",
+      "hi": "{1,2,...,12} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "610",
+        "hi": "610"
+      },
+      {
+        "en": "609",
+        "hi": "609"
+      },
+      {
+        "en": "611",
+        "hi": "611"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      }
+    ]
+  },
+  {
+    "id": "Q454",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,13} contain no two consecutive integers?",
+      "hi": "{1,2,...,13} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "987",
+        "hi": "987"
+      },
+      {
+        "en": "986",
+        "hi": "986"
+      },
+      {
+        "en": "988",
+        "hi": "988"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      }
+    ]
+  },
+  {
+    "id": "Q455",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,14} contain no two consecutive integers?",
+      "hi": "{1,2,...,14} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "1597",
+        "hi": "1597"
+      },
+      {
+        "en": "1596",
+        "hi": "1596"
+      },
+      {
+        "en": "1598",
+        "hi": "1598"
+      },
+      {
+        "en": "16384",
+        "hi": "16384"
+      }
+    ]
+  },
+  {
+    "id": "Q456",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,15} contain no two consecutive integers?",
+      "hi": "{1,2,...,15} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "2584",
+        "hi": "2584"
+      },
+      {
+        "en": "2583",
+        "hi": "2583"
+      },
+      {
+        "en": "2585",
+        "hi": "2585"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      }
+    ]
+  },
+  {
+    "id": "Q457",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,16} contain no two consecutive integers?",
+      "hi": "{1,2,...,16} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "4181",
+        "hi": "4181"
+      },
+      {
+        "en": "4180",
+        "hi": "4180"
+      },
+      {
+        "en": "4182",
+        "hi": "4182"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      }
+    ]
+  },
+  {
+    "id": "Q458",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,17} contain no two consecutive integers?",
+      "hi": "{1,2,...,17} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "6765",
+        "hi": "6765"
+      },
+      {
+        "en": "6764",
+        "hi": "6764"
+      },
+      {
+        "en": "6766",
+        "hi": "6766"
+      },
+      {
+        "en": "131072",
+        "hi": "131072"
+      }
+    ]
+  },
+  {
+    "id": "Q459",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,18} contain no two consecutive integers?",
+      "hi": "{1,2,...,18} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "10946",
+        "hi": "10946"
+      },
+      {
+        "en": "10945",
+        "hi": "10945"
+      },
+      {
+        "en": "10947",
+        "hi": "10947"
+      },
+      {
+        "en": "262144",
+        "hi": "262144"
+      }
+    ]
+  },
+  {
+    "id": "Q460",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,19} contain no two consecutive integers?",
+      "hi": "{1,2,...,19} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "17711",
+        "hi": "17711"
+      },
+      {
+        "en": "17710",
+        "hi": "17710"
+      },
+      {
+        "en": "17712",
+        "hi": "17712"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      }
+    ]
+  },
+  {
+    "id": "Q461",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,20} contain no two consecutive integers?",
+      "hi": "{1,2,...,20} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "28657",
+        "hi": "28657"
+      },
+      {
+        "en": "28656",
+        "hi": "28656"
+      },
+      {
+        "en": "28658",
+        "hi": "28658"
+      },
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      }
+    ]
+  },
+  {
+    "id": "Q462",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many subsets of {1,2,...,21} contain no two consecutive integers?",
+      "hi": "{1,2,...,21} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+    },
+    "options": [
+      {
+        "en": "46368",
+        "hi": "46368"
+      },
+      {
+        "en": "46367",
+        "hi": "46367"
+      },
+      {
+        "en": "46369",
+        "hi": "46369"
+      },
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      }
+    ]
+  },
+  {
+    "id": "Q463",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 7-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=2?",
+      "hi": " 7 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=2 है?"
+    },
+    "options": [
+      {
+        "en": "84",
+        "hi": "84"
+      },
+      {
+        "en": "42",
+        "hi": "42"
+      },
+      {
+        "en": "42",
+        "hi": "42"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q464",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 8-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=3?",
+      "hi": " 8 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=3 है?"
+    },
+    "options": [
+      {
+        "en": "448",
+        "hi": "448"
+      },
+      {
+        "en": "168",
+        "hi": "168"
+      },
+      {
+        "en": "224",
+        "hi": "224"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      }
+    ]
+  },
+  {
+    "id": "Q465",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 9-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=4?",
+      "hi": " 9 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=4 है?"
+    },
+    "options": [
+      {
+        "en": "2016",
+        "hi": "2016"
+      },
+      {
+        "en": "504",
+        "hi": "504"
+      },
+      {
+        "en": "1008",
+        "hi": "1008"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q466",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 10-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=5?",
+      "hi": " 10 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=5 है?"
+    },
+    "options": [
+      {
+        "en": "8064",
+        "hi": "8064"
+      },
+      {
+        "en": "1260",
+        "hi": "1260"
+      },
+      {
+        "en": "4032",
+        "hi": "4032"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q467",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 11-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=6?",
+      "hi": " 11 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=6 है?"
+    },
+    "options": [
+      {
+        "en": "29568",
+        "hi": "29568"
+      },
+      {
+        "en": "2772",
+        "hi": "2772"
+      },
+      {
+        "en": "14784",
+        "hi": "14784"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      }
+    ]
+  },
+  {
+    "id": "Q468",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 12-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=2?",
+      "hi": " 12 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=2 है?"
+    },
+    "options": [
+      {
+        "en": "264",
+        "hi": "264"
+      },
+      {
+        "en": "132",
+        "hi": "132"
+      },
+      {
+        "en": "132",
+        "hi": "132"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      }
+    ]
+  },
+  {
+    "id": "Q469",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 13-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=3?",
+      "hi": " 13 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=3 है?"
+    },
+    "options": [
+      {
+        "en": "2288",
+        "hi": "2288"
+      },
+      {
+        "en": "858",
+        "hi": "858"
+      },
+      {
+        "en": "1144",
+        "hi": "1144"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      }
+    ]
+  },
+  {
+    "id": "Q470",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 14-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=4?",
+      "hi": " 14 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=4 है?"
+    },
+    "options": [
+      {
+        "en": "16016",
+        "hi": "16016"
+      },
+      {
+        "en": "4004",
+        "hi": "4004"
+      },
+      {
+        "en": "8008",
+        "hi": "8008"
+      },
+      {
+        "en": "16384",
+        "hi": "16384"
+      }
+    ]
+  },
+  {
+    "id": "Q471",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 7-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=5?",
+      "hi": " 7 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=5 है?"
+    },
+    "options": [
+      {
+        "en": "672",
+        "hi": "672"
+      },
+      {
+        "en": "105",
+        "hi": "105"
+      },
+      {
+        "en": "336",
+        "hi": "336"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q472",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 8-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=6?",
+      "hi": " 8 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=6 है?"
+    },
+    "options": [
+      {
+        "en": "1792",
+        "hi": "1792"
+      },
+      {
+        "en": "168",
+        "hi": "168"
+      },
+      {
+        "en": "896",
+        "hi": "896"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      }
+    ]
+  },
+  {
+    "id": "Q473",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 9-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=2?",
+      "hi": " 9 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=2 है?"
+    },
+    "options": [
+      {
+        "en": "144",
+        "hi": "144"
+      },
+      {
+        "en": "72",
+        "hi": "72"
+      },
+      {
+        "en": "72",
+        "hi": "72"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q474",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 10-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=3?",
+      "hi": " 10 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=3 है?"
+    },
+    "options": [
+      {
+        "en": "960",
+        "hi": "960"
+      },
+      {
+        "en": "360",
+        "hi": "360"
+      },
+      {
+        "en": "480",
+        "hi": "480"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q475",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 11-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=4?",
+      "hi": " 11 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=4 है?"
+    },
+    "options": [
+      {
+        "en": "5280",
+        "hi": "5280"
+      },
+      {
+        "en": "1320",
+        "hi": "1320"
+      },
+      {
+        "en": "2640",
+        "hi": "2640"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      }
+    ]
+  },
+  {
+    "id": "Q476",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 12-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=5?",
+      "hi": " 12 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=5 है?"
+    },
+    "options": [
+      {
+        "en": "25344",
+        "hi": "25344"
+      },
+      {
+        "en": "3960",
+        "hi": "3960"
+      },
+      {
+        "en": "12672",
+        "hi": "12672"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      }
+    ]
+  },
+  {
+    "id": "Q477",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 13-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=6?",
+      "hi": " 13 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=6 है?"
+    },
+    "options": [
+      {
+        "en": "109824",
+        "hi": "109824"
+      },
+      {
+        "en": "10296",
+        "hi": "10296"
+      },
+      {
+        "en": "54912",
+        "hi": "54912"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      }
+    ]
+  },
+  {
+    "id": "Q478",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 14-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=2?",
+      "hi": " 14 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=2 है?"
+    },
+    "options": [
+      {
+        "en": "364",
+        "hi": "364"
+      },
+      {
+        "en": "182",
+        "hi": "182"
+      },
+      {
+        "en": "182",
+        "hi": "182"
+      },
+      {
+        "en": "16384",
+        "hi": "16384"
+      }
+    ]
+  },
+  {
+    "id": "Q479",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 7-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=3?",
+      "hi": " 7 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=3 है?"
+    },
+    "options": [
+      {
+        "en": "280",
+        "hi": "280"
+      },
+      {
+        "en": "105",
+        "hi": "105"
+      },
+      {
+        "en": "140",
+        "hi": "140"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q480",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 8-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=4?",
+      "hi": " 8 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=4 है?"
+    },
+    "options": [
+      {
+        "en": "1120",
+        "hi": "1120"
+      },
+      {
+        "en": "280",
+        "hi": "280"
+      },
+      {
+        "en": "560",
+        "hi": "560"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      }
+    ]
+  },
+  {
+    "id": "Q481",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "For an 9-element set S, how many ordered pairs (A,B) of disjoint subsets have |A∪B|=5?",
+      "hi": " 9 अवयवों वाले S में असंयुक्त उपसमुच्चयों (A,B) के कितने क्रमित युग्म हैं जिनमें |A∪B|=5 है?"
+    },
+    "options": [
+      {
+        "en": "4032",
+        "hi": "4032"
+      },
+      {
+        "en": "630",
+        "hi": "630"
+      },
+      {
+        "en": "2016",
+        "hi": "2016"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q482",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 3-element set have exactly two equivalence classes?",
+      "hi": " 3 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q483",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 4-element set have exactly two equivalence classes?",
+      "hi": " 4 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q484",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 5-element set have exactly two equivalence classes?",
+      "hi": " 5 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "15",
+        "hi": "15"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      },
+      {
+        "en": "16",
+        "hi": "16"
+      }
+    ]
+  },
+  {
+    "id": "Q485",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 6-element set have exactly two equivalence classes?",
+      "hi": " 6 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "31",
+        "hi": "31"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      }
+    ]
+  },
+  {
+    "id": "Q486",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 7-element set have exactly two equivalence classes?",
+      "hi": " 7 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "63",
+        "hi": "63"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      }
+    ]
+  },
+  {
+    "id": "Q487",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 8-element set have exactly two equivalence classes?",
+      "hi": " 8 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "127",
+        "hi": "127"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      }
+    ]
+  },
+  {
+    "id": "Q488",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 9-element set have exactly two equivalence classes?",
+      "hi": " 9 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "255",
+        "hi": "255"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      }
+    ]
+  },
+  {
+    "id": "Q489",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 10-element set have exactly two equivalence classes?",
+      "hi": " 10 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "511",
+        "hi": "511"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q490",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 11-element set have exactly two equivalence classes?",
+      "hi": " 11 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "1023",
+        "hi": "1023"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q491",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 12-element set have exactly two equivalence classes?",
+      "hi": " 12 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "2047",
+        "hi": "2047"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      },
+      {
+        "en": "2048",
+        "hi": "2048"
+      }
+    ]
+  },
+  {
+    "id": "Q492",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 13-element set have exactly two equivalence classes?",
+      "hi": " 13 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "4095",
+        "hi": "4095"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      }
+    ]
+  },
+  {
+    "id": "Q493",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 14-element set have exactly two equivalence classes?",
+      "hi": " 14 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "8191",
+        "hi": "8191"
+      },
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      }
+    ]
+  },
+  {
+    "id": "Q494",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 15-element set have exactly two equivalence classes?",
+      "hi": " 15 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "16383",
+        "hi": "16383"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "16384",
+        "hi": "16384"
+      }
+    ]
+  },
+  {
+    "id": "Q495",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 16-element set have exactly two equivalence classes?",
+      "hi": " 16 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "32767",
+        "hi": "32767"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      }
+    ]
+  },
+  {
+    "id": "Q496",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 17-element set have exactly two equivalence classes?",
+      "hi": " 17 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "65535",
+        "hi": "65535"
+      },
+      {
+        "en": "131072",
+        "hi": "131072"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      },
+      {
+        "en": "65536",
+        "hi": "65536"
+      }
+    ]
+  },
+  {
+    "id": "Q497",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 18-element set have exactly two equivalence classes?",
+      "hi": " 18 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "131071",
+        "hi": "131071"
+      },
+      {
+        "en": "262144",
+        "hi": "262144"
+      },
+      {
+        "en": "131072",
+        "hi": "131072"
+      },
+      {
+        "en": "131072",
+        "hi": "131072"
+      }
+    ]
+  },
+  {
+    "id": "Q498",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 19-element set have exactly two equivalence classes?",
+      "hi": " 19 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "262143",
+        "hi": "262143"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      },
+      {
+        "en": "262144",
+        "hi": "262144"
+      },
+      {
+        "en": "262144",
+        "hi": "262144"
+      }
+    ]
+  },
+  {
+    "id": "Q499",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 20-element set have exactly two equivalence classes?",
+      "hi": " 20 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "524287",
+        "hi": "524287"
+      },
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      },
+      {
+        "en": "524288",
+        "hi": "524288"
+      }
+    ]
+  },
+  {
+    "id": "Q500",
+    "difficulty": "hard",
+    "source": "Original VenuJEE (verified)",
+    "question": {
+      "en": "How many equivalence relations on a labelled 21-element set have exactly two equivalence classes?",
+      "hi": " 21 अवयवों वाले नामित समुच्चय पर ठीक दो तुल्यता कक्षों वाले कितने तुल्यता संबंध हैं?"
+    },
+    "options": [
+      {
+        "en": "1048575",
+        "hi": "1048575"
+      },
+      {
+        "en": "2097152",
+        "hi": "2097152"
+      },
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      },
+      {
+        "en": "1048576",
+        "hi": "1048576"
+      }
+    ]
   }
 ];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
