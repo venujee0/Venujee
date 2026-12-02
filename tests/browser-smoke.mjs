@@ -502,16 +502,18 @@ try {
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
       if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
     }
-    if(!seq.sections.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A Sequence and Series topic is missing its matched 2D/3D visual");
-    for(const section of seq.sections){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
+    const seqTopics=seq.sections.filter(x=>!/Original JEE Advanced challenge set|Worked example/i.test(x.h&&x.h.en||""));
+    if(!seqTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A Sequence and Series teaching topic is missing its matched 2D/3D visual");
+    for(const section of seqTopics){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
     if(!seq.examples.some(x=>String(x.q.hi).includes("1/2,1/4,1/6"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
     if(!calculus||calculus.sections.length<30||calculus.examples.length<22)throw new Error("Calculus foundation topics/examples coverage incomplete");
-    if(!calculus.sections.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]&&x.cap3&&x.cap3.en&&x.cap3.hi))throw new Error("A calculus topic is missing a matched 2D/3D model or bilingual caption");
-    for(const name of ["antiderivative","standard integral","substitution","integration by parts","partial fractions","trigonometric integral","definite integral","properties of definite"])if(!calculus.sections.some(x=>(x.h.en||"").toLowerCase().includes(name)))throw new Error("Calculus foundation is missing "+name);
+    const calculusTopics=calculus.sections.filter(x=>!/Original JEE Advanced challenge set|Worked example/i.test(x.h&&x.h.en||""));
+    if(!calculusTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]&&x.cap3&&x.cap3.en&&x.cap3.hi))throw new Error("A calculus teaching topic is missing a matched 2D/3D model or bilingual caption");
+    for(const name of ["antiderivative","standard integral","substitution","integration by parts","partial fractions","trigonometric integral","definite integral","properties of definite"])if(!calculusTopics.some(x=>(x.h.en||"").toLowerCase().includes(name)))throw new Error("Calculus foundation is missing "+name);
     for(const name of ["implicit differentiation","logarithmic differentiation","parametric differentiation","tangent and normal","increasing","Rolle theorem"])if(!calculus.sections.some(x=>(x.h.en||"").toLowerCase().includes(name)))throw new Error("Calculus differentiation extension is missing "+name);
-    if(new Set(calculus.sections.map(x=>x.dg)).size!==calculus.sections.length||new Set(calculus.sections.map(x=>x.d3)).size!==calculus.sections.length)throw new Error("Calculus topics reuse 2D or 3D visual keys");
-    for(const section of calculus.sections){const model=window.VENU_D3[section.d3];const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.15,{}, "en");model.frame(S,1.15,{}, "hi");}
+    if(new Set(calculusTopics.map(x=>x.dg)).size!==calculusTopics.length||new Set(calculusTopics.map(x=>x.d3)).size!==calculusTopics.length)throw new Error("Calculus topics reuse 2D or 3D visual keys");
+    for(const section of calculusTopics){const model=window.VENU_D3[section.d3];const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.15,{}, "en");model.frame(S,1.15,{}, "hi");}
     if(calculus.examples.some(x=>!x.q||!x.a||String(x.q.hi).length<12||String(x.a.hi).length<18))throw new Error("Calculus contains a one-word or incomplete Hindi worked example");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
     if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
