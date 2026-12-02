@@ -362,4 +362,84 @@
       "hi": "A∪B, A∩B′, B∩A′ और A∩B का असंयुक्त संघ है। अतः 30=9+14+x, जिससे x=7 मिलता है।"
     }
   }
+,
+  "Q051": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "It is reflexive since |a−a|=0, and symmetric since |a−b|=|b−a|. It is not transitive: 0 R 1 and 1 R 2, but 0 is not related to 2.",
+      "hi": "यह स्वतुल्य है क्योंकि |a−a|=0, और सममित है क्योंकि |a−b|=|b−a|। यह संक्रामक नहीं है: 0 R 1 और 1 R 2, लेकिन 0 का 2 से संबंध नहीं है।"
+    }
+  }
+,
+  "Q052": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 2⁴=16 functions in total. Exclude the two constant functions that miss one element of B: 16−2=14.",
+      "hi": "कुल 2⁴=16 फलन हैं। उन दो अचर फलनों को हटाएँ जिनमें B का एक अवयव छूट जाता है: 16−2=14।"
+    }
+  }
+,
+  "Q053": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "There are 2⁵=32 subsets. Subsets containing no odd number use only {2,4}, giving 2²=4. Required count =32−4=28.",
+      "hi": "कुल 2⁵=32 उपसमुच्चय हैं। जिनमें कोई विषम संख्या नहीं है, वे केवल {2,4} से बनेंगे: 2²=4। अपेक्षित संख्या =32−4=28।"
+    }
+  }
+,
+  "Q054": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Having the same parity is reflexive, symmetric and transitive. Therefore R is an equivalence relation.",
+      "hi": "समान सम-विषमता होना स्वतुल्य, सममित और संक्रामक है। इसलिए R एक तुल्यता संबंध है।"
+    }
+  }
+,
+  "Q055": {
+    "correctOption": 2,
+    "explanation": {
+      "en": "By De Morgan’s law, (A∪B)′=A′∩B′. Thus A∩(A′∩B′)=(A∩A′)∩B′=∅.",
+      "hi": "डी मॉर्गन के नियम से (A∪B)′=A′∩B′। अतः A∩(A′∩B′)=(A∩A′)∩B′=∅।"
+    }
+  }
+,
+  "Q056": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For each of 4 diagonal pairs, inclusion is optional (2 choices). For each of 6 unordered distinct pairs, choose neither direction, one direction, or the reverse direction (3 choices). Count=2⁴×3⁶.",
+      "hi": "4 विकर्ण युग्मों में प्रत्येक को शामिल करने या न करने के 2 विकल्प हैं। 6 अलग-अलग अव्यवस्थित युग्मों में दोनों दिशाएँ साथ नहीं हो सकतीं; विकल्प हैं कोई दिशा नहीं, पहली दिशा या उलटी दिशा (3 विकल्प)। संख्या=2⁴×3⁶।"
+    }
+  }
+,
+  "Q057": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The union is largest when the sets are disjoint. Then n(A∪B)=3+6=9.",
+      "hi": "संघ अधिकतम तब होगा जब दोनों समुच्चय असंयुक्त हों। तब n(A∪B)=3+6=9।"
+    }
+  }
+,
+  "Q058": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "Count by x: x=0 gives 5 values of y; x=±1 gives 3 each; x=±2 gives 1 each. Total=5+6+2=13.",
+      "hi": "x के अनुसार गिनें: x=0 पर y के 5 मान; x=±1 पर प्रत्येक के 3 मान; x=±2 पर प्रत्येक के 1 मान। कुल=5+6+2=13।"
+    }
+  }
+,
+  "Q059": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "A number divisible by both 3 and 5 is divisible by their least common multiple, 15.",
+      "hi": "जो संख्या 3 और 5 दोनों से विभाज्य है, वह उनके लघुत्तम समापवर्त्य 15 से विभाज्य होगी।"
+    }
+  }
+,
+  "Q060": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Every equivalence relation must be reflexive, so it must contain all diagonal pairs. The identity relation contains only these pairs and is therefore the smallest.",
+      "hi": "प्रत्येक तुल्यता संबंध स्वतुल्य होना चाहिए, इसलिए उसमें सभी विकर्ण युग्म होंगे। तादात्म्य संबंध में केवल यही युग्म होते हैं, अतः वही सबसे छोटा है।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
