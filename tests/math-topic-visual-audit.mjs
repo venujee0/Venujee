@@ -187,7 +187,7 @@ for (const chapter of mathChapters) {
         incompleteExamples.push(chapter.ord + " example " + (index+1) + ": incomplete " + lang + " question");
       }
       if (typeof answer !== "string" || answer.trim().length < 30) {
-        incompleteExamples.push(chapter.ord + " example " + (index+1) + ": incomplete " + lang + " worked solution");
+        incompleteExamples.push(chapter.ord + " example " + (index+1) + ": incomplete " + lang + " worked solution (type=" + typeof answer + ", length=" + String(answer || "").length + ", value=" + String(answer || "").slice(0,140) + ")");
       }
     }
   }
