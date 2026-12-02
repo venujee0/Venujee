@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate Venu JEE's modular static-script architecture."""
 from pathlib import Path
+import json
 import re
 import sys
 from urllib.parse import urlsplit
@@ -8,6 +9,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 INDEX = ROOT / "index.html"
 REQUIRED = ("index.html", "styles.css", "app.js", "mock-test-engine.js")
+
 
 def main() -> int:
     missing = [name for name in REQUIRED if not (ROOT / name).is_file()]
@@ -36,11 +38,16 @@ def main() -> int:
     if not match:
         print("Could not read content-loader manifest.", file=sys.stderr)
         return 1
-    import json
+    # JavaScript permits trailing commas in array literals; JSON does not.
+    manifest_source = re.sub(r",\s*\]", "]", match.group(1))
     try:
-        manifest = json.loads(match.group(1))
+        manifest = json.loads(manifest_source)
     except json.JSONDecodeError as exc:
         print(f"Invalid content-loader manifest: {exc}", file=sys.stderr)
+        return 1
+    if len(manifest) != len(set(manifest)):
+        duplicates = sorted({p for p in manifest if manifest.count(p) > 1})
+        print("Duplicate content-loader entries: " + ", ".join(duplicates), file=sys.stderr)
         return 1
     absent = [p for p in manifest if not (ROOT / p).is_file()]
     if absent:
@@ -53,6 +60,7 @@ def main() -> int:
     print(f"Checked {len(local)} index references and {len(manifest)} sequentially loaded modules.")
     print("This validator checks paths and manifest integrity; it does not replace browser/device testing.")
     return 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
