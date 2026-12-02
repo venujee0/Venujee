@@ -148,7 +148,7 @@ if (!notationSamples.includes("math-radical")) throw new Error("Class XI radical
 if (!notationSamples.includes("math-limit")) throw new Error("Class XI limit notation was not rendered with its subscript.");
 if (!notationSamples.includes("math-frac")) throw new Error("Class XI algebraic fractions were not rendered in stacked form.");
 const statisticsTopics = (statisticsChapter.sections || []).filter(isTopic);
-if (calculusTopics.length !== 33) throw new Error("Calculus chapter must contain all 33 numbered topics; found " + calculusTopics.length);
+if (calculusTopics.length !== 41) throw new Error("Calculus chapter must contain all 41 numbered topics; found " + calculusTopics.length);
 if (statisticsTopics.length < 15) throw new Error("Statistics chapter must contain at least the 15 core numbered topics; found " + statisticsTopics.length);
 const statisticsHeadings = statisticsTopics.map(s => ((s.h && s.h.en) || "").trim().toLowerCase());
 if (new Set(statisticsHeadings).size !== statisticsHeadings.length) throw new Error("Statistics chapter contains duplicate numbered topic headings.");
