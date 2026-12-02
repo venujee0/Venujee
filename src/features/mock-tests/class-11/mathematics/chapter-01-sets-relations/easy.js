@@ -1199,4 +1199,264 @@
       "hi": "A∪B"
     }
   ]
+},{
+  "id": "Q111",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let R={(1,2),(2,3)} on A={1,2,3}. The minimum number of ordered pairs to add to R to make it reflexive is:",
+    "hi": "A={1,2,3} पर R={(1,2),(2,3)} है। इसे स्वतुल्य बनाने के लिए न्यूनतम कितने क्रमित युग्म जोड़ने होंगे?"
+  },
+  "options": [
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    }
+  ]
+},{
+  "id": "Q112",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A contains 3 elements, the total number of subsets of A×A is:",
+    "hi": "यदि A में 3 अवयव हैं, तो A×A के उपसमुच्चयों की कुल संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "512",
+      "hi": "512"
+    },
+    {
+      "en": "64",
+      "hi": "64"
+    },
+    {
+      "en": "256",
+      "hi": "256"
+    },
+    {
+      "en": "128",
+      "hi": "128"
+    }
+  ]
+},{
+  "id": "Q113",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A∩B)=4, n(A∪B)=20 and n(A)=10, then n(B) is:",
+    "hi": "यदि n(A∩B)=4, n(A∪B)=20 और n(A)=10 है, तो n(B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "14",
+      "hi": "14"
+    },
+    {
+      "en": "12",
+      "hi": "12"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "10",
+      "hi": "10"
+    }
+  ]
+},{
+  "id": "Q114",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The interval notation for {x∈ℝ:−3≤x<5} is:",
+    "hi": "{x∈ℝ:−3≤x<5} का अंतराल रूप क्या है?"
+  },
+  "options": [
+    {
+      "en": "[−3,5)",
+      "hi": "[−3,5)"
+    },
+    {
+      "en": "(−3,5]",
+      "hi": "(−3,5]"
+    },
+    {
+      "en": "[−3,5]",
+      "hi": "[−3,5]"
+    },
+    {
+      "en": "(−3,5)",
+      "hi": "(−3,5)"
+    }
+  ]
+},{
+  "id": "Q115",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={a,b}, the power set P(A) is:",
+    "hi": "यदि A={a,b} है, तो घात समुच्चय P(A) क्या है?"
+  },
+  "options": [
+    {
+      "en": "{∅,{a},{b},{a,b}}",
+      "hi": "{∅,{a},{b},{a,b}}"
+    },
+    {
+      "en": "{{a},{b},{a,b}}",
+      "hi": "{{a},{b},{a,b}}"
+    },
+    {
+      "en": "{a,b,∅}",
+      "hi": "{a,b,∅}"
+    },
+    {
+      "en": "{{a,b}}",
+      "hi": "{{a,b}}"
+    }
+  ]
+},{
+  "id": "Q116",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The inverse relation R⁻¹ of R={(1,3),(2,5),(4,7)} is:",
+    "hi": "R={(1,3),(2,5),(4,7)} का प्रतिलोम संबंध R⁻¹ क्या है?"
+  },
+  "options": [
+    {
+      "en": "{(3,1),(5,2),(7,4)}",
+      "hi": "{(3,1),(5,2),(7,4)}"
+    },
+    {
+      "en": "{(1,3),(2,5)}",
+      "hi": "{(1,3),(2,5)}"
+    },
+    {
+      "en": "{(3,3),(5,5),(7,7)}",
+      "hi": "{(3,3),(5,5),(7,7)}"
+    },
+    {
+      "en": "∅",
+      "hi": "∅"
+    }
+  ]
+},{
+  "id": "Q117",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A∪B=A, which statement must be true?",
+    "hi": "यदि A∪B=A है, तो कौन-सा कथन अवश्य सत्य है?"
+  },
+  "options": [
+    {
+      "en": "B⊆A",
+      "hi": "B⊆A"
+    },
+    {
+      "en": "A⊆B",
+      "hi": "A⊆B"
+    },
+    {
+      "en": "A∩B=∅",
+      "hi": "A∩B=∅"
+    },
+    {
+      "en": "A=B",
+      "hi": "A=B"
+    }
+  ]
+},{
+  "id": "Q118",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℤ, define a R b if and only if a−b=0. Then R is:",
+    "hi": "ℤ पर a R b तभी परिभाषित है जब a−b=0। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Symmetric only",
+      "hi": "केवल सममित"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    },
+    {
+      "en": "Antisymmetric only",
+      "hi": "केवल प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q119",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=4 and n(B)=2, the total number of relations from A to B is:",
+    "hi": "यदि n(A)=4 और n(B)=2 है, तो A से B तक संबंधों की कुल संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "256",
+      "hi": "256"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "64",
+      "hi": "64"
+    },
+    {
+      "en": "512",
+      "hi": "512"
+    }
+  ]
+},{
+  "id": "Q120",
+  "difficulty": "easy",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The set {x∈ℝ:x²+4=0} in roster form is:",
+    "hi": "{x∈ℝ:x²+4=0} का रोस्टर रूप क्या है?"
+  },
+  "options": [
+    {
+      "en": "∅",
+      "hi": "∅"
+    },
+    {
+      "en": "{2,−2}",
+      "hi": "{2,−2}"
+    },
+    {
+      "en": "{2i,−2i}",
+      "hi": "{2i,−2i}"
+    },
+    {
+      "en": "{4}",
+      "hi": "{4}"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).easy=bank;})(typeof globalThis!=='undefined'?globalThis:this);
