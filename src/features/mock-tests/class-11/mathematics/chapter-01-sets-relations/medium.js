@@ -264,4 +264,108 @@
       "hi": "4"
     }
   ]
+},{
+  "id": "Q046",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(U)=700, n(A)=200, n(B)=300 and n(A∩B)=100, then n(A′∩B′) is:",
+    "hi": "यदि n(U)=700, n(A)=200, n(B)=300 और n(A∩B)=100 है, तो n(A′∩B′) कितना है?"
+  },
+  "options": [
+    {
+      "en": "400",
+      "hi": "400"
+    },
+    {
+      "en": "300",
+      "hi": "300"
+    },
+    {
+      "en": "500",
+      "hi": "500"
+    },
+    {
+      "en": "200",
+      "hi": "200"
+    }
+  ]
+},{
+  "id": "Q047",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "A relation R on ℝ is defined by a R b if and only if 1 + ab > 0. Then R is:",
+    "hi": "ℝ पर संबंध R इस प्रकार परिभाषित है: a R b ⇔ 1 + ab > 0। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive and symmetric but not transitive",
+      "hi": "स्वतुल्य और सममित, लेकिन संक्रामक नहीं"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Transitive but not symmetric",
+      "hi": "संक्रामक, लेकिन सममित नहीं"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q049",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The number of elements in the power set of A = {∅, {∅}} is:",
+    "hi": "A = {∅, {∅}} के घात समुच्चय में अवयवों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    }
+  ]
+},{
+  "id": "Q050",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(A∩B′)=9, n(B∩A′)=14 and n(A∪B)=30, then n(A∩B) is:",
+    "hi": "यदि n(A∩B′)=9, n(B∩A′)=14 और n(A∪B)=30 है, तो n(A∩B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "7",
+      "hi": "7"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "12",
+      "hi": "12"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
