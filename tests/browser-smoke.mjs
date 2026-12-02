@@ -584,7 +584,7 @@ try {
   // Mount a real 3D canvas from every new Chemistry chapter in Chromium.
   const chemistryCanvases = await page.evaluate(() => {
     const chapters=window.VENU_CHAPTERS_DATA.filter(c=>c.cls===11&&c.subject==="chemistry").sort((a,b)=>a.ord-b.ord);
-    const selected=[chapters[0].sections[0],chapters[4].sections[Math.floor(chapters[4].sections.length/2)],chapters[8].sections[chapters[8].sections.length-1]];
+    const selected=[chapters[0].sections.find(s=>s.d3),chapters[4].sections.find(s=>s.d3),chapters[8].sections.slice().reverse().find(s=>s.d3)];if(selected.some(s=>!s))throw new Error("A representative Chemistry chapter has no assigned 3D topic");
     const host=document.createElement("div");
     host.id="venu-chemistry-3d-audit";
     host.style.cssText="position:fixed;left:-10000px;top:0;width:390px;display:block";
