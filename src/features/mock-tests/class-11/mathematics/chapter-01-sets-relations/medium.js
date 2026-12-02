@@ -628,4 +628,264 @@
       "hi": "{(1,1),(1,2),(2,1)}"
     }
   ]
+},{
+  "id": "Q061",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The largest equivalence relation on A={1,2,3} is:",
+    "hi": "A={1,2,3} पर सबसे बड़ा तुल्यता संबंध कौन-सा है?"
+  },
+  "options": [
+    {
+      "en": "A × A",
+      "hi": "A × A"
+    },
+    {
+      "en": "{(1,1),(2,2),(3,3)}",
+      "hi": "{(1,1),(2,2),(3,3)}"
+    },
+    {
+      "en": "{(1,2),(2,3),(3,1)}",
+      "hi": "{(1,2),(2,3),(3,1)}"
+    },
+    {
+      "en": "{(1,1),(2,2)}",
+      "hi": "{(1,1),(2,2)}"
+    }
+  ]
+},{
+  "id": "Q062",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If A∩B=A∩C and A∪B=A∪C, then:",
+    "hi": "यदि A∩B=A∩C और A∪B=A∪C है, तो:"
+  },
+  "options": [
+    {
+      "en": "B=C",
+      "hi": "B=C"
+    },
+    {
+      "en": "A=B",
+      "hi": "A=B"
+    },
+    {
+      "en": "A=C",
+      "hi": "A=C"
+    },
+    {
+      "en": "B∩C=∅",
+      "hi": "B∩C=∅"
+    }
+  ]
+},{
+  "id": "Q063",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(A)=10 and n(B)=15, the minimum possible number of elements in A∩B is:",
+    "hi": "यदि n(A)=10 और n(B)=15 है, तो A∩B में अवयवों की न्यूनतम संभव संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "0",
+      "hi": "0"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "10",
+      "hi": "10"
+    },
+    {
+      "en": "15",
+      "hi": "15"
+    }
+  ]
+},{
+  "id": "Q064",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "On ℕ, define x R y if and only if x divides y. Then R is:",
+    "hi": "ℕ पर x R y तभी है जब x, y को विभाजित करे। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive and transitive but not symmetric",
+      "hi": "स्वतुल्य और संक्रामक, लेकिन सममित नहीं"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Symmetric",
+      "hi": "सममित"
+    },
+    {
+      "en": "Neither reflexive nor transitive",
+      "hi": "न तो स्वतुल्य, न संक्रामक"
+    }
+  ]
+},{
+  "id": "Q065",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If A={1,2,3,4,5}, how many subsets of A contain the element 1?",
+    "hi": "यदि A={1,2,3,4,5} है, तो A के कितने उपसमुच्चयों में अवयव 1 शामिल है?"
+  },
+  "options": [
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "32",
+      "hi": "32"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "24",
+      "hi": "24"
+    }
+  ]
+},{
+  "id": "Q066",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(A)=m, the number of non-reflexive relations on A is:",
+    "hi": "यदि n(A)=m है, तो A पर गैर-स्वतुल्य संबंधों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "2^(m²) − 2^(m²−m)",
+      "hi": "2^(m²) − 2^(m²−m)"
+    },
+    {
+      "en": "2^(m²) − m",
+      "hi": "2^(m²) − m"
+    },
+    {
+      "en": "2^(m²−m)",
+      "hi": "2^(m²−m)"
+    },
+    {
+      "en": "2^(m²) + m",
+      "hi": "2^(m²) + m"
+    }
+  ]
+},{
+  "id": "Q067",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "In a town of 10,000 families, 40% buy newspaper A, 20% buy B, 10% buy C, 5% buy A and B, 3% buy B and C, 4% buy A and C, and 2% buy all three. How many families buy A only?",
+    "hi": "10,000 परिवारों के नगर में 40% समाचारपत्र A, 20% B, 10% C, 5% A और B, 3% B और C, 4% A और C तथा 2% तीनों खरीदते हैं। केवल A खरीदने वाले परिवार कितने हैं?"
+  },
+  "options": [
+    {
+      "en": "3300",
+      "hi": "3300"
+    },
+    {
+      "en": "4000",
+      "hi": "4000"
+    },
+    {
+      "en": "2900",
+      "hi": "2900"
+    },
+    {
+      "en": "1400",
+      "hi": "1400"
+    }
+  ]
+},{
+  "id": "Q068",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If A={x∈ℝ:x²=16} and B={x∈ℝ:x²−5x+4=0}, then A\\B is:",
+    "hi": "यदि A={x∈ℝ:x²=16} और B={x∈ℝ:x²−5x+4=0} हैं, तो A\\B क्या है?"
+  },
+  "options": [
+    {
+      "en": "{−4}",
+      "hi": "{−4}"
+    },
+    {
+      "en": "{4}",
+      "hi": "{4}"
+    },
+    {
+      "en": "{1}",
+      "hi": "{1}"
+    },
+    {
+      "en": "{−4,1}",
+      "hi": "{−4,1}"
+    }
+  ]
+},{
+  "id": "Q069",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let R={(a,b):a,b∈ℝ and a≤b²}. Then R is:",
+    "hi": "मान लें R={(a,b):a,b∈ℝ और a≤b²}। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Neither reflexive, symmetric nor transitive",
+      "hi": "न स्वतुल्य, न सममित, न संक्रामक"
+    },
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    }
+  ]
+},{
+  "id": "Q070",
+  "difficulty": "medium",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If A and B are sets such that A∪B=A∩B, then:",
+    "hi": "यदि समुच्चय A और B के लिए A∪B=A∩B है, तो:"
+  },
+  "options": [
+    {
+      "en": "A=B",
+      "hi": "A=B"
+    },
+    {
+      "en": "A⊂B",
+      "hi": "A⊂B"
+    },
+    {
+      "en": "B⊂A",
+      "hi": "B⊂A"
+    },
+    {
+      "en": "A=∅",
+      "hi": "A=∅"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
