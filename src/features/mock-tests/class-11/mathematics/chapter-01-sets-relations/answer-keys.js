@@ -1030,7 +1030,7 @@
   }
 ,
   "Q139": {
-    "correctOption": 1,
+    "correctOption": 0,
     "explanation": {
       "en": "n(A∪B)=n(B)+n(A\\B)=326+47=373. Wait: the correct calculation is 373, so option (a) is correct.",
       "hi": "n(A∪B)=n(B)+n(A\\B)=326+47=373। इसलिए सही उत्तर 373, विकल्प (a) है।"
