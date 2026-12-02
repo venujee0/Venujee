@@ -914,4 +914,316 @@
       "hi": "R₁\\R₂ हमेशा संक्रामक है"
     }
   ]
+},{
+  "id": "Q181",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,...,50}. The number of subsets B of A such that the sum of elements of B is even and |B| is odd is:",
+    "hi": "मान लें A={1,2,...,50}। ऐसे उपसमुच्चय B की संख्या कितनी है जिनके अवयवों का योग सम और |B| विषम है?"
+  },
+  "options": [
+    {
+      "en": "2⁴⁸",
+      "hi": "2⁴⁸"
+    },
+    {
+      "en": "2⁴⁹",
+      "hi": "2⁴⁹"
+    },
+    {
+      "en": "2⁵⁰",
+      "hi": "2⁵⁰"
+    },
+    {
+      "en": "2⁴⁷",
+      "hi": "2⁴⁷"
+    }
+  ]
+},{
+  "id": "Q183",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The number of bijections f:A→A for A={1,2,3,4,5,6} such that f(x)≠x for every x (the derangement number D₆) is:",
+    "hi": "A={1,2,3,4,5,6} के लिए ऐसे द्विएक फलनों f:A→A की संख्या कितनी है जिनमें प्रत्येक x के लिए f(x)≠x (अव्यवस्था संख्या D₆)?"
+  },
+  "options": [
+    {
+      "en": "265",
+      "hi": "265"
+    },
+    {
+      "en": "720",
+      "hi": "720"
+    },
+    {
+      "en": "185",
+      "hi": "185"
+    },
+    {
+      "en": "135",
+      "hi": "135"
+    }
+  ]
+},{
+  "id": "Q184",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let X={1,2,...,15}. The number of subsets A of X such that max(A)−min(A)=10 is:",
+    "hi": "मान लें X={1,2,...,15}। ऐसे उपसमुच्चय A की संख्या कितनी है जिनके लिए max(A)−min(A)=10 है?"
+  },
+  "options": [
+    {
+      "en": "5×2⁹=2560",
+      "hi": "5×2⁹=2560"
+    },
+    {
+      "en": "2¹⁰",
+      "hi": "2¹⁰"
+    },
+    {
+      "en": "15×2⁸",
+      "hi": "15×2⁸"
+    },
+    {
+      "en": "5×2¹⁰",
+      "hi": "5×2¹⁰"
+    }
+  ]
+},{
+  "id": "Q185",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "For any two sets A and B, (A∪B)×(A∩B) is equal to:",
+    "hi": "किन्हीं दो समुच्चयों A और B के लिए (A∪B)×(A∩B) किसके बराबर है?"
+  },
+  "options": [
+    {
+      "en": "(A×(A∩B))∪(B×(A∩B))",
+      "hi": "(A×(A∩B))∪(B×(A∩B))"
+    },
+    {
+      "en": "(A×B)∩(B×A)",
+      "hi": "(A×B)∩(B×A)"
+    },
+    {
+      "en": "(A×A)∪(B×B)",
+      "hi": "(A×A)∪(B×B)"
+    },
+    {
+      "en": "A×B",
+      "hi": "A×B"
+    }
+  ]
+},{
+  "id": "Q187",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If P(A)∪P(B)=P(A∪B), then:",
+    "hi": "यदि P(A)∪P(B)=P(A∪B) है, तो:"
+  },
+  "options": [
+    {
+      "en": "A⊆B or B⊆A",
+      "hi": "A⊆B या B⊆A"
+    },
+    {
+      "en": "A∩B=∅",
+      "hi": "A∩B=∅"
+    },
+    {
+      "en": "A=B",
+      "hi": "A=B"
+    },
+    {
+      "en": "A=∅",
+      "hi": "A=∅"
+    }
+  ]
+},{
+  "id": "Q190",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let S={1,2,...,20}. The number of 3-element subsets of S whose elements form an arithmetic progression is:",
+    "hi": "मान लें S={1,2,...,20}। ऐसे 3-अवयवी उपसमुच्चयों की संख्या कितनी है जिनके अवयव समांतर श्रेणी बनाते हैं?"
+  },
+  "options": [
+    {
+      "en": "90",
+      "hi": "90"
+    },
+    {
+      "en": "100",
+      "hi": "100"
+    },
+    {
+      "en": "180",
+      "hi": "180"
+    },
+    {
+      "en": "120",
+      "hi": "120"
+    }
+  ]
+},{
+  "id": "Q191",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The number of ordered quadruples of sets (A,B,C,D) such that A⊆B⊆C⊆D⊆{1,2,3} is:",
+    "hi": "ऐसे समुच्चयों के क्रमित चतुर्थक (A,B,C,D) की संख्या कितनी है जिनके लिए A⊆B⊆C⊆D⊆{1,2,3} है?"
+  },
+  "options": [
+    {
+      "en": "5³=125",
+      "hi": "5³=125"
+    },
+    {
+      "en": "4³=64",
+      "hi": "4³=64"
+    },
+    {
+      "en": "3⁵=243",
+      "hi": "3⁵=243"
+    },
+    {
+      "en": "2¹²",
+      "hi": "2¹²"
+    }
+  ]
+},{
+  "id": "Q193",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let S={1,2,...,15}. The number of subsets of S containing no two consecutive integers is F₁₇, which equals:",
+    "hi": "मान लें S={1,2,...,15}। ऐसे उपसमुच्चयों की संख्या जिनमें कोई दो क्रमागत पूर्णांक नहीं हैं, F₁₇ है। F₁₇ का मान कितना है?"
+  },
+  "options": [
+    {
+      "en": "1597",
+      "hi": "1597"
+    },
+    {
+      "en": "987",
+      "hi": "987"
+    },
+    {
+      "en": "2584",
+      "hi": "2584"
+    },
+    {
+      "en": "610",
+      "hi": "610"
+    }
+  ]
+},{
+  "id": "Q195",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(AΔB)=15, n(BΔC)=20 and n(AΔC)=25, the minimum possible value of n(A∪B∪C) is:",
+    "hi": "यदि n(AΔB)=15, n(BΔC)=20 और n(AΔC)=25 है, तो n(A∪B∪C) का न्यूनतम संभव मान कितना है?"
+  },
+  "options": [
+    {
+      "en": "30",
+      "hi": "30"
+    },
+    {
+      "en": "25",
+      "hi": "25"
+    },
+    {
+      "en": "20",
+      "hi": "20"
+    },
+    {
+      "en": "35",
+      "hi": "35"
+    }
+  ]
+},{
+  "id": "Q196",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℕ×ℕ, define (a,b) R (c,d) if and only if a+d=b+c. Then R is:",
+    "hi": "ℕ×ℕ पर (a,b) R (c,d) तभी है जब a+d=b+c। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Reflexive and symmetric only",
+      "hi": "केवल स्वतुल्य और सममित"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q197",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,3,4,5,6,7,8}. The number of subsets of A containing at least one prime number is:",
+    "hi": "मान लें A={1,2,3,4,5,6,7,8}। कम-से-कम एक अभाज्य संख्या रखने वाले उपसमुच्चयों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "256−16=240",
+      "hi": "256−16=240"
+    },
+    {
+      "en": "256−32=224",
+      "hi": "256−32=224"
+    },
+    {
+      "en": "128",
+      "hi": "128"
+    },
+    {
+      "en": "200",
+      "hi": "200"
+    }
+  ]
+},{
+  "id": "Q199",
+  "difficulty": "hard",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let R={(x,y)∈ℝ²:x²−4xy+3y²=0}. Then R is:",
+    "hi": "मान लें R={(x,y)∈ℝ²:x²−4xy+3y²=0}। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "Symmetric",
+      "hi": "सममित"
+    },
+    {
+      "en": "Transitive",
+      "hi": "संक्रामक"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
