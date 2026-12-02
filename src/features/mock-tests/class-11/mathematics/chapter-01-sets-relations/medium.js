@@ -888,4 +888,264 @@
       "hi": "A=∅"
     }
   ]
+},{
+  "id": "Q136",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "In a class of 50 students, 30 play Cricket, 25 play Football and 10 play both. How many play neither game?",
+    "hi": "50 विद्यार्थियों की कक्षा में 30 क्रिकेट, 25 फुटबॉल और 10 दोनों खेलते हैं। कितने विद्यार्थी कोई भी खेल नहीं खेलते?"
+  },
+  "options": [
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "10",
+      "hi": "10"
+    },
+    {
+      "en": "15",
+      "hi": "15"
+    },
+    {
+      "en": "20",
+      "hi": "20"
+    }
+  ]
+},{
+  "id": "Q137",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℝ, define x R y if and only if x²=y². Then R is:",
+    "hi": "ℝ पर x R y तभी परिभाषित है जब x²=y²। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Reflexive and symmetric but not transitive",
+      "hi": "स्वतुल्य और सममित, लेकिन संक्रामक नहीं"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    },
+    {
+      "en": "A partial order",
+      "hi": "आंशिक क्रम"
+    }
+  ]
+},{
+  "id": "Q138",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A has 5 elements, the number of reflexive relations on A is:",
+    "hi": "यदि A में 5 अवयव हैं, तो A पर स्वतुल्य संबंधों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "2²⁰",
+      "hi": "2²⁰"
+    },
+    {
+      "en": "2²⁵",
+      "hi": "2²⁵"
+    },
+    {
+      "en": "2¹⁵",
+      "hi": "2¹⁵"
+    },
+    {
+      "en": "2¹⁰",
+      "hi": "2¹⁰"
+    }
+  ]
+},{
+  "id": "Q139",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=115, n(B)=326 and n(A\\B)=47, then n(A∪B) is:",
+    "hi": "यदि n(A)=115, n(B)=326 और n(A\\B)=47 है, तो n(A∪B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "373",
+      "hi": "373"
+    },
+    {
+      "en": "394",
+      "hi": "394"
+    },
+    {
+      "en": "441",
+      "hi": "441"
+    },
+    {
+      "en": "326",
+      "hi": "326"
+    }
+  ]
+},{
+  "id": "Q140",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℤ, define a R b if and only if a≤b. Then R is:",
+    "hi": "ℤ पर a R b तभी है जब a≤b। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive, transitive and antisymmetric (a partial order)",
+      "hi": "स्वतुल्य, संक्रामक और प्रतिसममित (आंशिक क्रम)"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Symmetric",
+      "hi": "सममित"
+    },
+    {
+      "en": "Neither reflexive nor transitive",
+      "hi": "न स्वतुल्य, न संक्रामक"
+    }
+  ]
+},{
+  "id": "Q141",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A×B)=12 and A={1,3,5}, then n(B) is:",
+    "hi": "यदि n(A×B)=12 और A={1,3,5} है, तो n(B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "36",
+      "hi": "36"
+    },
+    {
+      "en": "9",
+      "hi": "9"
+    }
+  ]
+},{
+  "id": "Q142",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,3}. The number of symmetric but not reflexive relations on A is:",
+    "hi": "मान लें A={1,2,3}। A पर सममित लेकिन स्वतुल्य नहीं होने वाले संबंधों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "56",
+      "hi": "56"
+    },
+    {
+      "en": "64",
+      "hi": "64"
+    },
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "48",
+      "hi": "48"
+    }
+  ]
+},{
+  "id": "Q143",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(U)=800, n(A)=400, n(B)=300 and n(A∩B)=150, then n(A′∪B′) is:",
+    "hi": "यदि n(U)=800, n(A)=400, n(B)=300 और n(A∩B)=150 है, तो n(A′∪B′) कितना है?"
+  },
+  "options": [
+    {
+      "en": "650",
+      "hi": "650"
+    },
+    {
+      "en": "550",
+      "hi": "550"
+    },
+    {
+      "en": "700",
+      "hi": "700"
+    },
+    {
+      "en": "500",
+      "hi": "500"
+    }
+  ]
+},{
+  "id": "Q144",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let R={(x,y)∈ℝ²:x−y+√3 is irrational}. Then R is:",
+    "hi": "मान लें R={(x,y)∈ℝ²:x−y+√3 अपरिमेय है}। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Symmetric",
+      "hi": "सममित"
+    },
+    {
+      "en": "Transitive",
+      "hi": "संक्रामक"
+    }
+  ]
+},{
+  "id": "Q146",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let A={1,2,3,4}. How many relations on A contain the pair (1,1)?",
+    "hi": "मान लें A={1,2,3,4}। A पर ऐसे कितने संबंध हैं जिनमें युग्म (1,1) शामिल है?"
+  },
+  "options": [
+    {
+      "en": "2¹⁵",
+      "hi": "2¹⁵"
+    },
+    {
+      "en": "2¹⁶",
+      "hi": "2¹⁶"
+    },
+    {
+      "en": "2¹⁴",
+      "hi": "2¹⁴"
+    },
+    {
+      "en": "2⁸",
+      "hi": "2⁸"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
