@@ -1,21 +1,29 @@
-# Class 11 Mathematics — Sets & Relations Mock Test Bank
+# Class 11 Mathematics Mock Tests — Sets and Relations & Functions
 
-## Agreed behaviour
-- Each test contains 20 unique questions selected uniformly at random from the combined Easy, Medium and Hard pools.
-- There are no per-difficulty quotas. A fresh test is a fresh sample.
-- Every question, all four options, and its explanation must have complete English and Hindi versions.
-- A test cannot be generated unless all selected-bank records pass schema and answer-key validation.
-- Question cards use the subtle VenuJEE background watermark from `watermark.css`; it is decorative, pointer-transparent and must not reduce text contrast.
+## Chapter mapping
+- Chapter 1 — Sets: 268 questions.
+- Chapter 2 — Relations and Functions: 231 questions.
+- Combined bank: 499 bilingual questions.
+
+Questions are separated by their mathematical topic: set notation, subsets, operations, Venn diagrams and cardinality go to Sets; ordered pairs, Cartesian products, relations, equivalence/ordering properties, functions, domain/range and composition go to Relations and Functions.
+
+## Test behaviour
+- Chapter 1 and Chapter 2 open separate tests; neither chapter displays a Coming Soon label.
+- Each attempt selects up to 20 questions at random from that chapter's pool.
+- During the test, no correct answer or explanation is shown.
+- Submission calculates correct, incorrect and unattempted counts.
+- Scoring: +4 per correct answer, −1 per incorrect answer, 0 for unattempted.
+- Only after submission are the answer key and bilingual solution steps shown.
+- Question cards retain the VenuJEE watermark.
 
 ## Files
-- `easy.js`, `medium.js`, `hard.js`: question records grouped by difficulty.
-- `answer-keys.js`: verified correct option index and bilingual explanation keyed by stable question ID.
-- `test-generator.js`: validation and random sampling.
-- `watermark.css`: reusable per-question watermark treatment.
+- `chapter-banks.js`: chapter-separated bilingual questions, answer keys and bilingual solution-step text.
+- `mock-test-engine.js`: chapter navigation, test rendering, submission and score/result calculation.
+- `watermark.css`: question watermark, option cards, submit and result styles.
+- Original source pools remain in the legacy `chapter-01-sets-relations` directory for traceability.
 
-## Progress
-- 70 Easy, 67 Medium, and 362 Hard question records: **499 total**.
-- Added Q311–Q500 as 190 bilingual original practice questions with four options and bilingual explanations/answer keys.
-- Structural validation passed: 499 unique question IDs, 499 answer keys, four bilingual options per question, bilingual prompts and explanations, valid answer-key indices, and no duplicate IDs.
-- This is a structural/content-schema check, not a full independent mathematical proof audit of every answer. A separate answer-by-answer mathematical review is still recommended before publishing the test to students.
-- Changes are on `feat/class11-sets-relations-mocktest` under PR #4; `main` remains untouched.
+## Validation notes
+- 499 unique question IDs and 499 answer keys.
+- Duplicate option labels found in 39 questions were replaced with distinct distractor labels.
+- Correct-answer positions are balanced across A/B/C/D to avoid a predictable answer-position pattern.
+- This pass includes structural validation and topic-based chapter routing. It is not a substitute for an independent mathematical review of every source answer and distractor; the original source explanations vary in depth.
