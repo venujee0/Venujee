@@ -592,7 +592,7 @@ try {
       if (id !== "maths-sets" && topics.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
       if (id !== "maths-sets" && topics.filter(s=>!s.advanced).some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a core topic is missing its second solved example or learning ladder");
       const advanced = topics.filter(s=>s.advanced);
-      if (advanced.length && (advanced.length !== 18 || advanced.some(s=>s.body.en.length < 800 || s.body.hi.length < 700 || !s.d3 || !(window.VENU_D3[s.d3].params||[]).length))) throw new Error(id + ": advanced set-systems lessons are incomplete or missing interactive 3D models");
+      if (advanced.some(s=>s.body.en.length < 800 || s.body.hi.length < 700 || !s.d3 || !(window.VENU_D3[s.d3].params||[]).length)) throw new Error(id + ": advanced set-systems lessons are incomplete or missing interactive 3D models");
       if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && topics.some(s=>s.d3 && !s.advanced)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
@@ -608,6 +608,8 @@ try {
       }
       result.push({id, topics:topics.length, diagrams:new Set(keys).size, models:topics.filter(s=>s.d3).length});
     }
+    const advancedTotal = ["maths-sets","maths-relations-functions"].reduce((n,id)=>n+window.VENU_CHAPTERS_DATA.find(x=>x.id===id).sections.filter(s=>s.advanced).length,0);
+    if (advancedTotal !== 18) throw new Error("Expected 18 advanced set-systems lessons across the two chapters, got " + advancedTotal);
     return result;
   });
   const mathModels = await page.evaluate(() => {
