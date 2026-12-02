@@ -1103,7 +1103,9 @@ var files=[
   "src/features/auth/auth.js",
   "src/classes/class-11/physics/topic-visual-factory.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/cleanup.js",
-  "src/classes/class-11/mathematics/worked-example-final-corrections.js"
+  "src/classes/class-11/mathematics/worked-example-final-corrections.js",
+  "src/classes/class-11/mathematics/advanced-set-systems-lessons.js",
+  "src/classes/class-11/mathematics/advanced-set-systems-visuals.js"
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -1121,7 +1123,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=114';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=115';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
