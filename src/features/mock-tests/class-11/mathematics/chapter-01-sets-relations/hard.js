@@ -1,0 +1,1 @@
+(function(root){'use strict';var bank=[];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
