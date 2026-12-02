@@ -151,7 +151,7 @@ for (const [chapterName, topics] of [["Calculus",calculusTopics],["Statistics",s
     const heading = section.h.en;
     if (!section.body?.en || !section.body?.hi) throw new Error(chapterName + " topic missing bilingual body: " + heading);
     if (section.body.en.length < 500 || section.body.hi.length < 500) throw new Error(chapterName + " topic explanation is too short: " + heading);
-    if (!/Worked example/i.test(section.body.en) || !/हल किया उदाहरण/i.test(section.body.hi)) throw new Error(chapterName + " topic missing a worked example in both languages: " + heading);
+    if (!/Worked example/i.test(section.body.en) || !/हल किया(?: हुआ)? उदाहरण/i.test(section.body.hi)) throw new Error(chapterName + " topic missing a worked example in both languages: " + heading);
   }
 }
 if ((statisticsChapter.examples || []).length < 8) throw new Error("Statistics needs at least 8 complete worked examples");
