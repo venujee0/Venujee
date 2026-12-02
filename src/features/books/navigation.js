@@ -81,6 +81,7 @@ var app=document.getElementById('app');
 var pager=document.getElementById('pager');
 var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var cur={book:false,prev:'',next:''};
+var activeMockTest=null,activeMockAnswers={},activeMockSubmitted=false;
 
 function t(o){if(o==null){console.warn('Venu JEE: missing bilingual text value');return '';}if(typeof o==='string')return o;return o[lang]||o.en||o.hi||''}
 function ot(o){return (typeof o==='string')?o:o[lang]}
@@ -158,8 +159,20 @@ function bookView(cls,sub,which,numStr,anim){
   if(anim&&!reduce){var pp=app.querySelector('.paper');if(pp){pp.classList.add('turn')}}
 }
 
-function testView(cls,psub){
+function testView(cls,psub,chapter){
   pager.hidden=true;
+  var hi=rt.lang==='hi',word=function(en,h){return hi?h:en;};
+  if(cls===11&&psub==='maths'&&!chapter){
+    app.innerHTML='<div class="in test"><h1>'+word('Class 11 · Mathematics','कक्षा 11 · गणित')+'</h1><p class="sub">'+word('Choose a chapter test.','अध्याय का टेस्ट चुनें।')+'</p><div class="mock-grid"><a class="mock-choice" href="#t11-maths-sets-relations"><b>Sets &amp; Relations</b><small>'+word('20-question bilingual mock test','20 प्रश्नों का द्विभाषी मॉक टेस्ट')+'</small></a></div></div>';return;
+  }
+  if(cls===11&&psub==='maths'&&chapter==='sets-relations'){
+    var bank=window.VenuJEEQuestionBank||{},keys=window.VenuJEEAnswerKeys||{};
+    if(!activeMockTest){try{activeMockTest=window.VenuJEEMockTestGenerator.generateTest(bank,keys);}catch(err){app.innerHTML='<div class="in test"><h1>Sets &amp; Relations</h1><div class="mock-instructions"><b>'+word('Test bank is not ready yet.','टेस्ट बैंक अभी तैयार नहीं है।')+'</b><p>'+esc(err.message)+'</p></div></div>';return;}}
+    var lang=hi?'hi':'en',html='<div class="in test"><p class="crumb"><a href="#t11-maths">‹ '+word('Mathematics chapters','गणित के अध्याय')+'</a></p><h1>Sets &amp; Relations</h1><p class="sub">'+word('20 questions · Easy, Medium and Hard mixed randomly · No repeated question','20 प्रश्न · आसान, मध्यम और कठिन प्रश्नों का यादृच्छिक मिश्रण · कोई प्रश्न दोहराया नहीं जाएगा')+'</p>';
+    if(activeMockSubmitted){var score=0;activeMockTest.forEach(function(q){if(activeMockAnswers[q.id]===keys[q.id].correctOption)score++;});html+='<div class="mock-instructions"><b>'+word('Your score: ','तुम्हारा स्कोर: ')+score+' / 20</b><p>'+word('Correct answers are shown with explanations below.','नीचे सही उत्तर और उनकी व्याख्याएँ दी गई हैं।')+'</p></div>';}
+    activeMockTest.forEach(function(q,i){var k=keys[q.id],selected=activeMockAnswers[q.id],correct=selected===k.correctOption;html+='<section class="vj-question-card" aria-labelledby="vj-'+q.id+'"><div class="vj-question-head"><b>'+word('Question','प्रश्न')+' '+(i+1)+'</b><span>'+word(q.difficulty==='easy'?'Easy':q.difficulty==='medium'?'Medium':'Hard',q.difficulty==='easy'?'आसान':q.difficulty==='medium'?'मध्यम':'कठिन')+'</span></div><h2 id="vj-'+q.id+'">'+esc(q.question[lang])+'</h2><div class="vj-options">';q.options.forEach(function(o,j){html+='<label class="vj-option"><input type="radio" name="'+esc(q.id)+'" value="'+j+'" data-vj-answer'+(selected===j?' checked':'')+(activeMockSubmitted?' disabled':'')+'><span><b>('+String.fromCharCode(65+j)+')</b> '+esc(o[lang])+'</span></label>';});html+='</div>';if(activeMockSubmitted){html+='<div class="vj-explanation '+(correct?'is-correct':'is-wrong')+'"><b>'+word(correct?'Correct':'Correct answer','सही उत्तर')+': ('+String.fromCharCode(65+k.correctOption)+')</b><p>'+esc(k.explanation[lang])+'</p></div>';}html+='</section>';});
+    if(!activeMockSubmitted)html+='<button class="btn pri" type="button" data-vj-submit>'+word('Submit test','टेस्ट जमा करें')+'</button>';else html+='<button class="btn pri" type="button" data-vj-restart>'+word('Start a fresh test','नया टेस्ट शुरू करें')+'</button>';html+='</div>';app.innerHTML=html;return;
+  }
   app.innerHTML='<div class="in test"><h1>'+t(U.testWord)+' · '+t(CLS[cls].name)+'</h1><div class="mock-instructions"><b>'+t(U.soon)+'</b><p>'+t(U.noQ)+'</p></div></div>';
 }
 
@@ -168,6 +181,8 @@ function route(anim,top){
   var h=location.hash.slice(1), m;
   if((m=/^b(11|12)-(physics|chemistry|maths)(?:-(toc|p(\d+)))?$/.exec(h))){
     bookView(+m[1],m[2],m[3]==='toc'?'toc':'',m[4],anim);
+    }else if((m=/^t11-maths-(sets-relations)$/.exec(h))){
+    testView(11,'maths',m[1]);
     }else if((m=/^t(11|12)(?:-(physics|chemistry|maths))?$/.exec(h))){
     testView(+m[1],m[2]||'');
   }else if((m=/^c(11|12)(?:-.*)?$/.exec(h))){
@@ -199,7 +214,12 @@ window.addEventListener('venu:languagechange',function(){
   if(/^(mock|mock-|mock11|mock12|pyq|instructions)/.test(h)){syncSeg();return}
   var y=window.scrollY;route(false,false);syncSeg();window.scrollTo(0,y);
 });
+app.addEventListener('change',function(e){var a=e.target&&e.target.closest?e.target.closest('[data-vj-answer]'):null;if(a&&!activeMockSubmitted)activeMockAnswers[a.name]=Number(a.value);});
 app.addEventListener('click',function(e){
+  var submit=e.target&&e.target.closest?e.target.closest('[data-vj-submit]'):null;
+  if(submit&&activeMockTest){activeMockSubmitted=true;route(false,false);return;}
+  var restart=e.target&&e.target.closest?e.target.closest('[data-vj-restart]'):null;
+  if(restart){activeMockTest=null;activeMockAnswers={};activeMockSubmitted=false;testView(11,'maths','sets-relations');return;}
   var d=e.target.closest('[data-done]');
   if(d){var on=toggleDone(d.getAttribute('data-done'));d.setAttribute('aria-pressed',String(on));d.textContent=on?t(U.marked):t(U.mark);}
 });
