@@ -724,4 +724,84 @@
       "hi": "क्योंकि x−x=0∈ℚ, इसलिए R स्वतुल्य है। यदि x−y परिमेय है, तो y−x=−(x−y) भी परिमेय है, इसलिए सममित है। यदि x−y और y−z परिमेय हैं, तो उनका योग x−z परिमेय है, इसलिए संक्रामक है।"
     }
   }
+,
+  "Q101": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For real x, x²≥0, so x²+1=0 has no real solution. The other choices are non-empty.",
+      "hi": "वास्तविक x के लिए x²≥0 होता है, इसलिए x²+1=0 का कोई वास्तविक हल नहीं है। अन्य विकल्प रिक्त नहीं हैं।"
+    }
+  }
+,
+  "Q102": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "A={C,O,L,E,G} and B={L,U,G,A,E}. Their common letters are L, G and E, so the intersection has 3 elements.",
+      "hi": "A={C,O,L,E,G} और B={L,U,G,A,E}। दोनों में L, G और E समान हैं, इसलिए प्रतिच्छेद में 3 अवयव हैं।"
+    }
+  }
+,
+  "Q103": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "The union is smallest when the smaller set B is contained in A. Then A∪B=A and has 8 elements.",
+      "hi": "संघ न्यूनतम तब होगा जब छोटा समुच्चय B, A में समाहित हो। तब A∪B=A और उसमें 8 अवयव होंगे।"
+    }
+  }
+,
+  "Q104": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The only even prime number is 2. Hence the set is {2}, a singleton.",
+      "hi": "एकमात्र सम अभाज्य संख्या 2 है। इसलिए समुच्चय {2} है, जिसमें एक ही अवयव है।"
+    }
+  }
+,
+  "Q105": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A pair belongs to both products only when both coordinates lie in A∩B={2,3}. Thus the intersection is {2,3}×{2,3}, containing the four listed pairs.",
+      "hi": "कोई युग्म दोनों गुणनफलों में तभी होगा जब उसके दोनों निर्देशांक A∩B={2,3} में हों। अतः प्रतिच्छेद {2,3}×{2,3} है, जिसमें दिए गए चार युग्म हैं।"
+    }
+  }
+,
+  "Q106": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A\\B contains the elements of A that are not in B. Removing those from A leaves exactly the elements common to A and B: A∩B.",
+      "hi": "A\\B में A के वे अवयव हैं जो B में नहीं हैं। इन्हें A से हटाने पर केवल A और B के साझा अवयव बचते हैं: A∩B।"
+    }
+  }
+,
+  "Q107": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A={1,2,3,4} has 4 elements, so it has 2⁴=16 subsets. Excluding the empty set leaves 15.",
+      "hi": "A={1,2,3,4} में 4 अवयव हैं, इसलिए इसके 2⁴=16 उपसमुच्चय हैं। रिक्त समुच्चय हटाने पर 15 बचते हैं।"
+    }
+  }
+,
+  "Q108": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each pair has its reverse, so R is symmetric. It is not reflexive because diagonal pairs are missing, and not transitive because (1,2),(2,1) would require (1,1).",
+      "hi": "प्रत्येक युग्म का उलटा युग्म मौजूद है, इसलिए R सममित है। विकर्ण युग्म न होने से यह स्वतुल्य नहीं है; और (1,2),(2,1) से (1,1) चाहिए, जो मौजूद नहीं है, इसलिए संक्रामक भी नहीं है।"
+    }
+  }
+,
+  "Q109": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The positive factors are 1, 2, 3, 4, 6 and 12. There are 6.",
+      "hi": "धनात्मक गुणनखंड 1, 2, 3, 4, 6 और 12 हैं। कुल 6 गुणनखंड हैं।"
+    }
+  }
+,
+  "Q110": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Disjoint sets have no common elements, so no element of A is removed when taking A\\B. Hence A\\B=A.",
+      "hi": "असंयुक्त समुच्चयों में कोई साझा अवयव नहीं होता, इसलिए A\\B निकालते समय A का कोई अवयव नहीं हटता। अतः A\\B=A।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
