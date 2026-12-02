@@ -74,7 +74,8 @@
     "explanation": {
       "en": "All diagonal pairs are present, so R is reflexive. The pair (1,2) is accompanied by (2,1), so it is symmetric. The only non-diagonal pairs connect 1 and 2, and their required compositions are already present; hence R is transitive too. Therefore it is an equivalence relation.",
       "hi": "सभी विकर्ण युग्म मौजूद हैं, इसलिए R स्वतुल्य है। (1,2) के साथ (2,1) भी है, इसलिए यह सममित है। 1 और 2 से जुड़े गैर-विकर्ण युग्मों की आवश्यक संयोजन-प्राप्तियाँ भी R में हैं; अतः R संक्रामक भी है। इसलिए यह तुल्यता संबंध है।"
-    }
+    },
+    "sourceKeyAudit": "The PDF answer key marks option (a), but direct transitivity checking shows the relation is transitive; the mathematically correct answer is option (b), an equivalence relation."
   },
   "Q012": {
     "correctOption": 2,
