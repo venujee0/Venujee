@@ -1141,4 +1141,116 @@
       "hi": "समावेशन–बहिष्करण से n(A∪B∪C)=65+45+40−25−15−20+10=100। इसलिए कोई भी न पढ़ने वाले=100−100=0।"
     }
   }
+,
+  "Q154": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A={−2,−1,0,1,2}. Factoring x²−3x+2=(x−1)(x−2) gives B={1,2}. Removing B leaves {−2,−1,0}.",
+      "hi": "A={−2,−1,0,1,2}। x²−3x+2=(x−1)(x−2) से B={1,2} मिलता है। B के अवयव हटाने पर {−2,−1,0} बचता है।"
+    }
+  }
+,
+  "Q155": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "It is reflexive and symmetric. It is not transitive: 0 R 2 since |0−4|=4, and 2 R 3 since |4−9|=5, but 0 is not R-related to 3 since |0−9|=9>5.",
+      "hi": "यह स्वतुल्य और सममित है। संक्रामक नहीं: 0 R 2 क्योंकि |0−4|=4, और 2 R 3 क्योंकि |4−9|=5, लेकिन 0 का 3 से संबंध नहीं क्योंकि |0−9|=9>5।"
+    }
+  }
+,
+  "Q156": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The two pairs force 1 and 2 into the same equivalence class. Element 3 either joins that class or forms its own class. Hence there are 2 partitions and 2 equivalence relations.",
+      "hi": "दोनों युग्म 1 और 2 को एक ही तुल्यता वर्ग में रखते हैं। अवयव 3 या तो उसी वर्ग में आएगा या अपना अलग वर्ग बनाएगा। इसलिए 2 विभाजन और 2 तुल्यता संबंध हैं।"
+    }
+  }
+,
+  "Q157": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The symmetric difference is largest when A and B are disjoint. Then n(AΔB)=n(A)+n(B)=4+5=9.",
+      "hi": "सममित अंतर अधिकतम तब होगा जब A और B असंयुक्त हों। तब n(AΔB)=n(A)+n(B)=4+5=9।"
+    }
+  }
+,
+  "Q158": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Two nonzero integers have positive product exactly when they have the same sign. Having the same sign is reflexive, symmetric and transitive.",
+      "hi": "दो अशून्य पूर्णांकों का गुणनफल धनात्मक तभी होता है जब उनके चिह्न समान हों। समान चिह्न होना स्वतुल्य, सममित और संक्रामक है।"
+    }
+  }
+,
+  "Q159": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "P(∅)={∅} has 1 element. Its power set has 2 elements, and the power set of that set has 2²=4 elements.",
+      "hi": "P(∅)={∅} में 1 अवयव है। इसके घात समुच्चय में 2 अवयव हैं और उस समुच्चय के घात समुच्चय में 2²=4 अवयव हैं।"
+    }
+  }
+,
+  "Q160": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The closure must add (1,3), (2,4) and (1,4) to the original three pairs. The resulting relation has 6 pairs.",
+      "hi": "संवरण में मूल तीन युग्मों के साथ (1,3), (2,4) और (1,4) जोड़ने होंगे। इस प्रकार संबंध में कुल 6 युग्म होंगे।"
+    }
+  }
+,
+  "Q161": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion–exclusion, 100=50+40+30−10−8−5+x. Thus 100=97+x and x=3.",
+      "hi": "समावेशन–बहिष्करण से 100=50+40+30−10−8−5+x। अतः 100=97+x और x=3।"
+    }
+  }
+,
+  "Q162": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For a non-empty set of n elements, half of its 2ⁿ subsets have even cardinality. Here 2⁵/2=16.",
+      "hi": "n अवयवों वाले अशून्य समुच्चय के 2ⁿ उपसमुच्चयों में आधे उपसमुच्चयों में सम संख्या में अवयव होते हैं। यहाँ 2⁵/2=16।"
+    }
+  }
+,
+  "Q163": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If a−b+√5 and b−c+√5 are rational, their sum a−c+2√5 is rational. Then a−c+√5 equals a rational number minus √5, which is irrational. Thus transitivity fails.",
+      "hi": "यदि a−b+√5 और b−c+√5 परिमेय हैं, तो उनका योग a−c+2√5 परिमेय है। तब a−c+√5 एक परिमेय संख्या में से √5 घटाने के बराबर है, जो अपरिमेय है। अतः संक्रामकता विफल होती है।"
+    }
+  }
+,
+  "Q165": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The pairs (1,2) and (2,3) force all three elements into one equivalence class. The full relation A×A has 9 pairs; 5 are already present, so 4 must be added.",
+      "hi": "(1,2) और (2,3) के कारण तीनों अवयव एक ही तुल्यता वर्ग में होंगे। पूर्ण संबंध A×A में 9 युग्म हैं; 5 पहले से मौजूद हैं, इसलिए 4 जोड़ने होंगे।"
+    }
+  }
+,
+  "Q166": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "n(A∪B)=7+4−2=9. The Cartesian product has 9×2=18 ordered pairs.",
+      "hi": "n(A∪B)=7+4−2=9। कार्तीय गुणनफल में 9×2=18 क्रमित युग्म होंगे।"
+    }
+  }
+,
+  "Q167": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For positive natural numbers, test y=1,2,3,4,5. Only y=3 gives x=4 as a positive integer. Thus R has one pair, (4,3).",
+      "hi": "धनात्मक प्राकृतिक संख्याओं के लिए y=1,2,3,4,5 जाँचें। केवल y=3 पर x=4 धनात्मक पूर्णांक मिलता है। इसलिए R में केवल एक युग्म (4,3) है।"
+    }
+  }
+,
+  "Q168": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The common interval is [2,4]. Removing it from the union [1,6] leaves [1,2) and (4,6]. Since 6 is included in B, the right endpoint is closed: [1,2)∪(4,6].",
+      "hi": "साझा अंतराल [2,4] है। संघ [1,6] में से इसे हटाने पर [1,2) और (4,6] बचते हैं। इसलिए AΔB=[1,2)∪(4,6]।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
