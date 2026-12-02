@@ -4,20 +4,20 @@ Visual policy: use a visual only when it clarifies a structure, spatial arrangem
 
 ## Current registration counts
 
-| Chapter | Topics | 2D diagrams | Interactive 3D | Real photos | No visual needed |
+| Chapter | Topics | 2D diagrams | Interactive 3D | Photo placements | Time controls | No visual needed |
 |---|---:|---:|---:|---:|---:|
-| 1. Some Basic Concepts | 84 | 5 | 2 | 1 | 79 |
-| 2. Structure of Atom | 102 | 36 | 12 | 0 | 66 |
-| 3. Classification and Periodicity | 78 | 17 | 11 | 0 | 61 |
-| 4. Chemical Bonding | 108 | 64 | 36 | 0 | 44 |
-| 5. Chemical Thermodynamics | 120 | 24 | 16 | 0 | 96 |
-| 6. Equilibrium | 80 | 40 | 31 | 0 | 40 |
-| 7. Redox Reactions | 48 | 29 | 29 | 4 | 19 |
-| 8. Organic Chemistry | 121 | 90 | 45 | 11 | 31 |
-| 9. Hydrocarbons | 109 | 56 | 49 | 0 | 53 |
-| **Total** | **850** | **361** | **231** | **16** | **489** |
+| 1. Some Basic Concepts | 84 | 5 | 2 | 1 | 0 | 79 |
+| 2. Structure of Atom | 102 | 36 | 12 | 0 | 3 | 66 |
+| 3. Classification and Periodicity | 78 | 17 | 11 | 0 | 0 | 61 |
+| 4. Chemical Bonding | 108 | 71 | 43 | 0 | 0 | 37 |
+| 5. Chemical Thermodynamics | 120 | 24 | 16 | 0 | 16 | 96 |
+| 6. Equilibrium | 80 | 40 | 31 | 0 | 31 | 40 |
+| 7. Redox Reactions | 48 | 29 | 29 | 4 | 0 | 19 |
+| 8. Organic Chemistry | 121 | 90 | 45 | 11 | 3 | 31 |
+| 9. Hydrocarbons | 109 | 56 | 49 | 0 | 0 | 53 |
+| **Total** | **850** | **368** | **238** | **16** | **53** | **482** |
 
-Counts are registration counts; a topic may have a 2D diagram, a paired 3D scene, and/or a real photo, so columns are not additive.
+Counts are registration counts; a topic may have a 2D diagram, a paired 3D scene, and/or a real photo, so columns are not additive. Timeline and play controls appear only on the 53 time-dependent models; static molecular structures and apparatus models have no time slider.
 
 ## Periodic Table
 
@@ -27,7 +27,7 @@ Element data is adapted from **Bowserinator/Periodic-Table-JSON** (CC BY-SA 3.0)
 
 ## Real laboratory photographs
 
-Photographs are used only where students benefit from seeing the real equipment: titration apparatus, distillation apparatus, TLC plate and laboratory pipettes. Each image retains a source/licence link and author/licence credit in its caption. The Commons files are not presented as VenuJEE-owned photographs.
+Four distinct real photographs are placed at 16 related practical topics: titration apparatus, distillation apparatus, TLC plate and laboratory pipettes. Reuse is limited to topics where the same apparatus is relevant. Each image retains a source/licence link and author/licence credit in its caption. The Commons files are not presented as VenuJEE-owned photographs.
 
 ## Automated validation
 

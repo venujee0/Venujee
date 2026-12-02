@@ -138,15 +138,15 @@ function body(def,t){
 function visualPlan(def,t){
  var q=[t.en,t.parentEn,t.facetEn].join(' ').toLowerCase();
  var has=function(re){return re.test(q);};
- var d2=has(/states of matter|particle arrangement|water molecule|gas expansion|piston|heat transfer|oxidation|reduction|electron transfer|periodic table|modern periodic law|mendeleev|atomic model|subatomic|cathode ray|canal ray|rutherford|thomson|bohr|hydrogen spectrum|spectral line|quantum number|orbital|electron configuration|de broglie|uncertainty|wave function|molecular geometry|vsepr|hybrid|bond angle|lewis|resonance|sigma|pi bond|molecular orbital|bond order|dipole|hydrogen bond|lattice enthalpy|hess|born.?haber|phase diagram|p.?v diagram|enthalpy profile|reaction coordinate|calorim|entropy|gibbs|equilibrium|le chatelier|buffer|titration|ph scale|poh|solubility product|common ion|hydrolysis|acid.?base|redox|oxidation number|half reaction|electrochemical|galvanic|cell notation|isomer|stereochem|conformation|wedge|fischer|sawhorse|newman|inductive|hyperconjugation|reaction mechanism|carbocation|carbanion|free radical|electrophile|nucleophile|functional group|iupac|chromatograph|distillation|crystall|sublimation|alkane|alkene|alkyne|benzene|aromatic|cycloalk|hydrogenation|halogenation|ozonolysis|polymer|addition reaction|substitution reaction/);
- var d3=has(/states of matter|particle arrangement|water molecule|gas expansion|piston|heat transfer|calorim|equilibrium|le chatelier|buffer|acid.?base|redox|oxidation|reduction|electron transfer|atomic model|orbital|molecular geometry|vsepr|hybrid|molecular orbital|bond angle|dipole|hydrogen bond|reaction mechanism|carbocation|carbanion|free radical|isomer|stereochem|conformation|wedge|fischer|sawhorse|newman|alkane|alkene|alkyne|benzene|aromatic|cycloalk|electrochemical|galvanic|cell notation/);
+ var d2=has(/states of matter|particle arrangement|water molecule|gas expansion|piston|heat transfer|oxidation|reduction|electron transfer|periodic table|modern periodic law|mendeleev|atomic model|subatomic|cathode ray|canal ray|rutherford|thomson|bohr|hydrogen spectrum|spectral line|quantum number|orbital|electron configuration|de broglie|uncertainty|wave function|molecular geometry|molecular shapes|lone-pair effects|vsepr|hybrid|bond angle|lewis|resonance|sigma|pi bond|molecular orbital|bond order|dipole|hydrogen bond|lattice enthalpy|hess|born.?haber|phase diagram|p.?v diagram|enthalpy profile|reaction coordinate|calorim|entropy|gibbs|equilibrium|le chatelier|buffer|titration|ph scale|poh|solubility product|common ion|hydrolysis|acid.?base|redox|oxidation number|half reaction|electrochemical|galvanic|cell notation|isomer|stereochem|conformation|wedge|fischer|sawhorse|newman|inductive|hyperconjugation|reaction mechanism|carbocation|carbanion|free radical|electrophile|nucleophile|functional group|iupac|chromatograph|distillation|crystall|sublimation|alkane|alkene|alkyne|benzene|aromatic|cycloalk|hydrogenation|halogenation|ozonolysis|polymer|addition reaction|substitution reaction/);
+ var d3=has(/states of matter|particle arrangement|water molecule|gas expansion|piston|heat transfer|calorim|equilibrium|le chatelier|buffer|acid.?base|redox|oxidation|reduction|electron transfer|atomic model|orbital|molecular geometry|molecular shapes|lone-pair effects|vsepr|hybrid|molecular orbital|bond angle|dipole|hydrogen bond|reaction mechanism|carbocation|carbanion|free radical|isomer|stereochem|conformation|wedge|fischer|sawhorse|newman|alkane|alkene|alkyne|benzene|aromatic|cycloalk|electrochemical|galvanic|cell notation/);
  var kind='none';
  if(def.n===9&&has(/hydroboration/))kind='hydrocarbon';
  else if(has(/periodic table|modern periodic law|mendeleev/))kind='periodic-table';
  else if(has(/orbital|quantum number|electron configuration|wave function|uncertainty|de broglie/))kind='orbital';
  else if(has(/spectrum|spectral line|bohr|hydrogen transition/))kind='spectrum';
  else if(has(/cathode ray|canal ray|rutherford|thomson|subatomic|atomic model/))kind='atomic-model';
- else if(has(/molecular geometry|water molecule|vsepr|hybrid|bond angle|wedge|fischer|sawhorse|newman|stereochem|conformation/))kind='geometry';
+ else if(has(/molecular geometry|molecular shapes|lone-pair effects|water molecule|vsepr|hybrid|bond angle|wedge|fischer|sawhorse|newman|stereochem|conformation/))kind='geometry';
  else if(has(/lewis|resonance|sigma|pi bond|molecular orbital|bond order|dipole|hydrogen bond|lattice enthalpy|born.?haber/))kind='bonding';
  else if(has(/titration/))kind='titration';
  else if(has(/electrochemical|galvanic|cell notation/))kind='electrochemical-cell';
@@ -162,7 +162,8 @@ function visualPlan(def,t){
  else if(has(/thin.?layer chromatography|column chromatography|chromatograph/))photo={url:'https://commons.wikimedia.org/wiki/Special:FilePath/TLC_Plate_-_Feb_2024.jpg',source:'https://commons.wikimedia.org/wiki/File:TLC_Plate_-_Feb_2024.jpg',alt:B('Real thin-layer chromatography plate viewed under ultraviolet light','पराबैंगनी प्रकाश में देखी गई वास्तविक पतली परत क्रोमैटोग्राफी प्लेट'),caption:B('TLC plate photographed at the University of Alberta; CC0 1.0.','अल्बर्टा विश्वविद्यालय में खींची गई TLC प्लेट; CC0 1.0।')};
  else if(has(/steam distillation|fractional distillation|distillation/))photo={url:'https://commons.wikimedia.org/wiki/Special:FilePath/Distillation_Apparatus.jpg',source:'https://commons.wikimedia.org/wiki/File:Distillation_Apparatus.jpg',alt:B('Real laboratory distillation apparatus with glassware and condenser','काँच के उपकरणों और संघनित्र सहित वास्तविक प्रयोगशाला आसवन यंत्र'),caption:B('Photograph by Baminnick, CC BY-SA 3.0; identify the flask, condenser and receiver.','फोटो: Baminnick, CC BY-SA 3.0; फ्लास्क, संघनित्र और ग्राही पात्र पहचानें।')};
  else if(has(/pipette|burette/))photo={url:'https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory_pipettes.jpg',source:'https://commons.wikimedia.org/wiki/File:Laboratory_pipettes.jpg',alt:B('Real laboratory pipettes on a laboratory bench','प्रयोगशाला की मेज पर रखी वास्तविक पिपेट'),caption:B('Photograph by J.N. Eskra, CC BY-SA 4.0.','फोटो: J.N. Eskra, CC BY-SA 4.0।')};
- return {kind:kind,d2:d2,d3:d3,photo:photo};
+ var time=d3&&(/^(?:atomic-model|equilibrium|thermodynamics|particle-model)$/.test(kind));
+ return {kind:kind,d2:d2,d3:d3,time:time,photo:photo};
 }
 function svgFor(def,t,index,lang){
  var hi=lang==='hi',title=hi?t.hi:t.en,plan=visualPlan(def,t),kind=plan.kind;
@@ -258,7 +259,7 @@ function add(def){
   var cap=B('Topic-linked 2D scientific diagram: '+t.en,'इस विषय का संबंधित वैज्ञानिक 2D आरेख: '+t.hi);
   var cap3=B('Interactive 3D scientific model: '+t.en,'इंटरैक्टिव 3D वैज्ञानिक मॉडल: '+t.hi);
   if(dg)DG[dg]=function(lang){return svgFor(def,t,i,lang);};
-  if(d3)D3[d3]={en:'3D model — '+t.en,hi:'3D मॉडल — '+t.hi,h:.86,view:{yaw:-.55+(i%5)*.12,pitch:.34,zoom:1.05},frame:frameFor(def,t,i)};
+  if(d3)D3[d3]={en:'3D model — '+t.en,hi:'3D मॉडल — '+t.hi,h:.86,timeline:visual.time,view:{yaw:-.55+(i%5)*.12,pitch:.34,zoom:1.05},frame:frameFor(def,t,i)};
   var section={topicId:key,h:B((def.n+'.'+(i+1)+' '+t.en),(def.n+'.'+(i+1)+' '+t.hi)),body:body(def,t),dg:dg,d3:d3,cap:cap,cap3:cap3,visualPlan:visual,level:t.level||'JEE Main + JEE Advanced'};
   if(visual.photo)section.photo=visual.photo;
   ch.sections.push(section);
@@ -270,11 +271,11 @@ function add(def){
  CH.push(ch);
  var audit=w.VENU_CHEMISTRY_TOPIC_AUDIT||(w.VENU_CHEMISTRY_TOPIC_AUDIT={chapters:[],total:0,complete:false,target:850});
  audit.chapters=audit.chapters.filter(function(x){return x.chapter!==def.n;});
- audit.chapters.push({chapter:def.n,name:chapterNames[def.n-1],topics:ch.sections.length,target:targetCount,uniqueTitles:true,topicsWith2D:ch.sections.filter(function(s){return !!(s.dg&&DG[s.dg]);}).length,topicsWith3D:ch.sections.filter(function(s){return !!(s.d3&&D3[s.d3]);}).length,topicsWithPhoto:ch.sections.filter(function(s){return !!s.photo;}).length,topicsWithoutVisual:ch.sections.filter(function(s){return !s.dg&&!s.d3&&!s.photo;}).length});
+ audit.chapters.push({chapter:def.n,name:chapterNames[def.n-1],topics:ch.sections.length,target:targetCount,uniqueTitles:true,topicsWith2D:ch.sections.filter(function(s){return !!(s.dg&&DG[s.dg]);}).length,topicsWith3D:ch.sections.filter(function(s){return !!(s.d3&&D3[s.d3]);}).length,topicsWithPhoto:ch.sections.filter(function(s){return !!s.photo;}).length,topicsWithTimeline:ch.sections.filter(function(s){return !!(s.d3&&D3[s.d3]&&D3[s.d3].timeline);}).length,topicsWithoutTimeline:ch.sections.filter(function(s){return !!s.d3&&!(D3[s.d3]&&D3[s.d3].timeline);}).length,topicsWithoutVisual:ch.sections.filter(function(s){return !s.dg&&!s.d3&&!s.photo;}).length});
  audit.chapters.sort(function(a,b){return a.chapter-b.chapter;});
  audit.total=audit.chapters.reduce(function(n,x){return n+x.topics;},0);
  audit.complete=audit.chapters.length===9&&audit.total===850&&audit.chapters.every(function(x){return x.topics===x.target&&x.uniqueTitles;});
- audit.visualTotals={twoD:audit.chapters.reduce(function(n,x){return n+x.topicsWith2D;},0),threeD:audit.chapters.reduce(function(n,x){return n+x.topicsWith3D;},0),photos:audit.chapters.reduce(function(n,x){return n+x.topicsWithPhoto;},0),withoutVisual:audit.chapters.reduce(function(n,x){return n+x.topicsWithoutVisual;},0)};
+ audit.visualTotals={twoD:audit.chapters.reduce(function(n,x){return n+x.topicsWith2D;},0),threeD:audit.chapters.reduce(function(n,x){return n+x.topicsWith3D;},0),photos:audit.chapters.reduce(function(n,x){return n+x.topicsWithPhoto;},0),timelineTopics:audit.chapters.reduce(function(n,x){return n+x.topicsWithTimeline;},0),withoutVisual:audit.chapters.reduce(function(n,x){return n+x.topicsWithoutVisual;},0)};
  w.VENU_CHEMISTRY_DUPLICATE_AUDIT={chapters:audit.chapters.map(function(x){return {chapter:x.chapter,duplicateTitlesRemoved:0,uniqueTitles:x.uniqueTitles,topics:x.topics};}),totalDuplicatesRemoved:0,uniqueTopicTitles:audit.total};
 }
 w.VENU_CHEMISTRY_MASTER_ADD=add;

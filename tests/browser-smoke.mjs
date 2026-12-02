@@ -940,7 +940,17 @@ try {
     return false;
   });
   if (!chemistryPainted) throw new Error("Chemistry 3D molecular geometry did not paint to canvas");
-  console.log("PASS: Chemistry periodic table element selection and molecular-geometry 3D canvas.");
+  if (await page.locator("#app .fig3 [data-d3-time]").count() !== 0 || await page.locator("#app .fig3 [data-d3a='play']").count() !== 0) {
+    throw new Error("Static molecular geometry must not show unnecessary time or play controls");
+  }
+  await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
+  await page.locator("#app a.tl").filter({ hasText: "Equilibrium" }).click();
+  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Dynamics and characteristics of equilibrium" }).click();
+  await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
+  if (await page.locator("#app .fig3 [data-d3-time]").count() !== 1 || await page.locator("#app .fig3 [data-d3a='play']").count() !== 1) {
+    throw new Error("Time-dependent chemical equilibrium must show its timeline and play controls");
+  }
+  console.log("PASS: Chemistry periodic table, static molecular geometry controls and dynamic equilibrium timeline.");
 
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +

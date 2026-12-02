@@ -23,6 +23,7 @@ assert.equal(w.VENU_PERIODIC_TABLE_DATA.length, 118, "periodic table must contai
 assert.equal(JSON.stringify(w.VENU_PERIODIC_TABLE_DATA.map(e => e.number)), JSON.stringify(Array.from({length:118}, (_,i)=>i+1)), "periodic table atomic numbers must be complete and ordered");
 assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => e.symbol && e.name && e.group && e.period && e.configuration), "periodic table element details are incomplete");
 assert.ok(w.VENU_PERIODIC_TABLE_DATA.every(e => ["atomicMass","atomicRadiusPm","electronDetachmentEnergy","firstIonizationEnergy","meltingPointK","boilingPointK","density","densityUnit","molarHeat","appearance","discoveredBy"].every(k => Object.prototype.hasOwnProperty.call(e,k))), "periodic table property fields are incomplete");
+assert.ok(w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.timelineTopics > 0 && w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.timelineTopics < w.VENU_CHEMISTRY_TOPIC_AUDIT.visualTotals.threeD, "time controls should appear only on time-dependent 3D topics");
 assert.equal(w.VENU_PERIODIC_TABLE_META.license, "CC BY-SA 3.0", "periodic-table source licence notice missing");
 assert.equal(w.VENU_CHEMISTRY_TOPIC_AUDIT.complete, true, "master audit must be complete");
 assert.equal(w.VENU_CHEMISTRY_DUPLICATE_AUDIT.uniqueTopicTitles, 850, "all topic titles must be unique");
@@ -71,6 +72,7 @@ chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
     }
     if (section.visualPlan.d3) {
       assert.ok(section.d3 && w.VENU_D3[section.d3]?.frame, "required 3D model missing");
+      assert.equal(w.VENU_D3[section.d3].timeline, section.visualPlan.time, "3D timeline controls must appear only for time-dependent concepts: " + section.h.en);
       assert.ok(!allD3.has(section.d3), "3D model key reused");
       assert.ok(section.visualPlan.d2, "3D scene must have a matching 2D companion: " + section.topicId);
       allD3.add(section.d3); chapter3D++;
