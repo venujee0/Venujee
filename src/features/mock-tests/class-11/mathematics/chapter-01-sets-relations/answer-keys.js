@@ -1253,4 +1253,100 @@
       "hi": "साझा अंतराल [2,4] है। संघ [1,6] में से इसे हटाने पर [1,2) और (4,6] बचते हैं। इसलिए AΔB=[1,2)∪(4,6]।"
     }
   }
+,
+  "Q169": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If a relation is both symmetric and antisymmetric, no off-diagonal pair can occur: (a,b) would force (b,a), and antisymmetry would then force a=b. Only diagonal pairs may be selected. There are 2³=8 choices.",
+      "hi": "यदि संबंध सममित और प्रतिसममित दोनों है, तो कोई गैर-विकर्ण युग्म नहीं हो सकता: (a,b) से (b,a) आएगा और प्रतिसममितता से a=b होना पड़ेगा। केवल विकर्ण युग्म चुने जा सकते हैं। कुल 2³=8 विकल्प हैं।"
+    }
+  }
+,
+  "Q170": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "An injective function maps the 3 elements of A to 3 distinct elements of B. The number is 4×3×2=4P3=24.",
+      "hi": "एकैकी फलन में A के 3 अवयव, B के 3 अलग-अलग अवयवों पर जाते हैं। संख्या 4×3×2=4P3=24 है।"
+    }
+  }
+,
+  "Q171": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Since 1 is included, 2 is excluded. The remaining choices are independent sets of the path {3,4,5,6,7,8}. The number of subsets of 6 consecutive integers with no adjacent elements is F₈=21.",
+      "hi": "1 शामिल होने के कारण 2 शामिल नहीं हो सकता। अब {3,4,5,6,7,8} से ऐसे उपसमुच्चय चुनने हैं जिनमें क्रमागत अवयव न हों। 6 क्रमागत संख्याओं के लिए संख्या F₈=21 है।"
+    }
+  }
+,
+  "Q172": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Elements 1 and 2 must belong to both X and Y. Each of the remaining 3 elements may be in X only, Y only, or neither—3 choices each. Total=3³=27.",
+      "hi": "1 और 2 दोनों X और Y में होने चाहिए। शेष 3 अवयवों में से प्रत्येक केवल X में, केवल Y में या किसी में नहीं हो सकता है—प्रत्येक के 3 विकल्प। कुल=3³=27।"
+    }
+  }
+,
+  "Q173": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "It is reflexive and symmetric. It is not transitive: take A={1}, B={1,2}, C={2}. A is comparable with B and B with C, but A and C are incomparable.",
+      "hi": "यह स्वतुल्य और सममित है। संक्रामक नहीं: A={1}, B={1,2}, C={2} लें। A, B से तुलनीय है और B, C से, लेकिन A और C तुलनीय नहीं हैं।"
+    }
+  }
+,
+  "Q174": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Reflexivity fixes all 4 diagonal pairs. For each of the 6 unordered pairs of distinct elements, antisymmetry allows 3 choices: neither direction, one direction, or the reverse direction. Count=3⁶=729.",
+      "hi": "स्वतुल्यता के कारण सभी 4 विकर्ण युग्म निश्चित हैं। 6 अलग-अलग अव्यवस्थित युग्मों में से प्रत्येक के लिए प्रतिसममितता के अनुसार 3 विकल्प हैं: कोई दिशा नहीं, एक दिशा या उलटी दिशा। संख्या=3⁶=729।"
+    }
+  }
+,
+  "Q175": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Equivalence relations correspond to partitions of the set. The fifth Bell number is B₅=52.",
+      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के अनुरूप होते हैं। पाँचवीं बेल संख्या B₅=52 है।"
+    }
+  }
+,
+  "Q176": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For each element, the allowed states are: outside Y, in Y\\X, or in X (and therefore Y), giving 3ⁿ pairs with X⊆Y. Exclude X=Y, which gives 2ⁿ pairs. Answer=3ⁿ−2ⁿ.",
+      "hi": "प्रत्येक अवयव के लिए स्थितियाँ हैं: Y के बाहर, Y\\X में, या X में (और इसलिए Y में)—कुल 3ⁿ युग्म जहाँ X⊆Y। X=Y वाले 2ⁿ युग्म हटाएँ। उत्तर=3ⁿ−2ⁿ।"
+    }
+  }
+,
+  "Q177": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The usual ≤ relation on the squared norms is reflexive and transitive. It is not symmetric: (0,0) R (1,0), but (1,0) is not R-related to (0,0).",
+      "hi": "वर्गित मानों के बीच सामान्य ≤ संबंध स्वतुल्य और संक्रामक है। सममित नहीं: (0,0) R (1,0), लेकिन (1,0) का (0,0) से संबंध नहीं है।"
+    }
+  }
+,
+  "Q178": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The number of k-element subsets of {1,...,n} with no consecutive elements is C(n−k+1,k). Here C(12−4+1,4)=C(9,4)=126.",
+      "hi": "{1,...,n} के ऐसे k-अवयवी उपसमुच्चयों की संख्या C(n−k+1,k) होती है जिनमें क्रमागत अवयव न हों। यहाँ C(9,4)=126।"
+    }
+  }
+,
+  "Q179": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Symmetric difference with A is reversible: taking symmetric difference with A on both sides gives (AΔA)ΔB=(AΔA)ΔC. Since AΔA=∅, B=C.",
+      "hi": "दोनों पक्षों का A के साथ फिर से सममित अंतर लेने पर (AΔA)ΔB=(AΔA)ΔC मिलता है। AΔA=∅ होने से B=C।"
+    }
+  }
+,
+  "Q180": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If (a,b) and (b,c) belong to R₁∩R₂, they belong to both R₁ and R₂. Transitivity of each gives (a,c) in both, hence in the intersection.",
+      "hi": "यदि (a,b) और (b,c), R₁∩R₂ में हैं, तो वे R₁ और R₂ दोनों में हैं। दोनों की संक्रामकता से (a,c) दोनों में होगा, इसलिए प्रतिच्छेद में भी होगा।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
