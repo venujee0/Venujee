@@ -28,11 +28,11 @@ var guide={1:['Use balanced equations and mole ratios. Convert all quantities to
  var ids=['chemistry-mole-concept','chemistry-structure-of-atom','chemistry-periodicity','chemistry-chemical-bonding','chemistry-thermodynamics','chemistry-equilibrium','chemistry-redox','chemistry-organic-basics','chemistry-hydrocarbons'];
  function clean(value){
   return String(value||'').toLowerCase()
-   .replace(/^\\s*(?:chapter\\s*)?\\d+(?:\\.\\d+)*[.)\\s:-]*/,'')
+   .replace(/^\s*(?:chapter\s*)?\\d+(?:\\.\\d+)*[.)\s:-]*/,'')
    .replace(/&/g,' and ')
-   .replace(/[^a-z0-9\\u0900-\\u097f]+/g,' ')
-   .replace(/\\b(the|a|an)\\b/g,' ')
-   .replace(/\\s+/g,' ').trim();
+   .replace(/[^a-z0-9\u0900-\u097f]+/g,' ')
+   .replace(/\b(the|a|an)\b/g,' ')
+   .replace(/\s+/g,' ').trim();
  }
  function tokens(value){
   return clean(value).split(' ').filter(Boolean).map(function(w){
