@@ -600,7 +600,7 @@ try {
         const hindiTrigTable=trigTableStrings.find(v=>v.includes("ज्या θ"));
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!hindiTrigTable || !hindiTrigTable.includes(label)) throw new Error("Standard-angle table missing " + label);
         const trig3dTopics=topics.filter(s=>s.d3);
-        if(!trig3dTopics.length || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
+        if(!trig3dTopics.length || trig3dTopics.some(s=>!/unit circle|trigonometric graphs|general solutions of trigonometric equations|trigonometric extrema/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit-circle, graph, equation-solution or extrema topics");
         const hindiTrigText=c.sections.map(s=>[s.h&&s.h.hi,s.body&&s.body.hi,s.cap&&s.cap.hi].join(" ")).join(" ");
         if (/\b(opposite|adjacent|hypotenuse|sine|cosine|tangent|cotangent|secant|cosecant|domain|range|periodicity|reference angle)\b/i.test(hindiTrigText)) throw new Error("Hindi trigonometry content still contains English terminology");
       }
