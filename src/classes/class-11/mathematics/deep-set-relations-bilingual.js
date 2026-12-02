@@ -65,10 +65,12 @@ var lessons=[
 "<h3>1. Equivalence classes से topology तक</h3><p>(X,τ) topological space और ~ equivalence relation हो। Quotient set X/~ में equivalence classes [x] होते हैं। Quotient map q:X→X/~, x↦[x] भेजता है।</p><h3>2. Quotient topology</h3><p>U⊆X/~ को open ठीक तभी कहते हैं जब q⁻¹(U), X में open हो। यह quotient पर सबसे fine topology है जिसमें q continuous रहता है। X का subset saturated है यदि वह पूरी equivalence classes का union हो।</p><h3>3. Universal property</h3><p>किसी topological space Y और map g:X/~→Y के लिए g continuous iff g∘q:X→Y continuous है। इसलिए quotient पर जाने से पहले continuity जाँचना आसान होता है।</p><h3>4. Interval से circle</h3><p>X=[0,1] लो और 0~1 पहचानो; बाकी points अलग रहें। Quotient, S¹ circle के homeomorphic है, map t↦e^(2πit) से। दोनों endpoints एक point बनकर interval को circle में बंद कर देते हैं।</p><h3>5. Hausdorff सावधानी और उदाहरण</h3><p>Hausdorff space का quotient जरूरी नहीं Hausdorff हो। अच्छे separation गुणों के लिए equivalence relation पर अतिरिक्त शर्तें चाहिए (जैसे compact Hausdorff space पर closed equivalence relation से Hausdorff quotient मिलता है)। Quotient हमेशा Hausdorffness बचाता है—ऐसा मत लिखो।</p><h3>अभ्यास</h3><p>Quotient map equivalent points के साथ क्या करता है? <b>उत्तर:</b> एक equivalence class के सभी points को एक ही quotient point पर भेजता है।</p>"]
 ];
 var keys=["Sperner","Erdős–Ko–Rado","Union-Closed","Sunflower","Stirling","Bell","Relation Counting","Warshall","Lattice","Galois","Boolean Vector","Hypercube","Aleph","Cantor–Bernstein","Axiom of Choice","Vitali","Congruence Classes","Topological Quotient"];
-var all=sets.sections.concat(rel.sections);
+var setKeys=["sperner","ekr","unionclosed","sunflower","stirling","bell","relcount","booleanvec","hypercube","aleph","vitali"];
 lessons.forEach(function(L){
- var target=all.find(function(s){var h=(s.h&&s.h.en)||"";return h.toLowerCase().indexOf(L[0].toLowerCase())>=0;});
+ var chapter=setKeys.indexOf(L[1])>=0?sets:rel;
+ var target=chapter.sections.find(function(s){var h=(s.h&&s.h.en)||"";return h.toLowerCase().indexOf(L[0].toLowerCase())>=0;});
  if(target){target.body={en:L[2],hi:L[3]};target.deepBilingual=true;}
+ else {throw new Error("Could not match deep bilingual lesson to its intended chapter: "+L[0]);}
 });
 var ramsey={
  h:{en:"2.21 Erdős–Rado Infinite Ramsey Partition Property",hi:"2.21 एर्डोश–राडो अनंत रैम्से विभाजन गुण"},
