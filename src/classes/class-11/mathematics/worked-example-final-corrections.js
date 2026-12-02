@@ -9,8 +9,8 @@ function patch(id,index,qEn,qHi,aEn,aHi){
 patch('maths-trigonometric-functions',0,
 'Convert 135 degrees to radians and show the conversion using the standard relation.',
 '135 डिग्री को रेडियन में बदलें और मानक संबंध से रूपांतरण के चरण दिखाएँ।',
-'Use radians = degrees × π/180. Thus 135×π/180=(135/180)π=3π/4 radians. Since 180 degrees equals π radians, the conversion is consistent.',
-'रेडियन = डिग्री × π/180 लगाएँ। 135×π/180=(135/180)π=3π/4 रेडियन मिलता है। क्योंकि 180 डिग्री का मान π रेडियन है, इसलिए रूपांतरण सही है।');
+'Use radians = degrees × π/180. Thus 135×π/180=(135/180)π=<span class="math-frac"><span class="math-frac-num">3π</span><span class="math-frac-den">4</span></span> radians. Since 180 degrees equals π radians, the conversion is consistent.',
+'रेडियन = डिग्री × π/180 लगाएँ। 135×π/180=(135/180)π=<span class="math-frac"><span class="math-frac-num">3π</span><span class="math-frac-den">4</span></span> रेडियन मिलता है। क्योंकि 180 डिग्री का मान π रेडियन है, इसलिए रूपांतरण सही है।');
 patch('maths-complex-numbers',1,
 'Find the modulus of the complex number z=3−4i and explain why the result is non-negative.',
 'सम्मिश्र संख्या z=3−4i का मापांक निकालें और बताएँ कि परिणाम गैर-ऋणात्मक क्यों होता है।',
