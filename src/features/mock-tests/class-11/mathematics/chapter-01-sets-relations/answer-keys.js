@@ -1990,5 +1990,110 @@
       "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
       "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
     }
+  },
+  "Q501": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For disjoint sets, |A∪B|=|A|+|B|=9.",
+      "hi": "असंयुक्त समुच्चयों के लिए |A∪B|=|A|+|B|=9।"
+    }
+  },
+  "Q502": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 2⁷=128 subsets; excluding the set itself leaves 127.",
+      "hi": "कुल 2⁷=128 उपसमुच्चय हैं; स्वयं समुच्चय हटाने पर 127 उचित उपसमुच्चय हैं।"
+    }
+  },
+  "Q503": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Every element of A is in B, hence A∩B=A.",
+      "hi": "A का प्रत्येक अवयव B में है, इसलिए A∩B=A।"
+    }
+  },
+  "Q504": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, 16=12+9−n(A∩B), so the answer is 5.",
+      "hi": "समावेशन-वर्जन से 16=12+9−n(A∩B), अतः उत्तर 5 है।"
+    }
+  },
+  "Q505": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The Cartesian product has 6 pairs; its subsets number 2⁶=64.",
+      "hi": "कार्तीय गुणनफल में 6 युग्म हैं; इसके उपसमुच्चयों की संख्या 2⁶=64 है।"
+    }
+  },
+  "Q506": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 3 diagonal pairs are fixed; the other 6 pairs are optional, giving 2⁶=64.",
+      "hi": "3 विकर्ण युग्म निश्चित हैं; शेष 6 युग्म वैकल्पिक हैं, अतः 2⁶=64।"
+    }
+  },
+  "Q507": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Equivalence relations correspond to partitions; the Bell number B₃ is 5.",
+      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के अनुरूप हैं; बेल संख्या B₃=5 है।"
+    }
+  },
+  "Q508": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The four residue classes modulo 4 are represented by 0,1,2,3.",
+      "hi": "modulo 4 के चार अवशेष वर्ग 0,1,2,3 से दर्शाए जाते हैं।"
+    }
+  },
+  "Q509": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each of 3 inputs has 2 choices, so 2³=8.",
+      "hi": "3 आगतों में प्रत्येक के 2 विकल्प हैं, इसलिए 2³=8।"
+    }
+  },
+  "Q510": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images in order: 4×3×2=24.",
+      "hi": "क्रम से अलग-अलग प्रतिबिम्ब चुनें: 4×3×2=24।"
+    }
+  },
+  "Q511": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each element is outside Y, in Y\\X, or in X; hence 3⁵ pairs.",
+      "hi": "प्रत्येक अवयव Y से बाहर, Y\\X में, या X में हो सकता है; अतः 3⁵ युग्म।"
+    }
+  },
+  "Q512": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 4 diagonal pairs and 6 unordered off-diagonal pairs, each independently chosen: 2¹⁰.",
+      "hi": "4 विकर्ण युग्म और 6 अव्यवस्थित गैर-विकर्ण युग्म स्वतंत्र हैं: 2¹⁰।"
+    }
+  },
+  "Q513": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count is C(8,3)=56.",
+      "hi": "संख्या C(8,3)=56 है।"
+    }
+  },
+  "Q514": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each ordered pair is formed by one choice from A and one from B, giving mn.",
+      "hi": "प्रत्येक क्रमित युग्म A से एक और B से एक अवयव लेकर बनता है, इसलिए mn।"
+    }
+  },
+  "Q515": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For each of the C(4,2)=6 distinct unordered pairs, choose neither direction or exactly one direction: 3⁶.",
+      "hi": "C(4,2)=6 प्रत्येक अव्यवस्थित जोड़े के लिए कोई दिशा या केवल एक दिशा चुनें: 3⁶।"
+    }
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
