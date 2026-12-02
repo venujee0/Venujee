@@ -467,7 +467,7 @@ try {
     if(!sequenceTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A numbered Sequence and Series topic is missing its matched 2D/3D visual: "+sequenceTopics.filter(x=>!x.dg||!window.VENU_DG[x.dg]||!x.d3||!window.VENU_D3[x.d3]).map(x=>x.h.en).join(" | "));
     for(const section of sequenceTopics){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
-    if(!seq.examples.some(x=>String(x.q.hi).includes("1/2,1/4,1/6"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
+    if(!seq.examples.some(x=>String(x.q.hi).includes("HP है या नहीं"))||!seq.examples.some(x=>String(x.q.hi).includes("असीमित AGP")))throw new Error("HP/AGP bilingual solved examples missing");
     if(!calculus||calculus.sections.length<30||calculus.examples.length<22)throw new Error("Calculus foundation topics/examples coverage incomplete");
     const calculusTopics=calculus.sections.filter(x=>/^\s*\d+(?:\.\d+)*\s+/.test((x.h&&x.h.en)||"")&&!/practice set|practice exercise/i.test((x.h&&x.h.en)||""));
     if(calculusTopics.length!==41)throw new Error("Expected all 41 calculus topic modules; found "+calculusTopics.length);
