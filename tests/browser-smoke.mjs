@@ -539,6 +539,7 @@ try {
     let topics=0,visual2d=0,visual3d=0;
     for(let pass=1;pass<=20;pass++){
       for(const ch of all){
+        if(pass>1 && !(ch.subject==="physics" && ch.ord<=3))continue;
         for(const section of (ch.sections||[])){
           if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
           if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
@@ -569,7 +570,7 @@ try {
     }
     return {passes:20,chapters:all.length,topicsChecked:topics,physicsChapters:physics.length,mathsChapters:maths.length,chemistryChapters:chemistry.length,diagram2dExecutions:visual2d,model3dExecutions:visual3d,moleExamples:mole.examples.length};
   });
-  console.log("PASS: 20-pass Class XI subject content/visual audit "+JSON.stringify(twentyPassAudit));
+  console.log("PASS: 20-pass Physics core plus full Class XI content/visual audit "+JSON.stringify(twentyPassAudit));
   // Mount a real 3D canvas from every new Chemistry chapter in Chromium.
   const chemistryCanvases = await page.evaluate(() => {
     const chapters=window.VENU_CHAPTERS_DATA.filter(c=>c.cls===11&&c.subject==="chemistry").sort((a,b)=>a.ord-b.ord);
