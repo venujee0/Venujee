@@ -900,6 +900,38 @@ try {
   console.log("PHYSICS LANGUAGE SCAN: "+JSON.stringify(fullPhysicsAudit.languageFlags));
   if(fullPhysicsAudit.languageFlags.length) throw new Error("Bilingual language scan found "+fullPhysicsAudit.languageFlags.length+" English/Hindi leaks: "+JSON.stringify(fullPhysicsAudit.languageFlags.slice(0,25)));
 
+  // Chemistry: interactive 118-element table and a real topic 3D canvas.
+  await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
+  await page.locator("#app a.tl").filter({ hasText: "Classification of Elements and Periodicity in Properties" }).click();
+  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Modern periodic law and periodic table structure" }).click();
+  await page.locator("#app .vj-periodic-table").waitFor({ state: "visible", timeout: 15000 });
+  if (await page.locator("#app [data-pt-element]").count() !== 118) throw new Error("Chemistry periodic table does not show all 118 elements");
+  await page.locator('#app [data-pt-element="6"]').click();
+  const carbonDetails = await page.locator("#app [data-pt-detail]").innerText();
+  if (!carbonDetails.includes("Carbon") || !carbonDetails.includes("12.011") || !carbonDetails.includes("2p2")) {
+    throw new Error("Selecting Carbon did not show its complete periodic-table details: " + carbonDetails);
+  }
+  await page.locator('#app [data-pt-element="118"]').click();
+  const oganessonDetails = await page.locator("#app [data-pt-detail]").innerText();
+  if (!oganessonDetails.includes("Oganesson") || !/theoretical predictions|सैद्धांतिक अनुमान/.test(oganessonDetails)) {
+    throw new Error("Superheavy element prediction note is missing: " + oganessonDetails);
+  }
+  await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
+  await page.locator("#app a.tl").filter({ hasText: "Chemical Bonding and Molecular Structure" }).click();
+  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Molecular shapes and lone-pair effects" }).click();
+  const chemistryCanvas = page.locator("#app .fig3 canvas.d3c").first();
+  await chemistryCanvas.waitFor({ state: "attached", timeout: 15000 });
+  await chemistryCanvas.waitFor({ state: "visible", timeout: 15000 });
+  await page.waitForTimeout(500);
+  const chemistryPainted = await chemistryCanvas.evaluate(cv => {
+    if (!cv.width || !cv.height) return false;
+    const pixels = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
+    for (let i = 3; i < pixels.length; i += 4) if (pixels[i] > 0) return true;
+    return false;
+  });
+  if (!chemistryPainted) throw new Error("Chemistry 3D molecular geometry did not paint to canvas");
+  console.log("PASS: Chemistry periodic table element selection and molecular-geometry 3D canvas.");
+
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
     (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));

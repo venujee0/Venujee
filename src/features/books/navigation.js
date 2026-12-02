@@ -228,6 +228,7 @@ app.addEventListener('click',function(e){
       var blockName=element.block||missing, family=element.category||missing;
       var phase=element.phase||missing;
       var shells=Array.isArray(element.shells)?element.shells.join(' · '):missing;
+      var densityText=element.density===null||element.density===undefined?missing:String(element.density)+(element.densityUnit?' '+element.densityUnit:'');
       var properties=[
         [label('Atomic number','परमाणु क्रमांक'),element.number],
         [label('Atomic mass (u)','परमाणु द्रव्यमान (u)'),element.atomicMass],
@@ -239,7 +240,15 @@ app.addEventListener('click',function(e){
         [label('Electron configuration','इलेक्ट्रॉनिक विन्यास'),element.configuration],
         [label('Shell-wise electrons','कोशवार इलेक्ट्रॉन'),shells],
         [label('Pauling electronegativity','पॉलिंग विद्युतऋणात्मकता'),element.electronegativity],
-        [label('First ionisation energy (kJ/mol)','प्रथम आयनीकरण ऊर्जा (kJ/mol)'),element.firstIonizationEnergy]
+        [label('First ionisation energy (kJ/mol)','प्रथम आयनीकरण ऊर्जा (kJ/mol)'),element.firstIonizationEnergy],
+        [label('Atomic radius (pm)','परमाणु त्रिज्या (pm)'),element.atomicRadiusPm],
+        [label('Electron detachment energy from anion (kJ/mol)','ऋणायन से इलेक्ट्रॉन पृथक्करण ऊर्जा (kJ/mol)'),element.electronDetachmentEnergy],
+        [label('Melting point (K)','गलनांक (K)'),element.meltingPointK],
+        [label('Boiling point (K)','क्वथनांक (K)'),element.boilingPointK],
+        [label('Density','घनत्व'),densityText],
+        [label('Molar heat capacity (J mol⁻¹ K⁻¹)','मोलर ऊष्मा धारिता (J mol⁻¹ K⁻¹)'),element.molarHeat],
+        [label('Appearance','दिखावट'),element.appearance],
+        [label('Discovered by','खोजकर्ता'),element.discoveredBy]
       ];
       panel.innerHTML='<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><b style="font-size:22px">'+esc(element.symbol)+'</b><strong>'+esc(element.name)+'</strong><span style="color:#64748b">Z = '+element.number+'</span></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:7px;margin-top:10px">'+properties.map(function(p){return '<div style="padding:7px;border:1px solid #e2e8f0;border-radius:7px"><small style="display:block;color:#64748b">'+esc(p[0])+'</small><b style="overflow-wrap:anywhere">'+esc(val(p[1]))+'</b></div>';}).join('')+'</div>'+(element.predicted?'<p style="margin:9px 0 0;color:#92400e;font-size:12px">'+label('Many properties of superheavy elements are theoretical predictions.','अति-भारी तत्वों के कई गुण सैद्धांतिक अनुमान हैं।')+'</p>':'');
       app.querySelectorAll('[data-pt-element]').forEach(function(button){button.setAttribute('aria-pressed',String(button===elementButton));button.style.outline=button===elementButton?'3px solid #0f172a':'none';});
