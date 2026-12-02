@@ -2160,10 +2160,10 @@
     }
   },
   "Q310": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Squares modulo 5 are 0,1,4; sums of two squares attain residues 0,1,2,4? For integers they attain 0,1,2 only, so there are 3 classes.",
-      "hi": "modulo 5 वर्ग 0,1,4 हैं। दो वर्गों के योग से 0,1,2 प्राप्त होते हैं, इसलिए 3 तुल्यता कक्षाएँ हैं।"
+      "en": "Squares modulo 5 are 0, 1 and 4. Their pairwise sums attain all residues 0, 1, 2, 3 and 4 modulo 5; hence there are 5 equivalence classes.",
+      "hi": "modulo 5 में वर्गों के अवशेष 0, 1 और 4 हैं। इनके युग्मों के योग से 0, 1, 2, 3 और 4 सभी अवशेष मिलते हैं; अतः 5 तुल्यता कक्षाएँ हैं।"
     }
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
