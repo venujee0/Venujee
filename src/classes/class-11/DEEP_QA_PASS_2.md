@@ -17,7 +17,7 @@
 - The chapter has 41 bilingual worked examples.
 - Foundation Course coverage now explicitly includes extended standard integrals, trigonometric substitution, reduction formulae, improper integrals, rational integration with irreducible quadratic factors, symmetry/periodicity, area between curves, average value, related rates, optimization and linear approximation.
 - Added topic-matched 2D diagram keys and 3D model registrations for the new extensions.
-- Corrected mismatched 2D/3D keys in product/chain-rule and derivative-application topics.
+- Corrected mismatched 2D/3D keys in product/chain-rule, derivative applications, higher derivatives and L’Hôpital’s-rule topics.
 - Sequence & Series retains separate HP, AGP and miscellaneous topic modules; the incorrect AGP worked example was corrected in the earlier pass.
 - Class XI math notation now includes overbarred simple radicals, textbook limit subscripts and stacked algebraic fractions, with CSS and regression assertions.
 
