@@ -4,7 +4,8 @@ import vm from "node:vm";
 const loader = fs.readFileSync("src/classes/class-11/content-loader.js", "utf8");
 const match = loader.match(/var files=(\[[\s\S]*?\]);/);
 if (!match) throw new Error("Could not read the sequential loader manifest.");
-// JavaScript array literals allow trailing commas; normalise before JSON parsing.\nconst manifest = JSON.parse(match[1].replace(/,\\s*\\]/g, "]"));
+// JavaScript array literals allow trailing commas; normalise before JSON parsing.
+const manifest = JSON.parse(match[1].replace(/,\s*\]/g, "]"));
 const mathFiles = manifest.filter((p) =>
   p.includes("/mathematics/") &&
   !p.endsWith("/README.md")
