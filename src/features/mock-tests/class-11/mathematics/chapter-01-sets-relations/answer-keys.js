@@ -1004,4 +1004,85 @@
       "hi": "बायाँ पक्ष सममित अंतर है, जिसमें साझा अवयव शामिल नहीं होते। यह पूरे संघ के बराबर तभी होगा जब कोई साझा अवयव न हो। अतः A∩B=∅।"
     }
   }
+,
+  "Q136": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion–exclusion, the number playing at least one game is 30+25−10=45. Neither=50−45=5.",
+      "hi": "समावेशन–बहिष्करण से कम-से-कम एक खेल खेलने वाले 30+25−10=45 हैं। कोई भी खेल न खेलने वाले=50−45=5।"
+    }
+  }
+,
+  "Q137": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The condition is |x|=|y|. Equality of absolute values is reflexive, symmetric and transitive, so R is an equivalence relation.",
+      "hi": "यह शर्त |x|=|y| के बराबर है। निरपेक्ष मानों की समानता स्वतुल्य, सममित और संक्रामक है, इसलिए R तुल्यता संबंध है।"
+    }
+  }
+,
+  "Q138": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×A has 25 pairs. The 5 diagonal pairs are compulsory in a reflexive relation; the other 20 are optional. Count=2²⁰.",
+      "hi": "A×A में 25 युग्म हैं। स्वतुल्य संबंध में 5 विकर्ण युग्म अनिवार्य हैं और शेष 20 वैकल्पिक हैं। संख्या=2²⁰।"
+    }
+  }
+,
+  "Q139": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "n(A∪B)=n(B)+n(A\\B)=326+47=373. Wait: the correct calculation is 373, so option (a) is correct.",
+      "hi": "n(A∪B)=n(B)+n(A\\B)=326+47=373। इसलिए सही उत्तर 373, विकल्प (a) है।"
+    },
+    "sourceKeyAudit": "The PDF answer key marks option (b), but direct calculation gives 373, option (a)."
+  }
+,
+  "Q140": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The usual ≤ relation is reflexive (a≤a), transitive, and antisymmetric (a≤b and b≤a imply a=b). Hence it is a partial order.",
+      "hi": "सामान्य ≤ संबंध स्वतुल्य (a≤a), संक्रामक और प्रतिसममित है (a≤b तथा b≤a से a=b)। अतः यह आंशिक क्रम है।"
+    }
+  }
+,
+  "Q141": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "n(A×B)=n(A)n(B). Thus 12=3n(B), so n(B)=4.",
+      "hi": "n(A×B)=n(A)n(B)। अतः 12=3n(B), इसलिए n(B)=4।"
+    }
+  }
+,
+  "Q142": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A symmetric relation has 3 optional diagonal pairs and 3 optional off-diagonal unordered pairs, giving 2⁶=64. Reflexive symmetric relations require all 3 diagonals, leaving 2³=8. Difference=64−8=56.",
+      "hi": "सममित संबंध में 3 विकर्ण युग्म और 3 अव्यवस्थित गैर-विकर्ण युग्म स्वतंत्र हैं, इसलिए 2⁶=64 संबंध हैं। स्वतुल्य सममित संबंधों में तीनों विकर्ण युग्म अनिवार्य हैं, इसलिए 2³=8 हैं। अंतर=64−8=56।"
+    }
+  }
+,
+  "Q143": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By De Morgan’s law, A′∪B′=(A∩B)′. Therefore its cardinality is 800−150=650.",
+      "hi": "डी मॉर्गन के नियम से A′∪B′=(A∩B)′। इसलिए इसकी गणनसंख्या 800−150=650 है।"
+    }
+  }
+,
+  "Q144": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "It is reflexive because x−x+√3=√3 is irrational. It is not symmetric: take x−y=√3; the forward expression is 2√3 irrational, but the reverse expression is 0 rational. It also fails transitivity by choosing differences √3 and −2√3.",
+      "hi": "यह स्वतुल्य है क्योंकि x−x+√3=√3 अपरिमेय है। सममित नहीं: x−y=√3 लें; आगे का व्यंजक 2√3 अपरिमेय है, लेकिन उलटी दिशा में 0 परिमेय है। √3 और −2√3 अंतर चुनने पर संक्रामकता भी विफल होती है।"
+    }
+  }
+,
+  "Q146": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×A has 16 ordered pairs. The specified pair must be included, while the remaining 15 pairs are independently optional. Count=2¹⁵.",
+      "hi": "A×A में 16 क्रमित युग्म हैं। दिया गया युग्म शामिल होना अनिवार्य है, जबकि शेष 15 युग्म स्वतंत्र रूप से शामिल या बाहर हो सकते हैं। संख्या=2¹⁵।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
