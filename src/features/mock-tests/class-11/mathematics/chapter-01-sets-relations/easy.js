@@ -538,5 +538,275 @@
         "hi": "9"
       }
     ]
+  },
+  {
+    "id": "Q021",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "The empty set is a subset of:",
+      "hi": "रिक्त समुच्चय किसका उपसमुच्चय होता है?"
+    },
+    "options": [
+      {
+        "en": "Every set",
+        "hi": "प्रत्येक समुच्चय"
+      },
+      {
+        "en": "Only the empty set",
+        "hi": "केवल रिक्त समुच्चय"
+      },
+      {
+        "en": "Only infinite sets",
+        "hi": "केवल अनंत समुच्चय"
+      },
+      {
+        "en": "No set",
+        "hi": "कोई समुच्चय नहीं"
+      }
+    ]
+  },
+  {
+    "id": "Q022",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "If A = {1, 3, 5} and B = {2, 4}, then A ∩ B is:",
+      "hi": "यदि A = {1, 3, 5} और B = {2, 4} हैं, तो A ∩ B क्या है?"
+    },
+    "options": [
+      {
+        "en": "{1, 2, 3, 4, 5}",
+        "hi": "{1, 2, 3, 4, 5}"
+      },
+      {
+        "en": "∅",
+        "hi": "∅"
+      },
+      {
+        "en": "{0}",
+        "hi": "{0}"
+      },
+      {
+        "en": "{1, 5}",
+        "hi": "{1, 5}"
+      }
+    ]
+  },
+  {
+    "id": "Q023",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "Which of the following sets is finite?",
+      "hi": "निम्नलिखित में से कौन-सा समुच्चय परिमित है?"
+    },
+    "options": [
+      {
+        "en": "{x ∈ ℕ : x is even}",
+        "hi": "{x ∈ ℕ : x सम है}"
+      },
+      {
+        "en": "{x ∈ ℤ : x < 5}",
+        "hi": "{x ∈ ℤ : x < 5}"
+      },
+      {
+        "en": "{x ∈ ℕ : x² − 9 = 0}",
+        "hi": "{x ∈ ℕ : x² − 9 = 0}"
+      },
+      {
+        "en": "Points on a line segment",
+        "hi": "रेखाखंड पर स्थित बिंदु"
+      }
+    ]
+  },
+  {
+    "id": "Q024",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "If A = {2, 4, 6, 8} and U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, then A′ is:",
+      "hi": "यदि A = {2, 4, 6, 8} और U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} है, तो A′ क्या है?"
+    },
+    "options": [
+      {
+        "en": "{1, 3, 5, 7, 9, 10}",
+        "hi": "{1, 3, 5, 7, 9, 10}"
+      },
+      {
+        "en": "{1, 3, 5, 7, 9}",
+        "hi": "{1, 3, 5, 7, 9}"
+      },
+      {
+        "en": "{2, 4, 6, 8}",
+        "hi": "{2, 4, 6, 8}"
+      },
+      {
+        "en": "∅",
+        "hi": "∅"
+      }
+    ]
+  },
+  {
+    "id": "Q025",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "The relation “is equal to” on ℝ is:",
+      "hi": "ℝ पर 'बराबर है' संबंध कैसा है?"
+    },
+    "options": [
+      {
+        "en": "Reflexive only",
+        "hi": "केवल स्वतुल्य"
+      },
+      {
+        "en": "Symmetric only",
+        "hi": "केवल सममित"
+      },
+      {
+        "en": "Transitive only",
+        "hi": "केवल संक्रामक"
+      },
+      {
+        "en": "An equivalence relation",
+        "hi": "तुल्यता संबंध"
+      }
+    ]
+  },
+  {
+    "id": "Q026",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "If (x + 1, y − 2) = (3, 1), then x and y are:",
+      "hi": "यदि (x + 1, y − 2) = (3, 1), तो x और y क्या हैं?"
+    },
+    "options": [
+      {
+        "en": "x = 2, y = 3",
+        "hi": "x = 2, y = 3"
+      },
+      {
+        "en": "x = 3, y = 2",
+        "hi": "x = 3, y = 2"
+      },
+      {
+        "en": "x = 1, y = 3",
+        "hi": "x = 1, y = 3"
+      },
+      {
+        "en": "x = 2, y = 1",
+        "hi": "x = 2, y = 1"
+      }
+    ]
+  },
+  {
+    "id": "Q027",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "For any set A, A ∪ A′ equals:",
+      "hi": "किसी भी समुच्चय A के लिए A ∪ A′ किसके बराबर है?"
+    },
+    "options": [
+      {
+        "en": "A",
+        "hi": "A"
+      },
+      {
+        "en": "∅",
+        "hi": "∅"
+      },
+      {
+        "en": "The universal set U",
+        "hi": "सार्वत्रिक समुच्चय U"
+      },
+      {
+        "en": "A′",
+        "hi": "A′"
+      }
+    ]
+  },
+  {
+    "id": "Q028",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "If n(A) = 5, the number of reflexive relations on A is:",
+      "hi": "यदि n(A) = 5 है, तो A पर स्वतुल्य संबंधों की संख्या कितनी है?"
+    },
+    "options": [
+      {
+        "en": "2²⁵",
+        "hi": "2²⁵"
+      },
+      {
+        "en": "2²⁰",
+        "hi": "2²⁰"
+      },
+      {
+        "en": "2¹⁵",
+        "hi": "2¹⁵"
+      },
+      {
+        "en": "2⁵",
+        "hi": "2⁵"
+      }
+    ]
+  },
+  {
+    "id": "Q029",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "If A = {1, 2} and B = {3}, then A × B is:",
+      "hi": "यदि A = {1, 2} और B = {3} हैं, तो A × B क्या है?"
+    },
+    "options": [
+      {
+        "en": "{(1, 3), (2, 3)}",
+        "hi": "{(1, 3), (2, 3)}"
+      },
+      {
+        "en": "{(3, 1), (3, 2)}",
+        "hi": "{(3, 1), (3, 2)}"
+      },
+      {
+        "en": "{(1, 2), (3, 3)}",
+        "hi": "{(1, 2), (3, 3)}"
+      },
+      {
+        "en": "{1, 2, 3}",
+        "hi": "{1, 2, 3}"
+      }
+    ]
+  },
+  {
+    "id": "Q030",
+    "difficulty": "easy",
+    "source": "PDF Part 1",
+    "question": {
+      "en": "If A ⊆ B and B ⊆ C, then:",
+      "hi": "यदि A ⊆ B और B ⊆ C है, तो:"
+    },
+    "options": [
+      {
+        "en": "A ⊆ C",
+        "hi": "A ⊆ C"
+      },
+      {
+        "en": "C ⊆ A",
+        "hi": "C ⊆ A"
+      },
+      {
+        "en": "A = C",
+        "hi": "A = C"
+      },
+      {
+        "en": "A ∩ C = ∅",
+        "hi": "A ∩ C = ∅"
+      }
+    ]
   }
 ];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).easy=bank;})(typeof globalThis!=='undefined'?globalThis:this);
