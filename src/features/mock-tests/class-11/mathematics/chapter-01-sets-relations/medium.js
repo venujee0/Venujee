@@ -1148,4 +1148,186 @@
       "hi": "2⁸"
     }
   ]
+},{
+  "id": "Q147",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(AΔB)=30 and n(A∪B)=50, then n(A∩B) is:",
+    "hi": "यदि n(AΔB)=30 और n(A∪B)=50 है, तो n(A∩B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "20",
+      "hi": "20"
+    },
+    {
+      "en": "10",
+      "hi": "10"
+    },
+    {
+      "en": "15",
+      "hi": "15"
+    },
+    {
+      "en": "25",
+      "hi": "25"
+    }
+  ]
+},{
+  "id": "Q148",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "On ℕ, define x R y if and only if x+3y=12. The domain of R is:",
+    "hi": "ℕ पर x R y तभी है जब x+3y=12। R का प्रांत क्या है?"
+  },
+  "options": [
+    {
+      "en": "{3,6,9}",
+      "hi": "{3,6,9}"
+    },
+    {
+      "en": "{1,2,3}",
+      "hi": "{1,2,3}"
+    },
+    {
+      "en": "{3,6,9,12}",
+      "hi": "{3,6,9,12}"
+    },
+    {
+      "en": "{1,2,3,4}",
+      "hi": "{1,2,3,4}"
+    }
+  ]
+},{
+  "id": "Q149",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If A={1,2,3} and B={3,4,5}, the number of elements in (A×B)\\(B×A) is:",
+    "hi": "यदि A={1,2,3} और B={3,4,5} हैं, तो (A×B)\\(B×A) में अवयवों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "9",
+      "hi": "9"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    },
+    {
+      "en": "7",
+      "hi": "7"
+    }
+  ]
+},{
+  "id": "Q150",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let S={1,2,3,4,5,6}. The number of subsets of S containing exactly two even numbers is:",
+    "hi": "मान लें S={1,2,3,4,5,6}। ठीक दो सम संख्याएँ रखने वाले उपसमुच्चयों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "32",
+      "hi": "32"
+    },
+    {
+      "en": "24",
+      "hi": "24"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "48",
+      "hi": "48"
+    }
+  ]
+},{
+  "id": "Q151",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "Let R={(a,b):a,b∈ℝ and a²+b²=1}. The range of R is:",
+    "hi": "मान लें R={(a,b):a,b∈ℝ और a²+b²=1}। R का परिसर क्या है?"
+  },
+  "options": [
+    {
+      "en": "[−1,1]",
+      "hi": "[−1,1]"
+    },
+    {
+      "en": "(0,1)",
+      "hi": "(0,1)"
+    },
+    {
+      "en": "[0,1]",
+      "hi": "[0,1]"
+    },
+    {
+      "en": "ℝ",
+      "hi": "ℝ"
+    }
+  ]
+},{
+  "id": "Q152",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=m and n(B)=n, the total number of non-empty relations from A to B is:",
+    "hi": "यदि n(A)=m और n(B)=n है, तो A से B तक अशून्य संबंधों की कुल संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "2^(mn)−1",
+      "hi": "2^(mn)−1"
+    },
+    {
+      "en": "2^(m+n)",
+      "hi": "2^(m+n)"
+    },
+    {
+      "en": "mn−1",
+      "hi": "mn−1"
+    },
+    {
+      "en": "n^m−1",
+      "hi": "n^m−1"
+    }
+  ]
+},{
+  "id": "Q153",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "In a survey of 100 people, 65 read magazine A, 45 read B, 40 read C, 25 read A and B, 15 read B and C, 20 read A and C, and 10 read all three. How many read none?",
+    "hi": "100 लोगों के सर्वेक्षण में 65 पत्रिका A, 45 B, 40 C, 25 A और B, 15 B और C, 20 A और C तथा 10 तीनों पढ़ते हैं। कितने लोग कोई भी पत्रिका नहीं पढ़ते?"
+  },
+  "options": [
+    {
+      "en": "0",
+      "hi": "0"
+    },
+    {
+      "en": "5",
+      "hi": "5"
+    },
+    {
+      "en": "10",
+      "hi": "10"
+    },
+    {
+      "en": "15",
+      "hi": "15"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
