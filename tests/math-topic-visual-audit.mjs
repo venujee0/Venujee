@@ -195,7 +195,7 @@ for (const chapter of mathChapters) {
 if (incompleteExamples.length) throw new Error("Incomplete Mathematics worked examples: " + incompleteExamples.slice(0,40).join(" | "));
 
 const sequenceChapter = mathChapters.find((c) => c.ord === 8);
-const sequenceRequirements = ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous series"];
+const sequenceRequirements = ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"];
 for (const required of sequenceRequirements) {
   if (!(sequenceChapter.sections || []).some(s => ((s.h&&s.h.en)||"").toLowerCase().includes(required.toLowerCase()))) {
     throw new Error("Sequence & Series missing required topic: " + required);
