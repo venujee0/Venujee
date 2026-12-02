@@ -549,3 +549,7 @@ svg text{font-family:inherit}
 
 /* Class XI mathematics notation: book-style radicals and limit subscripts. */
 .math-radical{display:inline-flex;align-items:flex-start;white-space:nowrap;vertical-align:middle}.math-radical .math-root-sign{font-size:1.28em;line-height:1;transform:translateY(.02em);margin-right:.02em}.math-radical .math-radicand{border-top:1px solid currentColor;padding:0 .08em;line-height:1.12;margin-top:.12em}.math-limit{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:.95;margin:0 .08em}.math-limit .math-limit-sub{font-size:.66em;white-space:nowrap;line-height:1.05}
+/* Stacked fractions for Class XI Mathematics notation. */
+.math-frac{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1.02;margin:0 .08em;white-space:nowrap;font-size:.92em}
+.math-frac .math-frac-num{display:block;padding:0 .16em .06em;border-bottom:1px solid currentColor}
+.math-frac .math-frac-den{display:block;padding:.05em .16em 0}
