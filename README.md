@@ -24,7 +24,8 @@ src/
           engine.js            bilingual topic and visual policy engine
           periodic-table-data.js  all 118 element reference records
           chapter-01.js ... chapter-09.js  active chapter topic sets
-        chapter-01-mole-concept/  retained inactive legacy chapter pack
+        master-850/              active 850-topic Chemistry content
+        legacy/class-11-chemistry/  archived pre-master Chemistry packs
       physics/
         chapter-01-units-dimensions/ (same layout)
       mathematics/
@@ -47,6 +48,6 @@ tests/                        structural validation guidance
 
 ## Modular loading
 
-`index.html` loads shared preferences and visual engines, then `src/classes/class-11/content-loader.js`. The active Class XI Chemistry notes load the master-850 engine, periodic-table data and nine chapter modules. Earlier Chemistry chapter folders remain inactive and are not loaded into the current notes. Physics, Mathematics and Mock Test modules continue through their own loader entries.
+`index.html` loads shared preferences and visual engines, then `src/classes/class-11/content-loader.js`. The active Class XI Chemistry notes load the master-850 engine, periodic-table data and nine chapter modules. The 207 files from the former Chemistry chapter packs have been preserved under `legacy/class-11-chemistry/` and are not loaded into the current notes. Physics, Mathematics and Mock Test modules continue through their own loader entries.
 
 Run `python build.py` to validate local index references and every path in the sequential loader manifest. This is a structural check, not a browser/device test.
