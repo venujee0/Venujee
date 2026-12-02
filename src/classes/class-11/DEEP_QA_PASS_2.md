@@ -34,3 +34,9 @@
 - The 20-pass Mathematics/Physics audit is not yet signed off. No physical Android device test is claimed.
 - Draft PR: https://github.com/venujee0/Venujee/pull/2
 - Do not merge until the latest full workflow is green and remaining semantic review is complete.
+
+## Worked-example audit findings addressed
+- The first semantic scan found several short or under-explained examples in Trigonometric Functions, Complex Numbers, Linear Inequalities, Permutations & Combinations, Binomial Theorem, Straight Lines and Conic Sections.
+- Rewrote the flagged example banks with complete English and Hindi questions and step-by-step solutions, including sign/domain reasoning and formula substitutions.
+- Added/expanded HP and AGP worked examples in Sequence & Series; the browser regression now checks the topic labels rather than raw fraction text because the notation layer converts fractions to stacked markup.
+- The latest browser workflow is still running; these changes are not marked as fully validated until the current workflow completes.
