@@ -41,6 +41,10 @@ D3.trigCircleWave={
 })();
 
 /* Topic-matched 3D companions for the six-function atlas, equation roots and extrema. */
+(function(){
+'use strict';
+var D3=window.VENU_D3;
+if(!D3)throw new Error('VENU_D3 renderer is unavailable');
 D3.trigSixFunctions3D={
  en:'Six trigonometric functions on separate, labelled 3D graph planes',
  hi:'अलग-अलग नामांकित 3D तलों पर छह त्रिकोणमितीय फलन',
@@ -101,3 +105,5 @@ D3.trigExtrema3D={
   S.hud(.5,.94,'R = √(a² + b²) = '+R.toFixed(2),'accent',11,'center',true);
  }
 };
+
+})();
