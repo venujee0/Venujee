@@ -1,5 +1,8 @@
 # VenuJEE Class 11 Chemistry — Chapters 3–9 implementation audit
 
+> **Historical snapshot — superseded on 2026-12-03.** The inventory below records the earlier pre-master-850 implementation and must not be used as the current topic or visual count. The active Chemistry source of truth is `src/classes/class-11/chemistry/SYLLABUS-MAP.md`; current selective visual counts are in `docs/chemistry-visual-audit.md`.
+
+
 ## Implemented topic inventory
 
 The existing chapter pack had 64 section entries across Chapters 3–9. The expanded topic module appends 422 more, giving these target totals:

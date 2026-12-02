@@ -1,5 +1,8 @@
 # Class XI Chemistry — implementation audit and scope
 
+> **Historical snapshot — superseded on 2026-12-03.** The inventory below records the earlier pre-master-850 implementation and must not be used as the current topic or visual count. The active Chemistry source of truth is `src/classes/class-11/chemistry/SYLLABUS-MAP.md`; current selective visual counts are in `docs/chemistry-visual-audit.md`.
+
+
 Audit date: 2026-12-02  
 Repository: `venujee0/Venujee`  
 Branch inspected: `main`

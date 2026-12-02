@@ -1,5 +1,5 @@
 # Class 11
 
-Subjects: physics, chemistry, mathematics. Each subject contains one directory per chapter. Each chapter contains a topic registry and independent topic directories, plus separate chapter resources.
+Subjects: physics, chemistry, mathematics. Physics and Mathematics use chapter/topic resource folders. Active Chemistry uses `chemistry/master-850/` with a shared engine, periodic-table data and one module per chapter; older Chemistry chapter folders are inactive and not part of the current loader.
 
 Migration order: Physics — Units, Dimensions and Measurement; Chemistry — Some Basic Concepts of Chemistry (Mole Concept); Mathematics — Sets.

@@ -134,41 +134,108 @@ function body(def,t){
  var trapsHi='<h3>सामान्य गलतियाँ एवं परीक्षा स्तर</h3><ul><li>'+g.trapsHi+'</li><li>मध्यवर्ती मानों को जल्दी पूर्णांकित न करें; हर चरण में इकाई रखें।</li><li>बहु-अवधारणा प्रश्न में परिणाम जोड़ने से पहले हर मॉडल की वैधता बताएँ।</li></ul><p><b>Board:</b> परिभाषा, नामांकित चित्र, संतुलित समीकरण और तर्क। <b>JEE Main:</b> सीधा वैचारिक एवं संख्यात्मक अनुप्रयोग। <b>JEE Advanced:</b> जुड़ी अवधारणाएँ, अपवाद, बहु-चरण और नए आँकड़े। <b>Olympiad:</b> मॉडल की मान्यताएँ, प्रमाण-जैसा तर्क और प्रयोगात्मक साक्ष्य की व्याख्या।</p>';
  return B(intro+detail+method+formula+solved+traps,introHi+detailHi+methodHi+formulaHi+solvedHi+trapsHi);
 }
+
+function visualPlan(def,t){
+ var q=[t.en,t.parentEn,t.facetEn].join(' ').toLowerCase();
+ var has=function(re){return re.test(q);};
+ var d2=has(/states of matter|particle arrangement|water molecule|gas expansion|piston|heat transfer|oxidation|reduction|electron transfer|periodic table|modern periodic law|mendeleev|atomic model|subatomic|cathode ray|canal ray|rutherford|thomson|bohr|hydrogen spectrum|spectral line|quantum number|orbital|electron configuration|de broglie|uncertainty|wave function|molecular geometry|vsepr|hybrid|bond angle|lewis|resonance|sigma|pi bond|molecular orbital|bond order|dipole|hydrogen bond|lattice enthalpy|hess|born.?haber|phase diagram|p.?v diagram|enthalpy profile|reaction coordinate|calorim|entropy|gibbs|equilibrium|le chatelier|buffer|titration|ph scale|poh|solubility product|common ion|hydrolysis|acid.?base|redox|oxidation number|half reaction|electrochemical|galvanic|cell notation|isomer|stereochem|conformation|wedge|fischer|sawhorse|newman|inductive|hyperconjugation|reaction mechanism|carbocation|carbanion|free radical|electrophile|nucleophile|functional group|iupac|chromatograph|distillation|crystall|sublimation|alkane|alkene|alkyne|benzene|aromatic|cycloalk|hydrogenation|halogenation|ozonolysis|polymer|addition reaction|substitution reaction/);
+ var d3=has(/states of matter|particle arrangement|water molecule|gas expansion|piston|heat transfer|calorim|equilibrium|le chatelier|buffer|acid.?base|redox|oxidation|reduction|electron transfer|atomic model|orbital|molecular geometry|vsepr|hybrid|molecular orbital|bond angle|dipole|hydrogen bond|reaction mechanism|carbocation|carbanion|free radical|isomer|stereochem|conformation|wedge|fischer|sawhorse|newman|alkane|alkene|alkyne|benzene|aromatic|cycloalk|electrochemical|galvanic|cell notation/);
+ var kind='none';
+ if(def.n===9&&has(/hydroboration/))kind='hydrocarbon';
+ else if(has(/periodic table|modern periodic law|mendeleev/))kind='periodic-table';
+ else if(has(/orbital|quantum number|electron configuration|wave function|uncertainty|de broglie/))kind='orbital';
+ else if(has(/spectrum|spectral line|bohr|hydrogen transition/))kind='spectrum';
+ else if(has(/cathode ray|canal ray|rutherford|thomson|subatomic|atomic model/))kind='atomic-model';
+ else if(has(/molecular geometry|water molecule|vsepr|hybrid|bond angle|wedge|fischer|sawhorse|newman|stereochem|conformation/))kind='geometry';
+ else if(has(/lewis|resonance|sigma|pi bond|molecular orbital|bond order|dipole|hydrogen bond|lattice enthalpy|born.?haber/))kind='bonding';
+ else if(has(/titration/))kind='titration';
+ else if(has(/electrochemical|galvanic|cell notation/))kind='electrochemical-cell';
+ else if(has(/equilibrium|le chatelier|buffer|ph scale|poh|solubility product|common ion|hydrolysis|acid.?base/))kind='equilibrium';
+ else if(has(/gas expansion|piston|calorim|heat transfer|hess|born.?haber|phase diagram|p.?v diagram|enthalpy profile|reaction coordinate|calorim|entropy|gibbs|thermodynamic cycle/))kind='thermodynamics';
+ else if(has(/chromatograph|distillation|crystall|sublimation|filtration|separation|purification|laboratory/))kind='laboratory';
+ else if(has(/alkane|alkene|alkyne|benzene|aromatic|cycloalk|hydrocarbon|hydrogenation|halogenation|ozonolysis|polymer/))kind='hydrocarbon';
+ else if(has(/isomer|inductive|hyperconjugation|reaction mechanism|carbocation|carbanion|free radical|electrophile|nucleophile|functional group|iupac|organic/))kind='organic';
+ else if(has(/oxidation.?reduction|oxidation.?number|oxidation.?state|half reaction|redox|electron transfer/))kind='redox';
+ else if(has(/states of matter|particle arrangement|gas law|gas mixture|mole|stoichiometry|limiting reagent|empirical formula|molecular formula/))kind='particle-model';
+ var photo=null;
+ if(has(/titration/))photo={url:'https://commons.wikimedia.org/wiki/Special:FilePath/Titration_Set-up.jpg',source:'https://commons.wikimedia.org/wiki/File:Titration_Set-up.jpg',alt:B('Real laboratory titration apparatus: burette, stand and conical flask','वास्तविक प्रयोगशाला अनुमापन उपकरण: ब्यूरेट, स्टैंड और शंक्वाकार फ्लास्क'),caption:B('Real laboratory reference: burette, clamp, stand and conical flask. Wikimedia Commons.','वास्तविक प्रयोगशाला संदर्भ: ब्यूरेट, क्लैम्प, स्टैंड और शंक्वाकार फ्लास्क। Wikimedia Commons।')};
+ else if(has(/thin.?layer chromatography|column chromatography|chromatograph/))photo={url:'https://commons.wikimedia.org/wiki/Special:FilePath/TLC_Plate_-_Feb_2024.jpg',source:'https://commons.wikimedia.org/wiki/File:TLC_Plate_-_Feb_2024.jpg',alt:B('Real thin-layer chromatography plate viewed under ultraviolet light','पराबैंगनी प्रकाश में देखी गई वास्तविक पतली परत क्रोमैटोग्राफी प्लेट'),caption:B('TLC plate photographed at the University of Alberta; CC0 1.0.','अल्बर्टा विश्वविद्यालय में खींची गई TLC प्लेट; CC0 1.0।')};
+ else if(has(/steam distillation|fractional distillation|distillation/))photo={url:'https://commons.wikimedia.org/wiki/Special:FilePath/Distillation_Apparatus.jpg',source:'https://commons.wikimedia.org/wiki/File:Distillation_Apparatus.jpg',alt:B('Real laboratory distillation apparatus with glassware and condenser','काँच के उपकरणों और संघनित्र सहित वास्तविक प्रयोगशाला आसवन यंत्र'),caption:B('Photograph by Baminnick, CC BY-SA 3.0; identify the flask, condenser and receiver.','फोटो: Baminnick, CC BY-SA 3.0; फ्लास्क, संघनित्र और ग्राही पात्र पहचानें।')};
+ else if(has(/pipette|burette/))photo={url:'https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory_pipettes.jpg',source:'https://commons.wikimedia.org/wiki/File:Laboratory_pipettes.jpg',alt:B('Real laboratory pipettes on a laboratory bench','प्रयोगशाला की मेज पर रखी वास्तविक पिपेट'),caption:B('Photograph by J.N. Eskra, CC BY-SA 4.0.','फोटो: J.N. Eskra, CC BY-SA 4.0।')};
+ return {kind:kind,d2:d2,d3:d3,photo:photo};
+}
 function svgFor(def,t,index,lang){
- var hi=lang==='hi',title=hi?t.hi:t.en,base=hi?t.parentHi:t.parentEn;
- var s='<svg class="diagram2d topic-specific" viewBox="0 0 680 360" role="img" aria-label="'+esc(title)+'"><rect x="5" y="5" width="670" height="350" rx="14" fill="#fff" stroke="#94a3b8"/><text x="340" y="35" text-anchor="middle" font-size="17" font-weight="700" fill="#172033">'+esc(title)+'</text>';
- function line(x1,y1,x2,y2,c){s+='<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+c+'" stroke-width="4" fill="none"/>';}
- function circ(x,y,r,c,label){s+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="#334155" stroke-width="2"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" font-size="12" fill="#172033">'+esc(label)+'</text>';}
- if(def.n===1){for(var i=0;i<4;i++){var x=120+i*145+index*.25;s+='<rect x="'+(x-48)+'" y="95" width="96" height="115" rx="8" fill="#eff6ff" stroke="#2563eb"/>';for(var j=0;j<5;j++)circ(x-22+(j%3)*22,120+Math.floor(j/3)*34,6,(i+j)%2?'#16a34a':'#2563eb','');}line(165,255,515,255,'#d97706');s+='<text x="340" y="286" text-anchor="middle" fill="#172033">'+(hi?'द्रव्यमान → मोल → कण → अभिक्रिया अनुपात':'mass → moles → particles → reaction ratio')+'</text>';}
- else if(def.n===2){circ(340,175,35,'#fca5a5','p⁺');circ(365,175,18,'#fde68a','n⁰');for(var i=0;i<3;i++){var r=75+i*48;s+='<ellipse cx="340" cy="175" rx="'+r+'" ry="'+(r*.56)+'" fill="none" stroke="#2563eb" stroke-width="2"/>';}circ(340+160*Math.cos(index),175+90*Math.sin(index),9,'#16a34a','e⁻');s+='<text x="340" y="320" text-anchor="middle" fill="#172033">'+(hi?'नाभिक • कक्षक • ऊर्जा स्तर':'nucleus • orbitals • energy levels')+'</text>';}
- else if(def.n===3){for(var r=0;r<4;r++)for(var c=0;c<9;c++){var x=90+c*57,y=82+r*42;s+='<rect x="'+x+'" y="'+y+'" width="43" height="29" rx="3" fill="'+(c<2?'#bfdbfe':c>6?'#bbf7d0':'#fde68a')+'" stroke="#64748b"/>'; } var hx=90+(index%9)*57+index*.07,hy=82+(Math.floor(index/9)%4)*42+index*.03;s+='<rect x="'+hx+'" y="'+hy+'" width="43" height="29" rx="3" fill="none" stroke="#dc2626" stroke-width="4"/>';line(130,285,555,285,'#dc2626');s+='<text x="340" y="320" text-anchor="middle" fill="#172033">'+(hi?'परमाणु क्रमांक बढ़ने पर आवर्ती गुण':'periodic properties versus atomic number')+'</text>';}
- else if(def.n===4){circ(340,170,32,'#fde68a','A');var shift=index*.2;var pts=[[340+shift,85],[245,220-shift],[435,220+shift],[340,270-shift]];pts.forEach(function(p,i){line(340,170,p[0],p[1],'#334155');circ(p[0],p[1],22,'#bfdbfe',['X','X','X','E'][i]);});s+='<text x="340" y="320" text-anchor="middle" fill="#172033">'+(hi?'इलेक्ट्रॉन क्षेत्र एवं आणविक आकार':'electron domains and molecular geometry')+'</text>';}
- else if(def.n===5){var py=95+index*.18;s+='<rect x="210" y="'+py+'" width="260" height="165" fill="#dbeafe" stroke="#334155" stroke-width="4"/><rect x="210" y="'+py+'" width="260" height="20" fill="#64748b"/>';for(var i=0;i<10;i++)circ(245+(i%5)*46,150+Math.floor(i/5)*55+index*.11,7,'#2563eb','');line(340,py,340,py-40,'#dc2626');s+='<text x="340" y="310" text-anchor="middle" fill="#172033">'+(hi?'ऊष्मा, कार्य एवं ऊर्जा परिवर्तन':'heat, work and energy change')+'</text>'; }
- else if(def.n===6){line(95,280,585,280,'#334155');line(95,280,95,65,'#334155');s+='<path d="M95 255 Q180 65 340 165 T585 165" stroke="#2563eb" stroke-width="4" fill="none"/><path d="M95 75 Q180 255 340 165 T585 165" stroke="#16a34a" stroke-width="4" fill="none"/><circle cx="'+(115+index*5.2)+'" cy="'+(85+(index%7)*16)+'" r="7" fill="#dc2626" stroke="#7f1d1d"/><text x="340" y="320" text-anchor="middle" fill="#172033">'+(hi?'अग्र दर = पश्च दर':'forward rate = reverse rate')+'</text>'; }
- else if(def.n===7){circ(165,170,52,'#fecaca','Ox');circ(515,170,52,'#bfdbfe','Red');line(220,170,460,170,'#16a34a');s+='<circle cx="'+(260+index*2.3)+'" cy="'+(215+(index%4)*8)+'" r="8" fill="#d97706" stroke="#92400e"/><text x="340" y="145" text-anchor="middle" fill="#172033">e⁻ →</text><text x="340" y="300" text-anchor="middle" fill="#172033">'+(hi?'ऑक्सीकरण एवं अपचयन अर्ध-अभिक्रियाएँ':'oxidation and reduction half-reactions')+'</text>'; }
- else if(def.n===8){circ(340,170,28,'#fde68a','C');var shift=index*.18;var pts=[[340+shift,80],[245,225-shift],[435,225+shift],[340,265-shift]];pts.forEach(function(p,i){line(340,170,p[0],p[1],'#334155');circ(p[0],p[1],20,['#bfdbfe','#bbf7d0','#fecaca','#fde68a'][i],['R','H','X','Y'][i]);});s+='<text x="340" y="320" text-anchor="middle" fill="#172033">'+(hi?'कार्बन कंकाल एवं इलेक्ट्रॉन प्रवाह':'carbon skeleton and electron flow')+'</text>';}
- else{for(var i=0;i<5;i++){var x=150+i*95,y=165+Math.sin(index*.11+i*.55)*18,ny=165+Math.sin(index*.11+(i+1)*.55)*18;circ(x,y,22,'#bfdbfe','C');if(i<4)line(x+22,y,x+73,ny,'#334155');}s+='<text x="340" y="300" text-anchor="middle" fill="#172033">'+(hi?'कार्बन शृंखला, बहुबंध एवं अभिक्रिया स्थल':'carbon chain, multiple bond and reaction site')+'</text>'; }
- var visualVariant=index%4;
- if(visualVariant===1){s+='<g><circle cx="560" cy="78" r="13" fill="#bfdbfe" stroke="#1d4ed8"/><circle cx="610" cy="78" r="13" fill="#bbf7d0" stroke="#15803d"/><path d="M575 78H595M588 71L595 78L588 85" stroke="#334155" stroke-width="3" fill="none"/></g>';}
- else if(visualVariant===2){s+='<g><path d="M525 92L555 60L585 92L615 60" stroke="#7c3aed" stroke-width="3" fill="none"/><circle cx="525" cy="92" r="5" fill="#7c3aed"/><circle cx="615" cy="60" r="5" fill="#7c3aed"/></g>';}
- else if(visualVariant===3){s+='<g><rect x="530" y="58" width="32" height="32" rx="4" fill="#fde68a" stroke="#a16207"/><rect x="570" y="58" width="32" height="32" rx="4" fill="#fecaca" stroke="#b91c1c"/><rect x="610" y="58" width="32" height="32" rx="4" fill="#bbf7d0" stroke="#15803d"/></g>';}
- s+='<text x="340" y="345" text-anchor="middle" font-size="12" fill="#475569">'+esc(base)+'</text></svg>';
- return s;
+ var hi=lang==='hi',title=hi?t.hi:t.en,plan=visualPlan(def,t),kind=plan.kind;
+ var s='<svg class="diagram2d topic-specific" viewBox="0 0 680 360" role="img" aria-label="'+esc(title)+'"><rect x="5" y="5" width="670" height="350" rx="14" fill="#fff" stroke="#94a3b8"/><text x="340" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#172033">'+esc(title)+'</text>';
+ function line(x1,y1,x2,y2,c,w){s+='<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+c+'" stroke-width="'+(w||3)+'" fill="none"/>';}
+ function text(x,y,v,size){s+='<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="'+(size||15)+'" fill="#172033">'+esc(v)+'</text>';}
+ function ball(x,y,r,c,label){s+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="#334155" stroke-width="2"/>';if(label)text(x,y+5,label,12);}
+ if(kind==='periodic-table'){
+  var data=window.VENU_PERIODIC_TABLE_DATA||[],grid='<div class="vj-periodic-scroll" style="overflow-x:auto;padding:4px 0"><div role="grid" aria-label="'+(hi?'118 तत्वों की आवर्त सारणी':'Periodic table of 118 elements')+'" style="display:grid;grid-template-columns:repeat(18,minmax(36px,1fr));gap:3px;min-width:760px">';
+  for(var g=1;g<=18;g++)grid+='<span style="grid-column:'+g+';grid-row:1;text-align:center;font-size:10px;color:#475569">'+g+'</span>';
+  var fills={'alkali metal':'#fca5a5','alkaline earth metal':'#fdba74','transition metal':'#fde68a','post-transition metal':'#d9f99d','metalloid':'#a7f3d0','diatomic nonmetal':'#93c5fd','polyatomic nonmetal':'#bfdbfe','noble gas':'#c4b5fd','lanthanide':'#fbcfe8','actinide':'#f9a8d4'};
+  data.forEach(function(e){
+   var color=fills[e.category]||'#e2e8f0',x=e.xpos,y=e.ypos+1;
+   grid+='<button type="button" role="gridcell" data-pt-element="'+e.number+'" aria-label="'+esc(e.name+' ('+e.symbol+'), atomic number '+e.number)+'" title="'+esc(e.name+' · Z='+e.number+' · '+e.category)+'" style="grid-column:'+x+';grid-row:'+y+';min-width:0;min-height:43px;padding:2px 1px;border:1px solid #64748b;border-radius:5px;background:'+color+';color:#172033;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;cursor:pointer"><small style="font-size:9px">'+e.number+'</small><b style="font-size:14px">'+esc(e.symbol)+'</b></button>';
+  });
+  grid+='</div></div>';
+  var initial=hi?'किसी तत्व पर टैप करके उसका पूरा विवरण देखें।':'Select any element to view its detailed properties.';
+  var detail='<div data-pt-detail role="region" aria-live="polite" style="margin-top:10px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;background:#f8fafc;color:#172033"><b>'+(hi?'तत्व का विवरण':'Element details')+'</b><p style="margin:6px 0 0">'+initial+'</p></div>';
+  var legend='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:11px;color:#334155">'+
+   '<span>🟥 '+(hi?'क्षार धातु':'Alkali metal')+'</span><span>🟧 '+(hi?'क्षारीय मृदा':'Alkaline earth')+'</span><span>🟨 '+(hi?'संक्रमण धातु':'Transition metal')+'</span><span>🟩 '+(hi?'उपधातु/अन्य धातु':'Metalloid / other metal')+'</span><span>🟦 '+(hi?'अधातु':'Nonmetal')+'</span><span>🟪 '+(hi?'निष्क्रिय गैस':'Noble gas')+'</span></div>';
+  var credit='<small style="display:block;margin-top:8px;color:#64748b">'+(hi?'तत्व-डेटा: Bowserinator/Periodic-Table-JSON · CC BY-SA 3.0':'Element data: Bowserinator/Periodic-Table-JSON · CC BY-SA 3.0')+' · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">License</a></small>';
+  return '<section class="vj-periodic-table" aria-label="'+esc(title)+'"><h3 style="margin:8px 0">'+(hi?'आवर्त सारणी — सभी 118 तत्व':'Periodic Table — all 118 elements')+'</h3>'+grid+legend+detail+credit+'</section>';
+ }else if(kind==='orbital'){
+  if(/p orbital|p-orbital/i.test(title)){s+='<ellipse cx="255" cy="175" rx="95" ry="43" fill="#93c5fd" fill-opacity=".85" stroke="#2563eb" stroke-width="3"/><ellipse cx="425" cy="175" rx="95" ry="43" fill="#fca5a5" fill-opacity=".85" stroke="#dc2626" stroke-width="3"/>';ball(340,175,13,'#475569','+');text(255,110,'− lobe');text(425,110,'+ lobe');}
+  else if(/d orbital|d-orbital/i.test(title)){for(var a=0;a<4;a++){var ang=Math.PI/4+a*Math.PI/2;s+='<ellipse cx="'+(340+92*Math.cos(ang))+'" cy="'+(175+92*Math.sin(ang))+'" rx="58" ry="30" transform="rotate('+(ang*180/Math.PI)+' '+(340+92*Math.cos(ang))+' '+(175+92*Math.sin(ang))+')" fill="'+(a%2?'#fca5a5':'#93c5fd')+'" fill-opacity=".8" stroke="#2563eb"/>';}ball(340,175,12,'#475569','');}
+  else{s+='<circle cx="340" cy="175" r="88" fill="#93c5fd" fill-opacity=".7" stroke="#2563eb" stroke-width="3"/>';text(340,180,'s orbital',18);}
+  text(340,315,hi?'प्रायिकता घनत्व और कक्षक की आकृति':'Orbital shape represents probability distribution',13);
+ }else if(kind==='spectrum'){
+  for(var i=0;i<5;i++){var y=260-i*42;line(150,y,360,y,'#334155',3);text(125,y+5,'n='+(i+1),12);}
+  line(220,92,220,218,'#dc2626',3);line(212,105,220,92,'#dc2626',3);line(228,105,220,92,'#dc2626',3);text(420,150,'ΔE = hν',18);text(340,315,hi?'ऊर्जा स्तरों के बीच संक्रमण पर फोटॉन निकलता/अवशोषित होता है':'Photon emitted or absorbed during a level transition',12);
+ }else if(kind==='atomic-model'){
+  ball(340,175,38,'#fecaca','+');for(var i=0;i<3;i++)s+='<ellipse cx="340" cy="175" rx="'+(90+i*45)+'" ry="'+(40+i*22)+'" fill="none" stroke="#2563eb" stroke-width="2"/>';ball(475,175,8,'#2563eb','e');text(340,315,hi?'नाभिक, इलेक्ट्रॉन और प्रकीर्णन/मॉडल का संबंध':'Nucleus, electrons and the experimental atomic model',12);
+ }else if(kind==='geometry'||kind==='bonding'){
+  ball(340,165,28,'#fde68a','A');var pts=[[340,75],[240,225],[440,225],[340,265]];pts.forEach(function(p,i){line(340,165,p[0],p[1],'#334155',4);ball(p[0],p[1],20,['#93c5fd','#bbf7d0','#fca5a5','#ddd6fe'][i],'X');});text(340,315,hi?'बंध कोण और परमाणुओं की त्रिविम व्यवस्था':'Bond angle and spatial arrangement of atoms',12);
+ }else if(kind==='titration'){
+  line(95,285,595,285,'#334155',2);line(95,285,95,75,'#334155',2);s+='<path d="M100 255 C220 250 270 245 300 220 S330 105 355 90 S390 70 580 65" fill="none" stroke="#2563eb" stroke-width="5"/>';text(350,315,'Added titrant volume →',12);text(50,175,'pH',12);text(350,60,hi?'समतुल्य बिंदु':'Equivalence point',12);
+ }else if(kind==='electrochemical-cell'||kind==='redox'){
+  s+='<rect x="110" y="125" width="165" height="145" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><rect x="405" y="125" width="165" height="145" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>';line(185,105,495,105,'#334155',5);line(185,105,185,160,'#334155',4);line(495,105,495,160,'#334155',4);s+='<path d="M275 180 Q340 80 405 180" fill="none" stroke="#d97706" stroke-width="8"/>';text(192,155,'Anode (−)',12);text(487,155,'Cathode (+)',12);text(340,75,'e⁻ →',14);text(340,315,hi?'लवण सेतु आयनिक संतुलन बनाए रखता है':'Salt bridge maintains ionic charge balance',12);
+ }else if(kind==='equilibrium'){
+  s+='<rect x="135" y="100" width="410" height="165" rx="16" fill="#eff6ff" stroke="#64748b" stroke-width="3"/>';for(var i=0;i<12;i++)ball(185+(i%6)*62,145+Math.floor(i/6)*70,10,i%2?'#93c5fd':'#86efac','');text(340,90,'Reactants ⇌ Products',17);text(340,315,hi?'अग्र और पश्च अभिक्रिया दोनों जारी रहती हैं':'Forward and reverse reactions continue at equilibrium',12);
+ }else if(kind==='thermodynamics'){
+  line(90,285,600,285,'#334155',2);line(90,285,90,65,'#334155',2);s+='<path d="M100 260 C200 255 230 90 330 90 S440 225 580 145" fill="none" stroke="#dc2626" stroke-width="4"/>';line(330,90,330,260,'#d97706',2);text(330,75,'Eₐ',14);text(350,315,'Reaction coordinate →',12);
+ }else if(kind==='laboratory'){
+  s+='<path d="M220 80H460M250 80V220Q340 290 430 220V80" stroke="#334155" stroke-width="5" fill="none"/><path d="M252 185Q340 225 428 185V220Q340 290 252 220Z" fill="#93c5fd" fill-opacity=".7"/>';line(340,50,340,180,'#dc2626',3);text(340,315,hi?'प्रयोगशाला उपकरण की रचना और प्रवाह':'Apparatus layout and material flow',12);
+ }else if(kind==='hydrocarbon'||kind==='organic'){
+  var pts=[[145,190],[235,120],[325,190],[415,120],[505,190]];for(var i=0;i<pts.length;i++){ball(pts[i][0],pts[i][1],19,'#cbd5e1','C');if(i<pts.length-1){line(pts[i][0]+20,pts[i][1],pts[i+1][0]-20,pts[i+1][1],'#334155',4);if(/alkene|alkyne|double|triple|benzene|aromatic/i.test(title))line(pts[i][0]+20,pts[i][1]+7,pts[i+1][0]-20,pts[i+1][1]+7,'#2563eb',2);}}text(340,315,hi?'कार्बन कंकाल और बंधों की व्यवस्था':'Carbon skeleton and bond arrangement',12);
+ }else if(kind==='particle-model'){
+  for(var i=0;i<4;i++){s+='<rect x="'+(95+i*130)+'" y="105" width="105" height="130" rx="10" fill="#eff6ff" stroke="#64748b"/>';for(var j=0;j<5;j++)ball(120+i*130+(j%2)*45,135+Math.floor(j/2)*38,7,(i+j)%2?'#93c5fd':'#86efac','');}text(340,315,hi?'कणों की संख्या, मोल और अनुपात':'Particles, amount of substance and ratio',12);
+ }
+ s+='</svg>';return s;
 }
 function frameFor(def,t,index){
+ var plan=visualPlan(def,t),kind=plan.kind;
  return function(S,time,P,lang){
-  if(def.n===1){S.path([[-1.5,-.7,0],[1.5,-.7,0],[1.5,.8,0],[-1.5,.8,0],[-1.5,-.7,0]],'muted',1.5,false,false);for(var i=0;i<10;i++)S.ball([-.95+(i%5)*.45,-.35+Math.floor(i/5)*.65,.12*Math.sin(time+i+index)],.09,(i%2?'chem':'accent'));S.arrow([-1.2,1.1,0],[1.2,1.1,0],'gold',2);}
-  else if(def.n===2){S.ball([0,0,0],.3,'bad');S.ball([.22,.1,.12],.13,'gold');S.ring([0,0,0],.85,'xy','accent',1.5);S.ring([0,0,0],1.25,'xz','chem',1.5);var a=time+index*.2;S.ball([1.25*Math.cos(a),1.25*Math.sin(a),0],.1,'chem');}
-  else if(def.n===3){for(var r=0;r<3;r++)for(var c=0;c<6;c++)S.ball([-1.3+c*.5,.8-r*.55,0],.1,(c<2?'accent':c>4?'chem':'gold'));S.path([[-1.4,-1,0],[1.4,-1,0]],'muted',1.5,false,false);S.ring([-.8+(index*.025),-.2,.25],.38+index*.004,'xy','bad',1.5); }
-  else if(def.n===4||def.n===8||def.n===9){S.ball([0,0,0],.2,'gold');var count=def.n===4?4:5;for(var i=0;i<count;i++){var a=2*Math.PI*i/count+index*.13;var p=[Math.cos(a)*1.05,Math.sin(a)*.8,.35*Math.sin(a*2)];S.path([[0,0,0],p],'muted',2,false,false);S.ball(p,.14,['accent','chem','bad','gold'][i%4]);}if(def.n===9)S.ring([0,0,0],.8,'xy','accent',1.5);}
-  else if(def.n===5){var py=.45+index*.003;S.path([[-1.2,-.8,0],[1.2,-.8,0],[1.2,.8,0],[-1.2,.8,0],[-1.2,-.8,0]],'muted',2,false,false);S.path([[-1.2,py,0],[1.2,py,0]],'bad',3,false,false);for(var i=0;i<8;i++)S.ball([-.85+(i%4)*.55,-.5+Math.floor(i/4)*.55,.1*Math.sin(time+i+index)],.08,'chem');S.arrow([0,.9+index*.002,0],[0,1.35+index*.002,0],'gold',2); }
-  else if(def.n===6){S.ball([-1,0,0],.23,'accent');S.ball([1,0,0],.23,'chem');S.arrow([-.65,.25,0],[.65,.25,0],'gold',2);S.arrow([.65,-.25,0],[-.65,-.25,0],'muted',2);for(var i=0;i<5;i++)S.ball([-.8+i*.4,.65,.1*Math.sin(time+i+index)],.07,'gold');S.ball([-.8+index*.02,-.85,.25],.12,'bad'); }
-  else{S.ball([-1,0,0],.28,'bad');S.ball([1,0,0],.28,'chem');S.arrow([-.55,.25,0],[.55,.25,0],'gold',3);S.ball([-.6+index*.02,.8,.2],.1,'gold');S.text([0,.55,0],'e⁻','gold',12,'center',true); }
-  var modelVariant=index%4;
-  if(modelVariant===0){S.ring([0,-.25,0],.48,'xy','gold',1.5);S.ball([0,-.25,.5],.09,'gold');}
-  else if(modelVariant===1){S.arrow([-.45,.15,.2],[.45,.15,.2],'bad',2.2);S.ball([.45,.15,.2],.11,'bad');}
-  else if(modelVariant===2){S.path([[-.55,-.15,.25],[0,.35,.25],[.55,-.15,.25]],'gold',2,false,false);S.ball([0,.35,.25],.1,'gold');}
-  else{S.ball([-.35,.2,.25],.11,'accent');S.ball([.35,.2,-.25],.11,'chem');S.path([[-.35,.2,.25],[.35,.2,-.25]],'muted',2,false,false);}
+  if(kind==='orbital'||kind==='atomic-model'||kind==='spectrum'){
+   S.ball([0,0,0],.25,'bad');
+   if(kind==='orbital'){S.ball([-.72,0,0],.42,'accent');S.ball([.72,0,0],.42,'chem');S.path([[-.28,0,0],[.28,0,0]],'muted',1.5,false,false);}
+   else{S.ring([0,0,0],1,'xy','accent',1.5);S.ring([0,0,0],1,'xz','chem',1.5);var a=time+index*.08;S.ball([Math.cos(a),Math.sin(a),0],.09,'gold');}
+  }else if(kind==='geometry'||kind==='bonding'||kind==='organic'||kind==='hydrocarbon'){
+   S.ball([0,0,0],.22,'gold');var n=kind==='geometry'?4:5;
+   for(var i=0;i<n;i++){var a=2*Math.PI*i/n+0.35;var p=[Math.cos(a)*1.05,Math.sin(a)*.78,.3*Math.sin(a*2)];S.path([[0,0,0],p],'muted',2,false,false);S.ball(p,.15,['accent','chem','bad','gold'][i%4]);}
+  }else if(kind==='electrochemical-cell'||kind==='redox'){
+   S.box([-1,0,0],[.65,1.2,.65],'phys');S.box([1,0,0],[.65,1.2,.65],'chem');S.path([[-1,.9,0],[0,1.25,0],[1,.9,0]],'gold',2,false,false);S.arrow([-.65,1.45,0],[.65,1.45,0],'accent',2);
+   for(var i=0;i<4;i++){S.ball([-1,-.45+i*.22,.1],.08,'accent');S.ball([1,-.45+i*.22,.1],.08,'chem');}
+  }else if(kind==='equilibrium'){
+   S.box([0,0,0],[2.4,1.5,1.2],'muted');for(var i=0;i<10;i++){var a=time*.7+i*2.4;S.ball([Math.sin(a)*.85,Math.cos(a*1.4)*.48,Math.sin(a*.8)*.4],.08,i%2?'accent':'chem');}
+   S.arrow([-.7,.95,0],[.7,.95,0],'gold',2);S.arrow([.7,-.95,0],[-.7,-.95,0],'muted',2);
+  }else if(kind==='thermodynamics'||kind==='laboratory'||kind==='titration'){
+   S.box([0,0,0],[1.6,1.5,1.1],'phys');for(var i=0;i<8;i++)S.ball([-.55+(i%4)*.36,-.4+Math.floor(i/4)*.55,.1*Math.sin(time+i)],.07,'chem');S.arrow([0,1,0],[0,1.45,0],'gold',2);
+  }else if(kind==='particle-model'){
+   for(var i=0;i<12;i++)S.ball([-.9+(i%4)*.6,-.5+Math.floor(i/4)*.5,.1*Math.sin(time+i)],.08,i%2?'chem':'accent');
+   S.arrow([-1.2,1,0],[1.2,1,0],'gold',2);
+  }
   S.hud(.5,.92,lang==='hi'?t.hi:t.en,'accent',10,'center',true);
  };
 }
@@ -187,12 +254,14 @@ function add(def){
  });
  var ch={id:def.id,cls:11,subject:'chemistry',ord:def.n,title:B(chapterNames[def.n-1],chapterHindi[def.n-1]),blurb:B(def.blurb[0],def.blurb[1]),sections:[],formulas:formulas[def.n-1].map(function(f){return [B(f[0],f[1]),f[2]];}),examples:[],rev:{en:['Start with the definition and state all assumptions.','Write a balanced equation and track atoms, charge and units.','Show intermediate steps; do not hide sign or coefficient changes.','Check whether the approximation and model fit the stated conditions.','Distinguish Board, JEE Main, JEE Advanced and Olympiad depth.'],hi:['परिभाषा से शुरू करें और सभी मान्यताएँ लिखें।','संतुलित समीकरण लिखें तथा परमाणु, आवेश और इकाइयाँ जाँचें।','मध्यवर्ती चरण दिखाएँ; चिह्न या गुणांक का परिवर्तन न छिपाएँ।','जाँचें कि सन्निकटन और मॉडल दी गई दशाओं के अनुकूल हैं।','Board, JEE Main, JEE Advanced और Olympiad स्तर अलग पहचानें।']}};
  def.topics.forEach(function(t,i){
-  var num=String(i+1).padStart(3,'0'),key='chem850_ch'+def.n+'_'+num,dg=key+'_2d',d3=key+'_3d';
-  var cap=B('Topic-specific labelled 2D diagram for '+t.en,'इस उपविषय का नामांकित 2D आरेख: '+t.hi);
-  var cap3=B('Interactive 3D model: '+t.en,'इंटरैक्टिव 3D मॉडल: '+t.hi);
-  DG[dg]=function(lang){return svgFor(def,t,i,lang);};
-  D3[d3]={en:'3D model — '+t.en,hi:'3D मॉडल — '+t.hi,h:.86,view:{yaw:-.55+(i%5)*.12,pitch:.34,zoom:1.05},frame:frameFor(def,t,i)};
-  ch.sections.push({topicId:key,h:B((def.n+'.'+(i+1)+' '+t.en),(def.n+'.'+(i+1)+' '+t.hi)),body:body(def,t),dg:dg,d3:d3,cap:cap,cap3:cap3,level:t.level||'JEE Main + JEE Advanced'});
+  var num=String(i+1).padStart(3,'0'),key='chem850_ch'+def.n+'_'+num,visual=visualPlan(def,t),dg=visual.d2?key+'_2d':null,d3=visual.d3?key+'_3d':null;
+  var cap=B('Topic-linked 2D scientific diagram: '+t.en,'इस विषय का संबंधित वैज्ञानिक 2D आरेख: '+t.hi);
+  var cap3=B('Interactive 3D scientific model: '+t.en,'इंटरैक्टिव 3D वैज्ञानिक मॉडल: '+t.hi);
+  if(dg)DG[dg]=function(lang){return svgFor(def,t,i,lang);};
+  if(d3)D3[d3]={en:'3D model — '+t.en,hi:'3D मॉडल — '+t.hi,h:.86,view:{yaw:-.55+(i%5)*.12,pitch:.34,zoom:1.05},frame:frameFor(def,t,i)};
+  var section={topicId:key,h:B((def.n+'.'+(i+1)+' '+t.en),(def.n+'.'+(i+1)+' '+t.hi)),body:body(def,t),dg:dg,d3:d3,cap:cap,cap3:cap3,visualPlan:visual,level:t.level||'JEE Main + JEE Advanced'};
+  if(visual.photo)section.photo=visual.photo;
+  ch.sections.push(section);
  });
  ch.examples=[
  {no:1,x:{lv:'easy',q:B('Apply the governing relation to the worked example in the topic notes.','टॉपिक नोट्स में दिए उदाहरण पर लागू संबंध लगाइए।'),a:B(examples[def.n-1].en,examples[def.n-1].hi)}},
@@ -201,10 +270,11 @@ function add(def){
  CH.push(ch);
  var audit=w.VENU_CHEMISTRY_TOPIC_AUDIT||(w.VENU_CHEMISTRY_TOPIC_AUDIT={chapters:[],total:0,complete:false,target:850});
  audit.chapters=audit.chapters.filter(function(x){return x.chapter!==def.n;});
- audit.chapters.push({chapter:def.n,name:chapterNames[def.n-1],topics:ch.sections.length,target:targetCount,uniqueTitles:true,topicsWith2D:ch.sections.filter(function(s){return !!DG[s.dg];}).length,topicsWith3D:ch.sections.filter(function(s){return !!D3[s.d3];}).length});
+ audit.chapters.push({chapter:def.n,name:chapterNames[def.n-1],topics:ch.sections.length,target:targetCount,uniqueTitles:true,topicsWith2D:ch.sections.filter(function(s){return !!(s.dg&&DG[s.dg]);}).length,topicsWith3D:ch.sections.filter(function(s){return !!(s.d3&&D3[s.d3]);}).length,topicsWithPhoto:ch.sections.filter(function(s){return !!s.photo;}).length,topicsWithoutVisual:ch.sections.filter(function(s){return !s.dg&&!s.d3&&!s.photo;}).length});
  audit.chapters.sort(function(a,b){return a.chapter-b.chapter;});
  audit.total=audit.chapters.reduce(function(n,x){return n+x.topics;},0);
- audit.complete=audit.chapters.length===9&&audit.total===850&&audit.chapters.every(function(x){return x.topics===x.target&&x.topicsWith2D===x.target&&x.topicsWith3D===x.target;});
+ audit.complete=audit.chapters.length===9&&audit.total===850&&audit.chapters.every(function(x){return x.topics===x.target&&x.uniqueTitles;});
+ audit.visualTotals={twoD:audit.chapters.reduce(function(n,x){return n+x.topicsWith2D;},0),threeD:audit.chapters.reduce(function(n,x){return n+x.topicsWith3D;},0),photos:audit.chapters.reduce(function(n,x){return n+x.topicsWithPhoto;},0),withoutVisual:audit.chapters.reduce(function(n,x){return n+x.topicsWithoutVisual;},0)};
  w.VENU_CHEMISTRY_DUPLICATE_AUDIT={chapters:audit.chapters.map(function(x){return {chapter:x.chapter,duplicateTitlesRemoved:0,uniqueTitles:x.uniqueTitles,topics:x.topics};}),totalDuplicatesRemoved:0,uniqueTopicTitles:audit.total};
 }
 w.VENU_CHEMISTRY_MASTER_ADD=add;

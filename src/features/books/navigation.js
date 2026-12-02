@@ -216,6 +216,36 @@ window.addEventListener('venu:languagechange',function(){
 });
 app.addEventListener('change',function(e){var a=e.target&&e.target.closest?e.target.closest('[data-vj-answer]'):null;if(a&&!activeMockSubmitted)activeMockAnswers[a.name]=Number(a.value);});
 app.addEventListener('click',function(e){
+  var elementButton=e.target&&e.target.closest?e.target.closest('[data-pt-element]'):null;
+  if(elementButton){
+    var atomicNumber=Number(elementButton.getAttribute('data-pt-element'));
+    var element=(window.VENU_PERIODIC_TABLE_DATA||[]).find(function(x){return x.number===atomicNumber;});
+    var panel=app.querySelector('[data-pt-detail]');
+    if(element&&panel){
+      var missing=lang==='hi'?'उपलब्ध नहीं':'Not available';
+      var val=function(x){return x===null||x===undefined||x===''?missing:String(x);};
+      var label=function(en,hi){return lang==='hi'?hi:en;};
+      var blockName=element.block||missing, family=element.category||missing;
+      var phase=element.phase||missing;
+      var shells=Array.isArray(element.shells)?element.shells.join(' · '):missing;
+      var properties=[
+        [label('Atomic number','परमाणु क्रमांक'),element.number],
+        [label('Atomic mass (u)','परमाणु द्रव्यमान (u)'),element.atomicMass],
+        [label('Group','समूह'),element.group],
+        [label('Period','आवर्त'),element.period],
+        [label('Block','ब्लॉक'),blockName],
+        [label('Element family','तत्व परिवार'),family],
+        [label('State at room temperature','कमरे के ताप पर अवस्था'),phase],
+        [label('Electron configuration','इलेक्ट्रॉनिक विन्यास'),element.configuration],
+        [label('Shell-wise electrons','कोशवार इलेक्ट्रॉन'),shells],
+        [label('Pauling electronegativity','पॉलिंग विद्युतऋणात्मकता'),element.electronegativity],
+        [label('First ionisation energy (kJ/mol)','प्रथम आयनीकरण ऊर्जा (kJ/mol)'),element.firstIonizationEnergy]
+      ];
+      panel.innerHTML='<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><b style="font-size:22px">'+esc(element.symbol)+'</b><strong>'+esc(element.name)+'</strong><span style="color:#64748b">Z = '+element.number+'</span></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:7px;margin-top:10px">'+properties.map(function(p){return '<div style="padding:7px;border:1px solid #e2e8f0;border-radius:7px"><small style="display:block;color:#64748b">'+esc(p[0])+'</small><b style="overflow-wrap:anywhere">'+esc(val(p[1]))+'</b></div>';}).join('')+'</div>'+(element.predicted?'<p style="margin:9px 0 0;color:#92400e;font-size:12px">'+label('Many properties of superheavy elements are theoretical predictions.','अति-भारी तत्वों के कई गुण सैद्धांतिक अनुमान हैं।')+'</p>':'');
+      app.querySelectorAll('[data-pt-element]').forEach(function(button){button.setAttribute('aria-pressed',String(button===elementButton));button.style.outline=button===elementButton?'3px solid #0f172a':'none';});
+    }
+    return;
+  }
   var submit=e.target&&e.target.closest?e.target.closest('[data-vj-submit]'):null;
   if(submit&&activeMockTest){activeMockSubmitted=true;route(false,false);return;}
   var restart=e.target&&e.target.closest?e.target.closest('[data-vj-restart]'):null;

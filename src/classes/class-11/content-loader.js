@@ -3,6 +3,7 @@
 'use strict';
 var files=[
   "src/classes/class-11/chemistry/master-850/engine.js",
+  "src/classes/class-11/chemistry/master-850/periodic-table-data.js",
   "src/classes/class-11/chemistry/master-850/chapter-01.js",
   "src/classes/class-11/chemistry/master-850/chapter-02.js",
   "src/classes/class-11/chemistry/master-850/chapter-03.js",

@@ -20,15 +20,11 @@ src/
       content-loader.js      ordered module loader
       content-extensions.js  chapter metadata/extension wiring
       chemistry/
-        chapter-01-mole-concept/
-          index.js            chapter shell
-          topics/             one file per topic/section
-          examples/           one file per solved example
-          formulas/           one file per formula entry
-          exercises/          exercise section files
-          diagrams-2d/        individual topic diagrams
-          models-3d/           individual interactive model files
-          photos/              individual real-photo references
+        master-850/
+          engine.js            bilingual topic and visual policy engine
+          periodic-table-data.js  all 118 element reference records
+          chapter-01.js ... chapter-09.js  active chapter topic sets
+        chapter-01-mole-concept/  retained inactive legacy chapter pack
       physics/
         chapter-01-units-dimensions/ (same layout)
       mathematics/
@@ -51,6 +47,6 @@ tests/                        structural validation guidance
 
 ## Modular loading
 
-`index.html` loads shared preferences and visual engines, then `src/classes/class-11/content-loader.js`. The loader sequentially loads chapter shells, each chapter's model/content files, photo and diagram modules, extension wiring, application bootstrap, navigation and the separate Mock Test route.
+`index.html` loads shared preferences and visual engines, then `src/classes/class-11/content-loader.js`. The active Class XI Chemistry notes load the master-850 engine, periodic-table data and nine chapter modules. Earlier Chemistry chapter folders remain inactive and are not loaded into the current notes. Physics, Mathematics and Mock Test modules continue through their own loader entries.
 
 Run `python build.py` to validate local index references and every path in the sequential loader manifest. This is a structural check, not a browser/device test.
