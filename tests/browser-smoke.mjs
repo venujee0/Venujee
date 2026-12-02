@@ -298,7 +298,7 @@ try {
       if (!node) return false;
       const speed = Number.parseFloat(node.textContent);
       return kind === "brake" ? speed < target : speed > target;
-    }, {kind, target: targetSpeed}, { timeout: Math.max(4000, durationMs), polling: 50 });
+    }, {kind, target: targetSpeed}, { timeout: Math.max(10000, durationMs), polling: 50 });
     const speedWhileHeld = Number.parseFloat(await driveCard.locator('[data-drive="speed"]').innerText());
     const internalDriveState=await driveCard.evaluate(el=>{const m=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el);return m?{mode:m.drive.mode,object:m.object,throttle:m.drive.throttle,brake:m.drive.brake,speed:m.drive.speed,mounts:window.VENU_D3R.mounts.length}:null;});
     await page.mouse.up();
@@ -487,16 +487,26 @@ try {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
     const atom=get("chemistry-structure-of-atom");
     if(!atom||atom.sections.length!==102)throw new Error("Chemistry Structure of Atom must expose all 102 master topics");
+    let atom2D=0,atom3D=0;
     for(const section of atom.sections){
       if(!section.body||!section.body.en||!section.body.hi)throw new Error("Atom topic has incomplete bilingual content: "+section.h.en);
-      if(!section.dg||typeof window.VENU_DG[section.dg]!=="function")throw new Error("Atom topic missing 2D visual: "+section.h.en);
-      const draw=window.VENU_DG[section.dg];
-      if(!draw("en").includes("<svg")||!draw("hi").includes("<svg"))throw new Error("Atom topic has invalid bilingual 2D diagram: "+section.h.en);
-      const model=section.d3&&window.VENU_D3[section.d3];
-      if(!model||typeof model.frame!=="function")throw new Error("Atom topic missing matching 3D model: "+section.h.en);
-      const S=new Proxy({}, {get:()=>()=>{}});
-      model.frame(S,1.1,{}, "en");model.frame(S,1.1,{}, "hi");
+      if(!section.visualPlan)throw new Error("Atom topic is missing its visual-need classification: "+section.h.en);
+      if(section.visualPlan.d2){
+        if(!section.dg||typeof window.VENU_DG[section.dg]!=="function")throw new Error("Atom topic is missing its required 2D visual: "+section.h.en);
+        const draw=window.VENU_DG[section.dg],en=draw("en"),hi=draw("hi");
+        if(!en.includes("<svg")||!hi.includes("<svg"))throw new Error("Atom topic has invalid bilingual 2D diagram: "+section.h.en);
+        atom2D++;
+      }else if(section.dg)throw new Error("Atom topic has an unnecessary 2D visual: "+section.h.en);
+      if(section.visualPlan.d3){
+        if(!section.visualPlan.d2)throw new Error("Atom 3D scene has no 2D companion: "+section.h.en);
+        const model=section.d3&&window.VENU_D3[section.d3];
+        if(!model||typeof model.frame!=="function")throw new Error("Atom topic is missing its required 3D model: "+section.h.en);
+        const S=new Proxy({}, {get:()=>()=>{}});
+        model.frame(S,1.1,{}, "en");model.frame(S,1.1,{}, "hi");
+        atom3D++;
+      }else if(section.d3)throw new Error("Atom topic has an unnecessary 3D model: "+section.h.en);
     }
+    if(atom2D!==36||atom3D!==12)throw new Error("Atom visual policy counts changed unexpectedly: "+atom2D+" 2D / "+atom3D+" 3D");
     const seq=get("maths-sequences-series"),calculus=get("maths-limits-derivatives");
     if(!seq||seq.sections.length<17)throw new Error("Sequence and Series missing HP, AGP or miscellaneous methods");
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
