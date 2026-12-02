@@ -522,4 +522,44 @@
       "hi": "हमेशा A∩B⊆A,B⊆A∪B होता है। यदि संघ और प्रतिच्छेद बराबर हैं, तो किसी भी समुच्चय का प्रत्येक अवयव दोनों में होगा। अतः A=B।"
     }
   }
+,
+  "Q071": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For each of the 5 elements, there are 3 independent choices: it belongs to A only, B only, or neither. It cannot belong to both. Total=3⁵.",
+      "hi": "5 अवयवों में से प्रत्येक के लिए 3 स्वतंत्र विकल्प हैं: वह केवल A में हो, केवल B में हो या किसी में न हो। वह दोनों में नहीं हो सकता। कुल=3⁵।"
+    }
+  }
+,
+  "Q072": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 5 odd and 5 even elements. For every choice of the even elements, exactly half of the 2⁵ choices of odd elements have an odd sum. Count=2⁵×2⁴=2⁹=512.",
+      "hi": "समुच्चय में 5 विषम और 5 सम अवयव हैं। सम अवयवों के प्रत्येक चयन के लिए विषम अवयवों के 2⁵ चयन में से ठीक आधे चयन विषम योग देंगे। संख्या=2⁵×2⁴=2⁹=512।"
+    }
+  }
+,
+  "Q073": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "AΔA=∅, so R is reflexive. Symmetric difference is symmetric. Also AΔC⊆(AΔB)∪(BΔC); a union of two finite sets is finite, so R is transitive.",
+      "hi": "AΔA=∅, इसलिए R स्वतुल्य है। सममित अंतर सममित होता है। साथ ही AΔC⊆(AΔB)∪(BΔC); दो परिमित समुच्चयों का संघ परिमित होता है, इसलिए R संक्रामक है।"
+    }
+  }
+,
+  "Q075": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Equivalence relations correspond one-to-one with set partitions. The number of partitions of a 4-element set is the Bell number B₄=15.",
+      "hi": "तुल्यता संबंध और समुच्चय के विभाजन के बीच एक-से-एक संबंध होता है। 4 अवयवों वाले समुच्चय के विभाजनों की संख्या चौथी बेल संख्या B₄=15 है।"
+    }
+  }
+,
+  "Q076": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each element of A must be in X only, Y only, or both. These are 3 choices per element, independently, giving 3ⁿ ordered pairs.",
+      "hi": "A का प्रत्येक अवयव केवल X में, केवल Y में या दोनों में होना चाहिए। प्रत्येक अवयव के लिए 3 स्वतंत्र विकल्प हैं, इसलिए क्रमित युग्मों की संख्या 3ⁿ है।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
