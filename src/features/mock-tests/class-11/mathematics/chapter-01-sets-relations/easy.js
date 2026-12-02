@@ -40,7 +40,7 @@
         "hi": "{2, 3}"
       },
       {
-        "en": "{−2, −3}",
+        "en": "{-2, -3}",
         "hi": "{−2, −3}"
       },
       {
@@ -809,4 +809,134 @@
       }
     ]
   }
-];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).easy=bank;})(typeof globalThis!=='undefined'?globalThis:this);
+,{
+  "id": "Q031",
+  "difficulty": "easy",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The set-builder form of {1/2, 2/3, 3/4, 4/5} is:",
+    "hi": "{1/2, 2/3, 3/4, 4/5} का समुच्चय-निर्माण रूप है:"
+  },
+  "options": [
+    {
+      "en": "{x : x = n/(n+1), n ∈ ℕ, 1 ≤ n ≤ 4}",
+      "hi": "{x : x = n/(n+1), n ∈ ℕ, 1 ≤ n ≤ 4}"
+    },
+    {
+      "en": "{x : x = n/(n+2), n ∈ ℕ}",
+      "hi": "{x : x = n/(n+2), n ∈ ℕ}"
+    },
+    {
+      "en": "{x : x = (n+1)/n}",
+      "hi": "{x : x = (n+1)/n}"
+    },
+    {
+      "en": "{x : x = 1/n}",
+      "hi": "{x : x = 1/n}"
+    }
+  ]
+},{
+  "id": "Q032",
+  "difficulty": "easy",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(A \\ B) = 18, n(A ∪ B) = 45 and n(A ∩ B) = 7, then n(B) is:",
+    "hi": "यदि n(A \\ B) = 18, n(A ∪ B) = 45 और n(A ∩ B) = 7 है, तो n(B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "20",
+      "hi": "20"
+    },
+    {
+      "en": "27",
+      "hi": "27"
+    },
+    {
+      "en": "34",
+      "hi": "34"
+    },
+    {
+      "en": "25",
+      "hi": "25"
+    }
+  ]
+},{
+  "id": "Q033",
+  "difficulty": "easy",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "A relation that is reflexive, symmetric and transitive is called a:",
+    "hi": "जो संबंध स्वतुल्य, सममित और संक्रामक हो, उसे क्या कहते हैं?"
+  },
+  "options": [
+    {
+      "en": "Identity relation",
+      "hi": "तादात्म्य संबंध"
+    },
+    {
+      "en": "Universal relation",
+      "hi": "सार्वत्रिक संबंध"
+    },
+    {
+      "en": "Equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Inverse relation",
+      "hi": "प्रतिलोम संबंध"
+    }
+  ]
+},{
+  "id": "Q034",
+  "difficulty": "easy",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The identity relation I_A on A = {1, 2} is:",
+    "hi": "A = {1, 2} पर तादात्म्य संबंध I_A है:"
+  },
+  "options": [
+    {
+      "en": "{(1,1), (2,2)}",
+      "hi": "{(1,1), (2,2)}"
+    },
+    {
+      "en": "{(1,1), (2,2), (1,2)}",
+      "hi": "{(1,1), (2,2), (1,2)}"
+    },
+    {
+      "en": "{(1,2), (2,1)}",
+      "hi": "{(1,2), (2,1)}"
+    },
+    {
+      "en": "{(1,1)}",
+      "hi": "{(1,1)}"
+    }
+  ]
+},{
+  "id": "Q035",
+  "difficulty": "easy",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The number of elements in P(P(∅)) is:",
+    "hi": "P(P(∅)) में अवयवों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "0",
+      "hi": "0"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    }
+  ]
+}];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).easy=bank;})(typeof globalThis!=='undefined'?globalThis:this);
