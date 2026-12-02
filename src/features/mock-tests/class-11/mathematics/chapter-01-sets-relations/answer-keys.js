@@ -139,5 +139,75 @@
       "en": "The Cartesian product has n(A) × n(B) ordered pairs. Therefore n(A × B) = 2 × 3 = 6.",
       "hi": "कार्तीय गुणनफल में n(A) × n(B) क्रमित युग्म होते हैं। इसलिए n(A × B) = 2 × 3 = 6।"
     }
+  },
+  "Q021": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The empty set has no elements, so it is a subset of every set.",
+      "hi": "रिक्त समुच्चय में कोई अवयव नहीं होता, इसलिए वह प्रत्येक समुच्चय का उपसमुच्चय होता है।"
+    }
+  },
+  "Q022": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "There are no common elements, so the intersection is empty.",
+      "hi": "दोनों समुच्चयों में कोई समान अवयव नहीं है, इसलिए प्रतिच्छेद रिक्त समुच्चय है।"
+    }
+  },
+  "Q023": {
+    "correctOption": 2,
+    "explanation": {
+      "en": "For natural numbers, x² − 9 = 0 gives only x = 3, so this set is finite.",
+      "hi": "प्राकृतिक संख्याओं के लिए x² − 9 = 0 से केवल x = 3 मिलता है, इसलिए यह समुच्चय परिमित है।"
+    }
+  },
+  "Q024": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The complement consists of elements of U that are not in A.",
+      "hi": "पूरक में U के वे अवयव आते हैं जो A में नहीं हैं।"
+    }
+  },
+  "Q025": {
+    "correctOption": 3,
+    "explanation": {
+      "en": "Equality is reflexive, symmetric and transitive; hence it is an equivalence relation.",
+      "hi": "समानता स्वतुल्य, सममित और संक्रामक होती है; अतः यह तुल्यता संबंध है।"
+    }
+  },
+  "Q026": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Equating corresponding components gives x + 1 = 3 and y − 2 = 1, so x = 2 and y = 3.",
+      "hi": "संगत अवयव बराबर करने पर x + 1 = 3 और y − 2 = 1 मिलता है। इसलिए x = 2 और y = 3।"
+    }
+  },
+  "Q027": {
+    "correctOption": 2,
+    "explanation": {
+      "en": "A and its complement together make the universal set: A ∪ A′ = U.",
+      "hi": "A और उसका पूरक मिलकर सार्वत्रिक समुच्चय बनाते हैं: A ∪ A′ = U।"
+    }
+  },
+  "Q028": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "A × A has 25 pairs. The 5 diagonal pairs are compulsory; the other 20 are optional. Count = 2²⁰.",
+      "hi": "A × A में 25 युग्म हैं। 5 विकर्ण युग्म अनिवार्य हैं और शेष 20 वैकल्पिक हैं। संख्या = 2²⁰।"
+    }
+  },
+  "Q029": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The first component comes from A and the second from B, giving (1, 3) and (2, 3).",
+      "hi": "पहला अवयव A से और दूसरा B से आता है, इसलिए युग्म (1, 3) और (2, 3) हैं।"
+    }
+  },
+  "Q030": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Every element of A belongs to B and hence to C. Thus A ⊆ C.",
+      "hi": "A का प्रत्येक अवयव B और इसलिए C में भी है। अतः A ⊆ C।"
+    }
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
