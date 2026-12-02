@@ -95,6 +95,6 @@ plans.forEach(function(p){
   D3[key3]={en:p.name+' — interactive 3D model '+(j+1),hi:p.hi+' — इंटरैक्टिव 3D मॉडल '+(j+1),h:.82,view:{yaw:-.55,pitch:.35,zoom:1.05},frame:frame3d(p.kind,j,p.name,p.hi)};
   ch.sections[j].d3=key3;
  }
-}
+});
 window.VENU_CHEMISTRY_VISUAL_AUDIT=plans.map(function(p){return {chapter:p.n,diagrams2d:p.d2,models3d:p.d3};});
 })();
