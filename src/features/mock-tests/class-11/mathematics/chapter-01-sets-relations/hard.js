@@ -420,4 +420,238 @@
       "hi": "16"
     }
   ]
+},{
+  "id": "Q091",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "The number of ordered triples of sets (A,B,C) such that A⊆B⊆C⊆{1,2,3,4,5} is:",
+    "hi": "ऐसे समुच्चयों के क्रमित त्रिक (A,B,C) की संख्या कितनी है जिनके लिए A⊆B⊆C⊆{1,2,3,4,5} है?"
+  },
+  "options": [
+    {
+      "en": "4⁵",
+      "hi": "4⁵"
+    },
+    {
+      "en": "3⁵",
+      "hi": "3⁵"
+    },
+    {
+      "en": "5⁴",
+      "hi": "5⁴"
+    },
+    {
+      "en": "2¹⁵",
+      "hi": "2¹⁵"
+    }
+  ]
+},{
+  "id": "Q092",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let R={(a,b):a,b∈ℝ and a−b+√2 is irrational}. Then R is:",
+    "hi": "मान लें R={(a,b):a,b∈ℝ और a−b+√2 अपरिमेय है}। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Symmetric",
+      "hi": "सममित"
+    },
+    {
+      "en": "Transitive",
+      "hi": "संक्रामक"
+    }
+  ]
+},{
+  "id": "Q093",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let S={1,2,...,n}. If the number of 3-element subsets of S containing no consecutive integers is 56, then n is:",
+    "hi": "मान लें S={1,2,...,n}। यदि S के ऐसे 3-अवयवी उपसमुच्चयों की संख्या 56 है जिनमें कोई क्रमागत पूर्णांक नहीं हैं, तो n कितना है?"
+  },
+  "options": [
+    {
+      "en": "10",
+      "hi": "10"
+    },
+    {
+      "en": "12",
+      "hi": "12"
+    },
+    {
+      "en": "9",
+      "hi": "9"
+    },
+    {
+      "en": "11",
+      "hi": "11"
+    }
+  ]
+},{
+  "id": "Q094",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A={1,2,3}. The number of relations on A containing (1,2) and (2,3) which are reflexive and transitive but not symmetric is:",
+    "hi": "मान लें A={1,2,3}। A पर ऐसे संबंधों की संख्या कितनी है जिनमें (1,2) और (2,3) हों, जो स्वतुल्य और संक्रामक हों, लेकिन सममित न हों?"
+  },
+  "options": [
+    {
+      "en": "3",
+      "hi": "3"
+    },
+    {
+      "en": "4",
+      "hi": "4"
+    },
+    {
+      "en": "2",
+      "hi": "2"
+    },
+    {
+      "en": "1",
+      "hi": "1"
+    }
+  ]
+},{
+  "id": "Q095",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(A Δ B)=24 and n(A∩B)=10, then n(A∪B) is:",
+    "hi": "यदि n(A Δ B)=24 और n(A∩B)=10 है, तो n(A∪B) कितना है?"
+  },
+  "options": [
+    {
+      "en": "34",
+      "hi": "34"
+    },
+    {
+      "en": "14",
+      "hi": "14"
+    },
+    {
+      "en": "44",
+      "hi": "44"
+    },
+    {
+      "en": "20",
+      "hi": "20"
+    }
+  ]
+},{
+  "id": "Q096",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "On ℕ×ℕ, define (a,b) R (c,d) if and only if ad=bc. Then R is:",
+    "hi": "ℕ×ℕ पर (a,b) R (c,d) तभी है जब ad=bc। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Reflexive and symmetric only",
+      "hi": "केवल स्वतुल्य और सममित"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    },
+    {
+      "en": "Antisymmetric",
+      "hi": "प्रतिसममित"
+    }
+  ]
+},{
+  "id": "Q097",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let A={1,2,3,4,5,6,7}. The number of subsets of A containing an odd number of elements is:",
+    "hi": "मान लें A={1,2,3,4,5,6,7}। विषम संख्या में अवयव रखने वाले उपसमुच्चयों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "64",
+      "hi": "64"
+    },
+    {
+      "en": "128",
+      "hi": "128"
+    },
+    {
+      "en": "32",
+      "hi": "32"
+    },
+    {
+      "en": "256",
+      "hi": "256"
+    }
+  ]
+},{
+  "id": "Q098",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "If n(A)=4 and n(B)=3, the total number of non-empty relations from A to B is:",
+    "hi": "यदि n(A)=4 और n(B)=3 है, तो A से B तक अशून्य संबंधों की कुल संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "4095",
+      "hi": "4095"
+    },
+    {
+      "en": "4096",
+      "hi": "4096"
+    },
+    {
+      "en": "2047",
+      "hi": "2047"
+    },
+    {
+      "en": "511",
+      "hi": "511"
+    }
+  ]
+},{
+  "id": "Q099",
+  "difficulty": "hard",
+  "source": "PDF Part 1",
+  "question": {
+    "en": "Let R={(x,y):x,y∈ℝ and x−y∈ℚ}. Then R is:",
+    "hi": "मान लें R={(x,y):x,y∈ℝ और x−y∈ℚ}। तब R कैसा है?"
+  },
+  "options": [
+    {
+      "en": "An equivalence relation",
+      "hi": "तुल्यता संबंध"
+    },
+    {
+      "en": "Reflexive only",
+      "hi": "केवल स्वतुल्य"
+    },
+    {
+      "en": "Symmetric only",
+      "hi": "केवल सममित"
+    },
+    {
+      "en": "Transitive only",
+      "hi": "केवल संक्रामक"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
