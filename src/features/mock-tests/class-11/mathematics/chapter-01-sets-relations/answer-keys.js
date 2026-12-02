@@ -290,4 +290,44 @@
       "hi": "द्विघातों के गुणनखंड करने पर A = {1,2} और B = {2,3} मिलते हैं। सममित अंतर में वे अवयव होते हैं जो ठीक एक समुच्चय में हों; अतः A Δ B = {1,3}।"
     }
   }
+,
+  "Q041": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "A symmetric relation must include diagonal pairs independently (4 choices), while each of the 6 unordered off-diagonal pairs is either included in both directions or omitted. Hence 2⁴ × 2⁶ = 2¹⁰.",
+      "hi": "सममित संबंध में 4 विकर्ण युग्म स्वतंत्र रूप से चुने जा सकते हैं। 6 अव्यवस्थित गैर-विकर्ण युग्मों में से प्रत्येक के लिए दोनों दिशाओं वाले युग्म साथ शामिल होंगे या दोनों बाहर रहेंगे। अतः 2⁴ × 2⁶ = 2¹⁰।"
+    }
+  }
+,
+  "Q042": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Reflexivity forces all n diagonal pairs. Symmetry makes each of the n(n−1)/2 unordered off-diagonal pairs a single yes/no choice. Count = 2^[n(n−1)/2].",
+      "hi": "स्वतुल्यता के कारण सभी n विकर्ण युग्म अनिवार्य हैं। सममितता के कारण n(n−1)/2 अव्यवस्थित गैर-विकर्ण युग्मों में से प्रत्येक के लिए एक स्वतंत्र हाँ/नहीं विकल्प है। संख्या = 2^[n(n−1)/2]।"
+    }
+  }
+,
+  "Q043": {
+    "correctOption": 2,
+    "explanation": {
+      "en": "R is not reflexive because none of (1,1), (2,2), (3,3), (4,4) is present. It is not symmetric because (2,3) is present but (3,2) is absent.",
+      "hi": "R स्वतुल्य नहीं है, क्योंकि (1,1), (2,2), (3,3), (4,4) में से कोई भी मौजूद नहीं है। यह सममित भी नहीं है, क्योंकि (2,3) मौजूद है लेकिन (3,2) मौजूद नहीं है।"
+    }
+  }
+,
+  "Q044": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The printed answer 15 follows only if all 50 people speak at least one of the two languages: English-only = 50 − 35 = 15. Without that assumption, the data are insufficient to determine the number.",
+      "hi": "मुद्रित उत्तर 15 तभी मिलता है जब माना जाए कि सभी 50 लोग कम-से-कम इन दोनों में से एक भाषा बोलते हैं: केवल अंग्रेज़ी = 50 − 35 = 15। यह मान्यता न हो तो दी गई जानकारी से संख्या निर्धारित नहीं की जा सकती।"
+    }
+  }
+,
+  "Q045": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "An equivalence relation corresponds to a partition. Since (1,2) must belong, 1 and 2 must be in the same block. The third element 3 either joins that block or forms its own block: 2 possibilities.",
+      "hi": "तुल्यता संबंध एक विभाजन के अनुरूप होता है। (1,2) शामिल होने के लिए 1 और 2 एक ही खंड में होंगे। तीसरा अवयव 3 या तो उसी खंड में आएगा या अपना अलग खंड बनाएगा: कुल 2 संभावनाएँ।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
