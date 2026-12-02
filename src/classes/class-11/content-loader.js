@@ -1095,9 +1095,10 @@ var files=[
   "src/features/books/navigation.js",
   "mock-test-engine.js",
   "src/features/auth/auth.js",
-  "src/classes/class-11/physics/topic-visual-factory.js"
+  "src/classes/class-11/physics/topic-visual-factory.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-complete-pack.js",
   "src/classes/class-11/chemistry/chapter-03-to-09-visuals.js",
+  "src/classes/class-11/chemistry/chapter-03-to-09-expanded-topics.js",
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
