@@ -215,6 +215,7 @@ var extra12=[
 {n:2,en:'Exchange energy and stability of half-filled subshells',hi:'विनिमय ऊर्जा एवं अर्धपूर्ण उपकोशों की स्थिरता'},
 {n:2,en:'Spin multiplicity and number of unpaired electrons',hi:'स्पिन बहुलता एवं अयुग्मित इलेक्ट्रॉनों की संख्या'},
 {n:2,en:'Magnetic moment and para-/diamagnetic behaviour',hi:'चुंबकीय आघूर्ण एवं अनुचुंबकीय/प्रतिचुंबकीय व्यवहार'},
+{n:2,en:'Hund rule, maximum spin multiplicity and orbital occupancy',hi:'हुंड नियम, अधिकतम स्पिन बहुलता एवं कक्षक अधिभोग'},
 {n:2,en:'Isoelectronic species and electron-count comparisons',hi:'समइलेक्ट्रॉनी प्रजातियाँ एवं इलेक्ट्रॉन संख्या की तुलना'}
 ];
 function addSection(ch,n,titleEn,titleHi,bodyEn,bodyHi,level){
