@@ -20,6 +20,8 @@ jobs:
         run: python build.py
       - name: Parse every active JavaScript module
         run: node tests/check-js-syntax.mjs
+      - name: Test bilingual Class XI Sets & Relations mock-test generator
+        run: node tests/mock-test-generator.test.cjs
       - name: Install browser test runner
         run: npm install --no-save playwright
       - name: Install Chromium

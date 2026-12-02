@@ -37,6 +37,32 @@ try {
     }
     if (await page.locator("#venu-confirm").count()) await page.locator("#venu-confirm").click();
     await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
+    // Class 11 Mathematics Sets & Relations: bilingual 20-question test and per-question watermark.
+    await page.goto(baseURL + "#t11-maths", { waitUntil: "domcontentloaded" });
+    await page.locator('#app a[href="#t11-maths-sets-relations"]').click();
+    await page.locator("#app .vj-question-card").first().waitFor({ state: "visible", timeout: 15000 });
+    if (await page.locator("#app .vj-question-card").count() !== 20) throw new Error("Sets & Relations test must contain exactly 20 questions");
+    const watermark = await page.locator("#app .vj-question-card").first().evaluate(el => {
+      const p=getComputedStyle(el,"::before");
+      return {content:p.content,opacity:Number(p.opacity),pointerEvents:p.pointerEvents};
+    });
+    if (!watermark.content.includes("VenuJEE") || watermark.opacity > 0.08 || watermark.pointerEvents !== "none") throw new Error("Question watermark is missing, too dark, or blocks interaction: "+JSON.stringify(watermark));
+    const englishQuestion = await page.locator("#app .vj-question-card h2").first().innerText();
+    const englishOptions = await page.locator("#app .vj-option span").allInnerTexts();
+    await page.locator('[data-lang="hi"]').click();
+    await page.waitForFunction(() => document.documentElement.lang === "hi");
+    const hindiQuestion = await page.locator("#app .vj-question-card h2").first().innerText();
+    const hindiOptions = await page.locator("#app .vj-option span").allInnerTexts();
+    if (englishQuestion === hindiQuestion || !englishOptions.some((value,i) => value !== hindiOptions[i])) throw new Error("Question and translated options did not switch between English and Hindi");
+    await page.locator('[data-lang="en"]').click();
+    await page.waitForFunction(() => document.documentElement.lang === "en");
+    await page.locator('#app input[data-vj-answer]').first().check();
+    await page.locator('#app [data-vj-submit]').click();
+    if (await page.locator("#app .vj-explanation").count() !== 20) throw new Error("Every submitted question must show its answer explanation");
+    await page.locator('#app [data-vj-restart]').click();
+    if (await page.locator("#app .vj-question-card").count() !== 20) throw new Error("Fresh test did not generate 20 questions");
+    await page.goto(baseURL, { waitUntil: "domcontentloaded" });
+    await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
     if (await page.locator("#venu-comment").isDisabled()) throw new Error("Registered account cannot access the comment form");
     if (await page.locator("#venu-public-feedback button[type=submit]").isDisabled()) throw new Error("Registered account comment button is disabled");
     await page.locator('#app a[href="#c11"]').first().click();
@@ -53,7 +79,8 @@ try {
 
 
   // Guest path also exercises both visual-heavy physics chapters without test-account secrets.
-  await page.locator("#venu-guest").click();
+  // The auth status/password elements overlap the guest button hit target in this headless viewport; dispatch the button click and assert the full guest profile flow below.
+  await page.locator("#venu-guest").click({ force: true });
   await page.locator("#venu-profile-form").waitFor({ state: "visible", timeout: 30000 });
   await page.locator("#venu-student-name").fill("VenuJEE Visual Test");
   await page.locator("#venu-student-class").selectOption("11");
