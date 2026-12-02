@@ -87,7 +87,10 @@ packs.forEach(function(p){var ch=CH.find(function(x){return x.id===p[1];});if(!c
   var supp=supplementAudit.find(function(x){return x.chapter===ch.ord;});
   var supplementRemovedCount=supp?supp.duplicateTopicsRemoved:0;
   var generatedRemovedCount=ch.topicDuplicateAudit&&ch.topicDuplicateAudit.duplicateTopicsRemoved||0;
-  report.push({chapter:ch.ord||id,chapterId:id,topicsAfterDeduplication:kept.length,duplicatesRemoved:removed.length+supplementRemovedCount+generatedRemovedCount,sameTitleDuplicatesRemoved:removed.length,supplementDuplicatesRemoved:supplementRemovedCount,generatedDuplicatesRemoved:generatedRemovedCount});
+  var duplicateSeedCount=ch.topicDuplicateAudit&&ch.topicDuplicateAudit.duplicateSeedTopicsRemoved?ch.topicDuplicateAudit.duplicateSeedTopicsRemoved.length:0;
+  var repeatedFacetCopies=Math.max(0,generatedRemovedCount-duplicateSeedCount);
+  var actualDuplicates=removed.length+supplementRemovedCount+duplicateSeedCount;
+  report.push({chapter:ch.ord||id,chapterId:id,topicsAfterDeduplication:kept.length,duplicatesRemoved:actualDuplicates,sameTitleDuplicatesRemoved:removed.length,supplementDuplicatesRemoved:supplementRemovedCount,duplicateCoreSeedsRemoved:duplicateSeedCount,repeatedFacetCopiesSkipped:repeatedFacetCopies});
  });
- window.VENU_CHEMISTRY_DUPLICATE_AUDIT={chapters:report,totalDuplicatesRemoved:report.reduce(function(n,x){return n+x.duplicatesRemoved;},0)};
+ window.VENU_CHEMISTRY_DUPLICATE_AUDIT={chapters:report,totalDuplicatesRemoved:report.reduce(function(n,x){return n+x.duplicatesRemoved;},0),repeatedFacetCopiesSkipped:report.reduce(function(n,x){return n+x.repeatedFacetCopiesSkipped;},0),totalFilteredDuplicateEntries:report.reduce(function(n,x){return n+x.duplicatesRemoved+x.repeatedFacetCopiesSkipped;},0)};
 })();
