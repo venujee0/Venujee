@@ -602,4 +602,54 @@
       "hi": "संघ स्वतुल्य और सममित होता है, लेकिन संक्रामकता विफल हो सकती है। उदाहरण: {1,2,3} पर विभाजन {{1,2},{3}} और {{1},{2,3}} लें। इनके संबंधों के संघ में 1R2 और 2R3 हैं, लेकिन 1R3 नहीं है।"
     }
   }
+,
+  "Q082": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A product is even exactly when the subset contains at least one even number. There are 2¹⁰⁰ total subsets; subsets containing only odd numbers are 2⁵⁰. Required count=2¹⁰⁰−2⁵⁰.",
+      "hi": "गुणनफल सम तभी होगा जब उपसमुच्चय में कम-से-कम एक सम संख्या हो। कुल उपसमुच्चय 2¹⁰⁰ हैं; केवल विषम संख्याओं से बने उपसमुच्चय 2⁵⁰ हैं। अपेक्षित संख्या=2¹⁰⁰−2⁵⁰।"
+    }
+  }
+,
+  "Q084": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Such a function is an involution: its cycles can only have length 1 or 2. Count = 1 (no swaps) + C(5,2) (one swap) + 15 (two disjoint swaps) = 1+10+15=26.",
+      "hi": "ऐसा फलन involution कहलाता है; इसके चक्रों की लंबाई केवल 1 या 2 हो सकती है। संख्या=1 (कोई अदला-बदली नहीं)+C(5,2) (एक अदला-बदली)+15 (दो असंयुक्त अदला-बदलियाँ)=1+10+15=26।"
+    }
+  }
+,
+  "Q086": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set X belongs to both power sets exactly when X⊆A and X⊆B, equivalently X⊆A∩B. Hence P(A)∩P(B)=P(A∩B).",
+      "hi": "कोई समुच्चय X दोनों घात समुच्चयों में तभी होगा जब X⊆A और X⊆B, अर्थात X⊆A∩B। इसलिए P(A)∩P(B)=P(A∩B)।"
+    }
+  }
+,
+  "Q087": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Every subset of A is also a subset of A∪B, and every subset of B is also a subset of A∪B. Thus both power sets are contained in P(A∪B).",
+      "hi": "A का प्रत्येक उपसमुच्चय A∪B का भी उपसमुच्चय है, और B का प्रत्येक उपसमुच्चय भी A∪B का उपसमुच्चय है। इसलिए दोनों घात समुच्चय P(A∪B) में समाहित हैं।"
+    }
+  }
+,
+  "Q089": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "For y=0, x=−2,−1,0,1,2: 5 pairs. For y=1 and y=−1, x can again be −2 through 2: 5 each. No |y|≥2 is possible. Total=5+5+5=15. The PDF key's option (c) is incorrect.",
+      "hi": "y=0 पर x=−2,−1,0,1,2: 5 युग्म। y=1 और y=−1 पर भी x के मान −2 से 2 तक हैं: प्रत्येक के 5 युग्म। |y|≥2 संभव नहीं। कुल=5+5+5=15। PDF की answer key में विकल्प (c) गलत है।"
+    },
+    "sourceKeyAudit": "The printed answer key is mathematically incorrect; the correct option is recorded after independent verification."
+  }
+,
+  "Q090": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "There are C(5,2)=10 ways to choose 2 non-consecutive elements. There are C(4,3)=4 ways to choose 3 non-consecutive elements. Total=10+4=14. The PDF key's option (c) is incorrect.",
+      "hi": "2 गैर-क्रमागत अवयव चुनने के C(5,2)=10 तरीके हैं। 3 गैर-क्रमागत अवयव चुनने के C(4,3)=4 तरीके हैं। कुल=10+4=14। PDF की answer key में विकल्प (c) गलत है।"
+    },
+    "sourceKeyAudit": "The printed answer key is mathematically incorrect; the correct option is recorded after independent verification."
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
