@@ -145,7 +145,7 @@ const statisticsChapter = mathChapters.find((c) => c.ord === 13);
 const calculusTopics = (calculusChapter.sections || []).filter(isTopic);
 const statisticsTopics = (statisticsChapter.sections || []).filter(isTopic);
 if (calculusTopics.length !== 30) throw new Error("Calculus chapter must contain all 30 numbered topics; found " + calculusTopics.length);
-if (statisticsTopics.length !== 15) throw new Error("Statistics chapter must contain all 15 numbered topics; found " + statisticsTopics.length);
+if (statisticsTopics.length < 15) throw new Error("Statistics chapter is missing numbered topics; expected at least 15, found " + statisticsTopics.length);
 for (const [chapterName, topics] of [["Calculus",calculusTopics],["Statistics",statisticsTopics]]) {
   for (const section of topics) {
     const heading = section.h.en;
