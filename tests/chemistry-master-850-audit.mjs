@@ -51,7 +51,9 @@ chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
     allD3.add(section.d3);
     const svg = w.VENU_DG[section.dg]("en");
     assert.ok(svg.includes("<svg") && svg.includes("</svg>"), "invalid 2D SVG for " + section.topicId);
-    distinct2D.add(svg.replace(/<text[\s\S]*?<\/text>/g, "").replace(/<\/?svg[^>]*>/g, ""));
+    let shape = svg;
+    while (shape.includes("<text")) { const a = shape.indexOf("<text"), b = shape.indexOf("</text>", a); if (b < 0) break; shape = shape.slice(0, a) + shape.slice(b + 7); }
+    distinct2D.add(shape.slice(shape.indexOf(">") + 1, shape.lastIndexOf("</svg>")));
     const operations = [];
     const scene = new Proxy({}, { get: (_target, key) => (...args) => { if (key !== "hud" && key !== "text") operations.push([key, ...args]); } });
     w.VENU_D3[section.d3].frame(scene, 0.75, {}, "en");
