@@ -884,4 +884,124 @@
       "hi": "वास्तविक x के लिए x² ऋणात्मक नहीं हो सकता, इसलिए x²+4 शून्य नहीं हो सकता। कोई वास्तविक हल नहीं है; समुच्चय रिक्त है।"
     }
   }
+,
+  "Q121": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "AΔB contains elements in exactly one set: {1,2,3,6,7}. Its cardinality is 5.",
+      "hi": "AΔB में वे अवयव हैं जो ठीक एक समुच्चय में हैं: {1,2,3,6,7}। इसकी गणनसंख्या 5 है।"
+    }
+  }
+,
+  "Q122": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A∩B′=∅ means no element of A lies outside B. Therefore every element of A belongs to B, so A⊆B.",
+      "hi": "A∩B′=∅ का अर्थ है कि A का कोई अवयव B के बाहर नहीं है। इसलिए A का प्रत्येक अवयव B में है और A⊆B।"
+    }
+  }
+,
+  "Q123": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Infinitely many distinct circles can pass through the origin, for example with different centers and radii. The other listed sets are finite.",
+      "hi": "मूलबिंदु से अनंत अलग-अलग वृत्त गुजर सकते हैं, जैसे अलग-अलग केंद्रों और त्रिज्याओं वाले वृत्त। अन्य दिए गए समुच्चय परिमित हैं।"
+    }
+  }
+,
+  "Q124": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "B∩∅=∅, and the Cartesian product of any set with the empty set is empty. Hence A×(B∩∅)=∅.",
+      "hi": "B∩∅=∅ होता है और किसी भी समुच्चय का रिक्त समुच्चय के साथ कार्तीय गुणनफल रिक्त होता है। अतः A×(B∩∅)=∅।"
+    }
+  }
+,
+  "Q125": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The complement contains elements of the universal set that are not in U. There are none, so U′=∅.",
+      "hi": "पूरक में सार्वत्रिक समुच्चय के वे अवयव होते हैं जो U में नहीं हैं। ऐसा कोई अवयव नहीं है, इसलिए U′=∅।"
+    }
+  }
+,
+  "Q126": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If n(A)=n, then n(P(A))=2ⁿ. Since 2ⁿ=64=2⁶, n=6.",
+      "hi": "यदि n(A)=n है, तो n(P(A))=2ⁿ। चूँकि 2ⁿ=64=2⁶, इसलिए n=6।"
+    }
+  }
+,
+  "Q127": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Distribute intersection: A∩(A′∪B)=(A∩A′)∪(A∩B)=∅∪(A∩B)=A∩B.",
+      "hi": "वितरण नियम से A∩(A′∪B)=(A∩A′)∪(A∩B)=∅∪(A∩B)=A∩B।"
+    }
+  }
+,
+  "Q128": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The primes less than 10 are 2,3,5,7. Their squares form the range {4,9,25,49}.",
+      "hi": "10 से छोटी अभाज्य संख्याएँ 2,3,5,7 हैं। इनके वर्गों से परिसर {4,9,25,49} मिलता है।"
+    }
+  }
+,
+  "Q129": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each product has 2×2=4 pairs. Since A and B are disjoint, A×B and B×A have no common ordered pairs. Total=4+4=8.",
+      "hi": "प्रत्येक गुणनफल में 2×2=4 युग्म हैं। A और B असंयुक्त हैं, इसलिए A×B और B×A में कोई साझा युग्म नहीं है। कुल=4+4=8।"
+    }
+  }
+,
+  "Q130": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Taking complements reverses set inclusion. Thus A⊆B implies B′⊆A′.",
+      "hi": "पूरक लेने पर समावेशन की दिशा उलट जाती है। इसलिए A⊆B से B′⊆A′ मिलता है।"
+    }
+  }
+,
+  "Q131": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The common elements are numbers divisible by both 2 and 3, i.e. multiples of lcm(2,3)=6.",
+      "hi": "साझा अवयव वे संख्याएँ हैं जो 2 और 3 दोनों से विभाज्य हों, अर्थात lcm(2,3)=6 के गुणज।"
+    }
+  }
+,
+  "Q132": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "This is the identity relation. It is reflexive, symmetric and transitive, so it is also an equivalence relation.",
+      "hi": "यह तादात्म्य संबंध है। यह स्वतुल्य, सममित और संक्रामक है, इसलिए तुल्यता संबंध भी है।"
+    }
+  }
+,
+  "Q133": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "P(A) has 2³=8 elements. Its power set has 2⁸=256 subsets. Excluding the empty set and P(A) itself leaves 256−2=254 non-empty proper subsets.",
+      "hi": "P(A) में 2³=8 अवयव हैं। इसके घात समुच्चय में 2⁸=256 उपसमुच्चय हैं। रिक्त समुच्चय और स्वयं P(A) हटाने पर 256−2=254 अशून्य उचित उपसमुच्चय बचते हैं।"
+    }
+  }
+,
+  "Q134": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A relation on A is any subset of A×A. Since A×A has 4²=16 ordered pairs, the largest relation is A×A with 16 pairs.",
+      "hi": "A पर संबंध, A×A का कोई भी उपसमुच्चय है। A×A में 4²=16 क्रमित युग्म हैं, इसलिए सबसे बड़े संबंध A×A में 16 युग्म होंगे।"
+    }
+  }
+,
+  "Q135": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The left side is the symmetric difference, which excludes all common elements. It equals the full union only if there are no common elements, so A∩B=∅.",
+      "hi": "बायाँ पक्ष सममित अंतर है, जिसमें साझा अवयव शामिल नहीं होते। यह पूरे संघ के बराबर तभी होगा जब कोई साझा अवयव न हो। अतः A∩B=∅।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
