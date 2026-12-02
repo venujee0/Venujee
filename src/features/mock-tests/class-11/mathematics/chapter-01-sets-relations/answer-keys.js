@@ -442,4 +442,84 @@
       "hi": "प्रत्येक तुल्यता संबंध स्वतुल्य होना चाहिए, इसलिए उसमें सभी विकर्ण युग्म होंगे। तादात्म्य संबंध में केवल यही युग्म होते हैं, अतः वही सबसे छोटा है।"
     }
   }
+,
+  "Q061": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The universal relation A×A is reflexive, symmetric and transitive, and it contains every relation on A. Hence it is the largest equivalence relation.",
+      "hi": "सार्वत्रिक संबंध A×A स्वतुल्य, सममित और संक्रामक है तथा A पर हर संबंध को समाहित करता है। इसलिए यही सबसे बड़ा तुल्यता संबंध है।"
+    }
+  }
+,
+  "Q062": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The equal intersections show that B and C contain the same elements inside A. The equal unions show they contain the same elements outside A. Thus B=C.",
+      "hi": "समान प्रतिच्छेद से पता चलता है कि A के भीतर B और C के अवयव समान हैं। समान संघ से पता चलता है कि A के बाहर भी उनके अवयव समान हैं। अतः B=C।"
+    }
+  }
+,
+  "Q063": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If the universal set has at least 25 elements, A and B can be disjoint. Since no smaller intersection size than zero is possible, the minimum is 0.",
+      "hi": "यदि सार्वत्रिक समुच्चय में कम-से-कम 25 अवयव हैं, तो A और B असंयुक्त हो सकते हैं। प्रतिच्छेद शून्य से कम नहीं हो सकता, इसलिए न्यूनतम 0 है।"
+    }
+  }
+,
+  "Q064": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Every positive integer divides itself, and divisibility is transitive. It is not symmetric: 2 divides 4, but 4 does not divide 2.",
+      "hi": "प्रत्येक धनात्मक पूर्णांक स्वयं को विभाजित करता है और विभाज्यता संक्रामक है। यह सममित नहीं है: 2, 4 को विभाजित करता है, लेकिन 4, 2 को नहीं।"
+    }
+  }
+,
+  "Q065": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Element 1 is fixed as included. Each of the remaining 4 elements may be included or excluded independently, giving 2⁴=16 subsets.",
+      "hi": "अवयव 1 का शामिल होना निश्चित है। शेष 4 अवयवों में से प्रत्येक को स्वतंत्र रूप से शामिल या बाहर कर सकते हैं, इसलिए 2⁴=16 उपसमुच्चय हैं।"
+    }
+  }
+,
+  "Q066": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 2^(m²) relations in total. A reflexive relation must contain all m diagonal pairs; the other m²−m pairs are optional, giving 2^(m²−m) reflexive relations. Subtract.",
+      "hi": "कुल संबंध 2^(m²) हैं। स्वतुल्य संबंध में सभी m विकर्ण युग्म अनिवार्य हैं; शेष m²−m युग्म वैकल्पिक हैं, इसलिए स्वतुल्य संबंध 2^(m²−m) हैं। इसे कुल संख्या से घटाएँ।"
+    }
+  }
+,
+  "Q067": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A only = A − (A∩B) − (A∩C) + (A∩B∩C) = 40−5−4+2 = 33% of 10,000 = 3,300.",
+      "hi": "केवल A = A − (A∩B) − (A∩C) + (A∩B∩C) = 40−5−4+2 = 33%। 10,000 का 33% = 3,300 परिवार।"
+    }
+  }
+,
+  "Q068": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A={−4,4}. Factoring the second equation gives B={1,4}. Removing elements of B from A leaves {−4}.",
+      "hi": "A={−4,4}। दूसरे समीकरण का गुणनखंड करने पर B={1,4} मिलता है। A में से B के अवयव हटाने पर {−4} बचता है।"
+    }
+  }
+,
+  "Q069": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Not reflexive: 1/2≤(1/2)² is false. Not symmetric: 0≤1 is true but 1≤0 is false. Not transitive: 1 R −1 and −1 R 0, but 1 is not R-related to 0.",
+      "hi": "स्वतुल्य नहीं: 1/2≤(1/2)² असत्य है। सममित नहीं: 0≤1 सत्य है, लेकिन 1≤0 असत्य है। संक्रामक नहीं: 1 R −1 और −1 R 0, लेकिन 1 का 0 से संबंध नहीं है।"
+    }
+  }
+,
+  "Q070": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Always A∩B⊆A,B⊆A∪B. If union equals intersection, every element in either set must be common to both. Hence A=B.",
+      "hi": "हमेशा A∩B⊆A,B⊆A∪B होता है। यदि संघ और प्रतिच्छेद बराबर हैं, तो किसी भी समुच्चय का प्रत्येक अवयव दोनों में होगा। अतः A=B।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
