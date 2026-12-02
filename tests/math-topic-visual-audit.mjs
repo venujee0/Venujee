@@ -139,7 +139,53 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
   });
 }
 
+
+const calculusChapter = mathChapters.find((c) => c.ord === 12);
+const statisticsChapter = mathChapters.find((c) => c.ord === 13);
+const calculusTopics = (calculusChapter.sections || []).filter(isTopic);
+const statisticsTopics = (statisticsChapter.sections || []).filter(isTopic);
+if (calculusTopics.length !== 30) throw new Error("Calculus chapter must contain all 30 numbered topics; found " + calculusTopics.length);
+if (statisticsTopics.length !== 15) throw new Error("Statistics chapter must contain all 15 numbered topics; found " + statisticsTopics.length);
+for (const [chapterName, topics] of [["Calculus",calculusTopics],["Statistics",statisticsTopics]]) {
+  for (const section of topics) {
+    const heading = section.h.en;
+    if (!section.body?.en || !section.body?.hi) throw new Error(chapterName + " topic missing bilingual body: " + heading);
+    if (section.body.en.length < 500 || section.body.hi.length < 500) throw new Error(chapterName + " topic explanation is too short: " + heading);
+    if (!/Worked example/i.test(section.body.en) || !/हल किया उदाहरण/i.test(section.body.hi)) throw new Error(chapterName + " topic missing a worked example in both languages: " + heading);
+  }
+}
+if ((statisticsChapter.examples || []).length < 8) throw new Error("Statistics needs at least 8 complete worked examples");
+for (const [i,example] of statisticsChapter.examples.entries()) {
+  for (const lang of ["en","hi"]) {
+    if (!example.q?.[lang] || example.q[lang].length < 18) throw new Error("Statistics example " + (i+1) + " has an incomplete " + lang + " question");
+    if (!example.a?.[lang] || example.a[lang].length < 70) throw new Error("Statistics example " + (i+1) + " has an incomplete " + lang + " worked solution");
+  }
+}
+const sequenceChapter = mathChapters.find((c) => c.ord === 8);
+const sequenceRequirements = ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous series"];
+for (const required of sequenceRequirements) {
+  if (!(sequenceChapter.sections || []).some(s => ((s.h&&s.h.en)||"").toLowerCase().includes(required.toLowerCase()))) {
+    throw new Error("Sequence & Series missing required topic: " + required);
+  }
+}
+for (let pass=1; pass<=20; pass++) {
+  for (const chapter of mathChapters) {
+    for (const section of (chapter.sections||[]).filter(isTopic)) {
+      if (!section.h?.en || !section.h?.hi || !section.body?.en || !section.body?.hi) throw new Error("Pass "+pass+": incomplete bilingual topic in chapter "+chapter.ord);
+      if (!section.dg || typeof DG[section.dg] !== "function") throw new Error("Pass "+pass+": missing 2D diagram in chapter "+chapter.ord+": "+section.h.en);
+      const svgEn=DG[section.dg]("en");
+      const svgHi=DG[section.dg]("hi");
+      if (!svgEn.includes("<svg") || !svgHi.includes("<svg")) throw new Error("Pass "+pass+": invalid bilingual SVG: "+section.h.en);
+      if (section.d3) {
+        const model=D3[section.d3];
+        if (!(typeof model==="function" || typeof model?.frame==="function")) throw new Error("Pass "+pass+": invalid 3D model: "+section.h.en);
+      }
+    }
+  }
+}
+
 console.log(JSON.stringify({
+  repeatedContentVisualPasses:20,
   mathFilesLoaded:mathFiles.length,
   chapterCount:mathChapters.length,
   totalSections:mathChapters.reduce((n,c)=>n+(c.sections||[]).length,0),
