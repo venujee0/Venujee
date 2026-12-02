@@ -530,7 +530,7 @@ try {
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
     if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")))throw new Error("Textbook lim subscript formatting was not applied");
-    return {atomTopics:atom.sections.length,atom2d3dPairs:atom.sections.length,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
+    return {atomTopics:atom.sections.length,atom2D,atom3D,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
   });
   console.log("PASS: deep Chemistry/Math coverage and notation audit "+JSON.stringify(deepSubjectAudit));
 
@@ -553,11 +553,11 @@ try {
         for(const section of (ch.sections||[])){
           if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
           if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
-          if(/\b(?:undefined|TODO|TBD)\b/i.test(String(section.body.en)+" "+String(section.body.hi)))throw new Error("Pass "+pass+": placeholder found in "+ch.id+" / "+section.h.en);
+          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:undefined|TODO|TBD)\b/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
             if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
-            if(!String(draw("en")).includes("<svg")||!String(draw("hi")).includes("<svg"))throw new Error("Pass "+pass+": broken bilingual 2D diagram "+section.dg);
+            const enVisual=String(draw("en")),hiVisual=String(draw("hi"));if(section.visualPlan&&section.visualPlan.kind==="periodic-table"){if(!enVisual.includes('role="grid"')||!hiVisual.includes('role="grid"')||(enVisual.match(/data-pt-element=/g)||[]).length!==118)throw new Error("Pass "+pass+": incomplete interactive periodic table "+section.dg);}else if(!enVisual.includes("<svg")||!hiVisual.includes("<svg"))throw new Error("Pass "+pass+": broken bilingual 2D diagram "+section.dg);
             visual2d++;
           }
           if(section.d3){
@@ -574,7 +574,7 @@ try {
     }
     const mole=all.find(c=>c.id==="chemistry-mole-concept");
     if(!mole||mole.examples.length<2)throw new Error("Chemistry Mole Concept worked examples are incomplete");
-    const moleVisualTopics=mole.sections.filter(x=>x.dg&&x.d3);if(moleVisualTopics.length!==84||new Set(moleVisualTopics.map(x=>x.dg)).size!==84||new Set(moleVisualTopics.map(x=>x.d3)).size!==84)throw new Error("Chemistry Mole Concept must have 84 unique topic-matched 2D/3D diagrams");
+    const mole2D=mole.sections.filter(x=>x.visualPlan&&x.visualPlan.d2).length,mole3D=mole.sections.filter(x=>x.visualPlan&&x.visualPlan.d3).length;if(mole2D!==5||mole3D!==2||mole.sections.some(x=>!!x.dg!==!!(x.visualPlan&&x.visualPlan.d2))||mole.sections.some(x=>!!x.d3!==!!(x.visualPlan&&x.visualPlan.d3)))throw new Error("Chemistry Mole Concept selective visual policy mismatch: "+mole2D+" 2D / "+mole3D+" 3D");
     for(const ex of mole.examples){
       const q=ex.x&&ex.x.q||ex.q,a=ex.x&&ex.x.a||ex.a;if(!q||!a||String(q.en).length<10||String(q.hi).length<10||String(a.en).length<25||String(a.hi).length<25)throw new Error("Chemistry example has a short or missing bilingual solution");
     }
