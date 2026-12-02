@@ -562,4 +562,44 @@
       "hi": "A का प्रत्येक अवयव केवल X में, केवल Y में या दोनों में होना चाहिए। प्रत्येक अवयव के लिए 3 स्वतंत्र विकल्प हैं, इसलिए क्रमित युग्मों की संख्या 3ⁿ है।"
     }
   }
+,
+  "Q077": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The class consists of all (x,y) satisfying x²+y²=3²+4²=25, which is a circle centered at the origin with radius 5.",
+      "hi": "इस वर्ग में वे सभी (x,y) हैं जिनके लिए x²+y²=3²+4²=25 है। यह मूलबिंदु केंद्र और 5 त्रिज्या वाला वृत्त है।"
+    }
+  }
+,
+  "Q078": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If an element belonged to both A\\C and B\\C, it would belong to A∩B but not C, contradicting A∩B⊆C. Hence the intersection is empty.",
+      "hi": "यदि कोई अवयव A\\C और B\\C दोनों में होता, तो वह A∩B में होता लेकिन C में नहीं—यह A∩B⊆C के विरुद्ध है। इसलिए प्रतिच्छेद रिक्त है।"
+    }
+  }
+,
+  "Q079": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "A subset of {1,...,6} with no consecutive elements has at most 3 elements. The 3-element choices are {1,3,5}, {1,3,6}, {1,4,6}, {2,4,6}: exactly 4.",
+      "hi": "{1,...,6} के ऐसे उपसमुच्चय में अधिकतम 3 अवयव हो सकते हैं। 3-अवयव वाले चयन हैं {1,3,5}, {1,3,6}, {1,4,6}, {2,4,6}; कुल 4।"
+    }
+  }
+,
+  "Q080": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The intersection preserves all three properties: every (a,a) is in both (reflexive), reversing a pair keeps it in both (symmetric), and composing pairs stays in both (transitive).",
+      "hi": "प्रतिच्छेद तीनों गुण बनाए रखता है: प्रत्येक (a,a) दोनों में है (स्वतुल्य), युग्म उलटने पर वह दोनों में रहता है (सममित), और युग्मों के संयोजन से प्राप्त युग्म दोनों में रहता है (संक्रामक)।"
+    }
+  }
+,
+  "Q081": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The union is reflexive and symmetric, but may fail transitivity. For example, on {1,2,3}, take partitions {{1,2},{3}} and {{1},{2,3}}; their relation union contains 1R2 and 2R3 but not 1R3.",
+      "hi": "संघ स्वतुल्य और सममित होता है, लेकिन संक्रामकता विफल हो सकती है। उदाहरण: {1,2,3} पर विभाजन {{1,2},{3}} और {{1},{2,3}} लें। इनके संबंधों के संघ में 1R2 और 2R3 हैं, लेकिन 1R3 नहीं है।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
