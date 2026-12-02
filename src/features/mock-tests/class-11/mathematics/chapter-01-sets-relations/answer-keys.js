@@ -2165,5 +2165,1335 @@
       "en": "Squares modulo 5 are 0, 1 and 4. Their pairwise sums attain all residues 0, 1, 2, 3 and 4 modulo 5; hence there are 5 equivalence classes.",
       "hi": "modulo 5 में वर्गों के अवशेष 0, 1 और 4 हैं। इनके युग्मों के योग से 0, 1, 2, 3 और 4 सभी अवशेष मिलते हैं; अतः 5 तुल्यता कक्षाएँ हैं।"
     }
+  },
+  "Q311": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=8+6−12=2.",
+      "hi": "समावेशन-वर्जन से |A∩B|=8+6−12=2।"
+    }
+  },
+  "Q312": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=9+7−13=3.",
+      "hi": "समावेशन-वर्जन से |A∩B|=9+7−13=3।"
+    }
+  },
+  "Q313": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=10+8−14=4.",
+      "hi": "समावेशन-वर्जन से |A∩B|=10+8−14=4।"
+    }
+  },
+  "Q314": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=11+9−15=5.",
+      "hi": "समावेशन-वर्जन से |A∩B|=11+9−15=5।"
+    }
+  },
+  "Q315": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=12+10−16=6.",
+      "hi": "समावेशन-वर्जन से |A∩B|=12+10−16=6।"
+    }
+  },
+  "Q316": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=13+11−22=2.",
+      "hi": "समावेशन-वर्जन से |A∩B|=13+11−22=2।"
+    }
+  },
+  "Q317": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=14+12−23=3.",
+      "hi": "समावेशन-वर्जन से |A∩B|=14+12−23=3।"
+    }
+  },
+  "Q318": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=15+6−17=4.",
+      "hi": "समावेशन-वर्जन से |A∩B|=15+6−17=4।"
+    }
+  },
+  "Q319": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=16+7−18=5.",
+      "hi": "समावेशन-वर्जन से |A∩B|=16+7−18=5।"
+    }
+  },
+  "Q320": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=17+8−19=6.",
+      "hi": "समावेशन-वर्जन से |A∩B|=17+8−19=6।"
+    }
+  },
+  "Q321": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=18+9−25=2.",
+      "hi": "समावेशन-वर्जन से |A∩B|=18+9−25=2।"
+    }
+  },
+  "Q322": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=19+10−26=3.",
+      "hi": "समावेशन-वर्जन से |A∩B|=19+10−26=3।"
+    }
+  },
+  "Q323": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=20+11−27=4.",
+      "hi": "समावेशन-वर्जन से |A∩B|=20+11−27=4।"
+    }
+  },
+  "Q324": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=21+12−28=5.",
+      "hi": "समावेशन-वर्जन से |A∩B|=21+12−28=5।"
+    }
+  },
+  "Q325": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=22+6−22=6.",
+      "hi": "समावेशन-वर्जन से |A∩B|=22+6−22=6।"
+    }
+  },
+  "Q326": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=23+7−28=2.",
+      "hi": "समावेशन-वर्जन से |A∩B|=23+7−28=2।"
+    }
+  },
+  "Q327": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=24+8−29=3.",
+      "hi": "समावेशन-वर्जन से |A∩B|=24+8−29=3।"
+    }
+  },
+  "Q328": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=25+9−30=4.",
+      "hi": "समावेशन-वर्जन से |A∩B|=25+9−30=4।"
+    }
+  },
+  "Q329": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion-exclusion, |A∩B|=26+10−31=5.",
+      "hi": "समावेशन-वर्जन से |A∩B|=26+10−31=5।"
+    }
+  },
+  "Q330": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^4=16.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^4=16।"
+    }
+  },
+  "Q331": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^5=32.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^5=32।"
+    }
+  },
+  "Q332": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^6=64.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^6=64।"
+    }
+  },
+  "Q333": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^7=128.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^7=128।"
+    }
+  },
+  "Q334": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^8=256.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^8=256।"
+    }
+  },
+  "Q335": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^9=512.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^9=512।"
+    }
+  },
+  "Q336": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^10=1024.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^10=1024।"
+    }
+  },
+  "Q337": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^11=2048.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^11=2048।"
+    }
+  },
+  "Q338": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^12=4096.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^12=4096।"
+    }
+  },
+  "Q339": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^13=8192.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^13=8192।"
+    }
+  },
+  "Q340": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^14=16384.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^14=16384।"
+    }
+  },
+  "Q341": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^15=32768.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^15=32768।"
+    }
+  },
+  "Q342": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^16=65536.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^16=65536।"
+    }
+  },
+  "Q343": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^17=131072.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^17=131072।"
+    }
+  },
+  "Q344": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^18=262144.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^18=262144।"
+    }
+  },
+  "Q345": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^19=524288.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^19=524288।"
+    }
+  },
+  "Q346": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^20=1048576.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^20=1048576।"
+    }
+  },
+  "Q347": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^21=2097152.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^21=2097152।"
+    }
+  },
+  "Q348": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A set with n elements has 2ⁿ subsets; 2^22=4194304.",
+      "hi": "n अवयवों के 2ⁿ उपसमुच्चय होते हैं; 2^22=4194304।"
+    }
+  },
+  "Q349": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 2 diagonal pairs are compulsory; the other 2 ordered pairs are optional, giving 2^2=4.",
+      "hi": " 2 विकर्ण युग्म अनिवार्य हैं; शेष 2 युग्म वैकल्पिक हैं, इसलिए 2^2=4।"
+    }
+  },
+  "Q350": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 3 diagonal pairs are compulsory; the other 6 ordered pairs are optional, giving 2^6=64.",
+      "hi": " 3 विकर्ण युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं, इसलिए 2^6=64।"
+    }
+  },
+  "Q351": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 4 diagonal pairs are compulsory; the other 12 ordered pairs are optional, giving 2^12=4096.",
+      "hi": " 4 विकर्ण युग्म अनिवार्य हैं; शेष 12 युग्म वैकल्पिक हैं, इसलिए 2^12=4096।"
+    }
+  },
+  "Q352": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 5 diagonal pairs are compulsory; the other 20 ordered pairs are optional, giving 2^20=1048576.",
+      "hi": " 5 विकर्ण युग्म अनिवार्य हैं; शेष 20 युग्म वैकल्पिक हैं, इसलिए 2^20=1048576।"
+    }
+  },
+  "Q353": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 6 diagonal pairs are compulsory; the other 30 ordered pairs are optional, giving 2^30=1073741824.",
+      "hi": " 6 विकर्ण युग्म अनिवार्य हैं; शेष 30 युग्म वैकल्पिक हैं, इसलिए 2^30=1073741824।"
+    }
+  },
+  "Q354": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 7 diagonal pairs are compulsory; the other 42 ordered pairs are optional, giving 2^42=4398046511104.",
+      "hi": " 7 विकर्ण युग्म अनिवार्य हैं; शेष 42 युग्म वैकल्पिक हैं, इसलिए 2^42=4398046511104।"
+    }
+  },
+  "Q355": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 8 diagonal pairs are compulsory; the other 56 ordered pairs are optional, giving 2^56=72057594037927940.",
+      "hi": " 8 विकर्ण युग्म अनिवार्य हैं; शेष 56 युग्म वैकल्पिक हैं, इसलिए 2^56=72057594037927940।"
+    }
+  },
+  "Q356": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 2 diagonal pairs are compulsory; the other 2 ordered pairs are optional, giving 2^2=4.",
+      "hi": " 2 विकर्ण युग्म अनिवार्य हैं; शेष 2 युग्म वैकल्पिक हैं, इसलिए 2^2=4।"
+    }
+  },
+  "Q357": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 3 diagonal pairs are compulsory; the other 6 ordered pairs are optional, giving 2^6=64.",
+      "hi": " 3 विकर्ण युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं, इसलिए 2^6=64।"
+    }
+  },
+  "Q358": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 4 diagonal pairs are compulsory; the other 12 ordered pairs are optional, giving 2^12=4096.",
+      "hi": " 4 विकर्ण युग्म अनिवार्य हैं; शेष 12 युग्म वैकल्पिक हैं, इसलिए 2^12=4096।"
+    }
+  },
+  "Q359": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 5 diagonal pairs are compulsory; the other 20 ordered pairs are optional, giving 2^20=1048576.",
+      "hi": " 5 विकर्ण युग्म अनिवार्य हैं; शेष 20 युग्म वैकल्पिक हैं, इसलिए 2^20=1048576।"
+    }
+  },
+  "Q360": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 6 diagonal pairs are compulsory; the other 30 ordered pairs are optional, giving 2^30=1073741824.",
+      "hi": " 6 विकर्ण युग्म अनिवार्य हैं; शेष 30 युग्म वैकल्पिक हैं, इसलिए 2^30=1073741824।"
+    }
+  },
+  "Q361": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 7 diagonal pairs are compulsory; the other 42 ordered pairs are optional, giving 2^42=4398046511104.",
+      "hi": " 7 विकर्ण युग्म अनिवार्य हैं; शेष 42 युग्म वैकल्पिक हैं, इसलिए 2^42=4398046511104।"
+    }
+  },
+  "Q362": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 8 diagonal pairs are compulsory; the other 56 ordered pairs are optional, giving 2^56=72057594037927940.",
+      "hi": " 8 विकर्ण युग्म अनिवार्य हैं; शेष 56 युग्म वैकल्पिक हैं, इसलिए 2^56=72057594037927940।"
+    }
+  },
+  "Q363": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 2 diagonal pairs are compulsory; the other 2 ordered pairs are optional, giving 2^2=4.",
+      "hi": " 2 विकर्ण युग्म अनिवार्य हैं; शेष 2 युग्म वैकल्पिक हैं, इसलिए 2^2=4।"
+    }
+  },
+  "Q364": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 3 diagonal pairs are compulsory; the other 6 ordered pairs are optional, giving 2^6=64.",
+      "hi": " 3 विकर्ण युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं, इसलिए 2^6=64।"
+    }
+  },
+  "Q365": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 4 diagonal pairs are compulsory; the other 12 ordered pairs are optional, giving 2^12=4096.",
+      "hi": " 4 विकर्ण युग्म अनिवार्य हैं; शेष 12 युग्म वैकल्पिक हैं, इसलिए 2^12=4096।"
+    }
+  },
+  "Q366": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 5 diagonal pairs are compulsory; the other 20 ordered pairs are optional, giving 2^20=1048576.",
+      "hi": " 5 विकर्ण युग्म अनिवार्य हैं; शेष 20 युग्म वैकल्पिक हैं, इसलिए 2^20=1048576।"
+    }
+  },
+  "Q367": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The 6 diagonal pairs are compulsory; the other 30 ordered pairs are optional, giving 2^30=1073741824.",
+      "hi": " 6 विकर्ण युग्म अनिवार्य हैं; शेष 30 युग्म वैकल्पिक हैं, इसलिए 2^30=1073741824।"
+    }
+  },
+  "Q368": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 2 diagonal pairs and C(2,2) off-diagonal pair-blocks independently: 2^3=8.",
+      "hi": " 2 विकर्ण युग्म और C(2,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^3=8।"
+    }
+  },
+  "Q369": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 3 diagonal pairs and C(3,2) off-diagonal pair-blocks independently: 2^6=64.",
+      "hi": " 3 विकर्ण युग्म और C(3,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^6=64।"
+    }
+  },
+  "Q370": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 4 diagonal pairs and C(4,2) off-diagonal pair-blocks independently: 2^10=1024.",
+      "hi": " 4 विकर्ण युग्म और C(4,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^10=1024।"
+    }
+  },
+  "Q371": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 5 diagonal pairs and C(5,2) off-diagonal pair-blocks independently: 2^15=32768.",
+      "hi": " 5 विकर्ण युग्म और C(5,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^15=32768।"
+    }
+  },
+  "Q372": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 6 diagonal pairs and C(6,2) off-diagonal pair-blocks independently: 2^21=2097152.",
+      "hi": " 6 विकर्ण युग्म और C(6,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^21=2097152।"
+    }
+  },
+  "Q373": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 7 diagonal pairs and C(7,2) off-diagonal pair-blocks independently: 2^28=268435456.",
+      "hi": " 7 विकर्ण युग्म और C(7,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^28=268435456।"
+    }
+  },
+  "Q374": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 8 diagonal pairs and C(8,2) off-diagonal pair-blocks independently: 2^36=68719476736.",
+      "hi": " 8 विकर्ण युग्म और C(8,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^36=68719476736।"
+    }
+  },
+  "Q375": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 2 diagonal pairs and C(2,2) off-diagonal pair-blocks independently: 2^3=8.",
+      "hi": " 2 विकर्ण युग्म और C(2,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^3=8।"
+    }
+  },
+  "Q376": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 3 diagonal pairs and C(3,2) off-diagonal pair-blocks independently: 2^6=64.",
+      "hi": " 3 विकर्ण युग्म और C(3,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^6=64।"
+    }
+  },
+  "Q377": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 4 diagonal pairs and C(4,2) off-diagonal pair-blocks independently: 2^10=1024.",
+      "hi": " 4 विकर्ण युग्म और C(4,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^10=1024।"
+    }
+  },
+  "Q378": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 5 diagonal pairs and C(5,2) off-diagonal pair-blocks independently: 2^15=32768.",
+      "hi": " 5 विकर्ण युग्म और C(5,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^15=32768।"
+    }
+  },
+  "Q379": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 6 diagonal pairs and C(6,2) off-diagonal pair-blocks independently: 2^21=2097152.",
+      "hi": " 6 विकर्ण युग्म और C(6,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^21=2097152।"
+    }
+  },
+  "Q380": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 7 diagonal pairs and C(7,2) off-diagonal pair-blocks independently: 2^28=268435456.",
+      "hi": " 7 विकर्ण युग्म और C(7,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^28=268435456।"
+    }
+  },
+  "Q381": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 8 diagonal pairs and C(8,2) off-diagonal pair-blocks independently: 2^36=68719476736.",
+      "hi": " 8 विकर्ण युग्म और C(8,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^36=68719476736।"
+    }
+  },
+  "Q382": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 2 diagonal pairs and C(2,2) off-diagonal pair-blocks independently: 2^3=8.",
+      "hi": " 2 विकर्ण युग्म और C(2,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^3=8।"
+    }
+  },
+  "Q383": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 3 diagonal pairs and C(3,2) off-diagonal pair-blocks independently: 2^6=64.",
+      "hi": " 3 विकर्ण युग्म और C(3,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^6=64।"
+    }
+  },
+  "Q384": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 4 diagonal pairs and C(4,2) off-diagonal pair-blocks independently: 2^10=1024.",
+      "hi": " 4 विकर्ण युग्म और C(4,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^10=1024।"
+    }
+  },
+  "Q385": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 5 diagonal pairs and C(5,2) off-diagonal pair-blocks independently: 2^15=32768.",
+      "hi": " 5 विकर्ण युग्म और C(5,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^15=32768।"
+    }
+  },
+  "Q386": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose each of 6 diagonal pairs and C(6,2) off-diagonal pair-blocks independently: 2^21=2097152.",
+      "hi": " 6 विकर्ण युग्म और C(6,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^21=2097152।"
+    }
+  },
+  "Q387": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 2 ordered pairs; its subsets number 2^2=4.",
+      "hi": "A×B में 2 क्रमित युग्म हैं; इसके उपसमुच्चय 2^2=4 हैं।"
+    }
+  },
+  "Q388": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
+      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+    }
+  },
+  "Q389": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 12 ordered pairs; its subsets number 2^12=4096.",
+      "hi": "A×B में 12 क्रमित युग्म हैं; इसके उपसमुच्चय 2^12=4096 हैं।"
+    }
+  },
+  "Q390": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 20 ordered pairs; its subsets number 2^20=1048576.",
+      "hi": "A×B में 20 क्रमित युग्म हैं; इसके उपसमुच्चय 2^20=1048576 हैं।"
+    }
+  },
+  "Q391": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
+      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+    }
+  },
+  "Q392": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 14 ordered pairs; its subsets number 2^14=16384.",
+      "hi": "A×B में 14 क्रमित युग्म हैं; इसके उपसमुच्चय 2^14=16384 हैं।"
+    }
+  },
+  "Q393": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
+      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+    }
+  },
+  "Q394": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 12 ordered pairs; its subsets number 2^12=4096.",
+      "hi": "A×B में 12 क्रमित युग्म हैं; इसके उपसमुच्चय 2^12=4096 हैं।"
+    }
+  },
+  "Q395": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 4 ordered pairs; its subsets number 2^4=16.",
+      "hi": "A×B में 4 क्रमित युग्म हैं; इसके उपसमुच्चय 2^4=16 हैं।"
+    }
+  },
+  "Q396": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 10 ordered pairs; its subsets number 2^10=1024.",
+      "hi": "A×B में 10 क्रमित युग्म हैं; इसके उपसमुच्चय 2^10=1024 हैं।"
+    }
+  },
+  "Q397": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 18 ordered pairs; its subsets number 2^18=262144.",
+      "hi": "A×B में 18 क्रमित युग्म हैं; इसके उपसमुच्चय 2^18=262144 हैं।"
+    }
+  },
+  "Q398": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 28 ordered pairs; its subsets number 2^28=268435456.",
+      "hi": "A×B में 28 क्रमित युग्म हैं; इसके उपसमुच्चय 2^28=268435456 हैं।"
+    }
+  },
+  "Q399": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 2 ordered pairs; its subsets number 2^2=4.",
+      "hi": "A×B में 2 क्रमित युग्म हैं; इसके उपसमुच्चय 2^2=4 हैं।"
+    }
+  },
+  "Q400": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
+      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+    }
+  },
+  "Q401": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 12 ordered pairs; its subsets number 2^12=4096.",
+      "hi": "A×B में 12 क्रमित युग्म हैं; इसके उपसमुच्चय 2^12=4096 हैं।"
+    }
+  },
+  "Q402": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 20 ordered pairs; its subsets number 2^20=1048576.",
+      "hi": "A×B में 20 क्रमित युग्म हैं; इसके उपसमुच्चय 2^20=1048576 हैं।"
+    }
+  },
+  "Q403": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
+      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+    }
+  },
+  "Q404": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 14 ordered pairs; its subsets number 2^14=16384.",
+      "hi": "A×B में 14 क्रमित युग्म हैं; इसके उपसमुच्चय 2^14=16384 हैं।"
+    }
+  },
+  "Q405": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
+      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+    }
+  },
+  "Q406": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 3×2=6.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 3×2=6।"
+    }
+  },
+  "Q407": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 5×4×3=60.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 5×4×3=60।"
+    }
+  },
+  "Q408": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 7×6×5×4=840.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 7×6×5×4=840।"
+    }
+  },
+  "Q409": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 6×5×4×3×2=720.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 6×5×4×3×2=720।"
+    }
+  },
+  "Q410": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 8×7×6×5×4×3=20160.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 8×7×6×5×4×3=20160।"
+    }
+  },
+  "Q411": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 5×4=20.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 5×4=20।"
+    }
+  },
+  "Q412": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 4×3×2=24.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 4×3×2=24।"
+    }
+  },
+  "Q413": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 6×5×4×3=360.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 6×5×4×3=360।"
+    }
+  },
+  "Q414": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 8×7×6×5×4=6720.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 8×7×6×5×4=6720।"
+    }
+  },
+  "Q415": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 7×6×5×4×3×2=5040.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 7×6×5×4×3×2=5040।"
+    }
+  },
+  "Q416": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 4×3=12.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 4×3=12।"
+    }
+  },
+  "Q417": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 6×5×4=120.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 6×5×4=120।"
+    }
+  },
+  "Q418": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 5×4×3×2=120.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 5×4×3×2=120।"
+    }
+  },
+  "Q419": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 7×6×5×4×3=2520.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 7×6×5×4×3=2520।"
+    }
+  },
+  "Q420": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 9×8×7×6×5×4=60480.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 9×8×7×6×5×4=60480।"
+    }
+  },
+  "Q421": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 3×2=6.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 3×2=6।"
+    }
+  },
+  "Q422": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 5×4×3=60.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 5×4×3=60।"
+    }
+  },
+  "Q423": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 7×6×5×4=840.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 7×6×5×4=840।"
+    }
+  },
+  "Q424": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose distinct images successively: 6×5×4×3×2=720.",
+      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 6×5×4×3×2=720।"
+    }
+  },
+  "Q425": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 2 residue classes modulo 2.",
+      "hi": "modulo 2 के ठीक 2 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q426": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 3 residue classes modulo 3.",
+      "hi": "modulo 3 के ठीक 3 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q427": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 4 residue classes modulo 4.",
+      "hi": "modulo 4 के ठीक 4 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q428": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 5 residue classes modulo 5.",
+      "hi": "modulo 5 के ठीक 5 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q429": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 6 residue classes modulo 6.",
+      "hi": "modulo 6 के ठीक 6 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q430": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 7 residue classes modulo 7.",
+      "hi": "modulo 7 के ठीक 7 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q431": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 8 residue classes modulo 8.",
+      "hi": "modulo 8 के ठीक 8 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q432": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 9 residue classes modulo 9.",
+      "hi": "modulo 9 के ठीक 9 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q433": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 10 residue classes modulo 10.",
+      "hi": "modulo 10 के ठीक 10 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q434": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 11 residue classes modulo 11.",
+      "hi": "modulo 11 के ठीक 11 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q435": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 12 residue classes modulo 12.",
+      "hi": "modulo 12 के ठीक 12 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q436": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 13 residue classes modulo 13.",
+      "hi": "modulo 13 के ठीक 13 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q437": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 14 residue classes modulo 14.",
+      "hi": "modulo 14 के ठीक 14 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q438": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 15 residue classes modulo 15.",
+      "hi": "modulo 15 के ठीक 15 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q439": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 16 residue classes modulo 16.",
+      "hi": "modulo 16 के ठीक 16 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q440": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 17 residue classes modulo 17.",
+      "hi": "modulo 17 के ठीक 17 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q441": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 18 residue classes modulo 18.",
+      "hi": "modulo 18 के ठीक 18 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q442": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 19 residue classes modulo 19.",
+      "hi": "modulo 19 के ठीक 19 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q443": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are exactly 20 residue classes modulo 20.",
+      "hi": "modulo 20 के ठीक 20 अवशेष वर्ग हैं।"
+    }
+  },
+  "Q444": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(3)=8.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(3)=8।"
+    }
+  },
+  "Q445": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(4)=13.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(4)=13।"
+    }
+  },
+  "Q446": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(5)=21.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(5)=21।"
+    }
+  },
+  "Q447": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(6)=34.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(6)=34।"
+    }
+  },
+  "Q448": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(7)=55.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(7)=55।"
+    }
+  },
+  "Q449": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(8)=89.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(8)=89।"
+    }
+  },
+  "Q450": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(9)=144.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(9)=144।"
+    }
+  },
+  "Q451": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(10)=233.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(10)=233।"
+    }
+  },
+  "Q452": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(11)=377.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(11)=377।"
+    }
+  },
+  "Q453": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(12)=610.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(12)=610।"
+    }
+  },
+  "Q454": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(13)=987.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(13)=987।"
+    }
+  },
+  "Q455": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(14)=1597.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(14)=1597।"
+    }
+  },
+  "Q456": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(15)=2584.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(15)=2584।"
+    }
+  },
+  "Q457": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(16)=4181.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(16)=4181।"
+    }
+  },
+  "Q458": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(17)=6765.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(17)=6765।"
+    }
+  },
+  "Q459": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(18)=10946.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(18)=10946।"
+    }
+  },
+  "Q460": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(19)=17711.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(19)=17711।"
+    }
+  },
+  "Q461": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(20)=28657.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(20)=28657।"
+    }
+  },
+  "Q462": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(21)=46368.",
+      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(21)=46368।"
+    }
+  },
+  "Q463": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(7,2) ways and assign each element to A or B: C(7,2)·2^2=84.",
+      "hi": "संघ C(7,2) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(7,2)·2^2=84।"
+    }
+  },
+  "Q464": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(8,3) ways and assign each element to A or B: C(8,3)·2^3=448.",
+      "hi": "संघ C(8,3) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(8,3)·2^3=448।"
+    }
+  },
+  "Q465": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(9,4) ways and assign each element to A or B: C(9,4)·2^4=2016.",
+      "hi": "संघ C(9,4) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(9,4)·2^4=2016।"
+    }
+  },
+  "Q466": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(10,5) ways and assign each element to A or B: C(10,5)·2^5=8064.",
+      "hi": "संघ C(10,5) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(10,5)·2^5=8064।"
+    }
+  },
+  "Q467": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(11,6) ways and assign each element to A or B: C(11,6)·2^6=29568.",
+      "hi": "संघ C(11,6) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(11,6)·2^6=29568।"
+    }
+  },
+  "Q468": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(12,2) ways and assign each element to A or B: C(12,2)·2^2=264.",
+      "hi": "संघ C(12,2) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(12,2)·2^2=264।"
+    }
+  },
+  "Q469": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(13,3) ways and assign each element to A or B: C(13,3)·2^3=2288.",
+      "hi": "संघ C(13,3) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(13,3)·2^3=2288।"
+    }
+  },
+  "Q470": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(14,4) ways and assign each element to A or B: C(14,4)·2^4=16016.",
+      "hi": "संघ C(14,4) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(14,4)·2^4=16016।"
+    }
+  },
+  "Q471": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(7,5) ways and assign each element to A or B: C(7,5)·2^5=672.",
+      "hi": "संघ C(7,5) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(7,5)·2^5=672।"
+    }
+  },
+  "Q472": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(8,6) ways and assign each element to A or B: C(8,6)·2^6=1792.",
+      "hi": "संघ C(8,6) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(8,6)·2^6=1792।"
+    }
+  },
+  "Q473": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(9,2) ways and assign each element to A or B: C(9,2)·2^2=144.",
+      "hi": "संघ C(9,2) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(9,2)·2^2=144।"
+    }
+  },
+  "Q474": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(10,3) ways and assign each element to A or B: C(10,3)·2^3=960.",
+      "hi": "संघ C(10,3) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(10,3)·2^3=960।"
+    }
+  },
+  "Q475": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(11,4) ways and assign each element to A or B: C(11,4)·2^4=5280.",
+      "hi": "संघ C(11,4) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(11,4)·2^4=5280।"
+    }
+  },
+  "Q476": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(12,5) ways and assign each element to A or B: C(12,5)·2^5=25344.",
+      "hi": "संघ C(12,5) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(12,5)·2^5=25344।"
+    }
+  },
+  "Q477": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(13,6) ways and assign each element to A or B: C(13,6)·2^6=109824.",
+      "hi": "संघ C(13,6) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(13,6)·2^6=109824।"
+    }
+  },
+  "Q478": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(14,2) ways and assign each element to A or B: C(14,2)·2^2=364.",
+      "hi": "संघ C(14,2) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(14,2)·2^2=364।"
+    }
+  },
+  "Q479": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(7,3) ways and assign each element to A or B: C(7,3)·2^3=280.",
+      "hi": "संघ C(7,3) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(7,3)·2^3=280।"
+    }
+  },
+  "Q480": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(8,4) ways and assign each element to A or B: C(8,4)·2^4=1120.",
+      "hi": "संघ C(8,4) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(8,4)·2^4=1120।"
+    }
+  },
+  "Q481": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Choose the union in C(9,5) ways and assign each element to A or B: C(9,5)·2^5=4032.",
+      "hi": "संघ C(9,5) तरीकों से चुनें और प्रत्येक अवयव A या B में रखें: C(9,5)·2^5=4032।"
+    }
+  },
+  "Q482": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^3−2 by 2 to get 3.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^3−2)/2=3।"
+    }
+  },
+  "Q483": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^4−2 by 2 to get 7.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^4−2)/2=7।"
+    }
+  },
+  "Q484": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^5−2 by 2 to get 15.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^5−2)/2=15।"
+    }
+  },
+  "Q485": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^6−2 by 2 to get 31.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^6−2)/2=31।"
+    }
+  },
+  "Q486": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^7−2 by 2 to get 63.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^7−2)/2=63।"
+    }
+  },
+  "Q487": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^8−2 by 2 to get 127.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^8−2)/2=127।"
+    }
+  },
+  "Q488": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^9−2 by 2 to get 255.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^9−2)/2=255।"
+    }
+  },
+  "Q489": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^10−2 by 2 to get 511.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^10−2)/2=511।"
+    }
+  },
+  "Q490": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^11−2 by 2 to get 1023.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^11−2)/2=1023।"
+    }
+  },
+  "Q491": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^12−2 by 2 to get 2047.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^12−2)/2=2047।"
+    }
+  },
+  "Q492": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^13−2 by 2 to get 4095.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^13−2)/2=4095।"
+    }
+  },
+  "Q493": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^14−2 by 2 to get 8191.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^14−2)/2=8191।"
+    }
+  },
+  "Q494": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^15−2 by 2 to get 16383.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^15−2)/2=16383।"
+    }
+  },
+  "Q495": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^16−2 by 2 to get 32767.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^16−2)/2=32767।"
+    }
+  },
+  "Q496": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^17−2 by 2 to get 65535.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^17−2)/2=65535।"
+    }
+  },
+  "Q497": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^18−2 by 2 to get 131071.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^18−2)/2=131071।"
+    }
+  },
+  "Q498": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^19−2 by 2 to get 262143.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^19−2)/2=262143।"
+    }
+  },
+  "Q499": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^20−2 by 2 to get 524287.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^20−2)/2=524287।"
+    }
+  },
+  "Q500": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "A two-block partition is a nonempty proper subset paired with its complement; divide 2^21−2 by 2 to get 1048575.",
+      "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^21−2)/2=1048575।"
+    }
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
