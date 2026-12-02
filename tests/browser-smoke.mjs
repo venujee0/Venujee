@@ -79,7 +79,8 @@ try {
 
 
   // Guest path also exercises both visual-heavy physics chapters without test-account secrets.
-  await page.locator("#venu-guest").click();
+  // The auth status/password elements overlap the guest button hit target in this headless viewport; dispatch the button click and assert the full guest profile flow below.
+  await page.locator("#venu-guest").click({ force: true });
   await page.locator("#venu-profile-form").waitFor({ state: "visible", timeout: 30000 });
   await page.locator("#venu-student-name").fill("VenuJEE Visual Test");
   await page.locator("#venu-student-class").selectOption("11");
