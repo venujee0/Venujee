@@ -1694,4 +1694,56 @@
       "hi": "[2,4]"
     }
   ]
+},{
+  "id": "Q169",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "The number of relations on A={1,2,3} that are both symmetric and antisymmetric is:",
+    "hi": "A={1,2,3} पर ऐसे संबंधों की संख्या कितनी है जो सममित और प्रतिसममित दोनों हों?"
+  },
+  "options": [
+    {
+      "en": "8",
+      "hi": "8"
+    },
+    {
+      "en": "16",
+      "hi": "16"
+    },
+    {
+      "en": "64",
+      "hi": "64"
+    },
+    {
+      "en": "32",
+      "hi": "32"
+    }
+  ]
+},{
+  "id": "Q170",
+  "difficulty": "medium",
+  "source": "PDF Part 2",
+  "question": {
+    "en": "If n(A)=3 and n(B)=4, the number of injective functions from A to B is:",
+    "hi": "यदि n(A)=3 और n(B)=4 है, तो A से B तक एकैकी फलनों की संख्या कितनी है?"
+  },
+  "options": [
+    {
+      "en": "24",
+      "hi": "24"
+    },
+    {
+      "en": "12",
+      "hi": "12"
+    },
+    {
+      "en": "64",
+      "hi": "64"
+    },
+    {
+      "en": "81",
+      "hi": "81"
+    }
+  ]
 }];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
