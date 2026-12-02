@@ -210,4 +210,84 @@
       "hi": "A का प्रत्येक अवयव B और इसलिए C में भी है। अतः A ⊆ C।"
     }
   }
+,
+  "Q031": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Put n = 1, 2, 3 and 4 in n/(n+1). This gives 1/2, 2/3, 3/4 and 4/5 exactly.",
+      "hi": "n = 1, 2, 3 और 4 रखने पर n/(n+1) से क्रमशः 1/2, 2/3, 3/4 और 4/5 मिलते हैं।"
+    }
+  }
+,
+  "Q032": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "The union is the disjoint sum of A\\B, B\\A and A∩B. Thus n(B\\A) = 45 − 18 − 7 = 20, and n(B) = 20 + 7 = 27.",
+      "hi": "संघ, A\\B, B\\A और A∩B के असंयुक्त योग के बराबर है। अतः n(B\\A) = 45 − 18 − 7 = 20 और n(B) = 20 + 7 = 27।"
+    }
+  }
+,
+  "Q033": {
+    "correctOption": 2,
+    "explanation": {
+      "en": "A relation that satisfies all three properties—reflexivity, symmetry and transitivity—is, by definition, an equivalence relation.",
+      "hi": "जो संबंध तीनों गुण—स्वतुल्यता, सममितता और संक्रामकता—पूरा करता है, परिभाषा से तुल्यता संबंध कहलाता है।"
+    }
+  }
+,
+  "Q034": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The identity relation contains exactly the diagonal pairs (a,a) for every a in A. For A = {1,2}, these are (1,1) and (2,2).",
+      "hi": "तादात्म्य संबंध में A के प्रत्येक a के लिए केवल विकर्ण युग्म (a,a) होते हैं। A = {1,2} के लिए ये (1,1) और (2,2) हैं।"
+    }
+  }
+,
+  "Q035": {
+    "correctOption": 2,
+    "explanation": {
+      "en": "P(∅) = {∅}, a one-element set. Its power set has 2¹ = 2 elements: ∅ and {∅}.",
+      "hi": "P(∅) = {∅}, जिसमें एक अवयव है। इसके घात समुच्चय में 2¹ = 2 अवयव हैं: ∅ और {∅}।"
+    }
+  }
+,
+  "Q036": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "By inclusion–exclusion, n(T∪C) = 150 + 225 − 100 = 275. Therefore neither = 600 − 275 = 325.",
+      "hi": "समावेशन–बहिष्करण से n(T∪C) = 150 + 225 − 100 = 275। इसलिए न चाय न कॉफी लेने वाले = 600 − 275 = 325।"
+    }
+  }
+,
+  "Q037": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Congruence modulo 5 is reflexive, symmetric and transitive: every integer differs from itself by 0, reversing a divisible difference preserves divisibility, and sums of multiples of 5 are multiples of 5.",
+      "hi": "मापांक 5 के अनुसार सर्वांगसमता स्वतुल्य, सममित और संक्रामक है: प्रत्येक पूर्णांक का स्वयं से अंतर 0 है, अंतर का चिह्न बदलने पर विभाज्यता बनी रहती है और 5 के गुणजों का योग भी 5 का गुणज है।"
+    }
+  }
+,
+  "Q038": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "Since y = x + 1 and both coordinates belong to A, x can be 1 through 5. The corresponding y-values are 2, 3, 4, 5 and 6.",
+      "hi": "y = x + 1 है और दोनों निर्देशांक A में हैं, इसलिए x के मान 1 से 5 तक होंगे। संगत y-मान 2, 3, 4, 5 और 6 हैं।"
+    }
+  }
+,
+  "Q039": {
+    "correctOption": 1,
+    "explanation": {
+      "en": "The union is smallest when the smaller set A is completely contained in B. Then A∪B = B and its size is 6.",
+      "hi": "संघ न्यूनतम तब होगा जब छोटा समुच्चय A पूरी तरह B में समाहित हो। तब A∪B = B और उसकी गणनसंख्या 6 होगी।"
+    }
+  }
+,
+  "Q040": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Factor the quadratics: A = {1,2} and B = {2,3}. The symmetric difference contains elements in exactly one set, so A Δ B = {1,3}.",
+      "hi": "द्विघातों के गुणनखंड करने पर A = {1,2} और B = {2,3} मिलते हैं। सममित अंतर में वे अवयव होते हैं जो ठीक एक समुच्चय में हों; अतः A Δ B = {1,3}।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
