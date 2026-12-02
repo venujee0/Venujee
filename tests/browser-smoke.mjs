@@ -553,7 +553,7 @@ try {
         for(const section of (ch.sections||[])){
           if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
           if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
-          if(/\b(?:undefined|null)\b/i.test(String(section.body.en)+" "+String(section.body.hi)))throw new Error("Pass "+pass+": placeholder found in "+ch.id+" / "+section.h.en);
+          if(/\b(?:undefined|TODO|TBD)\b/i.test(String(section.body.en)+" "+String(section.body.hi)))throw new Error("Pass "+pass+": placeholder found in "+ch.id+" / "+section.h.en);
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
             if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
