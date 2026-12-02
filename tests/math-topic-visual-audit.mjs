@@ -143,6 +143,10 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
 const calculusChapter = mathChapters.find((c) => c.ord === 12);
 const statisticsChapter = mathChapters.find((c) => c.ord === 13);
 const calculusTopics = (calculusChapter.sections || []).filter(isTopic);
+const notationSamples = calculusTopics.flatMap(s => [s.body?.en || "", s.body?.hi || ""]).join(" ");
+if (!notationSamples.includes("math-radical")) throw new Error("Class XI radical notation was not rendered with a textbook overbar.");
+if (!notationSamples.includes("math-limit")) throw new Error("Class XI limit notation was not rendered with its subscript.");
+if (!notationSamples.includes("math-frac")) throw new Error("Class XI algebraic fractions were not rendered in stacked form.");
 const statisticsTopics = (statisticsChapter.sections || []).filter(isTopic);
 if (calculusTopics.length !== 30) throw new Error("Calculus chapter must contain all 30 numbered topics; found " + calculusTopics.length);
 if (statisticsTopics.length < 15) throw new Error("Statistics chapter must contain at least the 15 core numbered topics; found " + statisticsTopics.length);
