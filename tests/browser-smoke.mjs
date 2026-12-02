@@ -549,8 +549,8 @@ try {
   }, null, { timeout: 60000 });
   const mathsAudit = await page.evaluate(() => {
     const specs = [
-      ["maths-sets",23],
-      ["maths-relations-functions",12],
+      ["maths-sets",34],
+      ["maths-relations-functions",19],
       ["maths-trigonometric-functions",16],
       ["maths-complex-numbers",14],
       ["maths-linear-inequalities",12]
@@ -590,8 +590,10 @@ try {
         if (!enSvg.includes(label) || !hiSvg.includes("aria-label")) throw new Error(id + ": graph title/labels missing");
       }
       if (id !== "maths-sets" && topics.some(s => s.d3 && !(window.VENU_D3[s.d3].params || []).length)) throw new Error(id + ": interactive 3D model sliders missing");
-      if (id !== "maths-sets" && topics.some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a topic is missing its second solved example or learning ladder");
-      if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && topics.some(s=>s.d3)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
+      if (id !== "maths-sets" && topics.filter(s=>!s.advanced).some(s => !s.body.en.includes("Second worked example") || !s.body.hi.includes("दूसरा हल किया हुआ उदाहरण") || !s.body.en.includes("Practice ladder") || !s.body.hi.includes("अभ्यास क्रम"))) throw new Error(id + ": a core topic is missing its second solved example or learning ladder");
+      const advanced = topics.filter(s=>s.advanced);
+      if (advanced.length && (advanced.length !== 18 || advanced.some(s=>s.body.en.length < 800 || s.body.hi.length < 700 || !s.d3 || !(window.VENU_D3[s.d3].params||[]).length))) throw new Error(id + ": advanced set-systems lessons are incomplete or missing interactive 3D models");
+      if (["maths-relations-functions","maths-complex-numbers","maths-linear-inequalities"].includes(id) && topics.some(s=>s.d3 && !s.advanced)) throw new Error(id + ": abstract 2D topic should not carry decorative 3D models");
       if (id === "maths-trigonometric-functions") {
         const six = window.VENU_DG.math3_six_functions("hi");
         if ((six.match(/<svg/g) || []).length !== 6 || !six.includes("कोटिस्पर्शज्या फलन") || !six.includes("कोटिछेदज्या फलन")) throw new Error("Trigonometry must show six separate large Hindi graph panels");
