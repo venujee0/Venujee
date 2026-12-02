@@ -1349,4 +1349,100 @@
       "hi": "यदि (a,b) और (b,c), R₁∩R₂ में हैं, तो वे R₁ और R₂ दोनों में हैं। दोनों की संक्रामकता से (a,c) दोनों में होगा, इसलिए प्रतिच्छेद में भी होगा।"
     }
   }
+,
+  "Q181": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 25 odd and 25 even numbers. For an odd-sized subset with even sum, it must contain an even number of odd elements and an odd number of even elements. Each parity class of 25 elements has 2²⁴ choices of the required parity. Total=2²⁴×2²⁴=2⁴⁸.",
+      "hi": "25 विषम और 25 सम संख्याएँ हैं। विषम आकार और सम योग के लिए विषम संख्याओं में से सम संख्या तथा सम संख्याओं में से विषम संख्या चुननी होगी। 25 अवयवों वाले प्रत्येक वर्ग में अपेक्षित parity के 2²⁴ चयन हैं। कुल=2²⁴×2²⁴=2⁴⁸।"
+    }
+  }
+,
+  "Q183": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Use the derangement formula D₆=6!(1−1+1/2!−1/3!+1/4!−1/5!+1/6!)=265.",
+      "hi": "अव्यवस्था सूत्र लगाएँ: D₆=6!(1−1+1/2!−1/3!+1/4!−1/5!+1/6!)=265।"
+    }
+  }
+,
+  "Q184": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The minimum m can be 1,2,3,4,5, with maximum m+10. Both endpoints must be included; the 9 integers strictly between them may be chosen freely. Count=5×2⁹=2560.",
+      "hi": "न्यूनतम m का मान 1,2,3,4,5 हो सकता है और अधिकतम m+10 होगा। दोनों सिरों को शामिल करना है; इनके बीच की 9 संख्याओं को स्वतंत्र रूप से चुन सकते हैं। संख्या=5×2⁹=2560।"
+    }
+  }
+,
+  "Q185": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Cartesian product distributes over union: (A∪B)×C=(A×C)∪(B×C). Take C=A∩B.",
+      "hi": "कार्तीय गुणनफल संघ पर वितरण करता है: (A∪B)×C=(A×C)∪(B×C)। यहाँ C=A∩B रखें।"
+    }
+  }
+,
+  "Q187": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "If neither set contains the other, choose a∈A\\B and b∈B\\A. Then {a,b} is a subset of A∪B but is a subset of neither A nor B, contradicting the equality. Thus one set must contain the other.",
+      "hi": "यदि कोई भी समुच्चय दूसरे में समाहित नहीं है, तो a∈A\\B और b∈B\\A चुनें। तब {a,b}, A∪B का उपसमुच्चय है लेकिन न A का, न B का—यह समानता के विरुद्ध है। अतः एक समुच्चय दूसरे में समाहित होना चाहिए।"
+    }
+  }
+,
+  "Q190": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Write the progression as (a,a+d,a+2d), where d≥1 and a+2d≤20. For d=1 to 9, the number of starts is 20−2d. Sum=18+16+...+2=90.",
+      "hi": "श्रेणी को (a,a+d,a+2d) लिखें, जहाँ d≥1 और a+2d≤20। d=1 से 9 तक आरंभिक मानों की संख्या 20−2d है। योग=18+16+...+2=90।"
+    }
+  }
+,
+  "Q191": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Each of the 3 elements has 5 possible membership patterns consistent with the chain: in none, only D, C and D, B,C,D, or all four. Total=5³=125.",
+      "hi": "तीन अवयवों में से प्रत्येक के लिए इस समावेशन-श्रृंखला के अनुकूल 5 स्थितियाँ हैं: किसी में नहीं, केवल D में, C और D में, B,C,D में, या चारों में। कुल=5³=125।"
+    }
+  }
+,
+  "Q193": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The number of subsets of an n-element chain with no adjacent elements is Fₙ₊₂. For n=15, this is F₁₇=1597.",
+      "hi": "n क्रमागत अवयवों वाले समुच्चय के ऐसे उपसमुच्चयों की संख्या Fₙ₊₂ होती है। n=15 पर F₁₇=1597।"
+    }
+  }
+,
+  "Q195": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Partition elements by their membership pattern in A,B,C. The 25 elements where A and C differ are required. The remaining 10 units of pairwise-difference count can be supplied by 5 elements where A=C but B differs, so at least 30 elements are needed; this bound is attainable.",
+      "hi": "A,B,C में सदस्यता के pattern के अनुसार अवयव बाँटें। A और C में अलग होने वाले 25 अवयव आवश्यक हैं। शेष pairwise-difference count 10, ऐसे 5 अवयवों से मिल सकता है जहाँ A=C लेकिन B अलग हो। इसलिए कम-से-कम 30 अवयव चाहिए और यह सीमा प्राप्त की जा सकती है।"
+    }
+  }
+,
+  "Q196": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "The condition is equivalent to a−b=c−d. Equality of the difference is reflexive, symmetric and transitive, so R is an equivalence relation.",
+      "hi": "यह शर्त a−b=c−d के बराबर है। अंतर की समानता स्वतुल्य, सममित और संक्रामक है, इसलिए R तुल्यता संबंध है।"
+    }
+  }
+,
+  "Q197": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "There are 4 primes {2,3,5,7} and 4 non-primes. Subsets containing no prime are formed from the 4 non-primes: 2⁴=16. Required count=2⁸−2⁴=240.",
+      "hi": "अभाज्य संख्याएँ {2,3,5,7} कुल 4 हैं और गैर-अभाज्य भी 4 हैं। कोई अभाज्य न रखने वाले उपसमुच्चय 4 गैर-अभाज्यों से बनेंगे: 2⁴=16। अपेक्षित संख्या=2⁸−2⁴=240।"
+    }
+  }
+,
+  "Q199": {
+    "correctOption": 0,
+    "explanation": {
+      "en": "Factor: (x−y)(x−3y)=0. Reflexivity holds because x=y satisfies it. It is not symmetric (take x=3,y=1: relation holds, but reversed pair does not), and not transitive (3R1 and 1R1/3 hold, but 3 is not related to 1/3).",
+      "hi": "गुणनखंड करें: (x−y)(x−3y)=0। स्वतुल्यता है क्योंकि x=y रखने पर शर्त पूरी होती है। सममित नहीं (x=3,y=1 लें; उलटा युग्म शर्त पूरी नहीं करता) और संक्रामक भी नहीं (3 R 1 तथा 1 R 1/3, लेकिन 3 का 1/3 से संबंध नहीं)।"
+    }
+  }
 };if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
