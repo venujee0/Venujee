@@ -80,7 +80,7 @@ D3.trigEquationSolutions3D={
  h:.9,view:{yaw:-.55,pitch:.38,zoom:1.08},
  params:[{k:'level',en:'Target value',hi:'लक्षित मान',min:-1,max:1,step:.1,val:.5,unit:''}],
  frame:function(S,t,P,l){
-  var level=P&&P.level!==undefined?P.level:.5,curve=[],a0=Math.asin(level),roots=[(a0+2*Math.PI)%(2*Math.PI),(Math.PI-a0+2*Math.PI)%(2*Math.PI)];
+  var level=P&&P.level!==undefined?P.level:.5,curve=[],a0=Math.asin(level),r1=(a0+2*Math.PI)%(2*Math.PI),r2=(Math.PI-a0+2*Math.PI)%(2*Math.PI),roots=[r1];if(Math.abs(r1-r2)>1e-6)roots.push(r2);
   S.line([-2.5,0,0],[2.5,0,0],'ink',1.5);S.line([0,-1.35,0],[0,1.35,0],'muted',1.2);
   for(var i=0;i<=240;i++){var x=2*Math.PI*i/240;curve.push([-2.4+x/(2*Math.PI)*4.8,Math.sin(x),0]);}
   S.path(curve,'accent',2.8,false,false);
@@ -101,7 +101,7 @@ D3.trigExtrema3D={
   for(var i=0;i<=240;i++){var x=2*Math.PI*i/240,y=(a*Math.sin(x)+b*Math.cos(x))/(R||1);pts.push([-2.4+x/(2*Math.PI)*4.8,y,0]);}
   S.path(pts,'accent',2.8,false,false);
   S.line([-2.4,1,0],[2.4,1,0],'gold',1.1,true);S.line([-2.4,-1,0],[2.4,-1,0],'gold',1.1,true);
-  S.text([-2.3,1.3,0],'max = R','gold',10,'left',true);S.text([-2.3,-1.3,0],'min = −R','gold',10,'left',true);
+  S.text([-2.3,1.3,0],'max = +1 × R','gold',10,'left',true);S.text([-2.3,-1.3,0],'min = −1 × R','gold',10,'left',true);
   S.hud(.5,.94,'R = √(a² + b²) = '+R.toFixed(2),'accent',11,'center',true);
  }
 };
