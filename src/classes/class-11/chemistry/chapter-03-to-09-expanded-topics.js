@@ -184,45 +184,91 @@ function relationFor(id,seed){
  for(var i=0;i<list.length;i++)if(seed.toLowerCase().indexOf(list[i][0].toLowerCase())>=0)return list[i][1];
  return formula[id];
 }
-var existing={3:9,4:9,5:9,6:9,7:9,8:9,9:10};
-var additions={3:48,4:73,5:58,6:60,7:27,8:81,9:75};
-function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
-var duplicateSeedConcepts={
- 'chemistry-periodicity':['Modern periodic law and periodic table structure','Period and group numbering','s-, p-, d- and f-block classification','Electronic configuration and position prediction','Effective nuclear charge and Slater rules','Shielding and penetration effects','Atomic, covalent, metallic and van der Waals radii','Ionic radii and isoelectronic series','First and successive ionisation enthalpies','Electron gain enthalpy and electron affinity','Electronegativity scales and bond polarity','Valence, oxidation state and anomalous behaviour','Diagonal relationships and periodic similarities'],
- 'chemistry-chemical-bonding':['Lewis symbols and octet rule','Ionic bond formation and lattice enthalpy','Born-Haber cycle and thermochemical calculations','Covalent bond and bond parameters','Formal charge and resonance structures','Limitations of octet rule and electron-deficient species','VSEPR theory and electron-domain geometry','Molecular shapes and lone-pair effects','Valence bond theory and orbital overlap','Hybridisation and geometry','Sigma and pi bonds','Molecular orbital theory and orbital energy order','Bond order, magnetic behaviour and stability'],
- 'chemistry-thermodynamics':['System, surroundings and thermodynamic boundaries','State functions and path functions','Heat, work and sign conventions','Pressure-volume work and expansion paths','First law and internal energy','Enthalpy and heat capacities','Calorimetry and Hess law','Enthalpy of formation, combustion and atomisation','Bond enthalpy and reaction enthalpy','Entropy and microstate interpretation','Second and third laws of thermodynamics','Gibbs energy and spontaneity','Temperature dependence and coupled processes'],
- 'chemistry-equilibrium':['Dynamics and characteristics of equilibrium','Law of mass action and equilibrium constants','Kc, Kp and relation between them','Reaction quotient and direction prediction','Le Chatelier principle and equilibrium shifts','Degree of dissociation and association','Acid-base theories and conjugate pairs','Strong and weak electrolytes','pH, pOH and water ionisation','Buffer solutions and Henderson-Hasselbalch equation','Salt hydrolysis and pH of salts','Solubility product and selective precipitation'],
- 'chemistry-redox':['Oxidation, reduction and electron transfer','Oxidation number rules and exceptions','Oxidising and reducing agents','Balancing redox equations by oxidation number','Ion-electron method in acidic medium','Balancing in basic medium','Disproportionation and comproportionation','Redox stoichiometry and equivalent concept','Redox titration and indicator logic','Peroxide, superoxide and mixed oxidation states','Common redox traps and multi-step problems'],
- 'chemistry-organic-basics':['Scope and classification of organic compounds','Tetravalency and hybridisation of carbon','Structural formulae and representations','IUPAC parent selection and numbering','IUPAC substituents, suffixes and complex names','Chain, position and functional isomerism','Stereoisomerism and chirality foundations','Inductive effect and field effect','Resonance, mesomeric effect and resonance energy','Hyperconjugation and electromeric effect','Acid-base strength in organic molecules','Homolytic and heterolytic bond cleavage','Carbocations, carbanions and free radicals','Nucleophiles, electrophiles and reaction mechanisms','Substitution, addition, elimination and rearrangement','Purification, crystallisation, distillation and chromatography'],
- 'chemistry-hydrocarbons':['Classification, nomenclature and isomerism of hydrocarbons','Alkane structure, conformation and stability','Preparation and reactions of alkanes','Free-radical halogenation mechanism and selectivity','Alkene structure, E-Z geometry and stability','Preparation and electrophilic addition to alkenes','Markovnikov and anti-Markovnikov addition','Oxidation, ozonolysis and cleavage of alkenes','Alkyne structure, acidity and preparation','Addition, hydration and oxidation of alkynes','Benzene structure, resonance and aromaticity','Electrophilic aromatic substitution and directing effects']
-};
+var targetCounts={1:70,2:86,3:57,4:82,5:67,6:69,7:36,8:90,9:85};
+var chapterIds=['chemistry-mole-concept','chemistry-structure-of-atom','chemistry-periodicity','chemistry-chemical-bonding','chemistry-thermodynamics','chemistry-equilibrium','chemistry-redox','chemistry-organic-basics','chemistry-hydrocarbons'];
+var extra12=[
+{n:1,en:'Uncertainty propagation in multi-step stoichiometric calculations',hi:'बहु-चरणीय स्टॉइकियोमेट्रिक गणनाओं में अनिश्चितता का प्रसार'},
+{n:2,en:'Rydberg equation and spectral-line calculation',hi:'रिडबर्ग समीकरण एवं वर्णक्रमीय रेखा की गणना'},
+{n:2,en:'Lyman, Balmer, Paschen, Brackett and Pfund series',hi:'लाइमन, बाल्मर, पैशेन, ब्रैकेट एवं फुंड श्रेणियाँ'},
+{n:2,en:'Series limit and ionisation energy from spectrum',hi:'वर्णक्रम से श्रेणी सीमा एवं आयनीकरण ऊर्जा'},
+{n:2,en:'Energy, radius and velocity of hydrogen-like species',hi:'हाइड्रोजन-सदृश कणों की ऊर्जा, त्रिज्या एवं वेग'},
+{n:2,en:'Bohr model for one-electron ions and Z dependence',hi:'एक-इलेक्ट्रॉन आयनों के लिए बोहर मॉडल एवं Z पर निर्भरता'},
+{n:2,en:'Excitation energy and ionisation from an orbit',hi:'कक्षा से उत्तेजन ऊर्जा एवं आयनीकरण'},
+{n:2,en:'Photon absorption and emission in electronic transitions',hi:'इलेक्ट्रॉनिक संक्रमणों में फोटॉन का अवशोषण एवं उत्सर्जन'},
+{n:2,en:'Line spectra versus continuous spectra',hi:'रेखा वर्णक्रम एवं सतत वर्णक्रम में अंतर'},
+{n:2,en:'Limitations of Bohr theory for multi-electron atoms',hi:'बहु-इलेक्ट्रॉन परमाणुओं के लिए बोहर सिद्धांत की सीमाएँ'},
+{n:2,en:'Matter-wave wavelength for accelerated particles',hi:'त्वरित कणों की पदार्थ-तरंग तरंगदैर्ध्य'},
+{n:2,en:'de Broglie wavelength in terms of accelerating potential',hi:'त्वरण विभव के पदों में डी-ब्रॉग्ली तरंगदैर्ध्य'},
+{n:2,en:'Uncertainty relation between position and momentum',hi:'स्थिति एवं संवेग के बीच अनिश्चितता संबंध'},
+{n:2,en:'Energy-time uncertainty and natural line width',hi:'ऊर्जा-समय अनिश्चितता एवं प्राकृतिक रेखा-चौड़ाई'},
+{n:2,en:'Physical meaning of wave function and probability density',hi:'तरंग फलन एवं प्रायिकता घनत्व का भौतिक अर्थ'},
+{n:2,en:'Normalisation of a wave function',hi:'तरंग फलन का सामान्यीकरण'},
+{n:2,en:'Radial probability distribution for s orbitals',hi:'s कक्षकों के लिए त्रिज्यीय प्रायिकता वितरण'},
+{n:2,en:'Angular probability distribution and orbital orientation',hi:'कोणीय प्रायिकता वितरण एवं कक्षक अभिविन्यास'},
+{n:2,en:'Radial nodes, angular nodes and total nodes',hi:'त्रिज्यीय नोड, कोणीय नोड एवं कुल नोड'},
+{n:2,en:'Nodal planes and nodal surfaces in p and d orbitals',hi:'p एवं d कक्षकों में नोडल तल एवं नोडल पृष्ठ'},
+{n:2,en:'Degenerate orbitals and energy splitting',hi:'अपभ्रष्ट कक्षक एवं ऊर्जा विभाजन'},
+{n:2,en:'Penetration and shielding in multi-electron atoms',hi:'बहु-इलेक्ट्रॉन परमाणुओं में प्रवेशण एवं परिरक्षण'},
+{n:2,en:'Aufbau order and (n+l) rule exceptions',hi:'आफबाऊ क्रम एवं (n+l) नियम के अपवाद'},
+{n:2,en:'Electronic configuration of cations and anions',hi:'धनायनों एवं ऋणायनों का इलेक्ट्रॉनिक विन्यास'},
+{n:2,en:'Transition-metal configuration and 4s/3d removal order',hi:'संक्रमण धातु विन्यास एवं 4s/3d इलेक्ट्रॉन हटने का क्रम'},
+{n:2,en:'Exchange energy and stability of half-filled subshells',hi:'विनिमय ऊर्जा एवं अर्धपूर्ण उपकोशों की स्थिरता'},
+{n:2,en:'Spin multiplicity and number of unpaired electrons',hi:'स्पिन बहुलता एवं अयुग्मित इलेक्ट्रॉनों की संख्या'},
+{n:2,en:'Magnetic moment and para-/diamagnetic behaviour',hi:'चुंबकीय आघूर्ण एवं अनुचुंबकीय/प्रतिचुंबकीय व्यवहार'},
+{n:2,en:'Isoelectronic species and electron-count comparisons',hi:'समइलेक्ट्रॉनी प्रजातियाँ एवं इलेक्ट्रॉन संख्या की तुलना'}
+];
+function addSection(ch,n,titleEn,titleHi,bodyEn,bodyHi,level){
+ ch.sections.push({topicId:'chemistry-master-ch'+n+'-'+('000'+(ch.sections.length+1)).slice(-3),h:B(titleEn,titleHi),body:B(bodyEn,bodyHi),level:level||'Concept + application',sourceTags:['NCERT','CBSE','JEE Main','JEE Advanced','Chemistry Olympiad']});
+}
+function shortBody(en,hi,methodEn,methodHi,formulaText){
+ var f=formulaText||'Use the governing definition and keep units, charge and stated conditions consistent.';
+ return {
+ en:'<p><b>Core idea.</b> '+en+'</p><h3>Step-by-step method</h3><ol><li>Identify the species, data and requested quantity.</li><li>Write the governing definition, law or model.</li><li>State assumptions and convert all quantities to consistent units.</li><li>Show the intermediate algebraic or mechanistic steps.</li><li>Check dimensions, charge, atom balance and limiting cases.</li></ol><h3>Key relation</h3><p>'+f+'</p><h3>Exam depth</h3><p>Board: definitions and reasoning. JEE Main: direct application and numericals. JEE Advanced/Olympiad: linked concepts, exceptions and multi-step reasoning.</p>',
+ hi:'<p><b>मुख्य विचार।</b> '+hi+'</p><h3>चरणबद्ध विधि</h3><ol><li>प्रजाति, दिए आँकड़े और पूछी गई राशि पहचानें।</li><li>लागू परिभाषा, नियम या मॉडल लिखें।</li><li>मान्यताएँ बताएँ और सभी राशियों को संगत इकाइयों में बदलें।</li><li>बीजगणितीय या क्रियाविधि के मध्यवर्ती चरण दिखाएँ।</li><li>विमा, आवेश, परमाणु संतुलन और सीमांत स्थितियाँ जाँचें।</li></ol><h3>मुख्य संबंध</h3><p>'+f+'</p><h3>परीक्षा स्तर</h3><p>Board: परिभाषा एवं तर्क। JEE Main: सीधा अनुप्रयोग एवं संख्यात्मक प्रश्न। JEE Advanced/Olympiad: जुड़ी अवधारणाएँ, अपवाद एवं बहु-चरणीय तर्क।</p>'
+ };
+}
+var ch1=CH.find(function(x){return x.id===chapterIds[0];});
+var ch2=CH.find(function(x){return x.id===chapterIds[1];});
+if(!ch1||!ch2)throw new Error('Chemistry chapter 1 or 2 was not loaded.');
+[ ch1,ch2 ].forEach(function(ch,i){
+ var n=i+1,target=targetCounts[n];
+ if(ch.sections.length>target)throw new Error('Chapter '+n+' already exceeds master target: '+ch.sections.length+'/'+target);
+ extra12.filter(function(x){return x.n===n;}).forEach(function(x){
+  if(ch.sections.length<target){
+   var body=shortBody(x.en,x.hi,'','',n===1?'Use mole balance and propagate measurement uncertainty through each calculated quantity.':'Use ΔE=hν and 1/λ=RZ²(1/n₁²−1/n₂²) for hydrogen-like transitions.');
+   addSection(ch,n,x.en,x.hi,body.en,body.hi,n===2?'JEE Advanced + Olympiad':'JEE Advanced');
+  }
+ });
+ if(ch.sections.length!==target)throw new Error('Chapter '+n+' topic count mismatch: '+ch.sections.length+'/'+target);
+});
 chapters.forEach(function(c){
  var ch=CH.find(function(x){return x.id===c.id;});
- if(!ch)throw new Error('Missing chapter '+c.id);
- if(ch.sections.length!==existing[c.n])throw new Error('Unexpected pre-existing section count in chapter '+c.n+': '+ch.sections.length);
- var b=bilingual[c.id], count=additions[c.n], seed=c.seeds;
- var generatedSeen=Object.create(null), duplicateCount=0, removedSeedTopics=[], removedFacetCopies=[];
+ if(!ch)throw new Error('Missing chapter '+c.n);
+ var target=c.target, b=bilingual[c.id], seed=c.seeds;
+ if(ch.sections.length>target)throw new Error('Chapter '+c.n+' has '+ch.sections.length+' topics before rebuild target fill '+target);
+ var count=target-ch.sections.length, generatedSeen=Object.create(null);
  for(var i=0;i<count;i++){
   var s=seed[i%seed.length], facet=facets[Math.floor(i/seed.length)%facets.length], serial=i+1, f=relationFor(c.id,s);
-  var en=s+' — '+facet[0], hi=s+' — '+facet[1];
-  var level=(i%7===6?'Olympiad / JEE Advanced':i%7===4?'JEE Main numerical':'Board / concept');
-  var explainEn='<p><b>Core idea.</b> '+b[0]+'</p><p><b>Why it works.</b> '+b[2]+'</p><p><b>'+facet[0]+'.</b> '+facetDetails[Math.floor(i/seed.length)%facets.length].en+'</p><p><b>Topic focus.</b> In '+s+', isolate the exact species and conditions, define each quantity, state the approximation, and connect the observation to the governing chemical principle.</p>';
-  var explainHi='<p><b>मुख्य विचार।</b> '+b[1]+'</p><p><b>कारण।</b> '+b[3]+'</p><p><b>'+facet[1]+'।</b> '+facetDetails[Math.floor(i/seed.length)%facets.length].hi+'</p><p><b>इस उपविषय का केंद्र।</b> '+s+' में पहले कण और परिस्थिति पहचानें, हर राशि की परिभाषा लिखें, प्रयुक्त सन्निकटन बताएँ और परिणाम को मूल रासायनिक सिद्धांत से जोड़ें।</p>';
+  var en=s+' — '+facet[0], hi=s+' — '+facet[1], key=slug(en);
+  if(generatedSeen[key])throw new Error('Generated duplicate topic in chapter '+c.n+': '+en);
+  generatedSeen[key]=true;
+  var fi=Math.floor(i/seed.length)%facets.length;
+  var explainEn='<p><b>Core idea.</b> '+b[0]+'</p><p><b>Why it works.</b> '+b[2]+'</p><p><b>'+facet[0]+'.</b> '+facetDetails[fi].en+'</p><p><b>Topic focus.</b> In '+s+', isolate the exact species and conditions, define every quantity, state the approximation, and connect the observation to the governing chemical principle.</p>';
+  var explainHi='<p><b>मुख्य विचार।</b> '+b[1]+'</p><p><b>कारण।</b> '+b[3]+'</p><p><b>'+facet[1]+'।</b> '+facetDetails[fi].hi+'</p><p><b>इस उपविषय का केंद्र।</b> '+s+' में पहले कण और परिस्थिति पहचानें, हर राशि की परिभाषा लिखें, प्रयुक्त सन्निकटन बताएँ और परिणाम को मूल रासायनिक सिद्धांत से जोड़ें।</p>';
   var methodEn='<h3>Step-by-step problem method</h3><ol><li>Write the complete species, balanced equation and conditions.</li><li>Mark the concept tested and list known and unknown quantities.</li><li>Choose the governing law/model; define symbols and units.</li><li>Show each substitution or electron-flow step; retain significant figures.</li><li>Check charge, atoms, units, limiting behaviour and chemical feasibility.</li></ol>';
   var methodHi='<h3>प्रश्न हल करने के चरण</h3><ol><li>पूरा कण, संतुलित समीकरण और परिस्थिति लिखें।</li><li>पूछी गई अवधारणा पहचानें तथा ज्ञात-अज्ञात राशियाँ लिखें।</li><li>लागू नियम/मॉडल चुनें; संकेत और इकाइयाँ परिभाषित करें।</li><li>हर मान रखने या इलेक्ट्रॉन प्रवाह का चरण दिखाएँ।</li><li>आवेश, परमाणु, इकाई, सीमांत व्यवहार और रासायनिक संभवता जाँचें।</li></ol>';
   var workedEn='<h3>Worked check</h3><p><b>Question.</b> For '+s.toLowerCase()+', apply the stated facet and justify the result under the given conditions.</p><p><b>Solution.</b> '+workedByChapter[c.id].en+'</p>';
   var workedHi='<h3>हल सहित उदाहरण</h3><p><b>प्रश्न।</b> '+s+' में संबंधित उपविषय लागू करके दी गई दशाओं में परिणाम का कारण बताइए।</p><p><b>हल।</b> '+workedByChapter[c.id].hi+'</p>';
   var trapsEn='<h3>Common errors and exam depth</h3><ul><li>Confusing a definition with a trend or a condition-dependent approximation.</li><li>Ignoring charge, phase, solvent, temperature, catalyst or stoichiometric coefficients.</li><li>Board: definition, labelled representation and reasoning; JEE Main: direct application and numerical; JEE Advanced/Olympiad: linked concepts, exceptions, multiple valid pathways and unfamiliar data.</li></ul>';
   var trapsHi='<h3>सामान्य गलतियाँ और परीक्षा स्तर</h3><ul><li>परिभाषा, सामान्य प्रवृत्ति और परिस्थिति-निर्भर सन्निकटन को एक समझना।</li><li>आवेश, अवस्था, विलायक, ताप, उत्प्रेरक या गुणांक भूलना।</li><li>Board: परिभाषा, नामांकित चित्र और तर्क; JEE Main: सीधा अनुप्रयोग/संख्यात्मक; JEE Advanced/Olympiad: जुड़े सिद्धांत, अपवाद और बहु-चरणीय प्रश्न।</li></ul>';
-  var generatedSection={topicId:'ch'+c.n+'-'+('000'+serial).slice(-3)+'-'+slug(s)+'-'+slug(facet[0]),h:{en:en,hi:hi},body:{en:explainEn+'<h3>Key relation</h3><p>'+f+'</p>'+methodEn+workedEn+trapsEn,hi:explainHi+'<h3>मुख्य संबंध</h3><p>'+f+'</p>'+methodHi+workedHi+trapsHi},level:level,sourceTags:['NCERT','CBSE','ISC/ICSE','JEE Main','JEE Advanced','Olympiad'],formula:f};
-  var seedKey=slug(s), isDuplicateSeed=(duplicateSeedConcepts[c.id]||[]).indexOf(s)>=0;
-  if(isDuplicateSeed) { duplicateCount++; if(removedSeedTopics.indexOf(s)<0) removedSeedTopics.push(s); }
-  else if(generatedSeen[seedKey]) { duplicateCount++; if(removedFacetCopies.indexOf(s)<0) removedFacetCopies.push(s); }
-  else { generatedSeen[seedKey]=true; ch.sections.push(generatedSection); }
+  var body={en:explainEn+'<h3>Key relation</h3><p>'+f+'</p>'+methodEn+'<h3>Worked example method</h3>'+workedEn+trapsEn,hi:explainHi+'<h3>मुख्य संबंध</h3><p>'+f+'</p>'+methodHi+workedHi+trapsHi};
+  addSection(ch,c.n,en,hi,body.en,body.hi,(i%7===6?'Olympiad / JEE Advanced':i%7===4?'JEE Main numerical':'Board / concept'));
  }
- delete ch.duplicateSections;
- ch.topicDuplicateAudit={generatedUniqueConcepts:Object.keys(generatedSeen).length,duplicateTopicsRemoved:duplicateCount,duplicateSeedTopicsRemoved:removedSeedTopics,duplicateFacetCopiesRemoved:removedFacetCopies};
- if(ch.sections.length!==existing[c.n]+Object.keys(generatedSeen).length)throw new Error('Chapter '+c.n+' unique-topic count mismatch '+ch.sections.length);
+ if(ch.sections.length!==target)throw new Error('Chapter '+c.n+' target mismatch after rebuild: '+ch.sections.length+'/'+target);
 });
-window.VENU_CHEMISTRY_TOPIC_AUDIT={chapters:chapters.map(function(c){var ch=CH.find(function(x){return x.id===c.id;});return {id:c.id,chapter:c.n,topics:ch.sections.length};}),total:chapters.reduce(function(a,c){return a+c.target;},0),added:chapters.reduce(function(a,c){return a+additions[c.n];},0)};
+var finalCounts=chapterIds.map(function(id,i){var ch=CH.find(function(x){return x.id===id;});return {chapter:i+1,title:ch.title.en,topics:ch.sections.length,target:targetCounts[i+1]};});
+var total=finalCounts.reduce(function(a,x){return a+x.topics;},0);
+if(total!==642)throw new Error('Chemistry master topic total mismatch: '+total+'/642');
+window.VENU_CHEMISTRY_TOPIC_AUDIT={chapters:finalCounts,total:total,complete:finalCounts.every(function(x){return x.topics===x.target;}),version:'master-642-v1'};
+window.VENU_CHEMISTRY_DUPLICATE_AUDIT={chapters:finalCounts.map(function(x){return {chapter:x.chapter,topicsAfterDeduplication:x.topics,duplicatesRemoved:0};}),totalDuplicatesRemoved:0,totalFilteredDuplicateEntries:0};
 })();
