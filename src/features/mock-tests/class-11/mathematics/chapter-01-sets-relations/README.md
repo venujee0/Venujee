@@ -9,7 +9,7 @@ Questions are separated by their mathematical topic: set notation, subsets, oper
 
 ## Test behaviour
 - Chapter 1 and Chapter 2 open separate tests; neither chapter displays a Coming Soon label.
-- Each attempt selects up to 20 questions at random from that chapter's pool.
+- Each attempt selects up to 20 questions at random after filtering duplicate English question stems within that attempt. The current pool has 232 distinct Sets stems and 147 distinct Relations and Functions stems.
 - During the test, no correct answer or explanation is shown.
 - Submission calculates correct, incorrect and unattempted counts.
 - Scoring: +4 per correct answer, −1 per incorrect answer, 0 for unattempted.
