@@ -148,6 +148,13 @@ if (calculusTopics.length !== 30) throw new Error("Calculus chapter must contain
 if (statisticsTopics.length < 15) throw new Error("Statistics chapter must contain at least the 15 core numbered topics; found " + statisticsTopics.length);
 const statisticsHeadings = statisticsTopics.map(s => ((s.h && s.h.en) || "").trim().toLowerCase());
 if (new Set(statisticsHeadings).size !== statisticsHeadings.length) throw new Error("Statistics chapter contains duplicate numbered topic headings.");
+for (const section of calculusTopics) {
+  if (!section.d3) throw new Error("Calculus topic missing its matching 3D model: " + section.h.en);
+  const model = D3[section.d3];
+  if (!(typeof model === "function" || (model && typeof model.frame === "function"))) {
+    throw new Error("Calculus topic points to an unregistered 3D model: " + section.h.en + " [d3=" + section.d3 + "]");
+  }
+}
 for (const [chapterName, topics] of [["Calculus",calculusTopics],["Statistics",statisticsTopics]]) {
   for (const section of topics) {
     const heading = section.h.en;
