@@ -3967,5 +3967,410 @@
         "hi": "6720"
       }
     ]
+  },
+  {
+    "id": "Q501",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "If |A|=4, |B|=5 and A∩B=∅, find |A∪B|.",
+      "hi": "यदि |A|=4, |B|=5 तथा A∩B=∅ है, तो |A∪B| ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "20",
+        "hi": "20"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ]
+  },
+  {
+    "id": "Q502",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "A set has 7 elements. How many proper subsets does it have?",
+      "hi": "एक समुच्चय में 7 अवयव हैं। उसके कितने उचित उपसमुच्चय होंगे?"
+    },
+    "options": [
+      {
+        "en": "127",
+        "hi": "127"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      }
+    ]
+  },
+  {
+    "id": "Q503",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "If A⊆B, which identity is always true?",
+      "hi": "यदि A⊆B है, तो कौन-सी सर्वसमिका हमेशा सत्य है?"
+    },
+    "options": [
+      {
+        "en": "A∩B=A",
+        "hi": "A∩B=A"
+      },
+      {
+        "en": "A∪B=A",
+        "hi": "A∪B=A"
+      },
+      {
+        "en": "A\\B=A",
+        "hi": "A\\B=A"
+      },
+      {
+        "en": "B\\A=∅",
+        "hi": "B\\A=∅"
+      }
+    ]
+  },
+  {
+    "id": "Q504",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "If n(A)=12, n(B)=9 and n(A∪B)=16, find n(A∩B).",
+      "hi": "यदि n(A)=12, n(B)=9 और n(A∪B)=16 है, तो n(A∩B) ज्ञात करें।"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      }
+    ]
+  },
+  {
+    "id": "Q505",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "How many relations are possible from a 2-element set to a 3-element set?",
+      "hi": "2 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय तक कितने संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q506",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "On a 3-element set, how many reflexive relations are possible?",
+      "hi": "3 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+    },
+    "options": [
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "128",
+        "hi": "128"
+      },
+      {
+        "en": "256",
+        "hi": "256"
+      },
+      {
+        "en": "512",
+        "hi": "512"
+      }
+    ]
+  },
+  {
+    "id": "Q507",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "How many equivalence relations exist on a 3-element labelled set?",
+      "hi": "3 अवयवों वाले नामित समुच्चय पर कितने तुल्यता संबंध होते हैं?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      }
+    ]
+  },
+  {
+    "id": "Q508",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "On integers, define aRb iff 4 divides a−b. How many equivalence classes are there?",
+      "hi": "पूर्णांकों पर aRb तभी है जब 4, a−b को विभाजित करे। कितनी तुल्यता कक्षाएँ हैं?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "Infinitely many",
+        "hi": "Infinitely many"
+      }
+    ]
+  },
+  {
+    "id": "Q509",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "How many functions are there from a 3-element set to a 2-element set?",
+      "hi": "3 अवयवों वाले समुच्चय से 2 अवयवों वाले समुच्चय में कितने फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ]
+  },
+  {
+    "id": "Q510",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "How many one-one functions are there from a 3-element set to a 4-element set?",
+      "hi": "3 अवयवों वाले समुच्चय से 4 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+    },
+    "options": [
+      {
+        "en": "24",
+        "hi": "24"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q511",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "If A has 5 elements, how many ordered pairs (X,Y) of subsets satisfy X⊆Y?",
+      "hi": "यदि A में 5 अवयव हैं, तो X⊆Y को संतुष्ट करने वाले (X,Y) के कितने क्रमित युग्म हैं?"
+    },
+    "options": [
+      {
+        "en": "3⁵",
+        "hi": "3⁵"
+      },
+      {
+        "en": "2⁵",
+        "hi": "2⁵"
+      },
+      {
+        "en": "4⁵",
+        "hi": "4⁵"
+      },
+      {
+        "en": "5²",
+        "hi": "5²"
+      }
+    ]
+  },
+  {
+    "id": "Q512",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "For a 4-element set, how many symmetric relations are possible if diagonal pairs are unrestricted?",
+      "hi": "4 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं यदि विकर्ण युग्म स्वतंत्र हों?"
+    },
+    "options": [
+      {
+        "en": "2¹⁰",
+        "hi": "2¹⁰"
+      },
+      {
+        "en": "2¹²",
+        "hi": "2¹²"
+      },
+      {
+        "en": "2⁸",
+        "hi": "2⁸"
+      },
+      {
+        "en": "2⁶",
+        "hi": "2⁶"
+      }
+    ]
+  },
+  {
+    "id": "Q513",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "How many 3-element subsets does {1,2,...,8} have?",
+      "hi": "{1,2,...,8} के कितने 3-अवयवी उपसमुच्चय हैं?"
+    },
+    "options": [
+      {
+        "en": "56",
+        "hi": "56"
+      },
+      {
+        "en": "28",
+        "hi": "28"
+      },
+      {
+        "en": "64",
+        "hi": "64"
+      },
+      {
+        "en": "24",
+        "hi": "24"
+      }
+    ]
+  },
+  {
+    "id": "Q514",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "If A and B are finite sets with |A|=m and |B|=n, what is |A×B|?",
+      "hi": "यदि |A|=m और |B|=n है, तो |A×B| कितना है?"
+    },
+    "options": [
+      {
+        "en": "mn",
+        "hi": "mn"
+      },
+      {
+        "en": "m+n",
+        "hi": "m+n"
+      },
+      {
+        "en": "m−n",
+        "hi": "m−n"
+      },
+      {
+        "en": "mⁿ",
+        "hi": "mⁿ"
+      }
+    ]
+  },
+  {
+    "id": "Q515",
+    "difficulty": "hard",
+    "source": "Original VenuJEE",
+    "question": {
+      "en": "On a 4-element set, how many antisymmetric relations are possible when all diagonal pairs are included?",
+      "hi": "4 अवयवों वाले समुच्चय पर कितने प्रतिसममित संबंध संभव हैं जब सभी विकर्ण युग्म शामिल हों?"
+    },
+    "options": [
+      {
+        "en": "3⁶",
+        "hi": "3⁶"
+      },
+      {
+        "en": "2⁶",
+        "hi": "2⁶"
+      },
+      {
+        "en": "3⁴",
+        "hi": "3⁴"
+      },
+      {
+        "en": "2¹²",
+        "hi": "2¹²"
+      }
+    ]
   }
 ];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
