@@ -218,8 +218,11 @@ var extra12=[
 {n:2,en:'Hund rule, maximum spin multiplicity and orbital occupancy',hi:'हुंड नियम, अधिकतम स्पिन बहुलता एवं कक्षक अधिभोग'},
 {n:2,en:'Isoelectronic species and electron-count comparisons',hi:'समइलेक्ट्रॉनी प्रजातियाँ एवं इलेक्ट्रॉन संख्या की तुलना'}
 ];
+function normalTitle(value){return String(value||'').toLowerCase().replace(/^\\s*(?:chapter\\s*)?\\d+(?:\\.\\d+)*[.)\\s:-]*/,'').replace(/&/g,' and ').replace(/[^a-z0-9\\u0900-\\u097f]+/g,' ').replace(/\\s+/g,' ').trim();}
+function hasTitle(ch,en,hi){var a=normalTitle(en),b=normalTitle(hi);return ch.sections.some(function(x){var h=x.h||{};return (a&&normalTitle(h.en)===a)||(b&&normalTitle(h.hi)===b);});}
 function addSection(ch,n,titleEn,titleHi,bodyEn,bodyHi,level){
- ch.sections.push({topicId:'chemistry-master-ch'+n+'-'+('000'+(ch.sections.length+1)).slice(-3),h:B(titleEn,titleHi),body:B(bodyEn,bodyHi),level:level||'Concept + application',sourceTags:['NCERT','CBSE','JEE Main','JEE Advanced','Chemistry Olympiad']});
+ if(hasTitle(ch,titleEn,titleHi))return false;
+ ch.sections.push({topicId:'chemistry-master-ch'+n+'-'+('000'+(ch.sections.length+1)).slice(-3),h:B(titleEn,titleHi),body:B(bodyEn,bodyHi),level:level||'Concept + application',sourceTags:['NCERT','CBSE','JEE Main','JEE Advanced','Chemistry Olympiad']});return true;
 }
 function shortBody(en,hi,methodEn,methodHi,formulaText){
  var f=formulaText||'Use the governing definition and keep units, charge and stated conditions consistent.';
@@ -235,7 +238,7 @@ if(!ch1||!ch2)throw new Error('Chemistry chapter 1 or 2 was not loaded.');
  var n=i+1,target=targetCounts[n];
  if(ch.sections.length>target)throw new Error('Chapter '+n+' already exceeds master target: '+ch.sections.length+'/'+target);
  extra12.filter(function(x){return x.n===n;}).forEach(function(x){
-  if(ch.sections.length<target){
+  if(ch.sections.length<target&&!hasTitle(ch,x.en,x.hi)){
    var body=shortBody(x.en,x.hi,'','',n===1?'Use mole balance and propagate measurement uncertainty through each calculated quantity.':'Use ΔE=hν and 1/λ=RZ²(1/n₁²−1/n₂²) for hydrogen-like transitions.');
    addSection(ch,n,x.en,x.hi,body.en,body.hi,n===2?'JEE Advanced + Olympiad':'JEE Advanced');
   }
@@ -247,11 +250,12 @@ chapters.forEach(function(c){
  if(!ch)throw new Error('Missing chapter '+c.n);
  var target=c.target, b=bilingual[c.id], seed=c.seeds;
  if(ch.sections.length>target)throw new Error('Chapter '+c.n+' has '+ch.sections.length+' topics before rebuild target fill '+target);
- var count=target-ch.sections.length, generatedSeen=Object.create(null);
- for(var i=0;i<count;i++){
+ var generatedSeen=Object.create(null), i=0, attempts=0, maxAttempts=seed.length*facets.length;
+ while(ch.sections.length<target&&attempts<maxAttempts){
   var s=seed[i%seed.length], facet=facets[Math.floor(i/seed.length)%facets.length], serial=i+1, f=relationFor(c.id,s);
   var en=s+' — '+facet[0], hi=s+' — '+facet[1], key=slug(en);
-  if(generatedSeen[key])throw new Error('Generated duplicate topic in chapter '+c.n+': '+en);
+  i++;attempts++;
+  if(generatedSeen[key]||hasTitle(ch,en,hi))continue;
   generatedSeen[key]=true;
   var fi=Math.floor(i/seed.length)%facets.length;
   var explainEn='<p><b>Core idea.</b> '+b[0]+'</p><p><b>Why it works.</b> '+b[2]+'</p><p><b>'+facet[0]+'.</b> '+facetDetails[fi].en+'</p><p><b>Topic focus.</b> In '+s+', isolate the exact species and conditions, define every quantity, state the approximation, and connect the observation to the governing chemical principle.</p>';
@@ -265,7 +269,7 @@ chapters.forEach(function(c){
   var body={en:explainEn+'<h3>Key relation</h3><p>'+f+'</p>'+methodEn+'<h3>Worked example method</h3>'+workedEn+trapsEn,hi:explainHi+'<h3>मुख्य संबंध</h3><p>'+f+'</p>'+methodHi+workedHi+trapsHi};
   addSection(ch,c.n,en,hi,body.en,body.hi,(i%7===6?'Olympiad / JEE Advanced':i%7===4?'JEE Main numerical':'Board / concept'));
  }
- if(ch.sections.length!==target)throw new Error('Chapter '+c.n+' target mismatch after rebuild: '+ch.sections.length+'/'+target);
+ if(ch.sections.length!==target)throw new Error('Chapter '+c.n+' target mismatch after duplicate check: '+ch.sections.length+'/'+target);
 });
 var finalCounts=chapterIds.map(function(id,i){var ch=CH.find(function(x){return x.id===id;});return {chapter:i+1,title:ch.title.en,topics:ch.sections.length,target:targetCounts[i+1]};});
 var total=finalCounts.reduce(function(a,x){return a+x.topics;},0);
