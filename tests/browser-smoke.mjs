@@ -529,7 +529,7 @@ try {
     const physics=all.filter(c=>c.subject==="physics");
     const maths=all.filter(c=>c.subject==="maths");
     const chemistry=all.filter(c=>c.subject==="chemistry");
-    if(physics.length!==14)throw new Error("Expected 14 active Class XI Physics chapters, found "+physics.length);
+    if(physics.length!==15)throw new Error("Expected 15 active Class XI Physics chapters (including practical experimental skills), found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
     if(chemistry.length!==9)throw new Error("Expected all nine replacement Chemistry chapters, found "+chemistry.length);
     const expectedChemistryCounts=[84,102,78,108,120,80,48,121,109];
