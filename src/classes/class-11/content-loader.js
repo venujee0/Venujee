@@ -1061,6 +1061,11 @@ var files=[
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/topics/27-oblique-projectile-range-optimization.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/topics/28-angular-kinematics-and-tangential-acceleration.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/topics/29-olympiad-vectors-projectile.js",
+    "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/15-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-13-statistics/topics/16-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-14-probability/topics/18-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-05-work-energy-and-power/topics/27-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-06-system-of-particles-rotational-motion/topics/31-master-plan-missing-topics.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
@@ -1092,7 +1097,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=126';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=127';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
