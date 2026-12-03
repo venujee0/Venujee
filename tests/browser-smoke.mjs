@@ -859,7 +859,7 @@ try {
       ["physics-motion-straight-line",29,21],
       ["physics-motion-in-a-plane",37,22],
       ["physics-laws-of-motion",48,46],
-      ["physics-work-energy-power",30,30],
+      ["physics-work-energy-power",32,30],
       ["physics-system-particles-rotation",35,35],
       ["physics-gravitation",27,27],
       ["physics-mechanical-solids",19,19],
