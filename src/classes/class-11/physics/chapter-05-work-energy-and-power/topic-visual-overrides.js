@@ -82,7 +82,7 @@ case 8:S.ball([0,.35,0],.28,'gold');for(var n=0;n<8;n++){var ang=n*Math.PI/4;S.a
 case 9:case 10:case 18:S.rod([-1.5,0,0],[1.2,0,0],.07,'phys');for(var n=0;n<6;n++)S.rod([-1.3+n*.4,0,0],[-1.1+n*.4,.28*Math.sin(q+n*.4),0],.035,'gold');S.box([1.4,0,0],[.5,.6,.5],'warn');break;
 case 11:case 12:case 13:S.ring([0,0,0],1.15,'xz','accent',3,false,64);S.ball([Math.cos(q)*1.15,.15,Math.sin(q)*1.15],.18,'gold');S.arrow([0,0,0],[Math.cos(q)*.8,0,Math.sin(q)*.8],'phys',2);break;
 case 14:S.box([-1,0,0],[.55,1.1,.5],'phys');S.box([0,0,0],[.55,.75,.5],'gold');S.box([1,0,0],[.55,.4,.5],'warn');break;
-case 15:case 16:case 17:S.cylinder([0,0,0],.48,1.3,'phys');S.arrow([0,.8,0],[1.2,.8,0],'accent',2);S.text([0,1.2,0],'P = W/t','ink',11,'center',true);break;
+case 15:case 16:case 17:S.box([0,0,0],[.8,1.3,.8],'phys');S.arrow([0,.8,0],[1.2,.8,0],'accent',2);S.text([0,1.2,0],'P = W/t','ink',11,'center',true);break;
 case 19:case 20:case 21:case 22:case 23:S.ball([-1.2,.2,0],.27,'phys');S.ball([1.2,.2,0],.27,'gold');S.arrow([-0.8,.2,0],[0,.2,0],'accent',2);S.arrow([.8,.2,0],[1.8,.2,0],'warn',2);S.line([0,-.5,0],[0,1,0],'muted',1);break;
 case 24:S.ring([0,0,0],1.2,'yz','accent',3,false,64);S.ball([Math.sin(q)*1.2,Math.cos(q)*1.2,0],.2,'gold');S.arrow([0,0,0],[0,-.9,0],'warn',2);break;
 default:S.box([-.8,0,0],[.7,.7,.7],'phys');S.ball([.8,.3,0],.28,'gold');S.arrow([-.2,.2,0],[.4,.2,0],'accent',2);S.text([0,1,0],'K + U','ink',12,'center',true);
