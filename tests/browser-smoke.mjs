@@ -858,7 +858,7 @@ try {
       ["physics-units-dimensions",41,40],
       ["physics-motion-straight-line",29,21],
       ["physics-motion-in-a-plane",37,22],
-      ["physics-laws-of-motion",46,46],
+      ["physics-laws-of-motion",48,46],
       ["physics-work-energy-power",30,30],
       ["physics-system-particles-rotation",35,35],
       ["physics-gravitation",27,27],
