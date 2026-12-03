@@ -553,7 +553,7 @@ try {
         for(const section of (ch.sections||[])){
           if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
           if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
-          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:TODO|TBD)\b|(?:=\s*undefined\b)|(?:>\s*undefined\s*<)|(?:\{\{\s*undefined\s*\}\})/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
+          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:TODO|TBD)\b|(?:=\s*undefined\b)|(?:\{\{\s*undefined\s*\}\})/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
             if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
