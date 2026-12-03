@@ -929,7 +929,7 @@ try {
   }
   await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
   await page.locator("#app a.tl").filter({ hasText: "Chemical Bonding and Molecular Structure" }).click();
-  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Molecular shapes and lone-pair effects" }).click();
+  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Molecular shapes and lone-pair effects" }).first().click();
   const chemistryCanvas = page.locator("#app .fig3 canvas.d3c").first();
   await chemistryCanvas.waitFor({ state: "attached", timeout: 15000 });
   await chemistryCanvas.waitFor({ state: "visible", timeout: 15000 });
