@@ -1,12 +1,14 @@
 /* Class XI Physics: topic-specific 4D time-animation layer.
    Runs after topic-visual-factory.js and enhances only its generated topic models.
-   Existing Chapter 1–3 models (including Chapter 2's legacy/advanced scenes) are untouched. */
+   Chapter 1 models and Chapter 2's first motiontrack + advanced graph3d scenes are untouched. */
 (function(){
 'use strict';
 var D3=window.VENU_D3||{};
 function family(title){
  var t=String(title||'').toLowerCase();
  if(/wave|sound|doppler|beat|standing|interference|organ pipe|sonometer|ultrasonic/.test(t))return 'wave';
+ if(/free fall|freefall|vertical throw/.test(t))return 'fall';
+ if(/projectile|vector|relative velocity|rain|boat|river crossing|dot product|cross product/.test(t))return 'vector';
  if(/oscillat|shm|pendulum|spring|resonance|damped|torsional/.test(t))return 'oscillation';
  if(/gravitation|orbit|satellite|kepler|escape velocity/.test(t))return 'orbit';
  if(/fluid|bernoulli|venturi|viscosity|stokes|poiseuille|capillary|buoyan|surface tension|streamline/.test(t))return 'fluid';
@@ -21,7 +23,19 @@ function family(title){
 }
 function draw4D(S,kind,t,l,title){
  var p=t*1.25, x,pts=[],i;
- if(kind==='wave'){
+ if(kind==='vector'){
+  var va=.65*Math.sin(p*.7),vb=.55*Math.cos(p*.55);
+  S.arrow([0,0,0],[1.05*Math.cos(va),1.05*Math.sin(va),.2*Math.sin(p)],'accent',2.5);
+  S.arrow([0,0,0],[.75*Math.cos(vb),.75*Math.sin(vb),.35],'warn',2.2);
+  S.arrow([1.05*Math.cos(va),1.05*Math.sin(va),.2*Math.sin(p)],[1.05*Math.cos(va)+.75*Math.cos(vb),1.05*Math.sin(va)+.75*Math.sin(vb),.35+.2*Math.sin(p)],'good',2);
+  var vp=[];for(i=0;i<=32;i++){var q=i/32*2.8;vp.push([-1.35+q,.72*Math.sin(q*1.05),.12*Math.sin(q+p)]);}S.path(vp,'muted',1.2,true,false);
+ }else if(kind==='fall'){
+  var fy=1.1-.5*.18*Math.min(t,3.2)*Math.min(t,3.2);
+  if(fy<-.9)fy=1.1;
+  S.line([0,1.35,0],[0,-1.15,0],'muted',1.2,true);
+  S.ball([0,fy,0],.16,'gold');
+  S.arrow([.45,fy+.35,0],[.45,fy-.35,0],'warn',2);
+ }else if(kind==='wave'){
   for(i=0;i<=48;i++){x=-1.7+i*(3.4/48);pts.push([x,.34*Math.sin(x*3.1-p),.28*Math.cos(x*1.7-p*.55)]);}
   S.path(pts,'accent',3,false,false);
   S.line([-1.8,0,0],[1.8,0,0],'muted',1.2,true);
@@ -108,7 +122,8 @@ function draw4D(S,kind,t,l,title){
  S.hud(.5,.055,(l==='hi'?'समय t = ':'Time t = ')+t.toFixed(2)+' s  ·  4D','accent',10,'center',true);
 }
 Object.keys(D3).forEach(function(key){
- if(key.indexOf('physics_topic3d_')!==0)return;
+ var selected={velocitytime:1,freefall:1,distancepath3d:1,piecewise3d:1,vectorplane:1,horizontal3d:1,vectorsub3d:1,vectorops:1,dotproduct3d:1,crossproduct3d:1,circular3d:1,motionSpace3d:1,inclinedProjectile3d:1};
+ if(key.indexOf('physics_topic3d_')!==0&&!selected[key])return;
  var model=D3[key];
  if(!model||typeof model.frame!=='function'||model.fourD)return;
  var original=model.frame,kind=family(model.en||key),title=model.en||key;
@@ -120,5 +135,5 @@ Object.keys(D3).forEach(function(key){
  model.animationDimension='time';
  model.animationDescription={en:'Time-dependent 3D scene with a synchronized timeline',hi:'समय के साथ बदलता त्रि-विमीय दृश्य और समकालिक समयरेखा'};
 });
-window.VENU_PHYSICS_4D={enabled:true,scope:'Class XI Physics chapters 4–14 topic models',excluded:['Chapter 1 measurement models','Chapter 2 legacy and advanced motion models','Chapter 3 existing vector/projectile models']};
+window.VENU_PHYSICS_4D={enabled:true,scope:'Class XI Physics chapters 4–14 topic models',excluded:['Chapter 1 measurement models','Chapter 2 motiontrack first scene','Chapter 2 graph3d advanced scene']};
 })();
