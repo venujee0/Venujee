@@ -818,7 +818,6 @@ var files=[
   "src/classes/class-11/physics/experimental-skills/topics/31-master-plan-missing-skills.js",
   "src/classes/class-11/physics/experimental-skills/diagrams-2d/topic-diagrams.js",
   "src/classes/class-11/physics/experimental-skills/models-3d/topic-models.js",
-  "src/classes/class-11/physics/experimental-skills/visuals.js",
   "src/classes/class-11/physics/physics-math-typography.js",
   "src/classes/class-11/content-extensions.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/01-ordered-pairs.js",
