@@ -11,7 +11,7 @@ function run(file){vm.runInContext(fs.readFileSync(file,'utf8'),context,{filenam
 run(path.join(chapter,'index.js'));
 const topicDir=path.join(chapter,'topics');
 const topicFiles=fs.readdirSync(topicDir).filter(f=>f.endsWith('.js')).sort();
-assert.equal(topicFiles.length,35,'expected 35 separate topic modules');
+assert.equal(topicFiles.length,46,'expected 35 separate topic modules');
 for(const f of topicFiles)run(path.join(topicDir,f));
 run(path.join(chapter,'diagrams-2d/topic-diagrams.js'));
 run(path.join(chapter,'diagrams-2d/extra-topic-diagrams.js'));
@@ -22,7 +22,7 @@ run(path.join(chapter,'topic-metadata.js'));
 run(path.join(root,'src/classes/class-11/physics/physics-math-typography.js'));
 const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id==='physics-laws-of-motion');
 assert.ok(ch,'chapter metadata must register');
-assert.equal(ch.sections.length,35,'all 35 topics must load');
+assert.equal(ch.sections.length,46,'all 35 topics must load');
 const dgKeys=new Set(),d3Keys=new Set();
 for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.sections){
  assert.ok(s.h?.en&&s.h?.hi,'both topic headings must be present');
@@ -51,6 +51,6 @@ for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.
  model.frame(S,1,{F:12,m:3,mu:.25},'en');
  assert.ok(calls.length>=8,'3D frame must draw a visible scene');
 }}
-assert.equal(dgKeys.size,35);
-assert.equal(d3Keys.size,35);
-console.log('Laws of Motion audit passed: 10 passes over 35 bilingual topics, 35 unique 2D SVG entries, 35 unique 3D model frames, examples/steps/importance/exam tags.');
+assert.equal(dgKeys.size,46);
+assert.equal(d3Keys.size,46);
+console.log('Laws of Motion audit passed: 10 passes over 46 bilingual topics, 46 unique 2D SVG entries, 35 unique 3D model frames, examples/steps/importance/exam tags.');
