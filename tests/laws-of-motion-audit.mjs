@@ -11,7 +11,7 @@ function run(file){vm.runInContext(fs.readFileSync(file,'utf8'),context,{filenam
 run(path.join(chapter,'index.js'));
 const topicDir=path.join(chapter,'topics');
 const topicFiles=fs.readdirSync(topicDir).filter(f=>f.endsWith('.js')).sort();
-assert.equal(topicFiles.length,46,'expected 35 separate topic modules');
+assert.equal(topicFiles.length,46,'expected 46 separate topic modules');
 for(const f of topicFiles)run(path.join(topicDir,f));
 run(path.join(chapter,'diagrams-2d/topic-diagrams.js'));
 run(path.join(chapter,'diagrams-2d/extra-topic-diagrams.js'));
@@ -24,7 +24,7 @@ run(path.join(root,'src/classes/class-11/physics/topic-visual-factory.js'));
 run(path.join(root,'src/classes/class-11/physics/physics-advanced-3d.js'));
 const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id==='physics-laws-of-motion');
 assert.ok(ch,'chapter metadata must register');
-assert.equal(ch.sections.length,46,'all 35 topics must load');
+assert.equal(ch.sections.length,46,'all 46 topics must load');
 const dgKeys=new Set(),d3Keys=new Set(),svgGeometry=new Set(),modelGeometry=new Set();
 for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();svgGeometry.clear();modelGeometry.clear();for(const s of ch.sections){
  assert.ok(s.h?.en&&s.h?.hi,'both topic headings must be present');
@@ -63,4 +63,4 @@ assert.equal(dgKeys.size,46);
 assert.equal(d3Keys.size,46);
 assert.equal(svgGeometry.size,46,'all 46 topic SVGs must have distinct geometry');
 assert.equal(modelGeometry.size,46,'all 46 topic 3D scenes must have distinct geometry');
-console.log('Laws of Motion audit passed: 10 passes over 46 bilingual topics, 46 unique 2D SVG entries, 35 unique 3D model frames, examples/steps/importance/exam tags.');
+console.log('Laws of Motion audit passed: 10 passes over 46 bilingual topics, 46 unique 2D SVG entries, 46 unique 3D model frames, examples/steps/importance/exam tags.');
