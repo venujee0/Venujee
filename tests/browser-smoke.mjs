@@ -946,7 +946,7 @@ try {
   }
   await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
   await page.locator("#app a.tl").filter({ hasText: "Equilibrium" }).click();
-  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Dynamics and characteristics of equilibrium" }).click();
+  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: "Dynamics and characteristics of equilibrium" }).first().click();
   await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
   if (await page.locator("#app .fig3 [data-d3-time]").count() !== 1 || await page.locator("#app .fig3 [data-d3a='play']").count() !== 1) {
     throw new Error("Time-dependent chemical equilibrium must show its timeline and play controls");
