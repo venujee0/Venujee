@@ -5,7 +5,6 @@ if(!ch)return;
 var B=function(en,hi){return {en:en,hi:hi};};
 ch.sections.forEach(function(s){
  var t=s.h&&s.h.en||'';
- delete s.dg;delete s.d3;delete s.cap;delete s.cap3;
  if(/practice exercise/i.test(t))return;
  var map=[
   [/reference frame/i,'referenceFrame','motiontrack','A signed one-dimensional axis defines position and direction.','चिह्नित एक-विमीय अक्ष स्थिति और दिशा बताता है।','A particle moves along the x-axis; reverse its velocity to reverse direction.','कण x-अक्ष पर चलता है; वेग का चिह्न बदलकर दिशा बदलें।'],
@@ -33,7 +32,12 @@ ch.sections.forEach(function(s){
  var found=null;for(var i=0;i<map.length;i++){if(map[i][0].test(t)){found=map[i];break;}}
  if(!found)return;
  s.dg='c2_'+found[1];
- if(found[2]){s.d3=found[2];s.cap3=B(found[5],found[6]);}
+ if(found[2]){
+  var keepSpecial=(found[2]!=='motiontrack'||found[1]==='referenceFrame')&&
+   (found[2]!=='graph3d'||found[1]==='variableAcceleration')&&
+   (found[2]!=='freefall'||found[1]==='freeFall');
+  if(keepSpecial){s.d3=found[2];s.cap3=B(found[5],found[6]);}
+ }
  s.cap=B(found[3],found[4]);
 });
 })();
