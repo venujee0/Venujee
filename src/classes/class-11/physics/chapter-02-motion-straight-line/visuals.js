@@ -31,7 +31,6 @@ ch.sections.forEach(function(s){
  ];
  var found=null;for(var i=0;i<map.length;i++){if(map[i][0].test(t)){found=map[i];break;}}
  if(!found)return;
- s.dg='c2_'+found[1];
  if(found[2]){
   var keepSpecial=(found[2]!=='motiontrack'||found[1]==='referenceFrame')&&
    (found[2]!=='graph3d'||found[1]==='variableAcceleration')&&
