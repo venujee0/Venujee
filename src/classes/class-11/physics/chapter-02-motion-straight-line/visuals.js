@@ -33,7 +33,7 @@ ch.sections.forEach(function(s){
  if(!found)return;
  if(found[2]){
   var keepSpecial=(found[2]!=='motiontrack'||found[1]==='referenceFrame')&&
-   (found[2]!=='graph3d'||found[1]==='variableAcceleration')&&
+   (found[2]!=='graph3d'||found[1]==='positionTime')&&
    (found[2]!=='freefall'||found[1]==='freeFall');
   if(keepSpecial){s.d3=found[2];s.cap3=B(found[5],found[6]);}
  }
