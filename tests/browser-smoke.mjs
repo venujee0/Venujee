@@ -138,9 +138,9 @@ try {
 
   const practicalModels = await page.evaluate(() => {
     const lab = window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
-    if (!lab || lab.sections.length !== 30) throw new Error("Expected 30 practical experimental-skill topics");
+    if (!lab || lab.sections.length !== 34) throw new Error("Expected 34 practical experimental-skill topics");
     const dg = lab.sections.map(x => x.dg), d3 = lab.sections.map(x => x.d3);
-    if (new Set(dg).size !== 30 || new Set(d3).size !== 30) throw new Error("Practical visual keys are not unique");
+    if (new Set(dg).size !== 34 || new Set(d3).size !== 34) throw new Error("Practical visual keys are not unique");
     for (const section of lab.sections) {
       if (typeof window.VENU_DG[section.dg] !== "function" || !window.VENU_DG[section.dg]("en").includes("<svg")) throw new Error("Missing practical 2D SVG: " + section.h.en);
       if (!window.VENU_D3[section.d3]?.frame) throw new Error("Missing practical 3D model: " + section.h.en);
@@ -153,7 +153,7 @@ try {
     window.mount3d(audit);
     return audit.querySelectorAll("canvas.d3c").length;
   });
-  if (practicalModels !== 30) throw new Error("Expected 30 practical 3D canvases to mount, got " + practicalModels);
+  if (practicalModels !== 34) throw new Error("Expected 34 practical 3D canvases to mount, got " + practicalModels);
   await page.waitForTimeout(500);
   const practicalPainted = await page.evaluate(() => Array.from(document.querySelectorAll("#venu-practical-3d-audit canvas.d3c")).filter(cv => {
     if (!cv.width || !cv.height) return false;
@@ -161,9 +161,9 @@ try {
     for (let i=3;i<data.length;i+=4) if (data[i]>0) return true;
     return false;
   }).length);
-  if (practicalPainted !== 30) throw new Error("Only " + practicalPainted + "/30 practical 3D models painted");
+  if (practicalPainted !== 34) throw new Error("Only " + practicalPainted + "/34 practical 3D models painted");
   await page.evaluate(() => document.getElementById("venu-practical-3d-audit").remove());
-  console.log("PASS: all 30 practical and activity modules and their 2D/3D visuals loaded in Chromium");
+  console.log("PASS: all 34 practical and activity modules and their 2D/3D visuals loaded in Chromium");
 
   // Mount every topic's real canvas model in Chromium, not just syntax-check the frame functions.
   const renderedModels = await page.evaluate(() => {
