@@ -142,6 +142,16 @@ for (const ch of mathChapters.sort((a,b)=>a.ord-b.ord)) {
   });
 }
 
+const allSectionRows = mathChapters.flatMap((ch) => (ch.sections || []).map((s) => ({chapter:ch.ord,heading:(s.h&&s.h.en)||"",hindi:(s.h&&s.h.hi)||"",dg:s.dg||null,d3:s.d3||null,bodyEn:(s.body&&s.body.en||"").length,bodyHi:(s.body&&s.body.hi||"").length})));
+const planText = fs.readFileSync("src/classes/class-11/mathematics/MASTER-SYLLABUS-PLAN-CLASS-11.md","utf8");
+const planTopics = [];
+let activeChapter = 0;
+for (const line of planText.split(/\\r?\\n/)) {
+  const chapterMatch = line.match(/^###\\s+(\\d{2})\\.\\s+/);
+  if (chapterMatch) { activeChapter = Number(chapterMatch[1]); continue; }
+  const topicMatch = line.match(/^\\d+\\.\\s+(.+)$/);
+  if (activeChapter >= 1 && activeChapter <= 14 && topicMatch) planTopics.push({chapter:activeChapter,title:topicMatch[1]});
+}
 console.log(JSON.stringify({
   mathFilesLoaded:mathFiles.length,
   chapterCount:mathChapters.length,
@@ -151,6 +161,8 @@ console.log(JSON.stringify({
   modelRegistryKeys:Object.keys(D3).length,
   chapterSummary,
   topicRows,
+  allSectionRows,
+  planTopics,
   missingVisuals,
   invalidSvg,
   missingBilingual,
