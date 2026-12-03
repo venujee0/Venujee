@@ -3,6 +3,19 @@
 var ch=(window.VENU_CHAPTERS_DATA||[]).filter(function(x){return x.id==='physics-motion-straight-line';})[0];
 if(!ch)return;
 var B=function(en,hi){return {en:en,hi:hi};};
+var D3=window.VENU_D3=window.VENU_D3||{};
+if(D3.piecewise3d&&!D3.positionTimePiecewise3d){
+ var basePiecewise=D3.piecewise3d;
+ D3.positionTimePiecewise3d=Object.assign({},basePiecewise,{
+  en:'Position-time graph: rest from 0–2 s, then uniform motion',
+  hi:'स्थिति-समय ग्राफ: 0–2 सेकंड विराम, फिर एकसमान गति',
+  objectPicker:false,roadScene:false,
+  frame:function(S,t,P,l){
+   basePiecewise.frame(S,t,P,l);
+   S.hud(.5,.82,l==='hi'?'स्थिति स्थिर रहती है, फिर समान दर से बदलती है':'Position stays constant, then changes at a constant rate','good',10,'center',true);
+  }
+ });
+}
 ch.sections.forEach(function(s){
  var t=s.h&&s.h.en||'';
  if(/practice exercise/i.test(t))return;
@@ -31,9 +44,12 @@ ch.sections.forEach(function(s){
  ];
  var found=null;for(var i=0;i<map.length;i++){if(map[i][0].test(t)){found=map[i];break;}}
  if(!found)return;
- if(found[2]){
+ if(found[1]==='positionTime'&&D3.positionTimePiecewise3d){
+  s.d3='positionTimePiecewise3d';
+  s.cap3=B('A synchronized 3D position-time graph with a 2 s rest interval and 2 m/s motion.','2 सेकंड विराम और 2 m/s गति वाला समकालिक 3D स्थिति-समय ग्राफ।');
+ }else if(found[2]){
   var keepSpecial=(found[2]!=='motiontrack'||found[1]==='referenceFrame')&&
-   (found[2]!=='graph3d'||found[1]==='positionTime')&&
+   (found[2]!=='graph3d'||found[1]==='variableAcceleration')&&
    (found[2]!=='freefall'||found[1]==='freeFall');
   if(keepSpecial){s.d3=found[2];s.cap3=B(found[5],found[6]);}
  }
