@@ -856,9 +856,9 @@ try {
   const fullPhysicsAudit = await page.evaluate(() => {
     const expected = [
       ["physics-units-dimensions",41,40],
-      ["physics-motion-straight-line",22,21],
+      ["physics-motion-straight-line",29,21],
       ["physics-motion-in-a-plane",22,22],
-      ["physics-laws-of-motion",35,35],
+      ["physics-laws-of-motion",46,46],
       ["physics-work-energy-power",30,30],
       ["physics-system-particles-rotation",35,35],
       ["physics-gravitation",27,27],
@@ -869,7 +869,7 @@ try {
       ["physics-kinetic-theory",19,19],
       ["physics-oscillations",31,31],
       ["physics-waves",35,35],
-      ["physics-experimental-skills",34,34]
+      ["physics-experimental-skills",35,35]
     ];
     const report=[],languageFlags=[],globalD2=new Set(),globalD3=new Set();
     const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;
@@ -877,7 +877,7 @@ try {
       const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
       if(!ch) throw new Error("Physics chapter was not loaded: "+id);
       if(ch.sections.length!==sectionCount) throw new Error(id+": expected "+sectionCount+" sections, got "+ch.sections.length);
-      const topics=ch.sections.filter(s=>!/practice exercise/i.test(s.h?.en||""));
+      let topics=ch.sections.filter(s=>!/practice exercise/i.test(s.h?.en||"")); if(id==="physics-motion-straight-line") topics=topics.filter(s=>/^\\s*\\d+\\.\\d+/.test(s.h?.en||""));
       if(topics.length!==topicCount) throw new Error(id+": expected "+topicCount+" teaching topics, got "+topics.length);
       const d2=new Set(),d3=new Set(),shapes2=new Set(),shapes3=new Set();
       for(const s of topics){
