@@ -36,13 +36,15 @@ function extra(ch,t){
  if(ch===14&&/bayes/.test(t))return ['Write the prior probability, likelihood and total probability of the evidence separately before applying Bayes’ theorem.','बेयज़ प्रमेय लगाने से पहले पूर्व प्रायिकता, likelihood और साक्ष्य की कुल प्रायिकता अलग-अलग लिखें।'];
  return null;
 }
+var fallbackMistake=['','','Do not skip units, sign conventions or the stated assumptions. Check that the final result is physically meaningful.','इकाइयाँ, चिह्न परंपरा और दी गई मान्यताएँ न छोड़ें। अंतिम परिणाम भौतिक रूप से उचित है या नहीं, जाँचें।'];
 CH.forEach(function(ch){
- var n=Number(ch.ord),r=rules[n]||base;
+ var isMath=ch.cls===11&&ch.subject==='maths';
+ var n=Number(ch.ord),r=isMath?(rules[n]||fallbackMistake):fallbackMistake;
  (ch.sections||[]).forEach(function(s){
   var title=(s.h&&s.h.en)||'';
   if(!/^\s*\d+(?:\.\d+)*\s+/.test(title))return;
   if(s._depthGuideAdded)return;
-  var x=extra(n,title.toLowerCase());
+  var x=isMath?extra(n,title.toLowerCase()):null;
   var enSteps=(x?[x[0]]:[]).concat(base.map(function(v){return v[0];}));
   var hiSteps=(x?[x[1]]:[]).concat(base.map(function(v){return v[1];}));
   var en='<details class="topic-solve-guide"><summary>How to solve questions from this topic</summary><ol>'+enSteps.map(function(v){return '<li>'+v+'</li>';}).join('')+'</ol><p><b>Common mistake:</b> '+r[2]+'</p></details>';
