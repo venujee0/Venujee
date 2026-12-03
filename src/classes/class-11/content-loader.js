@@ -1107,6 +1107,7 @@ var files=[
   "mock-test-engine.js",
   "src/features/auth/auth.js",
   "src/classes/class-11/physics/topic-visual-factory.js",
+  "src/classes/class-11/physics/physics-advanced-3d.js",
   "src/classes/class-11/physics/physics-4d-animations.js",
 ];
 var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
@@ -1125,7 +1126,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=135';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=136';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
