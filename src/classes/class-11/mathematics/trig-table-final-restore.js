@@ -51,19 +51,19 @@ section.body.hi=ensure(section.body.hi,build('hi'));
  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(x){return x.id==='maths-trigonometric-functions';});
  if(!ch)return;
  var pairs=[
-  [/\\breference\\s+angle\\b/gi,'संदर्भ कोण'],
-  [/\\bopposite\\b/gi,'लंब'],
-  [/\\badjacent\\b/gi,'आधार'],
-  [/\\bhypotenuse\\b/gi,'कर्ण'],
-  [/\\bcosecant\\b/gi,'कोटिछेदज्या'],
-  [/\\bcotangent\\b/gi,'कोटिस्पर्शज्या'],
-  [/\\bsecant\\b/gi,'छेदज्या'],
-  [/\\btangent\\b/gi,'स्पर्शज्या'],
-  [/\\bcosine\\b/gi,'कोज्या'],
-  [/\\bsine\\b/gi,'ज्या'],
-  [/\\bdomain\\b/gi,'प्रांत'],
-  [/\\brange\\b/gi,'परिसर'],
-  [/\\bperiodicity\\b/gi,'आवर्तिता']
+  [/\breference\s+angle\b/gi,'संदर्भ कोण'],
+  [/\bopposite\b/gi,'लंब'],
+  [/\badjacent\b/gi,'आधार'],
+  [/\bhypotenuse\b/gi,'कर्ण'],
+  [/\bcosecant\b/gi,'कोटिछेदज्या'],
+  [/\bcotangent\b/gi,'कोटिस्पर्शज्या'],
+  [/\bsecant\b/gi,'छेदज्या'],
+  [/\btangent\b/gi,'स्पर्शज्या'],
+  [/\bcosine\b/gi,'कोज्या'],
+  [/\bsine\b/gi,'ज्या'],
+  [/\bdomain\b/gi,'प्रांत'],
+  [/\brange\b/gi,'परिसर'],
+  [/\bperiodicity\b/gi,'आवर्तिता']
  ];
  function clean(value){
   return String(value||'').split(/(<[^>]*>)/g).map(function(part,i){
