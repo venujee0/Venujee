@@ -1066,6 +1066,16 @@ var files=[
   "src/classes/class-11/mathematics/chapter-14-probability/topics/18-master-plan-missing-topics.js",
   "src/classes/class-11/physics/chapter-05-work-energy-and-power/topics/27-master-plan-missing-topics.js",
   "src/classes/class-11/physics/chapter-06-system-of-particles-rotational-motion/topics/31-master-plan-missing-topics.js",
+    "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/23-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-03-trigonometric-functions/topics/25-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-04-complex-numbers-quadratic-equations/topics/22-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-05-linear-inequalities/topics/15-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-09-straight-lines/topics/19-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/29-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-07-gravitation/topics/26-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-08-mechanical-properties-of-solids/topics/18-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-09-mechanical-properties-of-fluids/topics/37-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-10-thermal-properties-of-matter/topics/28-master-plan-missing-topics.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
@@ -1097,7 +1107,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=127';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=128';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
