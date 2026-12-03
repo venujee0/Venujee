@@ -23,7 +23,7 @@ run(path.join(root,'src/classes/class-11/physics/physics-math-typography.js'));
 const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id==='physics-laws-of-motion');
 assert.ok(ch,'chapter metadata must register');
 assert.equal(ch.sections.length,46,'all 35 topics must load');
-const dgKeys=new Set(),d3Keys=new Set();
+const dgKeys=new Set(),d3Keys=new Set(),svgGeometry=new Set(),modelGeometry=new Set();
 for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.sections){
  assert.ok(s.h?.en&&s.h?.hi,'both topic headings must be present');
  assert.ok(s.body?.en?.length>500&&s.body?.hi?.length>500,'both language explanations must be substantial');
@@ -43,6 +43,9 @@ for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.
  dgKeys.add(s.dg);d3Keys.add(s.d3);
  const svg=window.VENU_DG[s.dg]('en');
  assert.match(svg,/<svg/);
+ const svgShape=svg.replace(/<text[^>]*>[\\s\\S]*?<\\/text>/g,'');
+ assert.ok(!svgGeometry.has(svgShape),'2D geometry must be topic-specific, not a reused generic SVG: '+s.h.en);
+ svgGeometry.add(svgShape);
  assert.match(svg,/aria-label/);
  const model=window.VENU_D3[s.d3];
  assert.equal(typeof model.frame,'function');
@@ -50,7 +53,12 @@ for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.
  const S=new Proxy({}, {get(_t,k){return (...args)=>calls.push([k,...args]);}});
  model.frame(S,1,{F:12,m:3,mu:.25},'en');
  assert.ok(calls.length>=8,'3D frame must draw a visible scene');
+ const geometry=JSON.stringify(calls.filter(([kind])=>kind!=='text'&&kind!=='hud'));
+ assert.ok(!modelGeometry.has(geometry),'3D geometry must be topic-specific, not a reused generic scene: '+s.h.en);
+ modelGeometry.add(geometry);
 }}
 assert.equal(dgKeys.size,46);
 assert.equal(d3Keys.size,46);
+assert.equal(svgGeometry.size,46,'all 46 topic SVGs must have distinct geometry');
+assert.equal(modelGeometry.size,46,'all 46 topic 3D scenes must have distinct geometry');
 console.log('Laws of Motion audit passed: 10 passes over 46 bilingual topics, 46 unique 2D SVG entries, 35 unique 3D model frames, examples/steps/importance/exam tags.');
