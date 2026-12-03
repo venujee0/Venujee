@@ -3,16 +3,477 @@
 ## Scope and level structure
 - Complete Class XI coverage across all 14 NCERT/CBSE chapters.
 - Every topic is to be developed through **Basic → NCERT → Board → JEE Main → JEE Advanced → Olympiad → World/Advanced Extension**.
-- Core topic modules are tagged for NCERT/Board and JEE Main; explicit advanced/enrichment modules are marked separately below. Olympiad and World-level treatment is an additional depth layer, not a replacement for the core syllabus.
+- Core topic modules are tagged for NCERT/Board and JEE Main; explicit advanced/enrichment modules are marked separately. Olympiad and World-level treatment is an additional depth layer, not a replacement for the core syllabus.
 - Repository inventory: **385 theory topic modules** in 14 chapters, plus **30 separate Experimental Skills / Practical Physics modules** = **415 modules**.
 
 ## Chapter-wise counts
 
 | No. | Chapter | Topic modules |
 |---:|---|---:|
-| 1 | units dimensions | 40 |\n| 2 | motion straight line | 21 |\n| 3 | motion in a plane | 22 |\n| 4 | laws of motion | 35 |\n| 5 | work energy and power | 26 |\n| 6 | system of particles rotational motion | 30 |\n| 7 | gravitation | 25 |\n| 8 | mechanical properties of solids | 17 |\n| 9 | mechanical properties of fluids | 36 |\n| 10 | thermal properties of matter | 27 |\n| 11 | thermodynamics | 27 |\n| 12 | kinetic theory | 17 |\n| 13 | oscillations | 29 |\n| 14 | waves | 33 |\n| Practical | Experimental Skills / Practical Physics | 30 |\n| **Total** |  | **415** |\n
+| 1 | Units Dimensions | 40 |
+| 2 | Motion Straight Line | 21 |
+| 3 | Motion In A Plane | 22 |
+| 4 | Laws Of Motion | 35 |
+| 5 | Work Energy And Power | 26 |
+| 6 | System Of Particles Rotational Motion | 30 |
+| 7 | Gravitation | 25 |
+| 8 | Mechanical Properties Of Solids | 17 |
+| 9 | Mechanical Properties Of Fluids | 36 |
+| 10 | Thermal Properties Of Matter | 27 |
+| 11 | Thermodynamics | 27 |
+| 12 | Kinetic Theory | 17 |
+| 13 | Oscillations | 29 |
+| 14 | Waves | 33 |
+| Practical | Experimental Skills / Practical Physics | 30 |
+| **Total** |  | **415** |
+
 ## Topic-by-topic inventory
-\n### Chapter 01 — units dimensions\n- Physical Quantity And Measurement — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Types Of Quantities — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Si System Of Units — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Plane Angle And Solid Angle — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Prefixes — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Practical Units — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- How Is A Parsec Defined — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Mechanics — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Heat And Thermodynamics — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Electricity And Magnetism Important For Jee Adva — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Principle Of Homogeneity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Uses Of Dimensional Analysis — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Use 3 Deriving A Formula — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Picture Frequency Of A Stretched String — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Advanced Techniques Jee Advanced — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- When There Are More Than 3 Variables — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Limitations — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Significant Figures — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Errors In Measurement — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Types Of Errors — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Absolute Relative And Percentage Error — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Combination Of Errors Maximum Possible Error — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Picture Measuring G With A Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vernier Calipers — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Zero Error — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Screw Gauge Micrometer — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Zero Error And Backlash — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Supplement A Si Base Units And Derived Units Complete  — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Supplement B Dimensional Equations Unit Conversion And — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Supplement C Significant Figures Complete Calculation  — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Supplement D Accuracy Precision Resolution And Uncerta — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Supplement E Repeated Readings And Propagation Of Erro — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Supplement F Vernier Calipers Complete Reading And Pra — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Supplement G Screw Gauge Pitch Least Count And Backlas — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Common Mistakes — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Si Base Units Symbols And Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Answers And Solutions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Measurement Reading Resolution And Zero Correct — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Least Count Backlash And Care — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 02 — motion straight line\n- Reference Frame — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Distance Displacement — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Average Speed Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Instantaneous Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Uniform Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Position Time Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Velocity Time Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Equations Uniform Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Variable Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Free Fall Vertical Throw — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Relative Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Average Speed Cases — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Acceleration Time Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Slope And Area Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Derivation Kinematic Equations — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vertical Motion From Height — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Relative Motion Cases — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Piecewise Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Stopping Distance Reaction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Common Errors Strategy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 03 — motion in a plane\n- Scalars And Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vector Representation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Types Of Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Components Of A Vector — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Unit Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vector Addition Triangle — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Parallelogram Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vector Subtraction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Resolution Components — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Dot Product — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Cross Product — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Position Velocity Acceleration Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Motion In Two Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Projectile Motion Introduction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Projectile Equation Trajectory — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Time Height Range Projectile — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Horizontal Projection — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Relative Velocity Plane — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Uniform Circular Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Circular Motion Vector Analysis — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Motion In Three Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Projectile On Inclined Plane — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 04 — laws of motion\n- Force Interaction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Mass Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- First Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Second Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Force Rate Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Third Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Action Reaction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Impulse — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Recoil Explosion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Concurrent Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Resultant Resolution — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Fbd — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Tension — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Normal Reaction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Connected Bodies — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Static Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Limiting Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kinetic Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Coulomb Laws — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Coefficient Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Friction Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angle Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angle Repose — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rolling Lubrication — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Inclined Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Centripetal — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Level Road — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Banked Road — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vertical Circle — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angular Kinematics — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Jee Strategy — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Inertial Non Inertial Frames Pseudo Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 05 — work energy and power\n- Meaning Work — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Constant Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Sign Work — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Variable Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Force Position Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kinetic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Work Energy Theorem — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Potential Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Gravitational Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Spring Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Elastic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Conservative Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Nonconservative Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Mechanical Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Energy Transform — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Power — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Average Power — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Instant Power — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Spring Work — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Collisions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Elastic Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Inelastic Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- One Dimensional Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Two Dimensional Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vertical Loop Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Advanced Energy — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n\n### Chapter 06 — system of particles rotational motion\n- System Particles — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Centre Mass — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Two Particle Com — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Many Particle Com — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Continuous Com — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Uniform Rod — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Centre Gravity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Com Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- System Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Momentum Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Torque — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Moment Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angular Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Torque Angular Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angular Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rigid Body — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angular Displacement — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angular Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angular Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rotational Equations — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Moment Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Radius Gyration — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Standard Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Parallel Axis — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Perpendicular Axis — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rotational Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rolling Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rigid Body Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rolling Bodies Comparison — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Collision Particle Rigid Body — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 07 — gravitation\n- Universal Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Gravitational Constant — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Acceleration Gravity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Relation G G — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Mass Weight — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Altitude — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Depth — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Latitude — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Field — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Field Intensity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Potential — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Potential Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Field Distance — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Escape Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Orbital Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Satellite Period — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Satellite Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Weightlessness — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Satellite Types — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Geostationary — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Polar Satellite — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Parking Orbit — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kepler First — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kepler Second — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kepler Third — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 08 — mechanical properties of solids\n- Elasticity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Stress — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Strain — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Types Stress — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Types Strain — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Hooke Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Elastic Limit — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Stress Strain Curve — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Young Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Bulk Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Shear Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Poisson Ratio — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Elastic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Wire Extension — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Applications — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Plasticity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Work Stretching Wire — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 09 — mechanical properties of fluids\n- Fluid Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Pressure Depth — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Pascal Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Hydraulic Lift — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Hydraulic Brakes — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Buoyancy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Archimedes — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Coefficient Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Velocity Gradient — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Viscous Drag — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Newton Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Stokes Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Terminal Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Laminar Flow — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Turbulent Flow — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Critical Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Reynolds Number — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Streamlines — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Continuity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Bernoulli — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Bernoulli Applications — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Venturimeter — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Atomizer — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Dynamic Lift — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Magnus — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Poiseuille — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Surface Tension — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Surface Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Molecular Surface — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Contact Angle — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Drop Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Bubble Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Capillary Rise — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Surface Measurement — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Fluid Integrated — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 10 — thermal properties of matter\n- Heat Temperature — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Temperature Scales — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Scale Conversion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Thermal Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Thermal Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Linear Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Area Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Volume Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Liquid Gas Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Anomalous Water — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Specific Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Calorimetry — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Principle Calorimetry — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Phase Change — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Latent Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Heating Curve — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Heat Transfer — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Conduction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Convection — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Radiation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Thermal Conductivity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Temperature Gradient — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Blackbody — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Wien Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Stefan Boltzmann — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Newton Cooling — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kirchhoff Radiation Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 11 — thermodynamics\n- System — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Surroundings — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- State Variables — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Thermal Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Zeroth Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Work — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Internal Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- First Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Sign Convention — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Isothermal — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Adiabatic — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Isobaric — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Isochoric — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Cyclic — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Reversible — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Irreversible — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Pv Diagram — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Work Processes — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Specific Heats — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Cp Cv Relation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Second Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Heat Engine — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Refrigerator — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Carnot Cycle — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Engine Efficiency — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Bulk Modulus Gas — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 12 — kinetic theory\n- Perfect Gas — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Equation State — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Compressing Gas — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kinetic Theory — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Assumptions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Molecular Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Gas Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Temperature Kinetic — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Rms Speed — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Average Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Degrees Freedom — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Equipartition — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Specific Heats — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Mean Free Path — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Avogadro — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Molecular Collisions — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Molecular Model — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 13 — oscillations\n- Periodic Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Oscillatory Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Time Period — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Frequency — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Amplitude — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Phase — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Phase Difference — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Shm — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Shm Equation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Projection Circular — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Restoring Force — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Force Constant — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Velocity Shm — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Acceleration Shm — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Displacement Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Velocity Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Acceleration Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Horizontal Spring — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Vertical Spring — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Simple Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Pendulum Period — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Kinetic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Potential Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Total Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Energy Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Free Oscillations — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Damped Forced — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Resonance — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Angular Shm Torsional Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Chapter 14 — waves\n- Wave Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Mechanical Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Transverse Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Longitudinal Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Wave Parameters — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Amplitude — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Wavelength — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Frequency — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Period — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Wave Speed — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Progressive Wave — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Wave Equation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Time Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Position Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Superposition — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Interference — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Reflection — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Standing Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Nodes Antinodes — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Progressive Standing — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- String Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- String Laws — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Sonometer — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Organ Pipes — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Open Pipe — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Closed Pipe — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Fundamental — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Harmonics — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Beats — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Sound Speed — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Newton Laplace — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Ultrasonic Supersonic — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Doppler — NCERT/Board + JEE Main; advanced extension to be added where relevant\n\n### Separate Practical Section\n- Vernier Calipers — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Screw Gauge — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Simple Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Meter Scale Moments — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Young Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Surface Tension — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension\n- Resonance Tube — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Specific Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Ohms Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Meter Bridge — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Resistivity — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Galvanometer Half Deflection — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Focal Length Parallax — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Prism Deviation Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Glass Slab Index — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Pn Junction Characteristics — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Zener Characteristics — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Component Identification — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Spherometer — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Concurrent Forces — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Inclined Plane Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Spring Constant Oscillation — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Boyles Law Practical — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Cooling Curve Newton Law — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Sonometer Tuning Fork — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Focal Length Uv Method — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Post Office Box — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Beam Balance — NCERT/Board + JEE Main; advanced extension to be added where relevant\n- Cbse Practical Activities — NCERT/Board + JEE Main; advanced extension to be added where relevant\n
+
+### Chapter 01 — Units Dimensions
+- Physical Quantity And Measurement — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Types Of Quantities — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Si System Of Units — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Plane Angle And Solid Angle — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Prefixes — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Practical Units — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- How Is A Parsec Defined — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Mechanics — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Heat And Thermodynamics — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Electricity And Magnetism Important For Jee Adva — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Principle Of Homogeneity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Uses Of Dimensional Analysis — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Use 3 Deriving A Formula — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Picture Frequency Of A Stretched String — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Advanced Techniques Jee Advanced — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- When There Are More Than 3 Variables — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Limitations — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Significant Figures — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Errors In Measurement — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Types Of Errors — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Absolute Relative And Percentage Error — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Combination Of Errors Maximum Possible Error — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Picture Measuring G With A Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vernier Calipers — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Zero Error — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Screw Gauge Micrometer — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Zero Error And Backlash — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Supplement A Si Base Units And Derived Units Complete  — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Supplement B Dimensional Equations Unit Conversion And — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Supplement C Significant Figures Complete Calculation  — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Supplement D Accuracy Precision Resolution And Uncerta — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Supplement E Repeated Readings And Propagation Of Erro — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Supplement F Vernier Calipers Complete Reading And Pra — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Supplement G Screw Gauge Pitch Least Count And Backlas — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Common Mistakes — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Si Base Units Symbols And Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Answers And Solutions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Measurement Reading Resolution And Zero Correct — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Least Count Backlash And Care — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 02 — Motion Straight Line
+- Reference Frame — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Distance Displacement — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Average Speed Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Instantaneous Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Uniform Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Position Time Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Velocity Time Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Equations Uniform Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Variable Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Free Fall Vertical Throw — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Relative Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Average Speed Cases — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Acceleration Time Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Slope And Area Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Derivation Kinematic Equations — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vertical Motion From Height — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Relative Motion Cases — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Piecewise Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Stopping Distance Reaction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Common Errors Strategy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 03 — Motion In A Plane
+- Scalars And Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vector Representation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Types Of Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Components Of A Vector — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Unit Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vector Addition Triangle — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Parallelogram Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vector Subtraction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Resolution Components — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Dot Product — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Cross Product — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Position Velocity Acceleration Vectors — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Motion In Two Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Projectile Motion Introduction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Projectile Equation Trajectory — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Time Height Range Projectile — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Horizontal Projection — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Relative Velocity Plane — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Uniform Circular Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Circular Motion Vector Analysis — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Motion In Three Dimensions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Projectile On Inclined Plane — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 04 — Laws Of Motion
+- Force Interaction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Mass Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- First Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Second Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Force Rate Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Third Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Action Reaction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Impulse — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Recoil Explosion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Concurrent Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Resultant Resolution — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Fbd — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Tension — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Normal Reaction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Connected Bodies — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Static Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Limiting Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kinetic Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Coulomb Laws — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Coefficient Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Friction Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angle Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angle Repose — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rolling Lubrication — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Inclined Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Centripetal — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Level Road — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Banked Road — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vertical Circle — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angular Kinematics — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Jee Strategy — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Inertial Non Inertial Frames Pseudo Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 05 — Work Energy And Power
+- Meaning Work — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Constant Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Sign Work — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Variable Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Force Position Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kinetic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Work Energy Theorem — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Potential Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Gravitational Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Spring Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Elastic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Conservative Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Nonconservative Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Mechanical Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Energy Transform — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Power — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Average Power — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Instant Power — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Spring Work — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Collisions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Elastic Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Inelastic Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- One Dimensional Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Two Dimensional Collision — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vertical Loop Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Advanced Energy — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+
+### Chapter 06 — System Of Particles Rotational Motion
+- System Particles — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Centre Mass — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Two Particle Com — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Many Particle Com — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Continuous Com — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Uniform Rod — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Centre Gravity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Com Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- System Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Momentum Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Torque — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Moment Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angular Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Torque Angular Momentum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angular Conservation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rigid Body — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angular Displacement — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angular Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angular Acceleration — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rotational Equations — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Moment Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Radius Gyration — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Standard Inertia — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Parallel Axis — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Perpendicular Axis — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rotational Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rolling Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rigid Body Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rolling Bodies Comparison — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Collision Particle Rigid Body — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 07 — Gravitation
+- Universal Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Gravitational Constant — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Acceleration Gravity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Relation G G — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Mass Weight — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Altitude — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Depth — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Latitude — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Field — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Field Intensity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Potential — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Potential Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Field Distance — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Escape Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Orbital Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Satellite Period — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Satellite Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Weightlessness — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Satellite Types — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Geostationary — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Polar Satellite — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Parking Orbit — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kepler First — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kepler Second — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kepler Third — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 08 — Mechanical Properties Of Solids
+- Elasticity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Stress — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Strain — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Types Stress — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Types Strain — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Hooke Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Elastic Limit — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Stress Strain Curve — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Young Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Bulk Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Shear Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Poisson Ratio — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Elastic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Wire Extension — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Applications — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Plasticity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Work Stretching Wire — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 09 — Mechanical Properties Of Fluids
+- Fluid Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Pressure Depth — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Pascal Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Hydraulic Lift — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Hydraulic Brakes — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Buoyancy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Archimedes — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Coefficient Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Velocity Gradient — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Viscous Drag — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Newton Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Stokes Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Terminal Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Laminar Flow — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Turbulent Flow — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Critical Velocity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Reynolds Number — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Streamlines — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Continuity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Bernoulli — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Bernoulli Applications — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Venturimeter — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Atomizer — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Dynamic Lift — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Magnus — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Poiseuille — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Surface Tension — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Surface Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Molecular Surface — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Contact Angle — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Drop Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Bubble Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Capillary Rise — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Surface Measurement — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Fluid Integrated — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 10 — Thermal Properties Of Matter
+- Heat Temperature — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Temperature Scales — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Scale Conversion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Thermal Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Thermal Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Linear Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Area Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Volume Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Liquid Gas Expansion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Anomalous Water — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Specific Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Calorimetry — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Principle Calorimetry — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Phase Change — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Latent Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Heating Curve — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Heat Transfer — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Conduction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Convection — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Radiation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Thermal Conductivity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Temperature Gradient — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Blackbody — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Wien Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Stefan Boltzmann — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Newton Cooling — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kirchhoff Radiation Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 11 — Thermodynamics
+- System — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Surroundings — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- State Variables — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Thermal Equilibrium — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Zeroth Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Work — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Internal Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- First Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Sign Convention — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Isothermal — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Adiabatic — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Isobaric — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Isochoric — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Cyclic — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Reversible — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Irreversible — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Pv Diagram — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Work Processes — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Specific Heats — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Cp Cv Relation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Second Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Heat Engine — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Refrigerator — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Carnot Cycle — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Engine Efficiency — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Bulk Modulus Gas — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 12 — Kinetic Theory
+- Perfect Gas — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Equation State — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Compressing Gas — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kinetic Theory — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Assumptions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Molecular Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Gas Pressure — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Temperature Kinetic — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Rms Speed — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Average Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Degrees Freedom — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Equipartition — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Specific Heats — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Mean Free Path — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Avogadro — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Molecular Collisions — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Molecular Model — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 13 — Oscillations
+- Periodic Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Oscillatory Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Time Period — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Frequency — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Amplitude — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Phase — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Phase Difference — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Shm — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Shm Equation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Projection Circular — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Restoring Force — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Force Constant — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Velocity Shm — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Acceleration Shm — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Displacement Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Velocity Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Acceleration Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Horizontal Spring — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Vertical Spring — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Simple Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Pendulum Period — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Kinetic Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Potential Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Total Energy — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Energy Graphs — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Free Oscillations — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Damped Forced — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Resonance — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Angular Shm Torsional Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Chapter 14 — Waves
+- Wave Motion — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Mechanical Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Transverse Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Longitudinal Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Wave Parameters — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Amplitude — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Wavelength — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Frequency — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Period — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Wave Speed — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Progressive Wave — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Wave Equation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Time Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Position Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Superposition — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Interference — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Reflection — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Standing Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Nodes Antinodes — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Progressive Standing — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- String Waves — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- String Laws — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Sonometer — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Organ Pipes — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Open Pipe — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Closed Pipe — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Fundamental — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Harmonics — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Beats — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Sound Speed — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Newton Laplace — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Ultrasonic Supersonic — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Doppler — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
+### Separate Practical Section
+- Vernier Calipers — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Screw Gauge — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Simple Pendulum — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Meter Scale Moments — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Young Modulus — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Surface Tension — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Viscosity — NCERT/Board + JEE Main; JEE Advanced/Olympiad extension
+- Resonance Tube — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Specific Heat — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Ohms Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Meter Bridge — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Resistivity — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Galvanometer Half Deflection — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Focal Length Parallax — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Prism Deviation Graph — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Glass Slab Index — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Pn Junction Characteristics — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Zener Characteristics — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Component Identification — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Spherometer — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Concurrent Forces — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Inclined Plane Friction — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Spring Constant Oscillation — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Boyles Law Practical — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Cooling Curve Newton Law — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Sonometer Tuning Fork — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Focal Length Uv Method — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Post Office Box — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Beam Balance — NCERT/Board + JEE Main; advanced extension to be added where relevant
+- Cbse Practical Activities — NCERT/Board + JEE Main; advanced extension to be added where relevant
+
 ## Required depth for every topic
 1. Basic intuition, prerequisites and simple real-life examples
 2. NCERT definitions, laws, properties and standard results
@@ -25,4 +486,4 @@
 9. Common mistakes, applications, summary and independently checked answer key
 
 ## Counting rule
-The theory count is **385**. The **30** practical modules are reported separately; combined repository inventory = **415**.\n
+The theory count is **385**. The **30** practical modules are a separate practical section; combined repository inventory = **415**.
