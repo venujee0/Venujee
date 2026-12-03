@@ -986,6 +986,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/19-exponential-logarithmic-and-fractional-part.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/20-function-types-symmetry-and-equations.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/21-functional-equations-introduction.js",
+  "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/22-domain-range-transformations.js",
   "src/classes/class-11/mathematics/chapter-03-trigonometric-functions/topics/18-master-plan-extension.js",
   "src/classes/class-11/mathematics/chapter-04-complex-numbers-quadratic-equations/topics/16-master-plan-extension.js",
   "src/classes/class-11/mathematics/chapter-05-linear-inequalities/topics/14-master-plan-extension.js",
