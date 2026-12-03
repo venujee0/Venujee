@@ -153,6 +153,8 @@ for (const line of planText.split(/\r?\n/)) {
   if (activeChapter >= 1 && activeChapter <= 14 && topicMatch) planTopics.push({chapter:activeChapter,title:topicMatch[1]});
 }
 const requiredGapLessons = [
+  [1,"Cartesian product preview","sets_cartesian_product_preview"],
+  [1,"Nested sets and chains","sets_nested_chains"],
   [3,"Reciprocal and quotient identities","trig_reciprocal_quotient"],
   [3,"Fundamental Pythagorean identities","trig_pythagorean_identities"],
   [3,"Amplitude, period and phase shift","trig_amplitude_period_phase"],
