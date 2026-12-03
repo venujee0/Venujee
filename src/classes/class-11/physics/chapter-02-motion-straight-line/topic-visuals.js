@@ -385,17 +385,4 @@ D3.c2_commonErrors=model("errors","Common errors and strategy — 3D interactive
   if(!base)return;
   D3[key]={en:lab[0],hi:lab[1],h:base.h||1.1,duration:base.duration||10,view:base.view,params:base.params||[],frame:function(S,t,P,l){base.frame(S,t,P,l);S.hud(.5,.78,l==='hi'?lab[1]:lab[0],'accent',11,'center',true);}};
  });
- var ch=window.VENU_CHAPTERS_DATA&&window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='physics-motion-straight-line';});
- if(ch){
-  var map={
-   'Calculus description of one-dimensional motion':['c2_calculusMotion','c2_calculusMotion'],
-   'Point object and particle model':['c2_particleModel','c2_particleModel'],
-   'Position, coordinate and one-dimensional motion':['c2_positionCoordinates','c2_positionCoordinates'],
-   'Scalar speed, velocity and direction':['c2_speedVelocity','c2_speedVelocity'],
-   'Instantaneous acceleration and retardation':['c2_retardation','c2_retardation'],
-   'Area under acceleration-time graph and initial velocity':['c2_accelerationArea','c2_accelerationArea'],
-   'Olympiad kinematics: multi-stage motion and consistency':['c2_olympiadKinematics','c2_olympiadKinematics']
-  };
-  ch.sections.forEach(function(s){var v=map[s.h&&s.h.en];if(v){s.dg=v[0];s.d3=v[1];}});
- }
 })();
