@@ -99,12 +99,16 @@ try {
     throw new Error("Guest submission handler did not reject a comment");
   }
 
-  await page.waitForFunction(() => {
-    const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
-    const p = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-in-a-plane");
-    const lab = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
-    return c && p && lab && c.sections.length >= 20 && p.sections.length >= 20 && lab.sections.length === 34;
-  }, null, { timeout: 60000 });
+  await page.waitForTimeout(500);
+  const chapterLoadState = await page.evaluate(() => {
+    const data = window.VENU_CHAPTERS_DATA || [];
+    const pick = id => { const ch = data.find(x => x.id === id); return ch ? { sections: ch.sections.length, title: ch.title && ch.title.en } : null; };
+    return { motion: pick("physics-motion-straight-line"), plane: pick("physics-motion-in-a-plane"), practical: pick("physics-experimental-skills"), chapterCount: data.length, startup: document.querySelector(".startup")?.innerText || null, appText: document.querySelector("#app")?.innerText?.slice(0,300) || null };
+  });
+  if (!chapterLoadState.motion || !chapterLoadState.plane || !chapterLoadState.practical ||
+      chapterLoadState.motion.sections < 20 || chapterLoadState.plane.sections < 20 || chapterLoadState.practical.sections !== 34) {
+    throw new Error("Physics chapter data did not load to the expected counts: " + JSON.stringify(chapterLoadState));
+  }
   const registryCheck = await page.evaluate(() => {
     const specs = [
       ["physics-motion-straight-line", "c2_", 21],
