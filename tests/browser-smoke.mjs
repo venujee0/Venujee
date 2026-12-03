@@ -187,7 +187,7 @@ try {
       return false;
     }).length;
   });
-  if (paintedModels !== 43) throw new Error("Only " + paintedModels + "/43 topic-specific 3D models actually painted to canvas");
+  if (paintedModels !== 65) throw new Error("Only " + paintedModels + "/65 topic-specific 3D models actually painted to canvas");
   await page.evaluate(() => document.getElementById("venu-visual-audit").remove());
 
   await page.goto(baseURL + "#b11-physics-toc", { waitUntil: "domcontentloaded" });
