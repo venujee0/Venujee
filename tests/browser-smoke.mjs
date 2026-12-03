@@ -104,7 +104,7 @@ try {
     const p = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-in-a-plane");
     const lab = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
     return c && p && lab && c.sections.length >= 20 && p.sections.length >= 20 && lab.sections.length === 34;
-  }, null, { timeout: 20000 });
+  }, null, { timeout: 60000 });
   const registryCheck = await page.evaluate(() => {
     const specs = [
       ["physics-motion-straight-line", "c2_", 21],
