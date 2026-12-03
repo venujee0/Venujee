@@ -1107,6 +1107,7 @@ var files=[
   "mock-test-engine.js",
   "src/features/auth/auth.js",
   "src/classes/class-11/physics/topic-visual-factory.js",
+  "src/classes/class-11/physics/chapter-05-work-energy-and-power/topic-visual-overrides.js",
   "src/classes/class-11/physics/physics-advanced-3d.js",
   "src/classes/class-11/physics/physics-4d-animations.js",
 ];
