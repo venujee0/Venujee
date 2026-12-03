@@ -24,7 +24,7 @@ const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id==='physics-laws-of-motion');
 assert.ok(ch,'chapter metadata must register');
 assert.equal(ch.sections.length,46,'all 35 topics must load');
 const dgKeys=new Set(),d3Keys=new Set(),svgGeometry=new Set(),modelGeometry=new Set();
-for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.sections){
+for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();svgGeometry.clear();modelGeometry.clear();for(const s of ch.sections){
  assert.ok(s.h?.en&&s.h?.hi,'both topic headings must be present');
  assert.ok(s.body?.en?.length>500&&s.body?.hi?.length>500,'both language explanations must be substantial');
  assert.match(s.body.en,/Worked example/);
@@ -43,7 +43,7 @@ for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();for(const s of ch.
  dgKeys.add(s.dg);d3Keys.add(s.d3);
  const svg=window.VENU_DG[s.dg]('en');
  assert.match(svg,/<svg/);
- const svgShape=svg.replace(/<text[^>]*>[\\s\\S]*?<\\/text>/g,'');
+ const svgShape=svg.replace(/<text[^>]*>[\s\S]*?<\/text>/g,'');
  assert.ok(!svgGeometry.has(svgShape),'2D geometry must be topic-specific, not a reused generic SVG: '+s.h.en);
  svgGeometry.add(svgShape);
  assert.match(svg,/aria-label/);
