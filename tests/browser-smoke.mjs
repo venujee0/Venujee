@@ -863,7 +863,7 @@ try {
       ["physics-system-particles-rotation",37,37],
       ["physics-gravitation",28,28],
       ["physics-mechanical-solids",20,20],
-      ["physics-mechanical-fluids",38,38],
+      ["physics-mechanical-fluids",39,39],
       ["physics-thermal-properties",29,29],
       ["physics-thermodynamics",29,29],
       ["physics-kinetic-theory",19,19],
