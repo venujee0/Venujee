@@ -386,3 +386,14 @@ D3.c2_commonErrors=model("errors","Common errors and strategy — 3D interactive
   D3[key]={en:lab[0],hi:lab[1],h:base.h||1.1,duration:base.duration||10,view:base.view,params:base.params||[],frame:function(S,t,P,l){base.frame(S,t,P,l);S.hud(.5,.78,l==='hi'?lab[1]:lab[0],'accent',11,'center',true);}};
  });
 })();
+/* Register the added master-plan motion diagrams, including calculus-based motion. */
+(function(){
+ var DG=window.VENU_DG||(window.VENU_DG={});
+ var draw=function(lang){
+  var h=lang==='hi';
+  return '<svg class="diagram2d" viewBox="0 0 640 320" role="img" aria-label="'+(h?'स्थिति, वेग और त्वरण के अवकलज':'Position, velocity and acceleration derivatives')+'"><rect x="8" y="8" width="624" height="304" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="320" y="35" text-anchor="middle" font-size="19" font-weight="700">'+(h?'गति का कलनात्मक वर्णन':'Calculus description of motion')+'</text><rect x="75" y="75" width="490" height="48" rx="8" fill="#dbeafe" stroke="#2563eb"/><rect x="75" y="145" width="490" height="48" rx="8" fill="#dcfce7" stroke="#16a34a"/><rect x="75" y="215" width="490" height="48" rx="8" fill="#ffedd5" stroke="#d97706"/><text x="320" y="105" text-anchor="middle" font-size="20">x(t)  '+(h?'स्थिति':'Position')+'</text><text x="320" y="175" text-anchor="middle" font-size="20">v = dx/dt  '+(h?'वेग':'Velocity')+'</text><text x="320" y="245" text-anchor="middle" font-size="20">a = dv/dt  '+(h?'त्वरण':'Acceleration')+'</text><path d="M320 123V145m-7 -7l7 7 7 -7M320 193V215m-7 -7l7 7 7 -7" stroke="#334155" stroke-width="3" fill="none"/></svg>';
+ };
+ DG.c2_calculusMotion=draw;
+ var list=window.VENU_MOTION_TOPIC_VISUALS||(window.VENU_MOTION_TOPIC_VISUALS=[]);
+ ['particleModel','positionCoordinates','speedVelocity','retardation','accelerationArea','olympiadKinematics','calculusMotion'].forEach(function(k){if(list.indexOf(k)<0)list.push(k);});
+})();

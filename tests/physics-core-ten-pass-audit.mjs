@@ -3,7 +3,7 @@ const loader=fs.readFileSync('src/classes/class-11/content-loader.js','utf8');
 const manifest=[...loader.matchAll(/^\s*"([^"]+)",?\s*$/gm)].map(x=>x[1]);
 const specs=[
  ['src/classes/class-11/physics/chapter-01-units-dimensions/','physics-units-dimensions',41],
- ['src/classes/class-11/physics/chapter-02-motion-straight-line/','physics-motion-straight-line',22],
+ ['src/classes/class-11/physics/chapter-02-motion-straight-line/','physics-motion-straight-line',29],
  ['src/classes/class-11/physics/chapter-03-motion-in-a-plane/','physics-motion-in-a-plane',22]
 ];
 const window={VENU_CHAPTERS_DATA:[],VENU_DG:{},VENU_D3:{},VENU_D3ATT:{},VENU_PHOTOS:{},VENU_RUNTIME:{esc:s=>String(s).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]))}};
