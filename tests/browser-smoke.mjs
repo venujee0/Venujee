@@ -103,7 +103,7 @@ try {
     const c = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-straight-line");
     const p = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-motion-in-a-plane");
     const lab = window.VENU_CHAPTERS_DATA && window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
-    return c && p && lab && c.sections.length >= 20 && p.sections.length >= 20 && lab.sections.length === 30;
+    return c && p && lab && c.sections.length >= 20 && p.sections.length >= 20 && lab.sections.length === 34;
   }, null, { timeout: 20000 });
   const registryCheck = await page.evaluate(() => {
     const specs = [
@@ -854,17 +854,17 @@ try {
       ["physics-motion-straight-line",22,21],
       ["physics-motion-in-a-plane",22,22],
       ["physics-laws-of-motion",35,35],
-      ["physics-work-energy-power",26,26],
-      ["physics-system-particles-rotation",30,30],
-      ["physics-gravitation",25,25],
-      ["physics-mechanical-solids",17,17],
-      ["physics-mechanical-fluids",36,36],
-      ["physics-thermal-properties",27,27],
-      ["physics-thermodynamics",27,27],
-      ["physics-kinetic-theory",17,17],
-      ["physics-oscillations",29,29],
-      ["physics-waves",33,33],
-      ["physics-experimental-skills",30,30]
+      ["physics-work-energy-power",30,30],
+      ["physics-system-particles-rotation",35,35],
+      ["physics-gravitation",27,27],
+      ["physics-mechanical-solids",19,19],
+      ["physics-mechanical-fluids",38,38],
+      ["physics-thermal-properties",29,29],
+      ["physics-thermodynamics",29,29],
+      ["physics-kinetic-theory",19,19],
+      ["physics-oscillations",31,31],
+      ["physics-waves",35,35],
+      ["physics-experimental-skills",34,34]
     ];
     const report=[],languageFlags=[],globalD2=new Set(),globalD3=new Set();
     const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;

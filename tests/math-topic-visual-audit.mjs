@@ -53,7 +53,9 @@ const context = vm.createContext({
   location:{href:"https://example.invalid/"}
 });
 
-for (const path of mathFiles) {
+const orderedMathFiles = [...mathFiles.filter((p) => p.endsWith("/index.js")), ...mathFiles.filter((p) => !p.endsWith("/index.js"))];
+
+for (const path of orderedMathFiles) {
   const source = fs.readFileSync(path, "utf8");
   try {
     vm.runInContext(source, context, { filename:path, timeout:5000 });
