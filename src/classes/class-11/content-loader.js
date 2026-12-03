@@ -1076,6 +1076,13 @@ var files=[
   "src/classes/class-11/physics/chapter-08-mechanical-properties-of-solids/topics/18-master-plan-missing-topics.js",
   "src/classes/class-11/physics/chapter-09-mechanical-properties-of-fluids/topics/37-master-plan-missing-topics.js",
   "src/classes/class-11/physics/chapter-10-thermal-properties-of-matter/topics/28-master-plan-missing-topics.js",
+    "src/classes/class-11/mathematics/chapter-07-binomial-theorem/topics/17-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/24-master-plan-missing-topics.js",
+  "src/classes/class-11/mathematics/chapter-12-limits-and-derivatives/topics/31-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-11-thermodynamics/topics/28-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-12-kinetic-theory/topics/18-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-13-oscillations/topics/30-master-plan-missing-topics.js",
+  "src/classes/class-11/physics/chapter-14-waves/topics/34-master-plan-missing-topics.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
@@ -1107,7 +1114,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=128';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=129';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
