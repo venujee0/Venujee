@@ -1087,6 +1087,11 @@ var files=[
   "src/classes/class-11/physics/experimental-skills/topics/31-master-plan-missing-skills.js",
   "src/classes/class-11/master-plan-completion-batch-02.js",
   "src/classes/class-11/master-plan-completion-batch-03.js",
+  "src/classes/class-11/mathematics/chapter-03-trigonometric-functions/topics/26-master-plan-gap-lessons.js",
+  "src/classes/class-11/mathematics/chapter-08-sequences-and-series/topics/25-master-plan-gap-lessons.js",
+  "src/classes/class-11/mathematics/chapter-09-straight-lines/topics/20-master-plan-gap-lessons.js",
+  "src/classes/class-11/mathematics/chapter-10-conic-sections/topics/30-master-plan-gap-lessons.js",
+  "src/classes/class-11/mathematics/chapter-11-introduction-to-three-dimensional-geometry/topics/16-master-plan-gap-lessons.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
@@ -1118,7 +1123,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=132';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=133';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
