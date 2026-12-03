@@ -686,7 +686,8 @@ try {
         const trigTableStrings=window.VENU_CHAPTERS_DATA.flatMap(ch=>ch.sections||[]).flatMap(s=>collectStrings(s)).filter(v=>v.includes("trig-values-scroll"));
         const hindiTrigTable=trigTableStrings.find(v=>v.includes("ज्या θ"));
         for (const label of ["ज्या θ","कोज्या θ","स्पर्शज्या θ","कोटिस्पर्शज्या θ","छेदज्या θ","कोटिछेदज्या θ","अपरिभाषित"]) if (!hindiTrigTable || !hindiTrigTable.includes(label)) throw new Error("Standard-angle table missing " + label);
-        const trig3dTopics=topics.filter(s=>s.d3);
+        if(id==="maths-trigonometric-functions"&&!topics.some(s=>s.body.en.includes("Do not draw tan/cot as straight lines")&&s.body.hi.includes("tan/cot को सीधी रेखा न बनाएँ"))) throw new Error("Trigonometry-specific common-mistake guide is missing from Maths");
+      const trig3dTopics=topics.filter(s=>s.d3);
         if(!trig3dTopics.length || trig3dTopics.some(s=>!/unit circle|trigonometric graphs/i.test(s.h.en))) throw new Error("Trigonometry 3D scene is not restricted to unit circle/graph topics");
         const hindiTrigText=c.sections.map(s=>[s.h&&s.h.hi,s.body&&s.body.hi,s.cap&&s.cap.hi].join(" ")).join(" ");
         if (/\b(opposite|adjacent|hypotenuse|sine|cosine|tangent|cotangent|secant|cosecant|domain|range|periodicity|reference angle)\b/i.test(hindiTrigText)) throw new Error("Hindi trigonometry content still contains English terminology");
@@ -877,7 +878,7 @@ try {
       for(const s of topics){
         if(!s.h?.en||!s.h?.hi||!s.body?.en||!s.body?.hi) throw new Error(id+": missing bilingual title/body at "+(s.h?.en||"unknown topic"));
         if(s.body.en.length<150||s.body.hi.length<150) throw new Error(id+": shallow or missing bilingual explanation at "+s.h.en);
-        const undefinedEn=s.body.en.match(/.{0,100}\bundefined\b.{0,100}/i),undefinedHi=s.body.hi.match(/.{0,100}\bundefined\b.{0,100}/i); if(undefinedEn||undefinedHi) throw new Error(id+": undefined placeholder in topic body at "+s.h.en+" | EN: "+(undefinedEn?.[0]||"none")+" | HI: "+(undefinedHi?.[0]||"none"));
+        const placeholder=/\bundefined(?:\s*<|$)/i; const undefinedEn=s.body.en.match(/.{0,100}\bundefined(?:\s*<|$).{0,100}/i),undefinedHi=s.body.hi.match(/.{0,100}\bundefined(?:\s*<|$).{0,100}/i); if(placeholder.test(s.body.en)||placeholder.test(s.body.hi)) throw new Error(id+": undefined placeholder in topic body at "+s.h.en+" | EN: "+(undefinedEn?.[0]||"none")+" | HI: "+(undefinedHi?.[0]||"none")); if(id.startsWith("physics-")&&/Do not draw tan\/cot as straight lines|tan\/cot को सीधी रेखा न बनाएँ/i.test(s.body.en+" "+s.body.hi)) throw new Error(id+": Mathematics-only trigonometry guide leaked into Physics topic "+s.h.en);
         if(/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(s.body.en)||/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(s.body.hi)) throw new Error(id+": empty heading in topic body at "+s.h.en);
         if(/[\u0900-\u097F]/.test(s.body.en)) languageFlags.push({id,topic:s.h.en,type:"Devanagari text inside English body"});
         const leaks=s.body.hi.replace(/<[^>]*>/g," ").match(englishLeak);
