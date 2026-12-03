@@ -147,10 +147,30 @@ const planText = fs.readFileSync("src/classes/class-11/mathematics/MASTER-SYLLAB
 const planTopics = [];
 let activeChapter = 0;
 for (const line of planText.split(/\r?\n/)) {
-  const chapterMatch = line.match(/^###\s+(\\d{2})\\.\\s+/);
+  const chapterMatch = line.match(/^###\s+(\d{2})\.\s+/);
   if (chapterMatch) { activeChapter = Number(chapterMatch[1]); continue; }
   const topicMatch = line.match(/^\d+\.\s+(.+)$/);
   if (activeChapter >= 1 && activeChapter <= 14 && topicMatch) planTopics.push({chapter:activeChapter,title:topicMatch[1]});
+}
+const requiredGapLessons = [
+  [3,"Reciprocal and quotient identities","trig_reciprocal_quotient"],
+  [3,"Fundamental Pythagorean identities","trig_pythagorean_identities"],
+  [3,"Amplitude, period and phase shift","trig_amplitude_period_phase"],
+  [8,"Inequalities involving sequences","sequence_inequality"],
+  [9,"Intercepts and axis-parallel lines","line_intercepts_axis_parallel"],
+  [10,"Circle through three non-collinear points","circle_three_points"],
+  [10,"Position of a point relative to a circle","circle_point_position"],
+  [10,"Parabola intersections and locus problems","parabola_intersections_locus"],
+  [11,"Distance from coordinate axes and planes","space_distance_axes_planes"],
+  [11,"Locus in three-dimensional space","space_locus_sphere"],
+  [11,"Sphere: equation and basic properties","space_sphere_equation"]
+];
+if (planTopics.length !== 441) throw new Error("Master Plan parser must read 441 core topics; found "+planTopics.length);
+for (const [chapter,title,key] of requiredGapLessons) {
+  const section = (mathChapters.find(c=>c.ord===chapter).sections||[]).find(s=>(s.h&&s.h.en)===title);
+  if (!section || !section.body || !section.body.en || !section.body.hi) throw new Error("Missing bilingual gap lesson: "+title);
+  if (section.dg!==key || typeof DG[key]!=="function") throw new Error("Missing dedicated 2D diagram for "+title);
+  for (const lang of ["en","hi"]) if (!String(DG[key](lang)).includes("<svg")) throw new Error("Invalid diagram for "+title+" ("+lang+")");
 }
 console.log(JSON.stringify({
   mathFilesLoaded:mathFiles.length,
