@@ -121,9 +121,25 @@ function draw4D(S,kind,t,l,title){
  }
  S.hud(.5,.055,(l==='hi'?'समय t = ':'Time t = ')+t.toFixed(2)+' s  ·  4D','accent',10,'center',true);
 }
+var chapterPrefixes=[
+ 'physics_topic3d_physics_laws_of_motion_',
+ 'physics_topic3d_physics_work_energy_power_',
+ 'physics_topic3d_physics_system_particles_rotation_',
+ 'physics_topic3d_physics_gravitation_',
+ 'physics_topic3d_physics_mechanical_solids_',
+ 'physics_topic3d_physics_mechanical_fluids_',
+ 'physics_topic3d_physics_thermal_properties_',
+ 'physics_topic3d_physics_thermodynamics_',
+ 'physics_topic3d_physics_kinetic_theory_',
+ 'physics_topic3d_physics_oscillations_',
+ 'physics_topic3d_physics_waves_'
+];
 Object.keys(D3).forEach(function(key){
- var selected={velocitytime:1,freefall:1,distancepath3d:1,piecewise3d:1,vectorplane:1,horizontal3d:1,vectorsub3d:1,vectorops:1,dotproduct3d:1,crossproduct3d:1,circular3d:1,motionSpace3d:1,inclinedProjectile3d:1};
- if(key.indexOf('physics_topic3d_')!==0&&!selected[key])return;
+ var chapterPrefix=null;
+ for(var i=0;i<chapterPrefixes.length;i++){
+  if(key.indexOf(chapterPrefixes[i])===0){chapterPrefix=chapterPrefixes[i];break;}
+ }
+ if(!chapterPrefix)return;
  var model=D3[key];
  if(!model||typeof model.frame!=='function'||model.fourD)return;
  var original=model.frame,kind=family(model.en||key),title=model.en||key;
@@ -133,7 +149,8 @@ Object.keys(D3).forEach(function(key){
  };
  model.fourD=true;
  model.animationDimension='time';
- model.animationDescription={en:'Time-dependent 3D scene with a synchronized timeline',hi:'समय के साथ बदलता त्रि-विमीय दृश्य और समकालिक समयरेखा'};
+ model.animationChapter=chapterPrefix.replace('physics_topic3d_','').replace(/_$/,'').replace(/_/g,'-');
+ model.animationDescription={en:'Topic-matched time-dependent 3D animation with a synchronized timeline',hi:'विषय के अनुसार समय-आधारित त्रि-विमीय एनिमेशन और समकालिक समयरेखा'};
 });
-window.VENU_PHYSICS_4D={enabled:true,scope:'Class XI Physics chapters 4–14 topic models',excluded:['Chapter 1 measurement models','Chapter 2 motiontrack first scene','Chapter 2 graph3d advanced scene']};
+window.VENU_PHYSICS_4D={enabled:true,scope:'Only Class XI Physics chapters 4–14 topic models',excluded:['Chapter 1 measurement models','Chapter 2 motiontrack first scene','Chapter 2 graph3d advanced scene']};
 })();
