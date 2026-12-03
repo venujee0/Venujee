@@ -239,7 +239,7 @@ function makeFrame(kind,title,hi,seed){
    else{wave(0,0,.45,3.4,q,'accent');S.line([-1.55,0,0],[1.55,0,0],'muted',1.5);S.arrow([-1.1,.75,0],[-.4,.75,0],'good',2);label([0,1.05,0],'v = fλ');}
   }
   else{axis();S.box([0,0,0],[.8,.8,.8],'gold');S.sphere([.8,.35,.2],.16,'accent');S.arrow([-1,0,0],[1,0,0],'good',2);label([0,1.1,0],title.slice(0,28));}
-  S.hud(.5,.91,l==='hi'?title:title,'accent',10,'center',true);
+  S.hud(.5,.91,l==='hi'?hi:title,'accent',10,'center',true);
   S.hud(.5,.97,l==='hi'?'इंटरैक्टिव उन्नत 3D मॉडल':'Interactive advanced 3D model','ink',10,'center',true);
  };
 }
