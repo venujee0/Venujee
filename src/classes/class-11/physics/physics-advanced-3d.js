@@ -244,7 +244,7 @@ function makeFrame(kind,title,hi,seed){
  };
 }
 chapters.forEach(function(ch){
- if(!/^physics-/.test(ch.id||''))return;
+ if(!/^physics-/.test(ch.id||'')||ch.id==='physics-laws-of-motion')return;
  var chapterSlug=String(ch.id).replace(/[^a-z0-9-]/gi,'-');
  (ch.sections||[]).forEach(function(s,i){
   if(!s||!s.h||!s.h.en||/practice exercise|answer key|solutions$/i.test(s.h.en))return;
