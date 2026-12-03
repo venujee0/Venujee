@@ -248,6 +248,7 @@ chapters.forEach(function(ch){
  var chapterSlug=String(ch.id).replace(/[^a-z0-9-]/gi,'-');
  (ch.sections||[]).forEach(function(s,i){
   if(!s||!s.h||!s.h.en||/practice exercise|answer key|solutions$/i.test(s.h.en))return;
+  if(ch.id==='physics-motion-straight-line'&&(s.d3==='motiontrack'||s.d3==='graph3d'))return;
   var title=s.h.en,hi=s.h.hi||title;
   var id=String(s.id||('section-'+i)).replace(/[^a-z0-9_-]/gi,'-');
   var key='physics_advanced3d_'+chapterSlug+'_'+id;
