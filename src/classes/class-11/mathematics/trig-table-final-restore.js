@@ -46,3 +46,35 @@ function ensure(existing,html){
 section.body.en=ensure(section.body.en,build('en'));
 section.body.hi=ensure(section.body.hi,build('hi'));
 })();
+(function(){
+ 'use strict';
+ var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(x){return x.id==='maths-trigonometric-functions';});
+ if(!ch)return;
+ var pairs=[
+  [/\\breference\\s+angle\\b/gi,'संदर्भ कोण'],
+  [/\\bopposite\\b/gi,'लंब'],
+  [/\\badjacent\\b/gi,'आधार'],
+  [/\\bhypotenuse\\b/gi,'कर्ण'],
+  [/\\bcosecant\\b/gi,'कोटिछेदज्या'],
+  [/\\bcotangent\\b/gi,'कोटिस्पर्शज्या'],
+  [/\\bsecant\\b/gi,'छेदज्या'],
+  [/\\btangent\\b/gi,'स्पर्शज्या'],
+  [/\\bcosine\\b/gi,'कोज्या'],
+  [/\\bsine\\b/gi,'ज्या'],
+  [/\\bdomain\\b/gi,'प्रांत'],
+  [/\\brange\\b/gi,'परिसर'],
+  [/\\bperiodicity\\b/gi,'आवर्तिता']
+ ];
+ function clean(value){
+  return String(value||'').split(/(<[^>]*>)/g).map(function(part,i){
+   if(i%2)return part;
+   pairs.forEach(function(pair){part=part.replace(pair[0],pair[1]);});
+   return part;
+  }).join('');
+ }
+ ch.sections.forEach(function(s){
+  if(s.h&&s.h.hi)s.h.hi=clean(s.h.hi);
+  if(s.body&&s.body.hi)s.body.hi=clean(s.body.hi);
+  if(s.cap&&s.cap.hi)s.cap.hi=clean(s.cap.hi);
+ });
+})();
