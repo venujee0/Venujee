@@ -7,7 +7,7 @@ const keys = [
  "referenceFrame","distanceDisplacement","averageSpeed","instantVelocity","acceleration",
  "uniformMotion","positionTime","velocityTime","kinematicEquations","variableAcceleration",
  "freeFall","relativeMotion","averageCases","slopeArea","derivation","verticalHeight",
- "relativeCases","piecewise","stopping","commonErrors","accelerationTime"
+ "relativeCases","piecewise","stopping","commonErrors","accelerationTime","particleModel","positionCoordinates","speedVelocity","retardation","accelerationArea","olympiadKinematics","calculusMotion"
 ];
 const sandbox = { window: { VENU_DG: {}, VENU_D3: {} } };
 vm.runInNewContext(fs.readFileSync(base+"topic-visuals.js","utf8"), sandbox, {filename:"topic-visuals.js"});
@@ -38,7 +38,7 @@ const topicFiles = [
  "13a-acceleration-time-graph.js","13-average-speed-cases.js","14-slope-and-area-graphs.js",
  "15-derivation-kinematic-equations.js","16-vertical-motion-from-height.js",
  "17-relative-motion-cases.js","18-piecewise-motion.js","19-stopping-distance-reaction.js",
- "20-common-errors-strategy.js"
+ "20-common-errors-strategy.js","22-master-plan-extension.js","23-particle-position-one-dimensional-motion.js","24-speed-velocity-acceleration-details.js","25-acceleration-area-and-initial-velocity.js","26-olympiad-kinematics-problems.js"
 ];
 const loader = fs.readFileSync("src/classes/class-11/content-loader.js","utf8");
 for (const file of topicFiles) {

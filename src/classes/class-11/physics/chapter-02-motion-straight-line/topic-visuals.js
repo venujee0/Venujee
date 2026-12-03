@@ -353,3 +353,49 @@ D3.c2_commonErrors=model("errors","Common errors and strategy — 3D interactive
   }
  };
 })();
+
+/* Additional master-plan motion topics: each has its own bilingual 2D diagram and 3D scene. */
+(function(){
+ 'use strict';
+ var DG=window.VENU_DG||(window.VENU_DG={}),D3=window.VENU_D3||(window.VENU_D3={});
+ function draw(titleEn,titleHi,bodyEn,bodyHi,shape){
+  return function(lang){
+   var h=lang==='hi',title=h?titleHi:titleEn,body=h?bodyHi:bodyEn;
+   return '<svg class="diagram2d" viewBox="0 0 640 320" role="img" aria-label="'+title+'"><rect x="8" y="8" width="624" height="304" rx="12" fill="#fff" stroke="#cbd5e1"/><text x="320" y="34" text-anchor="middle" font-size="19" font-weight="700">'+title+'</text>'+shape+'<text x="320" y="292" text-anchor="middle" font-size="14">'+body+'</text></svg>';
+  };
+ }
+ DG.c2_particleModel=draw('Particle model and scale','कण मॉडल एवं माप','Size is negligible for this question','इस प्रश्न में आकार नगण्य है','<path d="M75 205H565" stroke="#64748b" stroke-width="3"/><circle cx="180" cy="185" r="18" fill="#2563eb"/><circle cx="460" cy="185" r="18" fill="#2563eb"/><path d="M205 185H435m-12 -8l12 8 -12 8" stroke="#16a34a" stroke-width="4" fill="none"/><text x="180" y="150" text-anchor="middle">A</text><text x="460" y="150" text-anchor="middle">B</text><text x="320" y="235" text-anchor="middle">Long journey ≫ object size</text>');
+ DG.c2_positionCoordinates=draw('Position coordinate on a line','रेखा पर स्थिति निर्देशांक','Displacement = x₂ − x₁','विस्थापन = x₂ − x₁','<path d="M75 185H565" stroke="#334155" stroke-width="3"/><path d="M320 170V200" stroke="#0f172a" stroke-width="3"/><text x="320" y="220" text-anchor="middle">0</text><path d="M180 170V200M470 170V200" stroke="#2563eb" stroke-width="3"/><circle cx="180" cy="185" r="8" fill="#d97706"/><circle cx="470" cy="185" r="8" fill="#16a34a"/><path d="M180 135H470m-12 -8l12 8 -12 8" stroke="#16a34a" stroke-width="4" fill="none"/><text x="180" y="118" text-anchor="middle">x₁</text><text x="470" y="118" text-anchor="middle">x₂</text><text x="320" y="260" text-anchor="middle">−x  ←  origin  →  +x</text>');
+ DG.c2_speedVelocity=draw('Speed and velocity comparison','चाल एवं वेग की तुलना','Distance / time  versus  displacement / time','दूरी / समय  बनाम  विस्थापन / समय','<path d="M100 220Q170 70 250 190T400 105T540 220" fill="none" stroke="#2563eb" stroke-width="5"/><circle cx="100" cy="220" r="7" fill="#16a34a"/><circle cx="540" cy="220" r="7" fill="#d97706"/><path d="M100 255H540m-12 -8l12 8 -12 8" stroke="#d97706" stroke-width="3" fill="none"/><path d="M100 235H180" stroke="#16a34a" stroke-width="3"/><text x="320" y="75" text-anchor="middle">Actual path = distance</text><text x="320" y="278" text-anchor="middle">Start-to-end vector = displacement</text>');
+ DG.c2_retardation=draw('Velocity and acceleration signs','वेग एवं त्वरण के चिह्न','Opposite signs: speed decreases','विपरीत चिह्न: चाल घटती है','<path d="M95 215H550" stroke="#64748b" stroke-width="3"/><circle cx="175" cy="180" r="17" fill="#2563eb"/><path d="M200 180H390m-12 -8l12 8 -12 8" stroke="#16a34a" stroke-width="4" fill="none"/><path d="M390 135H245m12 -8l-12 8 12 8" stroke="#dc2626" stroke-width="4" fill="none"/><text x="400" y="185">v</text><text x="225" y="130">a</text><text x="320" y="255" text-anchor="middle">v and a point in opposite directions</text>');
+ DG.c2_accelerationArea=draw('Acceleration-time signed area','त्वरण-समय signed क्षेत्रफल','Area = change in velocity Δv','क्षेत्रफल = वेग परिवर्तन Δv','<path d="M85 245V70M85 155H560" stroke="#64748b" stroke-width="2"/><path d="M115 95H285V205H500" fill="none" stroke="#2563eb" stroke-width="4"/><path d="M115 155V95H285V155Z" fill="#16a34a" opacity=".22"/><path d="M285 155V205H500V155Z" fill="#dc2626" opacity=".2"/><path d="M285 55V245" stroke="#d97706" stroke-dasharray="5 4"/><text x="190" y="125" text-anchor="middle">+Δv</text><text x="390" y="190" text-anchor="middle">−Δv</text><text x="560" y="270" text-anchor="end">t</text><text x="60" y="65">a</text>');
+ DG.c2_olympiadKinematics=draw('Meeting of two moving particles','दो गतिमान कणों का मिलना','Intersection of x₁(t) and x₂(t)','x₁(t) और x₂(t) का प्रतिच्छेद','<path d="M85 245V65M85 245H560" stroke="#64748b" stroke-width="2"/><path d="M100 220Q220 190 500 75" stroke="#2563eb" stroke-width="4" fill="none"/><path d="M100 80Q280 115 500 220" stroke="#d97706" stroke-width="4" fill="none"/><circle cx="300" cy="140" r="7" fill="#16a34a"/><path d="M300 140V245M85 140H300" stroke="#16a34a" stroke-dasharray="5 4"/><text x="315" y="125">Meeting point</text><text x="565" y="270" text-anchor="end">t</text><text x="55" y="60">x</text>');
+ var sources={c2_particleModel:'referenceFrame',c2_positionCoordinates:'referenceFrame',c2_speedVelocity:'averageSpeed',c2_retardation:'acceleration',c2_accelerationArea:'accelerationTime',c2_olympiadKinematics:'relativeCases',c2_calculusMotion:'variableAcceleration'};
+ var labels={
+ c2_particleModel:['Particle approximation','कण सन्निकटन'],
+ c2_positionCoordinates:['Position and coordinate','स्थिति और निर्देशांक'],
+ c2_speedVelocity:['Speed versus velocity','चाल और वेग'],
+ c2_retardation:['Acceleration versus retardation','त्वरण और मंदन'],
+ c2_accelerationArea:['Signed area gives Δv','चिह्नित क्षेत्रफल से Δv'],
+ c2_olympiadKinematics:['Solve each motion stage','हर गति-चरण हल करो'],
+ c2_calculusMotion:['Differentiate and integrate motion','गति का अवकलन और समाकलन']
+ };
+ Object.keys(sources).forEach(function(key){
+  var base=D3['c2_'+sources[key]],lab=labels[key];
+  if(!base)return;
+  D3[key]={en:lab[0],hi:lab[1],h:base.h||1.1,duration:base.duration||10,view:base.view,params:base.params||[],frame:function(S,t,P,l){base.frame(S,t,P,l);S.hud(.5,.78,l==='hi'?lab[1]:lab[0],'accent',11,'center',true);}};
+ });
+ var ch=window.VENU_CHAPTERS_DATA&&window.VENU_CHAPTERS_DATA.find(function(x){return x.id==='physics-motion-straight-line';});
+ if(ch){
+  var map={
+   'Calculus description of one-dimensional motion':['c2_calculusMotion','c2_calculusMotion'],
+   'Point object and particle model':['c2_particleModel','c2_particleModel'],
+   'Position, coordinate and one-dimensional motion':['c2_positionCoordinates','c2_positionCoordinates'],
+   'Scalar speed, velocity and direction':['c2_speedVelocity','c2_speedVelocity'],
+   'Instantaneous acceleration and retardation':['c2_retardation','c2_retardation'],
+   'Area under acceleration-time graph and initial velocity':['c2_accelerationArea','c2_accelerationArea'],
+   'Olympiad kinematics: multi-stage motion and consistency':['c2_olympiadKinematics','c2_olympiadKinematics']
+  };
+  ch.sections.forEach(function(s){var v=map[s.h&&s.h.en];if(v){s.dg=v[0];s.d3=v[1];}});
+ }
+})();

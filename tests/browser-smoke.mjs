@@ -107,7 +107,7 @@ try {
   }, null, { timeout: 20000 });
   const registryCheck = await page.evaluate(() => {
     const specs = [
-      ["physics-motion-straight-line", "c2_", 21],
+      ["physics-motion-straight-line", "c2_", 28],
       ["physics-motion-in-a-plane", "c3_", 22]
     ];
     const report = [];
