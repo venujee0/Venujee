@@ -857,7 +857,7 @@ try {
     const expected = [
       ["physics-units-dimensions",41,40],
       ["physics-motion-straight-line",29,21],
-      ["physics-motion-in-a-plane",22,22],
+      ["physics-motion-in-a-plane",37,22],
       ["physics-laws-of-motion",46,46],
       ["physics-work-energy-power",30,30],
       ["physics-system-particles-rotation",35,35],
@@ -877,7 +877,7 @@ try {
       const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
       if(!ch) throw new Error("Physics chapter was not loaded: "+id);
       if(ch.sections.length!==sectionCount) throw new Error(id+": expected "+sectionCount+" sections, got "+ch.sections.length);
-      let topics=ch.sections.filter(s=>!/practice exercise/i.test(s.h?.en||"")); if(id==="physics-motion-straight-line") topics=topics.filter(s=>/^\s*\d+\.\d+/.test(s.h?.en||""));
+      let topics=ch.sections.filter(s=>!/practice exercise/i.test(s.h?.en||"")); if(id==="physics-motion-straight-line"||id==="physics-motion-in-a-plane") topics=topics.filter(s=>/^\s*\d+\.\d+/.test(s.h?.en||""));
       if(topics.length!==topicCount) throw new Error(id+": expected "+topicCount+" teaching topics, got "+topics.length);
       const d2=new Set(),d3=new Set(),shapes2=new Set(),shapes3=new Set();
       for(const s of topics){
