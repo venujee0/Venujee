@@ -873,6 +873,8 @@ try {
     ];
     const report=[],languageFlags=[],globalD2=new Set(),globalD3=new Set();
     const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;
+    const actualPhysicsCounts=expected.map(([id])=>{const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);let topics=(ch?.sections||[]).filter(s=>!/practice exercise/i.test(s.h?.en||""));if(["physics-motion-straight-line","physics-motion-in-a-plane","physics-laws-of-motion"].includes(id))topics=topics.filter(s=>/^\\s*\\d+\\.\\d+/.test(s.h?.en||""));return {id,sections:ch?.sections.length??0,topics:topics.length};});
+    console.log("FULL PHYSICS COUNTS",JSON.stringify(actualPhysicsCounts));
     for (const [id,sectionCount,topicCount] of expected) {
       const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
       if(!ch) throw new Error("Physics chapter was not loaded: "+id);
