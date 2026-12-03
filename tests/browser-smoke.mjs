@@ -636,7 +636,7 @@ try {
   }, null, { timeout: 60000 });
   const mathsAudit = await page.evaluate(() => {
     const specs = [
-      ["maths-sets",23],
+      ["maths-sets",28],
       ["maths-relations-functions",12],
       ["maths-trigonometric-functions",16],
       ["maths-complex-numbers",14],
