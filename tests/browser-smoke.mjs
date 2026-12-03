@@ -103,10 +103,10 @@ try {
   const chapterLoadState = await page.evaluate(() => {
     const data = window.VENU_CHAPTERS_DATA || [];
     const pick = id => { const ch = data.find(x => x.id === id); return ch ? { sections: ch.sections.length, title: ch.title && ch.title.en } : null; };
-    return { motion: pick("physics-motion-straight-line"), plane: pick("physics-motion-in-a-plane"), practical: pick("physics-experimental-skills"), chapterCount: data.length, startup: document.querySelector(".startup")?.innerText || null, appText: document.querySelector("#app")?.innerText?.slice(0,300) || null };
+    return { motion: pick("physics-motion-straight-line"), plane: pick("physics-motion-in-a-plane"), practical: pick("physics-experimental-skills"), practicalTopics: (data.find(x => x.id === "physics-experimental-skills")?.sections || []).map(s => s.h?.en), chapterCount: data.length, startup: document.querySelector(".startup")?.innerText || null, appText: document.querySelector("#app")?.innerText?.slice(0,300) || null };
   });
   if (!chapterLoadState.motion || !chapterLoadState.plane || !chapterLoadState.practical ||
-      chapterLoadState.motion.sections < 20 || chapterLoadState.plane.sections < 20 || chapterLoadState.practical.sections !== 34) {
+      chapterLoadState.motion.sections < 20 || chapterLoadState.plane.sections < 20 || chapterLoadState.practical.sections !== 35) {
     throw new Error("Physics chapter data did not load to the expected counts: " + JSON.stringify(chapterLoadState));
   }
   const registryCheck = await page.evaluate(() => {
@@ -142,9 +142,9 @@ try {
 
   const practicalModels = await page.evaluate(() => {
     const lab = window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
-    if (!lab || lab.sections.length !== 34) throw new Error("Expected 34 practical experimental-skill topics");
+    if (!lab || lab.sections.length !== 35) throw new Error("Expected 35 practical experimental-skill topics");
     const dg = lab.sections.map(x => x.dg), d3 = lab.sections.map(x => x.d3);
-    if (new Set(dg).size !== 34 || new Set(d3).size !== 34) throw new Error("Practical visual keys are not unique");
+    if (new Set(dg).size !== 35 || new Set(d3).size !== 35) throw new Error("Practical visual keys are not unique");
     for (const section of lab.sections) {
       if (typeof window.VENU_DG[section.dg] !== "function" || !window.VENU_DG[section.dg]("en").includes("<svg")) throw new Error("Missing practical 2D SVG: " + section.h.en);
       if (!window.VENU_D3[section.d3]?.frame) throw new Error("Missing practical 3D model: " + section.h.en);
@@ -157,7 +157,7 @@ try {
     window.mount3d(audit);
     return audit.querySelectorAll("canvas.d3c").length;
   });
-  if (practicalModels !== 34) throw new Error("Expected 34 practical 3D canvases to mount, got " + practicalModels);
+  if (practicalModels !== 35) throw new Error("Expected 35 practical 3D canvases to mount, got " + practicalModels);
   await page.waitForTimeout(500);
   const practicalPainted = await page.evaluate(() => Array.from(document.querySelectorAll("#venu-practical-3d-audit canvas.d3c")).filter(cv => {
     if (!cv.width || !cv.height) return false;
@@ -165,9 +165,9 @@ try {
     for (let i=3;i<data.length;i+=4) if (data[i]>0) return true;
     return false;
   }).length);
-  if (practicalPainted !== 34) throw new Error("Only " + practicalPainted + "/34 practical 3D models painted");
+  if (practicalPainted !== 35) throw new Error("Only " + practicalPainted + "/35 practical 3D models painted");
   await page.evaluate(() => document.getElementById("venu-practical-3d-audit").remove());
-  console.log("PASS: all 34 practical and activity modules and their 2D/3D visuals loaded in Chromium");
+  console.log("PASS: all 35 practical and activity modules and their 2D/3D visuals loaded in Chromium");
 
   // Mount every topic's real canvas model in Chromium, not just syntax-check the frame functions.
   const renderedModels = await page.evaluate(() => {
