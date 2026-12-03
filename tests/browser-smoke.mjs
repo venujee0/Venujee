@@ -114,7 +114,7 @@ try {
     for (const [id, prefix, expectedTopics] of specs) {
       const chapter = window.VENU_CHAPTERS_DATA.find(x => x.id === id);
       if (!chapter || chapter.sections.length < 20) throw new Error(id + ": expected at least 20 topics, got " + (chapter && chapter.sections.length));
-      const topics = chapter.sections.filter(x => /^\\s*\\d+\\.\\d+/.test(x.h.en) && !/practice exercise/i.test(x.h.en));
+      const topics = chapter.sections.filter(x => /^\s*\d+\.\d+/.test(x.h.en) && !/practice exercise/i.test(x.h.en));
       const exercises = chapter.sections.filter(x => /practice exercise/i.test(x.h.en));
       if (topics.length !== expectedTopics) throw new Error(id + ": expected " + expectedTopics + " content topics, got " + topics.length + " [" + chapter.sections.map(x => x.h.en).join(" | ") + "]");
       const diagramKeys = topics.map(x => x.dg);
