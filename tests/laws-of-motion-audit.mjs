@@ -39,7 +39,7 @@ for(let pass=1;pass<=10;pass++){dgKeys.clear();d3Keys.clear();svgGeometry.clear(
  assert.ok(Array.isArray(s.examTags),'exam tags must be an array');
  assert.ok(s.examTags.length>0,'exam tags must be populated from the syllabus label');
  assert.ok(s.dg&&window.VENU_DG[s.dg],'2D registry key must resolve');
- assert.ok(s.d3&&window.VENU_D3[s.d3],'3D registry key must resolve');
+ assert.ok(s.d3&&window.VENU_D3[s.d3],'3D registry key must resolve for '+s.h.en+' [d3='+s.d3+']');
  assert.ok(!dgKeys.has(s.dg),'2D key must be unique per topic');
  assert.ok(!d3Keys.has(s.d3),'3D key must be unique per topic');
  dgKeys.add(s.dg);d3Keys.add(s.d3);
