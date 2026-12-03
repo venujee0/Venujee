@@ -21,7 +21,7 @@ run(path.join(chapter,'visuals.js'));
 run(path.join(chapter,'topic-metadata.js'));
 run(path.join(root,'src/classes/class-11/physics/physics-math-typography.js'));
 run(path.join(root,'../topic-visual-factory.js'));
-run(path.join(root,'physics-advanced-3d.js'));
+run(path.join(root,'../physics-advanced-3d.js'));
 const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id==='physics-laws-of-motion');
 assert.ok(ch,'chapter metadata must register');
 assert.equal(ch.sections.length,46,'all 35 topics must load');
