@@ -862,7 +862,7 @@ try {
       ["physics-work-energy-power",32,32],
       ["physics-system-particles-rotation",37,37],
       ["physics-gravitation",28,28],
-      ["physics-mechanical-solids",19,19],
+      ["physics-mechanical-solids",20,20],
       ["physics-mechanical-fluids",38,38],
       ["physics-thermal-properties",29,29],
       ["physics-thermodynamics",29,29],
