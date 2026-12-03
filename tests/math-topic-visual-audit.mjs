@@ -150,6 +150,7 @@ console.log(JSON.stringify({
   diagramRegistryKeys:Object.keys(DG).length,
   modelRegistryKeys:Object.keys(D3).length,
   chapterSummary,
+  topicRows,
   missingVisuals,
   invalidSvg,
   missingBilingual,
