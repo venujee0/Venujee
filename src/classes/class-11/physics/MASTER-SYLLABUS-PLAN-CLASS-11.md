@@ -636,3 +636,13 @@
 - Duplicate detection title से नहीं, concept identity से होगी; एक canonical topic पर कई source-tags हो सकते हैं।
 - Class XI के लिए CISCE का सही नाम **ISC** है; ICSE Class X परीक्षा है।
 - यह syllabus blueprint है; इससे यह दावा नहीं होता कि हर lesson के notes, questions, diagrams या animations पहले से website पर मौजूद हैं।
+
+
+## Additional coaching-source verification
+
+9. [FIITJEE Class XI syllabus PDF](https://cms.fiitjee.com/Resources/DownloadCentre/Document_Pdf_491.pdf)
+10. [Aakash Class XI JEE Main + Advanced 2025–27 test syllabus](https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/AIATS%20Package%20Class%20XI.pdf)
+11. [Resonance Class XI topic-wise JEE Main test syllabus](https://www.dlpd.resonance.ac.in/Downloads/Online-Test-Series-Schedule-Syllabus/Class-XI/JEE-M-Topic-Wise-OTS.pdf)
+12. [ALLEN JEE Physics topic map](https://allen.in/jee/physics)
+
+These coaching schedules are used to identify extra sequencing and subtopic granularity; they do not override official board or exam syllabi.
