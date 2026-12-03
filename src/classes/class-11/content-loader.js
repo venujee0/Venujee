@@ -1086,6 +1086,7 @@ var files=[
     "src/classes/class-11/mathematics/chapter-06-permutations-and-combinations/topics/24-master-plan-missing-topics.js",
   "src/classes/class-11/physics/experimental-skills/topics/31-master-plan-missing-skills.js",
   "src/classes/class-11/master-plan-completion-batch-02.js",
+  "src/classes/class-11/master-plan-completion-batch-03.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
@@ -1117,7 +1118,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'?v=131';el.async=false;
+   var el=document.createElement('script');el.src=src+'?v=132';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
