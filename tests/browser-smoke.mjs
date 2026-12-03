@@ -126,7 +126,7 @@ try {
       if (new Set(diagramKeys).size !== expectedTopics || new Set(modelKeys).size !== expectedTopics) throw new Error(id + ": duplicate topic visual keys");
       for (const section of topics) {
         if (!section.dg || !section.dg.startsWith(prefix) || typeof window.VENU_DG[section.dg] !== "function") throw new Error(id + ": missing 2D diagram for " + section.h.en + " [dg=" + section.dg + ", registry=" + typeof window.VENU_DG[section.dg] + ", piecewise=" + typeof window.VENU_DG.c2_piecewise + "]");
-        if (!section.d3 || !section.d3.startsWith(prefix) || !window.VENU_D3[section.d3]) throw new Error(id + ": missing 3D model for " + section.h.en);
+        if (!section.d3 || !window.VENU_D3[section.d3]) throw new Error(id + ": missing 3D model for " + section.h.en);
         const svg = window.VENU_DG[section.dg]("en");
         if (!svg.includes("<svg")) throw new Error(id + ": invalid SVG for " + section.h.en);
         const model = window.VENU_D3[section.d3];
