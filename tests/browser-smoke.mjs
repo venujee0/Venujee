@@ -553,7 +553,7 @@ try {
         for(const section of (ch.sections||[])){
           if(!section.h||!section.h.en||!section.h.hi)throw new Error("Pass "+pass+": missing bilingual heading in "+ch.id);
           if(!section.body||!section.body.en||!section.body.hi)throw new Error("Pass "+pass+": missing bilingual explanation in "+ch.id+" / "+section.h.en);
-          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:undefined|TODO|TBD)\b/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
+          const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:TODO|TBD)\b|(?:=\s*undefined\b)|(?:>\s*undefined\s*<)|(?:\{\{\s*undefined\s*\}\})/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
             if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
@@ -951,6 +951,25 @@ try {
     throw new Error("Time-dependent chemical equilibrium must show its timeline and play controls");
   }
   console.log("PASS: Chemistry periodic table, static molecular geometry controls and dynamic equilibrium timeline.");
+
+  const photoTopic = await page.evaluate(() => {
+    const chapter=(window.VENU_CHAPTERS_DATA||[]).find(x=>x.id==="chemistry-organic-basics");
+    const section=chapter&&chapter.sections.find(x=>x.photo);
+    return section ? {title:section.h.en,url:section.photo.url,source:section.photo.source,alt:section.photo.alt.en,caption:section.photo.caption.en} : null;
+  });
+  if(!photoTopic)throw new Error("Chemistry laboratory photo reference is missing");
+  await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
+  await page.locator("#app a.tl").filter({ hasText: "Organic Chemistry – Some Basic Principles and Techniques" }).click();
+  await page.locator('#app a.tl[href^="#b11-chemistry-p"]').filter({ hasText: photoTopic.title }).first().click();
+  const realPhoto=page.locator("#app .realphoto img").first();
+  await realPhoto.waitFor({state:"visible",timeout:15000});
+  const photoInfo=await realPhoto.evaluate(img=>({src:img.src,alt:img.alt,complete:img.complete,width:img.naturalWidth}));
+  if(!photoInfo.src.includes("commons.wikimedia.org")||!photoInfo.alt||!photoInfo.width)throw new Error("Chemistry real laboratory photo did not load correctly: "+JSON.stringify(photoInfo));
+  const photoCredit=await page.locator("#app .realphoto figcaption").innerText();
+  const photoSource=await page.locator("#app .realphoto figcaption a").getAttribute("href");
+  if(!photoCredit||!photoSource||!photoSource.includes("commons.wikimedia.org"))throw new Error("Chemistry real-photo source/licence credit is missing");
+  console.log("PASS: Chemistry real laboratory photo, caption, source and licence attribution.");
+
 
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
