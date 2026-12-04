@@ -9,6 +9,16 @@ chapter.sections.forEach(function(s){
  if(title.indexOf('1.1 Physical quantity and measurement')===0){s.dg='measurement2d';}
  if(title.indexOf('1.2 SI system of units')===0){s.dg='siunits';}
  if(title.indexOf('1.2.2 Prefixes')===0){s.dg='prefixesC1';}
+ if(title.indexOf('1.2.1 Plane angle and solid angle')===0){s.dg='solidangle2d';s.d3='solidangle';}
+ if(title.indexOf('1.3.1 How is a parsec defined?')===0){s.dg='parsec2d';s.d3='parsec';}
+ if(title.indexOf('1.6.4 Picture: frequency of a stretched string')===0){s.dg='stringFrequency';s.d3='string';}
+ if(/accuracy|precision/.test(title.toLowerCase())){s.dg='target2d';s.d3='target';}
+ if(title.indexOf('1.9.4 Picture: measuring g with a pendulum')===0){s.dg='pendulum2d';s.d3='pendulum';}
+ if(title.indexOf('1.10 Vernier calipers')===0){s.dg='vernier';s.d3='vernier';}
+ if(title.indexOf('1.10.1 Zero error')===0){s.dg='vernier';s.d3='vzero';}
+ if(title.indexOf('1.11 Screw gauge (micrometer)')===0){s.dg='screw';s.d3='screw';}
+ if(/backlash|screw gauge zero error/.test(title.toLowerCase())){s.dg='screw';s.d3='szero';}
+
  else if(title.indexOf('1.2.1 Plane angle and solid angle')===0){s.dg='solidangle2d';}
  else if(title.indexOf('1.3.1 How is a parsec defined?')===0){s.dg='parsec2d';}
  else if(title.indexOf('1.4 Dimensions')===0){s.dg='physdims';}
