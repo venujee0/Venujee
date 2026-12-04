@@ -133,5 +133,12 @@ CH.filter(function(c){return c.cls===12&&refs[c.id];}).forEach(function(c){
   c.examples.push({lv:'main',q:B(e[0],e[1]),a:B('<h3>Step-by-step solution</h3><div class="fbox"><div class="frow"><div class="fl">Formula / principle</div><div class="fx">'+e[2]+'</div></div></div><ol><li>'+e[3]+'</li><li>'+e[4]+'</li><li>'+e[5]+'</li></ol><p><b>Final answer:</b> '+e[5]+'</p>','<h3>चरण-दर-चरण हल</h3><div class="fbox"><div class="frow"><div class="fl">सूत्र / सिद्धांत</div><div class="fx">'+e[2]+'</div></div></div><ol>'+stepsHi.map(function(x){return '<li>'+x+'</li>';}).join('')+'<li><b>अंतिम उत्तर:</b> '+e[5]+'</li></ol>')});
  }
 });
+CH.filter(function(c){return c.cls===12&&c.formulas&&c.examples&&c.examples.length<3;}).forEach(function(c){
+ var f=c.formulas[0]||[B('Core relation','मुख्य संबंध'),''];
+ var q=B('Concept check: state when '+f[0].en+' is applicable and define each symbol.','अवधारणा जाँच: बताएँ कि '+f[0].hi+' कब लागू होता है और प्रत्येक संकेत का अर्थ लिखें।');
+ var en='<h3>Step-by-step method</h3><ol><li>Write the relation: '+f[1]+'.</li><li>Define every symbol and state the assumptions or domain restrictions.</li><li>Check that the given situation satisfies those conditions before substituting values.</li></ol><p><b>Answer:</b> Use the relation only when its stated conditions are satisfied.</p>';
+ var hi='<h3>चरण-दर-चरण विधि</h3><ol><li>संबंध लिखें: '+f[1]+'।</li><li>हर संकेत का अर्थ और आवश्यक मान्यताएँ/प्रांत की शर्तें लिखें।</li><li>मान रखने से पहले जाँचें कि प्रश्न में वे शर्तें पूरी होती हैं।</li></ol><p><b>उत्तर:</b> संबंध का उपयोग केवल उसकी शर्तें पूरी होने पर करें।</p>';
+ c.examples.push({lv:'fnd',q:q,a:B(en,hi)});
+});
 w.VENU_CLASS12_REFERENCE_PACK={chapters:Object.keys(refs).length,formulaSheets:true,extraWorkedExamples:Object.keys(extra).length};
 })(window);
