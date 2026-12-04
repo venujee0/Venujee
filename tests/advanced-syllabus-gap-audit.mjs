@@ -30,6 +30,8 @@ assert.equal(chem.length,12,"11 supplemental Chemistry chapters plus Practical O
 let chemLessons=0;
 for(const ch of chem){
   assert.ok(ch.sections.length>=2,ch.id+" must contain multiple bilingual lessons");
+  assert.ok(ch.formulas?.length>=2,ch.id+" formula/reference sheet is missing");
+  assert.ok(ch.examples?.length>=1,ch.id+" worked example is missing");
   for(const s of ch.sections){
     chemLessons++;
     assert.ok(s.h?.en&&s.h?.hi&&s.body?.en?.length>250&&s.body?.hi?.length>250,ch.id+" has an incomplete bilingual lesson");
