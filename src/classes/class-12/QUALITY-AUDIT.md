@@ -8,6 +8,7 @@
 
 ## Latest follow-up pass
 - Added `reference-pack.js` with formula/reference sheets for all 37 Class XII chapters and a third worked example for each chapter (111 total target across the existing and new example modules).
+- Added `teaching-coach.js`: all 854 Class XII lesson sections now receive an additional bilingual subject-aware reasoning, solving-method and common-mistake block; specific topic families have tailored guidance, with a subject-specific fallback for unmatched titles.
 - Added bilingual revision checks/common-mistake reminders to every chapter.
 - Strengthened the Class XII CI audit so every chapter must have at least three worked examples and at least three formula/reference entries.
 - Corrected the Class XI Waves browser-audit expected topic count from 35 to the current 36-topic inventory; the earlier browser run stopped on this stale assertion.
@@ -22,11 +23,11 @@
 ## Remaining quality gaps found
 These are not marked complete merely because a visual key or a test exists.
 
-- **Depth of explanations:** Physics lessons still repeat a broad numerical/derivation template around the topic title. Chemistry uses three broad templates (physical, organic, inorganic), and Mathematics reuses chapter-level solving methods. Many lessons therefore need genuinely topic-specific teaching: definitions, intuition, derivations/reaction mechanisms, worked sub-cases, exceptions, misconceptions and practice sets.
+- **Depth of explanations:** The coaching layer now adds topic-family-specific reasoning, solving steps and common traps to all 854 lessons. It is a meaningful improvement, but it does not replace a fully authored lesson for every individual topic; detailed derivations, reaction mechanisms, sub-cases, proofs and graded practice still need subject-expert review.
 - **Formula/reference coverage:** Chapter formula sheets are now populated with core relations. They still need expert syllabus-by-syllabus verification, symbol definitions, SI units, and broader derivation/reference coverage.
 - **Worked-example quantity:** The modules now target three examples per chapter (111 total), still not enough practice for every lesson or difficulty level. Numerical, conceptual, derivation, reaction-conversion and graph questions need multiple graded examples per topic.
 - **Hindi completeness:** The chapter titles are translated, and examples/teaching templates are bilingual, but several topic headings and technical explanations still retain English scope text or mixed terminology. A subject-aware Hindi edit and terminology glossary are still needed.
-- **Visual fidelity:** The new atlas gives each topic a separate registry key and creates 2D/3D schematics by concept family. Many topics in the same family share a schematic/model geometry. These are not yet individually engineered, high-fidelity apparatus/molecule/graph models, nor do they provide topic-specific real photos or fully synchronized experimental animations.
+- **Visual fidelity:** The atlas gives each topic a separate 2D/3D registry key, but concept-family geometries are still reused. These are not individually engineered, high-fidelity apparatus/molecule/graph models; topic-specific real photos and fully synchronized experimental animations remain incomplete.
 - **Browser acceptance:** CI now checks Class 12 visual registry coverage and actual 3D canvas painting. The overall existing browser suite has previously failed on the latest pre-audit revision; the current run must pass before browser acceptance can be claimed.
 - **Deployment:** A successful Pages build/deployment is separate from passing browser tests. Both statuses must be checked on the final commit.
 
