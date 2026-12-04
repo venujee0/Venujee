@@ -123,7 +123,21 @@ var PLAN12={physics:[
   ['aldehydes-ketones-and-carboxylic-acids',B('Aldehydes, Ketones and Carboxylic Acids','ऐल्डिहाइड, कीटोन तथा कार्बोक्सिलिक अम्ल')],
   ['amines',B('Amines','ऐमीन')],
   ['biomolecules',B('Biomolecules','जैव-अणु')]
-],maths:[]};
+],maths:[
+  ['relations-and-functions',B('Relations and Functions','संबंध एवं फलन')],
+  ['inverse-trigonometric-functions',B('Inverse Trigonometric Functions','प्रतिलोम त्रिकोणमितीय फलन')],
+  ['matrices',B('Matrices','आव्यूह')],
+  ['determinants',B('Determinants','सारणिक')],
+  ['continuity-and-differentiability',B('Continuity and Differentiability','सांतत्य तथा अवकलनीयता')],
+  ['applications-of-derivatives',B('Applications of Derivatives','अवकलज के अनुप्रयोग')],
+  ['integrals',B('Integrals','समाकलन')],
+  ['applications-of-integrals',B('Applications of Integrals','समाकलनों के अनुप्रयोग')],
+  ['differential-equations',B('Differential Equations','अवकल समीकरण')],
+  ['vector-algebra',B('Vector Algebra','सदिश बीजगणित')],
+  ['three-dimensional-geometry',B('Three-Dimensional Geometry','त्रिविमीय ज्यामिति')],
+  ['linear-programming',B('Linear Programming','रैखिक प्रोग्रामन')],
+  ['probability',B('Probability','प्रायिकता')]
+]};
 
 /* ---------- book model ---------- */
 var SUBS=['physics','chemistry','maths'];
