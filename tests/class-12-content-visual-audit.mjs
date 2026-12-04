@@ -10,6 +10,7 @@ const modules = [
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
+  "src/classes/class-12/advanced-syllabus-gap-lessons.js",
   "src/classes/class-12/visuals.js",
   "src/classes/class-12/advanced-visual-atlas.js",
   "src/classes/class-12/reference-pack.js",
@@ -31,7 +32,7 @@ let topics = 0, coached = 0, missing2d = [], missing3d = [], examples = 0, empty
 assert.equal(window.VENU_CLASS12_ADVANCED_VISUALS?.enabled, true, "Advanced Class XII visual atlas must load");
 assert.ok(window.VENU_CLASS12_ADVANCED_LEARNING?.totalTopics > 500, "Advanced bilingual learning layer must cover Class XII topics");
 assert.equal(window.VENU_CLASS12_TOPIC_MASTERY?.enabled, true, "Topic mastery engine must load");
-assert.equal(window.VENU_CLASS12_TOPIC_MASTERY?.totalTopics, 854, "Every Class XII topic must have a mastery route");
+assert.equal(window.VENU_CLASS12_TOPIC_MASTERY?.totalTopics, 867, "Every Class XII topic must have a mastery route");
 assert.equal(window.VENU_CLASS12_ADVANCED_PRACTICE?.chapters, 37, "Each Class XII chapter must have an original JEE Advanced challenge");
 const visualConcepts = new Set();
 for (const ch of chapters) {
