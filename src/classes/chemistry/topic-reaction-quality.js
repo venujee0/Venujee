@@ -211,9 +211,9 @@ var topicRules=[
 ];
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function addPanel(section,items){
- var en='<section class="vj-chemistry-reaction-sheet"><h3>Topic-specific reactions</h3><p>Each equation below is tied to this topic. Check the substrate, reagent, medium, temperature and product before applying it.</p><ol>';
- var hi='<section class="vj-chemistry-reaction-sheet"><h3>इस विषय की विशिष्ट अभिक्रियाएँ</h3><p>हर समीकरण इसी विषय से संबंधित है। उपयोग से पहले अभिकारक, अभिकर्मक, माध्यम, ताप और उत्पाद जाँचें।</p><ol>';
- items.forEach(function(x){en+='<li><code>'+esc(x[0])+'</code><p>'+esc(x[1])+'</p></li>';hi+='<li><code>'+esc(x[0])+'</code><p>'+esc(x[2])+'</p></li>';});
+ var en='<section class="vj-chemistry-reaction-sheet" style="margin:16px 0;padding:12px;border:1px solid #94a3b8;border-radius:10px;background:#f8fafc;color:#172033"><h3>Topic-specific reactions</h3><p>Each equation below is tied to this topic. Check the substrate, reagent, medium, temperature and product before applying it.</p><ol style="padding-left:22px;margin:8px 0 0">';
+ var hi='<section class="vj-chemistry-reaction-sheet" style="margin:16px 0;padding:12px;border:1px solid #94a3b8;border-radius:10px;background:#f8fafc;color:#172033"><h3>इस विषय की विशिष्ट अभिक्रियाएँ</h3><p>हर समीकरण इसी विषय से संबंधित है। उपयोग से पहले अभिकारक, अभिकर्मक, माध्यम, ताप और उत्पाद जाँचें।</p><ol style="padding-left:22px;margin:8px 0 0">';
+ items.forEach(function(x){en+='<li style="margin:10px 0"><code dir="ltr" style="display:block;white-space:normal;overflow-wrap:anywhere;padding:8px;border-radius:6px;background:#e2e8f0;color:#0f172a;font-size:14px">'+esc(x[0])+'</code><p>'+esc(x[1])+'</p></li>';hi+='<li style="margin:10px 0"><code dir="ltr" style="display:block;white-space:normal;overflow-wrap:anywhere;padding:8px;border-radius:6px;background:#e2e8f0;color:#0f172a;font-size:14px">'+esc(x[0])+'</code><p>'+esc(x[2])+'</p></li>';});
  en+='</ol></section>';hi+='</ol></section>';
  section.body=section.body||B('','');
  if(typeof section.body==='object'){section.body.en=(section.body.en||'')+en;section.body.hi=(section.body.hi||'')+hi;}
