@@ -72,12 +72,12 @@ var rules=[
 {cls:12,ord:4,re:/dichromate|permanganate|potassium dichromate|potassium permanganate|oxidising action|oxidizing action/i,items:[
 ["Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O","Acidic medium; orange dichromate is reduced to green Cr³⁺.","अम्लीय माध्यम; नारंगी डाइक्रोमेट का अपचयन हरे Cr³⁺ में।"],
 ["MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O","Acidic medium; purple permanganate is reduced to nearly colourless Mn²⁺.","अम्लीय माध्यम; बैंगनी परमैंगनेट का अपचयन लगभग रंगहीन Mn²⁺ में।"],
-["2MnO₄⁻ + H₂O → 2MnO₂ + 2OH⁻ + 3[O]","Neutral/weakly alkaline medium gives MnO₂; use balanced half-reaction form for quantitative work.","उदासीन/कम क्षारीय माध्यम में MnO₂ बनता है; मात्रात्मक कार्य में संतुलित अर्ध-अभिक्रिया लिखें।"]
+["2MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻","Neutral/weakly alkaline medium gives MnO₂; use balanced half-reaction form for quantitative work.","उदासीन/कम क्षारीय माध्यम में MnO₂ बनता है; मात्रात्मक कार्य में संतुलित अर्ध-अभिक्रिया लिखें।"]
 ]},
 {cls:12,ord:5,re:/complex formation|coordination entity|ligand|werner|isomerism|complex ion|nomenclature/i,items:[
 ["Ag⁺ + 2NH₃ ⇌ [Ag(NH₃)₂]⁺","Formation of diamminesilver(I); ligand substitution/complex formation.","डाइऐम्मीनसिल्वर(I) का निर्माण; लिगैंड प्रतिस्थापन/संकुल निर्माण।"],
 ["Cu²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄]²⁺","Deep-blue tetraamminecopper(II) complex in excess ammonia.","अधिक NH₃ में गहरा नीला टेट्राऐम्मीनकॉपर(II) संकुल।"],
-["[Co(H₂O)₆]²⁺ + 6Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O","Ligand substitution; equilibrium and colour depend on chloride concentration and temperature.","लिगैंड प्रतिस्थापन; साम्य और रंग क्लोराइड सांद्रता तथा ताप पर निर्भर।"]
+["[Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O","Ligand substitution; equilibrium and colour depend on chloride concentration and temperature.","लिगैंड प्रतिस्थापन; साम्य और रंग क्लोराइड सांद्रता तथा ताप पर निर्भर।"]
 ]},
 {cls:12,ord:6,re:/sn1|sn2|nucleophilic substitution|wurtz|finkelstein|swarts|grignard|dehydrohalogenation|haloalkane|haloarene/i,items:[
 ["CH₃CH₂Br + OH⁻ → CH₃CH₂OH + Br⁻","Aqueous hydroxide; primary haloalkane undergoes SN2 substitution.","जलीय हाइड्रॉक्साइड; प्राथमिक हैलोऐल्केन SN2 प्रतिस्थापन करता है।"],
