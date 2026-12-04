@@ -1099,6 +1099,7 @@ var files=[
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
   "src/classes/class-12/visuals.js",
+  "src/classes/class-12/reference-pack.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
