@@ -27,7 +27,9 @@ var a=[
 {key:'thermo3_thermo_refrigerator',en:'Refrigerator and coefficient of performance',hi:'प्रशीतक और निष्पादन गुणांक'},
 {key:'thermo3_thermo_carnot_cycle',en:'Carnot cycle',hi:'कार्नो चक्र'},
 {key:'thermo3_thermo_engine_efficiency',en:'Efficiency of heat engines',hi:'ऊष्मा इंजन की दक्षता'},
-{key:'thermo3_thermo_bulk_modulus_gas',en:'Gas bulk modulus piston model',hi:'गैस आयतन प्रत्यास्थता पिस्टन मॉडल'}
+{key:'thermo3_thermo_bulk_modulus_gas',en:'Gas bulk modulus piston model',hi:'गैस आयतन प्रत्यास्थता पिस्टन मॉडल'},
+{key:'thermo3_thermo_entropy_direction',en:'Entropy direction and spontaneous change',hi:'एंट्रॉपी की दिशा और स्वतःस्फूर्त परिवर्तन'},
+{key:'thermo3_thermo_carnot_efficiency',en:'Carnot engine efficiency',hi:'कार्नो इंजन की दक्षता'}
 ];
 function draw(S,key,P,t,l){
 var p=+(P.P||200),v=+(P.V||5),T=+(P.T||300),q=t*1.4;
@@ -59,6 +61,8 @@ case 'thermo3_thermo_heat_engine':S.box([-1,0,0],[.55,.9,.65],'warn');S.box([0,0
 case 'thermo3_thermo_refrigerator':S.box([-1,0,0],[.55,.9,.65],'phys');S.box([0,0,0],[.65,.65,.65],'gold');S.box([1,0,0],[.55,.9,.65],'warn');S.arrow([-.6,.2,0],[-.35,.2,0],'phys',3);S.arrow([.35,.2,0],[.6,.2,0],'warn',3);S.arrow([0,1.25,0],[0,.7,0],'good',3);break;
 case 'thermo3_thermo_carnot_cycle':S.path([[-.9,-.6,0],[-.9,.6,0],[.9,.6,0],[.9,-.6,0],[-.9,-.6,0]],'phys',3);S.ball([-.9,-.6,0],.1,'gold');S.ball([.9,.6,0],.1,'good');break;
 case 'thermo3_thermo_engine_efficiency':S.box([-1,0,0],[.55,.7,.65],'warn');S.box([0,0,0],[.6,.6,.6],'gold');S.arrow([-.5,.2,0],[-.3,.2,0],'warn',3);S.arrow([.3,.2,0],[.7,.2,0],'good',3);S.arrow([0,-.3,0],[0,-.8,0],'phys',3);break;
+case 'thermo3_thermo_entropy_direction':S.box([-1,0,0],[.6,.8,.6],'warn');S.box([1,0,0],[.6,.8,.6],'phys');S.arrow([-.5,.25,0],[.5,.25,0],'warn',3);S.text([0,.9,0],'ΔS total ≥ 0','ink',10,'center',true);break;
+case 'thermo3_thermo_carnot_efficiency':S.box([-1,0,0],[.55,.8,.6],'warn');S.box([0,0,0],[.6,.6,.6],'gold');S.box([1,0,0],[.55,.8,.6],'phys');S.arrow([-.55,.2,0],[-.3,.2,0],'warn',3);S.arrow([.3,.2,0],[.55,.2,0],'phys',3);S.arrow([0,.65,0],[0,1.1,0],'good',3);S.text([0,-.8,0],'η = 1 − Tc/Th','ink',9,'center',true);break;
 case 'thermo3_thermo_bulk_modulus_gas':S.box([0,0,0],[1.3,.9,.9],'phys');S.rod([0,.45,0],[0,1.2,0],.1,'muted');S.arrow([0,1.6,0],[0,1.15,0],'warn',3);S.text([0,-.8,0],'B = −V ΔP/ΔV','ink',9,'center',true);break;
 }
 S.hud(.5,.93,l==='hi'?'ऊष्मागतिकी का विषय-विशिष्ट मॉडल':'Topic-specific thermodynamics model','accent',10,'center',true);
