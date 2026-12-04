@@ -15,12 +15,12 @@ const files = [
   "src/classes/class-11/mathematics/chapter-09-straight-lines/index.js",
   "src/classes/class-12/physics/content.js",
   "src/classes/class-12/chemistry/content.js",
-  "src/classes/chemistry/topic-reaction-quality.js",
   "src/classes/class-12/reference-pack.js",
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
   "src/classes/class-12/advanced-syllabus-gap-lessons.js",
+  "src/classes/chemistry/topic-reaction-quality.js",
   "src/classes/class-12/advanced-visual-atlas.js"
 ];
 for (const file of files) vm.runInContext(fs.readFileSync(file,"utf8"),context,{filename:file});
