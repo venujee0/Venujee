@@ -34,7 +34,7 @@ var refs={
 'chemistry-solutions':[
 ['Molarity / मोलरता','M = nsolute/Vsolution(L)'],['Molality / मोललता','m = nsolute/kg solvent'],['Raoult law / राउल्ट नियम','pA = xA pA°'],['Henry law / हेनरी नियम','p = KH x'],['Elevation / क्वथनांक उन्नयन','ΔTb = iKb m'],['Osmotic pressure / परासरण दाब','π = iCRT']],
 'chemistry-electrochemistry':[
-['Cell potential / सेल विभव','Ecell = Ecathode − Eanode'],['Gibbs energy / गिब्स ऊर्जा','ΔG = −nFEcell'],['Nernst equation / नर्न्स्ट समीकरण','E = E° − (RT/nF)lnQ'],['Conductance / चालकता','G = 1/R'],['Molar conductivity / मोलर चालकता','Λm = κ × 1000/C']],
+['Cell potential / सेल विभव','E°cell = E°cathode − E°anode (both standard reduction potentials)'],['Gibbs energy / गिब्स ऊर्जा','ΔG = −nFEcell'],['Nernst equation / नर्न्स्ट समीकरण','E = E° − (RT/nF)lnQ'],['Conductance / चालकता','G = 1/R'],['Molar conductivity / मोलर चालकता','Λm = κ × 1000/C']],
 'chemistry-chemical-kinetics':[
 ['Rate law / वेग नियम','rate = k[A]^m[B]^n'],['Zero-order integrated law / शून्य कोटि','[A]t = [A]₀ − kt'],['First-order law / प्रथम कोटि','ln([A]₀/[A]t) = kt'],['First-order half-life / प्रथम कोटि अर्धायु','t½ = 0.693/k'],['Arrhenius equation / आरेनियस समीकरण','k = Ae^(−Ea/RT)']],
 'chemistry-d-and-f-block-elements':[
@@ -62,7 +62,7 @@ var refs={
 'maths-continuity-and-differentiability':[
 ['Continuity / सांतत्य','lim(x→a)f(x)=f(a)'],['Product rule / गुणन नियम','(uv)′ = u′v + uv′'],['Chain rule / श्रृंखला नियम','dy/dx = (dy/du)(du/dx)'],['Derivative of inverse trig / प्रतिलोम त्रिकोणमितीय अवकलज','d(sin⁻¹x)/dx = 1/√(1−x²)']],
 'maths-applications-of-derivatives':[
-['Tangent slope / स्पर्शरेखा ढाल','m = f′(a)'],['Tangent / स्पर्शरेखा','y−f(a)=f′(a)(x−a)'],['Normal slope / अभिलंब ढाल','mn = −1/f′(a)'],['Critical point / क्रांतिक बिंदु','f′(x)=0 or undefined']],
+['Tangent slope / स्पर्शरेखा ढाल','m = f′(a)'],['Tangent / स्पर्शरेखा','y−f(a)=f′(a)(x−a)'],['Normal slope / अभिलंब ढाल','mn = −1/f′(a), f′(a) ≠ 0; if f′(a)=0, the normal is vertical'],['Critical point / क्रांतिक बिंदु','f′(x)=0 or undefined']],
 'maths-integrals':[
 ['Power rule / घात नियम','∫xⁿdx = xⁿ⁺¹/(n+1)+C, n≠−1'],['Log integral / लघुगणक समाकल','∫dx/x = ln|x|+C'],['By parts / खंडशः समाकलन','∫u dv = uv − ∫v du'],['Definite integral / निश्चित समाकल','∫ₐᵇf(x)dx = F(b)−F(a)']],
 'maths-applications-of-integrals':[
@@ -76,7 +76,7 @@ var refs={
 'maths-linear-programming':[
 ['Objective function / उद्देश्य फलन','Z = ax + by'],['Feasible region / साध्य क्षेत्र','Intersection of all constraints and non-negativity conditions'],['Corner-point principle / शीर्ष-बिंदु सिद्धांत','Optimum occurs at a corner point for a bounded feasible polygon']],
 'maths-probability-class-12':[
-['Conditional probability / सशर्त प्रायिकता','P(A|B)=P(A∩B)/P(B)'],['Multiplication rule / गुणन नियम','P(A∩B)=P(A)P(B|A)'],['Bayes theorem / बेयज़ प्रमेय','P(Ai|B)=P(Ai)P(B|Ai)/ΣjP(Aj)P(B|Aj)'],['Independent events / स्वतंत्र घटनाएँ','P(A∩B)=P(A)P(B)']]
+['Conditional probability / सशर्त प्रायिकता','P(A|B)=P(A∩B)/P(B), P(B)>0'],['Multiplication rule / गुणन नियम','P(A∩B)=P(A)P(B|A)'],['Bayes theorem / बेयज़ प्रमेय','P(Ai|B)=P(Ai)P(B|Ai)/ΣjP(Aj)P(B|Aj), P(B)>0'],['Independent events / स्वतंत्र घटनाएँ','P(A∩B)=P(A)P(B)']]
 };
 var extra={
 'physics-electric-charges-and-fields':['A charge of 1 μC experiences a force of 0.02 N. Find the electric field.','1 μC आवेश पर 0.02 N बल लगता है। विद्युत क्षेत्र ज्ञात करें।','E=F/q','q=1×10⁻⁶ C लिखें।','E=0.02/(1×10⁻⁶)=2×10⁴ N/C।','2×10⁴ N/C'],
