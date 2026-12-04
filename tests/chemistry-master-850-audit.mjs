@@ -38,7 +38,7 @@ assert.ok(entropyTopic.body.en.includes("S = k_B ln Ω"), "Boltzmann entropy equ
 assert.ok(entropyTopic.body.hi.includes("S = k_B ln Ω"), "Boltzmann entropy equation is missing from Hindi topic content");
 assert.ok(entropyTopic.body.en.includes("ΔS = k_B ln(Ω₂/Ω₁)"), "Boltzmann entropy-change equation is missing");
 
-let total = 0;
+let total = 0, noStandaloneFormulaTopics = 0;
 const allIds = new Set();
 const allTitles = new Set();
 const allD2 = new Set();
@@ -59,6 +59,7 @@ chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
     assert.ok(!allTitles.has(titleKey), "duplicate topic title across Chemistry chapters: " + section.h.en);
     allTitles.add(titleKey);
     assert.ok(section.body?.en?.length > 500 && section.body?.hi?.length > 500, "topic note is too shallow or missing a language");
+    if (section.body.en.includes("No single standalone equation applies to every subtopic here")) noStandaloneFormulaTopics++;
     const hindiBody = section.body.hi.replace(/<[^>]*>/g, " ");
     assert.ok(!/[\u0900-\u097F]/.test(section.body.en), "Devanagari text leaked into English body: " + section.h.en);
     assert.ok(!/\b(?:undefined|TODO|TBD)\b/i.test(section.body.en + " " + hindiBody), "placeholder token in topic body: " + section.h.en);
