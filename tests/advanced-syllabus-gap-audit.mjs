@@ -16,6 +16,7 @@ const files = [
   "src/classes/class-12/physics/content.js",
   "src/classes/class-12/chemistry/content.js",
   "src/classes/chemistry/topic-reaction-quality.js",
+  "src/classes/class-12/reference-pack.js",
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
@@ -42,6 +43,19 @@ assert.ok(thermal.sections.some(s=>/Wien displacement/i.test(s.h?.en||"")),"Wien
 assert.ok(thermal.sections.some(s=>/Newton’s law of cooling/i.test(s.h?.en||"")),"Newton cooling lesson missing");
 assert.ok(chapters.some(c=>c.id==="physics-thermodynamics"&&c.sections.some(s=>/Carnot cycle/i.test(s.h?.en||""))),"Carnot cycle lesson missing");
 assert.ok(chapters.some(c=>c.id==="physics-kinetic-theory"&&c.sections.some(s=>/Specific heats of ideal gases/i.test(s.h?.en||""))),"Gas specific heat lesson missing");
+const hydrocarbons=chapters.find(c=>c.id==="chemistry-hydrocarbons");
+assert.ok(hydrocarbons,"Class XI Hydrocarbons chapter missing");
+const hydroTitles=hydrocarbons.sections.map(s=>s.h?.en||"").join("\n");
+for(const wrong of ["Radial probability distribution","Degenerate orbitals","Shell, subshell and orbital distinction","Electronic configurations of transition-metal ions","Magnetic moment from unpaired electrons"]){
+  assert.ok(!hydroTitles.includes(wrong),"Misplaced atomic-structure topic remains in Hydrocarbons: "+wrong);
+}
+for(const right of ["Acid-catalysed hydration of alkenes","Oxymercuration","Acetylide ions","Oxidative cleavage of alkynes","Allylic bromination"]){
+  assert.ok(hydroTitles.includes(right),"Hydrocarbons replacement topic missing: "+right);
+}
+for(const id of ["chemistry-solutions","chemistry-electrochemistry","chemistry-chemical-kinetics"]){
+  const ch=chapters.find(c=>c.id===id);
+  assert.ok(ch?.formulas?.length>=4,id+" formula sheet is missing or incomplete");
+}
 const reactionAudit=window.VENU_CHEMISTRY_REACTION_AUDIT;
 assert.ok(reactionAudit&&reactionAudit.matchedTopics>=35,"Topic-specific Chemistry reaction coverage is too small");
 assert.ok(reactionAudit.reactionExamples>=55,"Chemistry reaction bank is missing distinct reaction examples");
