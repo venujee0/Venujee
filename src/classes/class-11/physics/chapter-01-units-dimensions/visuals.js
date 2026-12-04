@@ -8,6 +8,7 @@ chapter.sections.forEach(function(s){
  var title=s.h&&s.h.en||'';
  if(title.indexOf('1.1 Physical quantity and measurement')===0){s.dg='measurement2d';}
  if(title.indexOf('1.2 SI system of units')===0){s.dg='siunits';}
+ if(title.indexOf('1.2.2 Prefixes')===0){s.dg='prefixesC1';}
  else if(title.indexOf('1.2.1 Plane angle and solid angle')===0){s.dg='solidangle2d';}
  else if(title.indexOf('1.3.1 How is a parsec defined?')===0){s.dg='parsec2d';}
  else if(title.indexOf('1.4 Dimensions')===0){s.dg='physdims';}
