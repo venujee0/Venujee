@@ -65,6 +65,8 @@ chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
     assert.ok(!/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(section.body.en) && !/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(hindiBody), "empty heading in topic body: " + section.h.en);
     const englishLeak = hindiBody.match(/\b(?:along|core concept|core idea|very important|worked example|question[- ]solving steps|common mistake|common mistakes|exam depth|practical record|procedure)\b/gi);
     assert.ok(!englishLeak, "English phrase leaked into Hindi body: " + section.h.en + " [" + (englishLeak||[]).join(", ") + "]");
+    const examLabelLeak = hindiBody.match(/\\b(?:Board|JEE Main|JEE Advanced|Olympiad)\\b/gi);
+    assert.ok(!examLabelLeak, "English exam label leaked into Hindi body: " + section.h.en + " [" + (examLabelLeak||[]).join(", ") + "]");
     assert.ok(section.visualPlan && typeof section.visualPlan.kind === "string", "visual need classification missing");
     if (section.visualPlan.d2) {
       assert.ok(section.dg && w.VENU_DG[section.dg], "required 2D diagram missing");
