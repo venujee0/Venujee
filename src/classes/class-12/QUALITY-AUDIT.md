@@ -16,12 +16,12 @@
    - Added advanced-visual-atlas.js after the base visual registry.
    - All 868 topics have their own 2D and 3D registry keys. The current automated audit checks all 868 paired entries.
    - The atlas uses syllabus-aware concept families (35 declared families) with bilingual labels and a scale control.
-   - Important limitation: individual topic keys do not mean 854 wholly unique high-fidelity geometries. Related topics can reuse the same underlying concept-family scene. Full apparatus-specific models, molecular accuracy, real-photo references and synchronized experiment animations still need more work.
+   - Important limitation: individual topic keys do not mean 868 wholly unique high-fidelity geometries. Related topics can reuse the same underlying concept-family scene. Full apparatus-specific models, molecular accuracy, real-photo references and synchronized experiment animations still need more work.
 
 3. **Worked examples and Advanced practice**
    - The active chapter inventory now contains 161 bilingual worked examples: at least four in every chapter.
    - Added 37 original JEE Advanced-style solved challenges, one per chapter, with formulas/principles and step-by-step solutions.
-   - These examples are chapter-level coverage, not a full graded exercise set for each of the 854 topics.
+   - These examples are chapter-level coverage, not a full graded exercise set for each of the 868 topics.
 
 4. **Reference sheets and coaching**
    - All 37 chapters have formula/reference sheets (at least three entries each).
@@ -33,7 +33,13 @@
    - Class XII Probability now uses maths-probability-class-12; its reference pack and worked-example references were updated, and the content cache was invalidated.
    - Browser inventory now resolves all 37 Class XII chapters at runtime.
 
-## Latest verification after the syllabus-gap pass\n- Class XII audit: **PASS** — 37 chapters, 868 topic lessons, 891 registered 2D diagrams, 891 registered 3D models, 161 worked examples and 868 coached topics.\n- Class XI gap audit: **PASS** — 21 Chemistry chapters in total (9 core + 11 advanced + 1 practical), with the core NCERT audit still exactly 850 topics; Physics and Mathematics additions are included in the bilingual section/visual audit.\n- Browser smoke audit: **PASS** — Chromium exercised 3,933 Class XI sections over 20 passes, 3,304 2D diagram executions and 2,895 3D model executions.\n- GitHub Pages build/deployment: **SUCCESS**.\n\n## Historical verification on commit 0a45a3acfc2a6c5e72476e1315f4ce7b099218b8
+## Latest verification after the syllabus-gap pass
+- Class XII audit: **PASS** — 37 chapters, 868 topic lessons, 891 registered 2D diagrams, 891 registered 3D models, 161 worked examples and 868 coached topics.
+- Class XI gap audit: **PASS** — 21 Chemistry chapters in total (9 core + 11 advanced + 1 practical), with the core NCERT audit still exactly 850 topics; Physics and Mathematics additions are included in the bilingual section/visual audit.
+- Browser smoke audit: **PASS** — Chromium exercised 3,933 Class XI sections over 20 passes, 3,304 2D diagram executions and 2,895 3D model executions.
+- GitHub Pages build/deployment: **SUCCESS**.
+
+## Historical verification on commit 0a45a3acfc2a6c5e72476e1315f4ce7b099218b8
 - Class XII content audit: **PASS** — 37 chapters, 854 topic lessons, 854 2D SVG registrations, 854 3D model-frame registrations, 148 worked examples, 854 coached topics.
 - Class XII browser audit: **PASS** — 37 chapters, 854 topic pairs; three representative Class XII live 3D canvases painted in Chromium.
 - Browser smoke suite: **PASS** — mobile Chromium run completed successfully.
