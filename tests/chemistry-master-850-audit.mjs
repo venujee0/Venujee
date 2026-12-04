@@ -30,7 +30,15 @@ assert.equal(w.VENU_PERIODIC_TABLE_META.license, "CC BY-SA 3.0", "periodic-table
 assert.equal(w.VENU_CHEMISTRY_TOPIC_AUDIT.complete, true, "master audit must be complete");
 assert.equal(w.VENU_CHEMISTRY_DUPLICATE_AUDIT.uniqueTopicTitles, 850, "all topic titles must be unique");
 
-let total = 0;
+const entropyTopic = chapters.find(ch => ch.ord === 5)?.sections.find(section =>
+  /entropy and microstate interpretation/i.test(section.h.en)
+);
+assert.ok(entropyTopic, "Class XI Chemistry entropy/microstate topic must exist");
+assert.ok(entropyTopic.body.en.includes("S = k_B ln Ω"), "Boltzmann entropy equation is missing from its own topic");
+assert.ok(entropyTopic.body.hi.includes("S = k_B ln Ω"), "Boltzmann entropy equation is missing from Hindi topic content");
+assert.ok(entropyTopic.body.en.includes("ΔS = k_B ln(Ω₂/Ω₁)"), "Boltzmann entropy-change equation is missing");
+
+let total = 0, noStandaloneFormulaTopics = 0;
 const allIds = new Set();
 const allTitles = new Set();
 const allD2 = new Set();
@@ -51,12 +59,15 @@ chapters.sort((a,b) => a.ord - b.ord).forEach((chapter, i) => {
     assert.ok(!allTitles.has(titleKey), "duplicate topic title across Chemistry chapters: " + section.h.en);
     allTitles.add(titleKey);
     assert.ok(section.body?.en?.length > 500 && section.body?.hi?.length > 500, "topic note is too shallow or missing a language");
+    if (section.body.en.includes("No single standalone equation applies to every subtopic here")) noStandaloneFormulaTopics++;
     const hindiBody = section.body.hi.replace(/<[^>]*>/g, " ");
     assert.ok(!/[\u0900-\u097F]/.test(section.body.en), "Devanagari text leaked into English body: " + section.h.en);
     assert.ok(!/\b(?:undefined|TODO|TBD)\b/i.test(section.body.en + " " + hindiBody), "placeholder token in topic body: " + section.h.en);
     assert.ok(!/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(section.body.en) && !/<h[1-6][^>]*>\s*<\/h[1-6]>/i.test(hindiBody), "empty heading in topic body: " + section.h.en);
     const englishLeak = hindiBody.match(/\b(?:along|core concept|core idea|very important|worked example|question[- ]solving steps|common mistake|common mistakes|exam depth|practical record|procedure)\b/gi);
     assert.ok(!englishLeak, "English phrase leaked into Hindi body: " + section.h.en + " [" + (englishLeak||[]).join(", ") + "]");
+    const examLabelLeak = hindiBody.match(/\\b(?:Board|JEE Main|JEE Advanced|Olympiad)\\b/gi);
+    assert.ok(!examLabelLeak, "English exam label leaked into Hindi body: " + section.h.en + " [" + (examLabelLeak||[]).join(", ") + "]");
     assert.ok(section.visualPlan && typeof section.visualPlan.kind === "string", "visual need classification missing");
     if (section.visualPlan.d2) {
       assert.ok(section.dg && w.VENU_DG[section.dg], "required 2D diagram missing");
