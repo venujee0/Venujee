@@ -75,7 +75,7 @@ var refs={
 ['Distance / दूरी','d = √((x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²)'],['Line / रेखा','r = a + λb'],['Plane / समतल','ax + by + cz + d = 0'],['Angle between lines / रेखाओं के बीच कोण','cosθ = |b₁·b₂|/(|b₁||b₂|)']],
 'maths-linear-programming':[
 ['Objective function / उद्देश्य फलन','Z = ax + by'],['Feasible region / साध्य क्षेत्र','Intersection of all constraints and non-negativity conditions'],['Corner-point principle / शीर्ष-बिंदु सिद्धांत','Optimum occurs at a corner point for a bounded feasible polygon']],
-'maths-probability':[
+'maths-probability-class-12':[
 ['Conditional probability / सशर्त प्रायिकता','P(A|B)=P(A∩B)/P(B)'],['Multiplication rule / गुणन नियम','P(A∩B)=P(A)P(B|A)'],['Bayes theorem / बेयज़ प्रमेय','P(Ai|B)=P(Ai)P(B|Ai)/ΣjP(Aj)P(B|Aj)'],['Independent events / स्वतंत्र घटनाएँ','P(A∩B)=P(A)P(B)']]
 };
 var extra={
