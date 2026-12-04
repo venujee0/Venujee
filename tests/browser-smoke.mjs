@@ -866,7 +866,7 @@ try {
       ["physics-mechanical-fluids",39,39],
       ["physics-thermal-properties",30,30],
       ["physics-thermodynamics",30,30],
-      ["physics-kinetic-theory",20,19],
+      ["physics-kinetic-theory",20,20],
       ["physics-oscillations",31,31],
       ["physics-waves",35,35],
       ["physics-experimental-skills",35,35]
