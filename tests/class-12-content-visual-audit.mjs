@@ -15,7 +15,8 @@ const modules = [
   "src/classes/class-12/reference-pack.js",
   "src/classes/class-12/advanced-practice-bank.js",
   "src/classes/class-12/teaching-coach.js",
-  "src/classes/class-12/advanced-learning-layer.js"
+  "src/classes/class-12/advanced-learning-layer.js",
+  "src/classes/class-12/topic-mastery-engine.js"
 ];
 for (const file of modules) vm.runInContext(fs.readFileSync(file, "utf8"), context, { filename: file });
 
