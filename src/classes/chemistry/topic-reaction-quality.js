@@ -104,7 +104,7 @@ var rules=[
 ]},
 {cls:12,ord:9,re:/diazot|sandmeyer|carbylamine|gabriel|hoffmann|hofmann|hinsberg|nitrous acid|azo coupling|amine|nitro|nitrile/i,items:[
 ["C₆H₅NH₂ + NaNO₂ + 2HCl → C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O","Diazotisation at 273–278 K; aromatic primary amine gives diazonium salt.","273–278 K पर डाइऐज़ोटीकरण; प्राथमिक एरोमैटिक ऐमीन से डाइऐज़ोनियम लवण।"],
-["C₆H₅N₂⁺Cl⁻ + CuCl → C₆H₅Cl + N₂↑","Sandmeyer reaction; copper(I) chloride replaces diazonium group.","सैंडमेयर अभिक्रिया; कॉपर(I) क्लोराइड डाइऐज़ोनियम समूह को बदलता है।"],
+["C₆H₅N₂⁺ + Cl⁻ → C₆H₅Cl + N₂↑","Sandmeyer reaction; copper(I) chloride replaces diazonium group.","सैंडमेयर अभिक्रिया; कॉपर(I) क्लोराइड डाइऐज़ोनियम समूह को बदलता है।"],
 ["C₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂↑ + HCl","Hydrolysis on warming gives phenol.","गर्म करने पर जल-अपघटन से फीनॉल बनता है।"],
 ["RNH₂ + CHCl₃ + 3KOH → RNC + 3KCl + 3H₂O","Carbylamine test; only primary amines, on heating with alcoholic KOH.","कार्बाइलऐमीन परीक्षण; केवल प्राथमिक ऐमीन, ऐल्कोहॉलिक KOH के साथ गर्म करने पर।"],
 ["RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O","Hofmann bromamide degradation; product amine has one carbon fewer.","हॉफमैन ब्रोमामाइड अपघटन; उत्पाद ऐमीन में एक कार्बन कम होता है।"]
@@ -203,7 +203,7 @@ var topicRules=[
 {cls:12,ord:9,re:/Hoffmann bromamide|Hofmann bromamide/i,items:[["RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O","Bromine and aqueous alkali; amine has one carbon fewer.","ब्रोमीन और जलीय क्षार; ऐमीन में एक कार्बन कम।"]]},
 {cls:12,ord:9,re:/Carbylamine/i,items:[["RNH₂ + CHCl₃ + 3KOH → RNC + 3KCl + 3H₂O","Primary amine; alcoholic KOH and heat; foul-smelling isocyanide.","प्राथमिक ऐमीन; ऐल्कोहॉलिक KOH और ताप; दुर्गंधयुक्त आइसोसायनाइड।"]]},
 {cls:12,ord:9,re:/diazotisation|diazonium salts: formation/i,items:[["C₆H₅NH₂ + NaNO₂ + 2HCl → C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O","273–278 K; aromatic primary amine gives diazonium salt.","273–278 K; प्राथमिक एरोमैटिक ऐमीन से डाइऐज़ोनियम लवण।"]]},
-{cls:12,ord:9,re:/Sandmeyer/i,items:[["C₆H₅N₂⁺Cl⁻ + CuCl → C₆H₅Cl + N₂↑","CuCl replaces the diazonium group by chlorine.","CuCl डाइऐज़ोनियम समूह को क्लोरीन से बदलता है।"]]},
+{cls:12,ord:9,re:/Sandmeyer/i,items:[["C₆H₅N₂⁺ + Cl⁻ → C₆H₅Cl + N₂↑","CuCl catalyses replacement of the diazonium group by chlorine; the equation shown is the net ionic balance.","CuCl डाइऐज़ोनियम समूह को क्लोरीन से बदलता है।"]]},
 {cls:12,ord:9,re:/Azo coupling/i,items:[["C₆H₅N₂⁺Cl⁻ + C₆H₅OH → p-HOC₆H₄−N=N−C₆H₅ + HCl","Coupling with phenol in mildly alkaline medium gives an azo dye.","हल्के क्षारीय माध्यम में फीनॉल से युग्मन होकर ऐज़ो रंग बनता है।"]]},
 {cls:12,ord:10,re:/glucose.*oxidation|bromine water/i,items:[["C₆H₁₂O₆ + Br₂ + H₂O → C₆H₁₂O₇ + 2HBr","Bromine water oxidises the aldehyde group of glucose to gluconic acid.","ब्रोमीन जल ग्लूकोज़ के ऐल्डिहाइड समूह का ऑक्सीकरण ग्लूकोनिक अम्ल में करता है।"]]},
 {cls:12,ord:10,re:/glucose.*reduction|hydrogenation of glucose/i,items:[["C₆H₁₂O₆ + H₂ → C₆H₁₄O₆","Hydrogenation gives sorbitol (glucitol).","हाइड्रोजनीकरण से सोर्बिटॉल (ग्लूसीटॉल) बनता है।"]]},
