@@ -231,5 +231,58 @@ function formulas(ch,items){if(!ch)return;ch.formulas=items.map(function(x){retu
 formulas(xii,[["Concentration terms","सांद्रता की पदावली","M = n/V(solution); m = n/mass(solvent); xᵢ = nᵢ/Σnᵢ; ppm = (mass solute/mass solution)×10⁶"],["Raoult's law","राउल्ट का नियम","pᵢ = xᵢpᵢ°; Ptotal = Σpᵢ"],["Elevation of boiling point","क्वथनांक में उन्नयन","ΔTb = Kb m; for electrolytes, ΔTb = iKb m"],["Depression of freezing point","हिमांक में अवनमन","ΔTf = Kf m; for electrolytes, ΔTf = iKf m"],["Osmotic pressure","परासरण दाब","π = CRT = (n/V)RT"],["van't Hoff factor","वान्ट हॉफ गुणांक","i = observed colligative property/calculated value for no association or dissociation"]]);
 formulas(xii2,[["Nernst equation","नर्न्स्ट समीकरण","E = E° − (RT/nF)ln Q; at 298 K: E = E° − (0.0591/n)log₁₀Q"],["Cell potential","सेल विभव","E°cell = E°cathode − E°anode"],["Gibbs energy and cell potential","गिब्स ऊर्जा एवं सेल विभव","ΔG = −nFE; ΔG° = −nFE°"],["Equilibrium constant","साम्य स्थिरांक","ΔG° = −RT ln K; E° = (RT/nF)ln K"],["Conductivity","चालकता","κ = cell constant/R; Λm = κ×1000/C (C in mol L⁻¹)"],["Faraday electrolysis","फैराडे विद्युत-अपघटन","m = (MIt)/(nF); Q = It; F ≈ 96485 C mol⁻¹"]]);
 formulas(xii3,[["Rate law","दर नियम","rate = k[A]^m[B]^n; overall order = m+n"],["Zero-order integrated law","शून्य-कोटि समाकलित नियम","[A]t = [A]₀ − kt; t½ = [A]₀/(2k)"],["First-order integrated law","प्रथम-कोटि समाकलित नियम","ln([A]₀/[A]t) = kt; t½ = 0.693/k"],["Arrhenius equation","आर्हेनियस समीकरण","k = Ae^(−Ea/RT); ln(k₂/k₁) = (Ea/R)(1/T₁−1/T₂)"],["Rate constant units","दर स्थिरांक के मात्रक","For order n: [k] = (concentration)^(1−n) time⁻¹"]]);
+var extensionSupport={
+"chemistry-states-of-matter-advanced":{
+f:[["Ideal gas equation","आदर्श गैस समीकरण","PV=nRT"],["Dalton partial pressure","डाल्टन आंशिक दाब","Ptotal=Σpᵢ; pᵢ=xᵢPtotal"],["RMS speed","RMS चाल","urms=√(3RT/M)"],["van der Waals equation","वान डर वाल्स समीकरण","(P+an²/V²)(V−nb)=nRT"]],
+q:["A 2 mol ideal gas occupies 10 L at 300 K. Find pressure using R=0.0821 L atm mol⁻¹ K⁻¹.","2 mol आदर्श गैस 300 K पर 10 L आयतन घेरती है। R=0.0821 L atm mol⁻¹ K⁻¹ से दाब ज्ञात करें।"],
+a:["P=nRT/V=2×0.0821×300/10=4.926 atm.","P=nRT/V=2×0.0821×300/10=4.926 atm।"]},
+"chemistry-solid-state-advanced":{
+f:[["Unit-cell density","एकक कोश घनत्व","ρ=ZM/(a³Nₐ)"],["SC radius relation","SC त्रिज्या संबंध","a=2r"],["BCC radius relation","BCC त्रिज्या संबंध","√3a=4r"],["FCC radius relation","FCC त्रिज्या संबंध","√2a=4r"]],
+q:["An FCC unit cell has how many atoms effectively?","FCC एकक कोश में प्रभावी रूप से कितने परमाणु होते हैं?"],
+a:["8 corners×1/8 + 6 faces×1/2 = 1+3 = 4 atoms per unit cell.","8 कोने×1/8 + 6 फलक×1/2 = 1+3 = 4 परमाणु प्रति एकक कोश।"]},
+"chemistry-surface-chemistry-advanced":{
+f:[["Freundlich adsorption isotherm","फ्रेन्डलिख अधिशोषण समतापी","x/m=kP^(1/n)"],["Logarithmic Freundlich form","लघुगणकीय फ्रेन्डलिख रूप","log(x/m)=log k+(1/n)log P"],["Langmuir coverage","लैंगम्यूर आवरण","θ=KP/(1+KP)"],["Arrhenius rate constant","आर्हेनियस दर स्थिरांक","k=Ae^(−Ea/RT)"]],
+q:["If 2 g adsorbent adsorbs 0.6 g gas, find x/m.","यदि 2 g अधिशोषक 0.6 g गैस अधिशोषित करता है, तो x/m ज्ञात करें।"],
+a:["x/m=0.6/2=0.30 g gas per g adsorbent.","x/m=0.6/2=0.30 g गैस प्रति g अधिशोषक।"]},
+"chemistry-hydrogen-advanced":{
+f:[["Hydrogen peroxide decomposition","हाइड्रोजन परॉक्साइड अपघटन","2H₂O₂→2H₂O+O₂"],["Oxidation number sum","ऑक्सीकरण अंक योग","Σ oxidation numbers = species charge"],["Isotope mass number","समस्थानिक द्रव्यमान संख्या","A=Z+N"]],
+q:["Find the oxidation number of oxygen in H₂O₂.","H₂O₂ में ऑक्सीजन की ऑक्सीकरण अवस्था ज्ञात करें।"],
+a:["2(+1)+2x=0, so x=−1.","2(+1)+2x=0, अतः x=−1।"]},
+"chemistry-s-block-advanced":{
+f:[["Alkali metal with water","जल के साथ क्षार धातु","2M+2H₂O→2MOH+H₂ (Group 1)"],["Alkaline earth metal with water","जल के साथ क्षारीय मृदा धातु","M+2H₂O→M(OH)₂+H₂ (reactive metals)"],["Carbonate decomposition","कार्बोनेट अपघटन","MCO₃→MO+CO₂ (on heating)"]],
+q:["Write the balanced reaction of calcium with water.","जल के साथ कैल्शियम की संतुलित अभिक्रिया लिखें।"],
+a:["Ca+2H₂O→Ca(OH)₂+H₂.","Ca+2H₂O→Ca(OH)₂+H₂।"]},
+"chemistry-p-block-advanced":{
+f:[["Oxidation number sum","ऑक्सीकरण अंक योग","Σ oxidation numbers = net charge"],["Ammonia oxidation","अमोनिया ऑक्सीकरण","4NH₃+5O₂→4NO+6H₂O (Pt, heat)"],["Halogen displacement","हैलोजन विस्थापन","Cl₂+2Br⁻→2Cl⁻+Br₂"]],
+q:["Balance the oxidation of ammonia to nitric oxide.","अमोनिया के नाइट्रिक ऑक्साइड में ऑक्सीकरण को संतुलित करें।"],
+a:["4NH₃+5O₂→4NO+6H₂O; N changes from −3 to +2.","4NH₃+5O₂→4NO+6H₂O; N की अवस्था −3 से +2 होती है।"]},
+"chemistry-metallurgy-advanced":{
+f:[["Ellingham Gibbs relation","एलिंघम गिब्स संबंध","ΔG°=ΔH°−TΔS°"],["Roasting of zinc blende","जिंक ब्लेन्ड का भर्जन","2ZnS+3O₂→2ZnO+2SO₂"],["Calcination of zinc carbonate","जिंक कार्बोनेट निस्तापन","ZnCO₃→ZnO+CO₂"]],
+q:["How much ZnO forms from 2 mol ZnS on complete roasting?","पूर्ण भर्जन पर 2 mol ZnS से कितना ZnO बनेगा?"],
+a:["2ZnS+3O₂→2ZnO+2SO₂; the mole ratio ZnS:ZnO is 1:1, so 2 mol ZnO forms.","2ZnS+3O₂→2ZnO+2SO₂; ZnS:ZnO मोल अनुपात 1:1 है, अतः 2 mol ZnO बनेगा।"]},
+"chemistry-qualitative-analysis-advanced":{
+f:[["Solubility product","विलेयता गुणनफल","Ksp=product of ion concentrations raised to stoichiometric powers"],["Acid-base pH","अम्ल-क्षार pH","pH=−log[H₃O⁺]"],["Common-ion precipitation","सम-आयन अवक्षेपण","Qsp>Ksp ⇒ precipitation"]],
+q:["What precipitate forms when AgNO₃ is added to a chloride solution?","क्लोराइड विलयन में AgNO₃ मिलाने पर कौन-सा अवक्षेप बनता है?"],
+a:["Ag⁺+Cl⁻→AgCl(s), a white curdy precipitate.","Ag⁺+Cl⁻→AgCl(s), सफेद दही जैसा अवक्षेप।"]},
+"chemistry-environmental-advanced":{
+f:[["Acid-rain pH criterion","अम्ल वर्षा pH कसौटी","pH<5.6 (unpolluted rain reference)"],["Photochemical ozone formation","प्रकाश-रासायनिक ओज़ोन निर्माण","NO₂+hν→NO+O; O+O₂+M→O₃+M"],["Ozone titration with NO","NO से ओज़ोन अभिक्रिया","O₃+NO→NO₂+O₂"]],
+q:["Write the two elementary steps for photochemical ozone formation.","प्रकाश-रासायनिक ओज़ोन निर्माण के दो प्राथमिक चरण लिखें।"],
+a:["NO₂+hν→NO+O, then O+O₂+M→O₃+M.","NO₂+hν→NO+O, फिर O+O₂+M→O₃+M।"]},
+"chemistry-polymers-advanced":{
+f:[["Degree of polymerisation","बहुलकीकरण की डिग्री","DP = molar mass of polymer / molar mass of repeat unit"],["Polyethene formation","पॉलीएथीन निर्माण","nCH₂=CH₂→(−CH₂−CH₂−)ₙ"],["PVC formation","PVC निर्माण","nCH₂=CHCl→(−CH₂−CHCl−)ₙ"]],
+q:["A polymer has molar mass 28,000 g mol⁻¹ and repeat-unit mass 28 g mol⁻¹. Find DP.","एक बहुलक का मोलर द्रव्यमान 28,000 g mol⁻¹ और पुनरावृत्ति इकाई का द्रव्यमान 28 g mol⁻¹ है। DP ज्ञात करें।"],
+a:["DP=28000/28=1000 repeat units.","DP=28000/28=1000 पुनरावृत्ति इकाइयाँ।"]},
+"chemistry-everyday-life-advanced":{
+f:[["Saponification","साबुनीकरण","Triglyceride+3NaOH→glycerol+3RCOONa"],["Acid-base neutralisation","अम्ल-क्षार उदासीनीकरण","HCl+NaHCO₃→NaCl+H₂O+CO₂"],["Drug concentration","औषधि सांद्रता","mass percentage=(mass solute/mass solution)×100"]],
+q:["What products form in alkaline hydrolysis of a triglyceride?","ट्राइग्लिसराइड के क्षारीय जल-अपघटन से कौन-से उत्पाद बनते हैं?"],
+a:["Glycerol and sodium/potassium salts of fatty acids (soap).","ग्लिसरॉल और वसीय अम्लों के सोडियम/पोटैशियम लवण (साबुन)।"]}
+};
+Object.keys(extensionSupport).forEach(function(id){
+ var ch=CH.find(function(x){return x.cls===11&&x.subject==='chemistry'&&x.id===id;});
+ if(!ch)return;
+ var d=extensionSupport[id];
+ ch.formulas=d.f.map(function(x){return [B(x[0],x[1]),x[2]];});
+ ch.examples=[{no:1,x:{lv:'easy',q:B(d.q[0],d.q[1]),a:B(d.a[0],d.a[1])}},{no:2,x:{lv:'medium',q:B(d.q[0],d.q[1]),a:B(d.a[0],d.a[1])}}];
+});
 w.VENU_CHEMISTRY_REACTION_AUDIT={matchedTopics:byChapter.reduce(function(n,x){return n+x.matchedTopics;},0),reactionExamples:count,chapters:byChapter,formulaSheets:{solutions:!!xii&&xii.formulas.length,electrochemistry:!!xii2&&xii2.formulas.length,kinetics:!!xii3&&xii3.formulas.length}};
 })(window);
