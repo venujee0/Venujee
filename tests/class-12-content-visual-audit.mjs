@@ -28,8 +28,6 @@ let topics = 0, coached = 0, missing2d = [], missing3d = [], examples = 0, empty
 assert.equal(window.VENU_CLASS12_ADVANCED_VISUALS?.enabled, true, "Advanced Class XII visual atlas must load");
 assert.ok(window.VENU_CLASS12_ADVANCED_LEARNING?.totalTopics > 500, "Advanced bilingual learning layer must cover Class XII topics");
 const visualConcepts = new Set();
-assert.equal(window.VENU_CLASS12_ADVANCED_VISUALS?.enabled, true, "Advanced Class XII visual atlas must load");
-const visualConcepts = new Set();
 for (const ch of chapters) {
   assert.ok(Array.isArray(ch.sections) && ch.sections.length, ch.id + " has no topic lessons");
   examples += (ch.examples || []).length;
@@ -45,12 +43,6 @@ for (const ch of chapters) {
       else visualConcepts.add(concept);
     }
     if (!section.advanced) emptyBodies.push(ch.id + "#" + (index + 1) + " (missing advanced bilingual layer)");
-    else {
-      const rendered = window.VENU_DG[section.dg]("en");
-      const concept = rendered.match(/data-concept="([^"]+)"/)?.[1];
-      if (!rendered.includes("<svg") || !concept) missing2d.push(ch.id + "#" + (index + 1) + " (invalid or untagged SVG)");
-      else visualConcepts.add(concept);
-    }
     if (!section.d3 || typeof window.VENU_D3[section.d3]?.frame !== "function") missing3d.push(ch.id + "#" + (index + 1));
   }
 }
@@ -60,7 +52,6 @@ assert.ok(coached >= topics * 0.75, "At least 75% of topics must receive subject
 assert.equal(missing2d.length, 0, "Missing 2D topic diagrams: " + missing2d.slice(0, 12).join(", "));
 assert.equal(missing3d.length, 0, "Missing interactive 3D topic models: " + missing3d.slice(0, 12).join(", "));
 assert.ok(visualConcepts.size >= 20, "Expected at least 20 distinct Class XII concept diagram families; found " + visualConcepts.size);
-assert.ok(visualConcepts.size >= 20, "Expected at least 20 concept-specific 2D diagram families; found " + visualConcepts.size);
 assert.equal(emptyBodies.length, 0, "Empty topic explanations: " + emptyBodies.slice(0, 12).join(", "));
 const lowExampleChapters = chapters.filter(ch => (ch.examples || []).length < 3).map(ch => ch.id + ":" + (ch.examples || []).length);
 assert.equal(lowExampleChapters.length, 0, "Each Class 12 chapter must have at least three worked examples: " + lowExampleChapters.join(", "));
