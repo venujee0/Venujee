@@ -29,6 +29,8 @@ assert.ok(chapters.some(ch => ch.id === "maths-probability-class-12"), "Class XI
 let topics = 0, coached = 0, missing2d = [], missing3d = [], examples = 0, emptyBodies = [];
 assert.equal(window.VENU_CLASS12_ADVANCED_VISUALS?.enabled, true, "Advanced Class XII visual atlas must load");
 assert.ok(window.VENU_CLASS12_ADVANCED_LEARNING?.totalTopics > 500, "Advanced bilingual learning layer must cover Class XII topics");
+assert.equal(window.VENU_CLASS12_TOPIC_MASTERY?.enabled, true, "Topic mastery engine must load");
+assert.equal(window.VENU_CLASS12_TOPIC_MASTERY?.totalTopics, 854, "Every Class XII topic must have a mastery route");
 assert.equal(window.VENU_CLASS12_ADVANCED_PRACTICE?.chapters, 37, "Each Class XII chapter must have an original JEE Advanced challenge");
 const visualConcepts = new Set();
 for (const ch of chapters) {
@@ -46,6 +48,7 @@ for (const ch of chapters) {
       else visualConcepts.add(concept);
     }
     if (!section.advanced) emptyBodies.push(ch.id + "#" + (index + 1) + " (missing advanced bilingual layer)");
+    if (!section.mastery || section.mastery.practiceLevels !== 3) emptyBodies.push(ch.id + "#" + (index + 1) + " (missing topic mastery route)");
     if (!section.d3 || typeof window.VENU_D3[section.d3]?.frame !== "function") missing3d.push(ch.id + "#" + (index + 1));
   }
 }
