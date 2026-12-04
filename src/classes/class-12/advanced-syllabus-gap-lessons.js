@@ -30,7 +30,7 @@ function lesson(ch,tag,en,hi,conceptHi,formula,example,answer,steps,kind){
  }};
  ch.sections.push(section);
  ch.examples=ch.examples||[];
- ch.examples.push({no:ch.examples.length+1,x:{lv:'medium',q:B('Practice: '+example,'अभ्यास: '+example),a:B(answer,answer)}});
+ ch.examples.push({no:ch.examples.length+1,x:{lv:'medium',q:B('Practice: '+example,'अभ्यास प्रश्न: '+conceptHi),a:B(answer,conceptHi)}});
 }
 function addChemistry(){
  var states=chapter('chemistry',11,/States of Matter/),solid=chapter('chemistry',11,/Solid State/),surface=chapter('chemistry',11,/Surface Chemistry/),hydrogen=chapter('chemistry',11,/Hydrogen and Its Compounds/),sblock=chapter('chemistry',11,/s-Block Elements/),pblock=chapter('chemistry',11,/p-Block Elements/),met=chapter('chemistry',11,/Isolation of Metals/),qual=chapter('chemistry',11,/Qualitative Analysis/),env=chapter('chemistry',11,/Environmental Chemistry/),poly=chapter('chemistry',11,/Polymers/),daily=chapter('chemistry',11,/Chemistry in Everyday Life/);
