@@ -488,6 +488,60 @@ try {
   });
   console.log("PASS: additional science chapter visual audit " + JSON.stringify(scienceVisualAudit));
 
+  // Render every Chapter 1 diagram and 3D model in Chromium, not just inspect registry mappings.
+  const chapter1Render = await page.evaluate(() => {
+    const chapter=window.VENU_CHAPTERS_DATA.find(x=>x.id==="physics-units-dimensions");
+    if(!chapter||chapter.sections.length!==41)throw new Error("Chapter 1 should expose all 41 sections");
+    const twoD=document.createElement("div");
+    twoD.id="venu-ch1-2d-live-audit";
+    twoD.style.cssText="position:fixed;left:-12000px;top:0;width:900px;display:block";
+    for(const section of chapter.sections){
+      const draw=section.dg&&window.VENU_DG[section.dg];
+      if(typeof draw!=="function")throw new Error("Chapter 1 missing 2D diagram: "+section.h.en);
+      const en=draw("en"),hi=draw("hi");
+      if(!en.includes("<svg")||!hi.includes("<svg"))throw new Error("Chapter 1 invalid bilingual SVG: "+section.h.en);
+      const item=document.createElement("div");
+      item.innerHTML=en;
+      twoD.appendChild(item);
+    }
+    document.body.appendChild(twoD);
+    const svgCount=twoD.querySelectorAll("svg.diagram2d").length;
+    if(svgCount!==41)throw new Error("Chapter 1 rendered "+svgCount+"/41 2D SVG diagrams");
+
+    const threeD=document.createElement("div");
+    threeD.id="venu-ch1-3d-live-audit";
+    threeD.style.cssText="position:fixed;left:-12000px;top:0;width:390px;display:block";
+    for(const section of chapter.sections){
+      const model=section.d3&&window.VENU_D3[section.d3];
+      if(!model||typeof model.frame!=="function")throw new Error("Chapter 1 missing 3D frame: "+section.h.en);
+      const S=new Proxy({}, {get:()=>()=>{}});
+      const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
+      model.frame(S,1.2,params,"en");
+      model.frame(S,1.2,params,"hi");
+    }
+    threeD.innerHTML=chapter.sections.map(section=>window.d3HTML(section.d3)).join("");
+    document.body.appendChild(threeD);
+    window.mount3d(threeD);
+    return {svgCount,canvasCount:threeD.querySelectorAll("canvas.d3c").length};
+  });
+  if(chapter1Render.svgCount!==41)throw new Error("Chapter 1 2D live render incomplete");
+  if(chapter1Render.canvasCount!==41)throw new Error("Chapter 1 mounted "+chapter1Render.canvasCount+"/41 3D canvases");
+  await page.waitForTimeout(900);
+  const chapter1Painted=await page.evaluate(()=>{
+    return Array.from(document.querySelectorAll("#venu-ch1-3d-live-audit canvas.d3c")).filter(cv=>{
+      if(!cv.width||!cv.height)return false;
+      const data=cv.getContext("2d").getImageData(0,0,cv.width,cv.height).data;
+      for(let i=3;i<data.length;i+=4)if(data[i]>0)return true;
+      return false;
+    }).length;
+  });
+  if(chapter1Painted!==41)throw new Error("Chapter 1 only painted "+chapter1Painted+"/41 3D models");
+  await page.evaluate(()=>{
+    document.getElementById("venu-ch1-2d-live-audit")?.remove();
+    document.getElementById("venu-ch1-3d-live-audit")?.remove();
+  });
+  console.log("PASS: all 41 Chapter 1 2D diagrams rendered and all 41 3D models mounted and painted in Chromium");
+
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
     const atom=get("chemistry-structure-of-atom");
@@ -867,7 +921,7 @@ try {
       ["physics-thermal-properties",30,30],
       ["physics-thermodynamics",30,30],
       ["physics-kinetic-theory",20,20],
-      ["physics-oscillations",31,31],
+      ["physics-oscillations",32,32],
       ["physics-waves",35,35],
       ["physics-experimental-skills",35,35]
     ];
