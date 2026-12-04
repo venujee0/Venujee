@@ -23,6 +23,7 @@ const bySubject = Object.fromEntries(["physics", "chemistry", "maths"].map(subje
 assert.equal(bySubject.physics.length, 14, "Class 12 Physics must have 14 chapters");
 assert.equal(bySubject.chemistry.length, 10, "Class 12 Chemistry must have 10 chapters");
 assert.equal(bySubject.maths.length, 13, "Class 12 Mathematics must have 13 chapters");
+assert.ok(chapters.some(ch => ch.id === "maths-probability-class-12"), "Class XII Probability must have a class-unique chapter ID");
 
 let topics = 0, coached = 0, missing2d = [], missing3d = [], examples = 0, emptyBodies = [];
 assert.equal(window.VENU_CLASS12_ADVANCED_VISUALS?.enabled, true, "Advanced Class XII visual atlas must load");
