@@ -34,6 +34,7 @@ for (const ch of chapters) {
     if (!section.d3 || typeof window.VENU_D3[section.d3]?.frame !== "function") missing3d.push(ch.id + "#" + (index + 1));
   }
 }
+console.log("Class XII diagnostic:", JSON.stringify({topics,coached,examples,chapterExamples:chapters.map(ch=>({id:ch.id,examples:(ch.examples||[]).length,formulas:(ch.formulas||[]).length}))}));
 assert.ok(topics >= 500, "Expected at least 500 Class 12 topic lessons; found " + topics);
 assert.ok(coached >= topics * 0.75, "At least 75% of topics must receive subject-specific coaching; found " + coached + "/" + topics);
 assert.equal(missing2d.length, 0, "Missing 2D topic diagrams: " + missing2d.slice(0, 12).join(", "));
