@@ -57,6 +57,6 @@ assert.equal(missing3d.length, 0, "Missing interactive 3D topic models: " + miss
 assert.ok(visualConcepts.size >= 20, "Expected at least 20 distinct Class XII concept diagram families; found " + visualConcepts.size);
 assert.equal(emptyBodies.length, 0, "Empty topic explanations: " + emptyBodies.slice(0, 12).join(", "));
 const lowExampleChapters = chapters.filter(ch => (ch.examples || []).length < 4).map(ch => ch.id + ":" + (ch.examples || []).length);
-assert.equal(lowExampleChapters.length, 0, Each Class 12 chapter must have at least four worked examples including an Advanced challenge:  + lowExampleChapters.join(", "));
+assert.equal(lowExampleChapters.length, 0, "Each Class 12 chapter must have at least four worked examples including an Advanced challenge: " + lowExampleChapters.join(", "));
 for (const ch of chapters) assert.ok(ch.formulas?.length >= 3, ch.id + " must have a populated formula/reference sheet");
 console.log("Class 12 audit passed:", chapters.length, "chapters,", topics, "topic lessons,", Object.keys(window.VENU_DG).length, "2D diagrams,", Object.keys(window.VENU_D3).length, "3D models,", examples, "worked examples; coached", coached, "topics.");
