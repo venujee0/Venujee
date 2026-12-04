@@ -115,6 +115,52 @@ var rules=[
 ["C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆","Sucrose hydrolysis gives glucose and fructose; enzyme/invertase or dilute acid.","सुक्रोज के जल-अपघटन से ग्लूकोज़ और फ्रक्टोज़; इन्वर्टेज़ या तनु अम्ल।"]
 ]}
 ];
+var topicRules=[
+{cls:11,ord:9,re:/Wurtz reaction/i,items:[["2CH₃Br + 2Na → C₂H₆ + 2NaBr","Dry ether; symmetrical alkane coupling.","शुष्क ईथर; सममित ऐल्केन युग्मन।"]]},
+{cls:11,ord:9,re:/soda.lime|decarboxylation/i,items:[["CH₃COONa + NaOH → CH₄ + Na₂CO₃","Soda-lime and heat; one carbon is removed as carbonate.","सोडा-लाइम और ताप; एक कार्बन कार्बोनेट के रूप में निकलता है।"]]},
+{cls:11,ord:9,re:/Kolbe electrolysis/i,items:[["2CH₃COO⁻ → C₂H₆ + 2CO₂ + 2e⁻","Anodic coupling of acetate ions during Kolbe electrolysis.","कोल्बे विद्युत-अपघटन में ऐनोड पर एसीटेट आयनों का युग्मन।"]]},
+{cls:11,ord:9,re:/alkane.*halogenation|free.radical substitution/i,items:[["CH₄ + Cl₂ → CH₃Cl + HCl","UV light; radical substitution, followed by possible further substitution.","UV प्रकाश; मुक्त-मूलक प्रतिस्थापन, आगे बहु-प्रतिस्थापन संभव।"]]},
+{cls:11,ord:9,re:/Markovnikov|peroxide effect|addition of hydrogen halides/i,items:[["CH₃CH=CH₂ + HBr → CH₃CHBrCH₃","No peroxide: Markovnikov addition gives 2-bromopropane.","परॉक्साइड नहीं: मार्कोवनीकॉफ योग से 2-ब्रोमोप्रोपेन।"],["CH₃CH=CH₂ + HBr → CH₃CH₂CH₂Br","Peroxide: radical anti-Markovnikov addition of HBr.","परॉक्साइड: HBr का मुक्त-मूलक एंटी-मार्कोवनीकॉफ योग।"]]},
+{cls:11,ord:9,re:/hydrogenation of alkene|catalytic hydrogenation/i,items:[["CH₂=CH₂ + H₂ → CH₃CH₃","Ni, Pt or Pd catalyst; addition across the double bond.","Ni, Pt या Pd उत्प्रेरक; द्विबंध पर योग।"]]},
+{cls:11,ord:9,re:/ozonolysis/i,items:[["CH₃CH=CH₂ → CH₃CHO + HCHO","O₃ followed by reductive work-up (e.g. Zn/H₂O); cleaves the C=C bond.","O₃ के बाद अपचयी वर्क-अप (जैसे Zn/H₂O); C=C बंध टूटता है।"]]},
+{cls:11,ord:9,re:/benzene.*nitration|nitration of benzene/i,items:[["C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O","Conc. H₂SO₄; electrophilic aromatic substitution.","सान्द्र H₂SO₄; इलेक्ट्रॉनस्नेही एरोमैटिक प्रतिस्थापन।"]]},
+{cls:11,ord:9,re:/benzene.*halogenation|bromination of benzene/i,items:[["C₆H₆ + Br₂ → C₆H₅Br + HBr","FeBr₃ catalyst; substitution preserves aromaticity.","FeBr₃ उत्प्रेरक; प्रतिस्थापन एरोमैटिकता बनाए रखता है।"]]},
+{cls:11,ord:9,re:/Diels.Alder/i,items:[["CH₂=CH−CH=CH₂ + CH₂=CH₂ → cyclohexene","Thermal [4+2] cycloaddition; use a conjugated diene and dienophile.","ऊष्मीय [4+2] चक्रीय योग; संयुग्मित डाइईन और डाइईनोफाइल आवश्यक।"]]},
+{cls:11,ord:9,re:/polymerisation|polymerization/i,items:[["nCH₂=CH₂ → (−CH₂−CH₂−)ₙ","Addition polymerisation to polyethene.","योगात्मक बहुलकीकरण से पॉलीएथीन।"]]},
+{cls:12,ord:6,re:/SN2 mechanism/i,items:[["CH₃CH₂Br + OH⁻ → CH₃CH₂OH + Br⁻","Aqueous hydroxide; one-step backside attack and inversion at a chiral centre.","जलीय हाइड्रॉक्साइड; एक-चरणीय पीछे से आक्रमण और किरैल केंद्र पर प्रतिलोमन।"]]},
+{cls:12,ord:6,re:/SN1 mechanism/i,items:[["(CH₃)₃CBr + H₂O → (CH₃)₃COH + HBr","Polar protic medium; tertiary substrate forms a carbocation, often giving racemisation if chiral.","ध्रुवीय प्रोटिक माध्यम; तृतीयक अभिकारक कार्बधनायन बनाता है; किरैल स्थिति में प्रायः रेसिमीकरण।"]]},
+{cls:12,ord:6,re:/Finkelstein/i,items:[["R−Cl + NaI → R−I + NaCl","Dry acetone; precipitation of NaCl drives halogen exchange.","शुष्क एसीटोन; NaCl का अवक्षेपण हैलोजन विनिमय को आगे बढ़ाता है।"]]},
+{cls:12,ord:6,re:/Swarts/i,items:[["3R−Cl + SbF₃ → 3R−F + SbCl₃","Swarts fluorination using a metal fluoride reagent.","धातु फ्लोराइड अभिकर्मक से स्वार्ट्स फ्लोरीनीकरण।"]]},
+{cls:12,ord:6,re:/Wurtz/i,items:[["2CH₃Br + 2Na → C₂H₆ + 2NaBr","Dry ether; coupling of alkyl halides.","शुष्क ईथर; ऐल्किल हैलाइडों का युग्मन।"]]},
+{cls:12,ord:6,re:/Grignard reagent/i,items:[["R−X + Mg → R−MgX","Absolutely dry ether; water protonates and destroys the Grignard reagent.","पूर्णतः शुष्क ईथर; जल प्रोटोनीकरण करके ग्रिग्नार्ड अभिकर्मक नष्ट करता है।"]]},
+{cls:12,ord:6,re:/dehydrohalogenation|elimination/i,items:[["CH₃CHBrCH₂CH₃ + KOH(alc) → CH₃CH=CHCH₃ + KBr + H₂O","Alcoholic KOH and heat; Saytzeff product is usually major (but-2-ene).","ऐल्कोहॉलिक KOH और ताप; सामान्यतः सैट्ज़ेफ उत्पाद (ब्यूट-2-ईन) मुख्य।"]]},
+{cls:12,ord:7,re:/dehydration of alcohol|dehydration of ethanol/i,items:[["CH₃CH₂OH → CH₂=CH₂ + H₂O","Conc. H₂SO₄, about 443 K; intramolecular dehydration.","सान्द्र H₂SO₄, लगभग 443 K; अंतःअणुक निर्जलीकरण।"]]},
+{cls:12,ord:7,re:/oxidation of primary alcohol/i,items:[["CH₃CH₂OH + [O] → CH₃CHO + H₂O","Controlled oxidation/distillation gives aldehyde; further oxidation gives acid.","नियंत्रित ऑक्सीकरण/आसवन से ऐल्डिहाइड; आगे ऑक्सीकरण से अम्ल।"]]},
+{cls:12,ord:7,re:/oxidation of secondary alcohol/i,items:[["(CH₃)₂CHOH + [O] → (CH₃)₂CO + H₂O","Secondary alcohol oxidation gives a ketone.","द्वितीयक ऐल्कोहॉल के ऑक्सीकरण से कीटोन बनता है।"]]},
+{cls:12,ord:7,re:/esterification/i,items:[["CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O","Conc. H₂SO₄ and heat; reversible esterification.","सान्द्र H₂SO₄ और ताप; उत्क्रमणीय एस्टरीकरण।"]]},
+{cls:12,ord:7,re:/bromination of phenol|phenol.*bromination/i,items:[["C₆H₅OH + 3Br₂(aq) → 2,4,6-C₆H₂Br₃OH↓ + 3HBr","Bromine water; white tribromophenol precipitate.","ब्रोमीन जल; सफेद ट्राइब्रोमोफीनॉल अवक्षेप।"]]},
+{cls:12,ord:7,re:/Kolbe.Schmitt/i,items:[["C₆H₅ONa + CO₂ → o-HOC₆H₄COONa →(H⁺) o-HOC₆H₄COOH","CO₂ pressure/heat, then acidification; salicylic acid is formed.","CO₂ दाब/ताप, फिर अम्लीकरण; सैलिसिलिक अम्ल बनता है।"]]},
+{cls:12,ord:7,re:/Reimer.Tiemann/i,items:[["C₆H₅OH + CHCl₃ + 3NaOH → o-HOC₆H₄CHO + 3NaCl + 2H₂O","Aqueous alkali and heat; after work-up, salicylaldehyde is major.","जलीय क्षार और ताप; वर्क-अप के बाद सैलिसिलऐल्डिहाइड मुख्य उत्पाद।"]]},
+{cls:12,ord:7,re:/Williamson ether synthesis/i,items:[["RONa + R'X → ROR' + NaX","Primary alkyl halide favours SN2; avoid tertiary halides because elimination competes.","प्राथमिक ऐल्किल हैलाइड SN2 को बढ़ाता है; तृतीयक हैलाइड में विलोपन प्रतिस्पर्धा करता है।"]]},
+{cls:12,ord:7,re:/cleavage of ethers/i,items:[["ROR' + HI → RI + R'OH","Concentrated HI and heat; excess HI can cleave the alcohol further.","सान्द्र HI और ताप; अधिक HI ऐल्कोहॉल का भी आगे विखंडन कर सकता है।"]]},
+{cls:12,ord:8,re:/addition of HCN|cyanohydrin/i,items:[["R₂C=O + HCN ⇌ R₂C(OH)CN","HCN adds to the carbonyl carbon; cyanohydrin formation.","HCN कार्बोनिल कार्बन पर जुड़ता है; सायनोहाइड्रिन बनता है।"]]},
+{cls:12,ord:8,re:/sodium bisulphite|sodium bisulfite/i,items:[["R₂C=O + NaHSO₃ ⇌ R₂C(OH)SO₃Na","Bisulphite addition; crystalline adduct for suitable aldehydes/ketones.","बाइसल्फाइट योग; उपयुक्त ऐल्डिहाइड/कीटोन का क्रिस्टलीय योगज।"]]},
+{cls:12,ord:8,re:/ammonia derivatives|oximes|hydrazones/i,items:[["R₂C=O + NH₂OH → R₂C=NOH + H₂O","Hydroxylamine gives an oxime under mildly acidic conditions.","हाइड्रॉक्सिलऐमीन से हल्की अम्लीय दशा में ऑक्साइम बनता है।"]]},
+{cls:12,ord:8,re:/Tollens|Fehling/i,items:[["RCHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → RCOO⁻ + 2Ag↓ + 4NH₃ + 2H₂O","Tollens' reagent oxidises aldehyde; silver mirror forms.","टोलेन्स अभिकर्मक ऐल्डिहाइड का ऑक्सीकरण करता है; रजत दर्पण बनता है।"],["RCHO + 2Cu²⁺ + 5OH⁻ → RCOO⁻ + Cu₂O↓ + 3H₂O","Fehling's reagent gives brick-red Cu₂O with suitable aliphatic aldehydes.","उपयुक्त ऐलिफैटिक ऐल्डिहाइड से फेलिंग अभिकर्मक ईंट-लाल Cu₂O देता है।"]]},
+{cls:12,ord:8,re:/Aldol condensation/i,items:[["2CH₃CHO → CH₃CH(OH)CH₂CHO →(heat) CH₃CH=CHCHO + H₂O","Dilute base gives aldol; heating dehydrates it to crotonaldehyde.","तनु क्षार से ऐल्डॉल; गर्म करने पर निर्जलीकरण से क्रोटोनऐल्डिहाइड।"]]},
+{cls:12,ord:8,re:/Cannizzaro/i,items:[["2HCHO + NaOH → HCOONa + CH₃OH","Concentrated alkali; aldehyde without α-hydrogen disproportionates.","सान्द्र क्षार; α-H रहित ऐल्डिहाइड का असमानुपातन।"]]},
+{cls:12,ord:8,re:/iodoform|haloform/i,items:[["CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃↓ + CH₃COONa + 3NaI + 3H₂O","Methyl ketone; yellow iodoform precipitate.","मिथाइल कीटोन; पीला आयोडोफॉर्म अवक्षेप।"]]},
+{cls:12,ord:9,re:/nitro compounds/i,items:[["C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O","Sn/HCl or Fe/HCl followed by basification; nitrobenzene gives aniline.","Sn/HCl या Fe/HCl, फिर क्षारीकरण; नाइट्रोबेंजीन से ऐनिलीन।"]]},
+{cls:12,ord:9,re:/Gabriel phthalimide/i,items:[["Potassium phthalimide + R−X → N-alkylphthalimide →(hydrolysis) RNH₂","Primary aliphatic amine synthesis; not suitable for aryl halides.","प्राथमिक ऐलिफैटिक ऐमीन संश्लेषण; एरिल हैलाइड के लिए उपयुक्त नहीं।"]]},
+{cls:12,ord:9,re:/Hoffmann bromamide|Hofmann bromamide/i,items:[["RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O","Bromine and aqueous alkali; amine has one carbon fewer.","ब्रोमीन और जलीय क्षार; ऐमीन में एक कार्बन कम।"]]},
+{cls:12,ord:9,re:/Carbylamine/i,items:[["RNH₂ + CHCl₃ + 3KOH → RNC + 3KCl + 3H₂O","Primary amine; alcoholic KOH and heat; foul-smelling isocyanide.","प्राथमिक ऐमीन; ऐल्कोहॉलिक KOH और ताप; दुर्गंधयुक्त आइसोसायनाइड।"]]},
+{cls:12,ord:9,re:/diazotisation|diazonium salts: formation/i,items:[["C₆H₅NH₂ + NaNO₂ + 2HCl → C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O","273–278 K; aromatic primary amine gives diazonium salt.","273–278 K; प्राथमिक एरोमैटिक ऐमीन से डाइऐज़ोनियम लवण।"]]},
+{cls:12,ord:9,re:/Sandmeyer/i,items:[["C₆H₅N₂⁺Cl⁻ + CuCl → C₆H₅Cl + N₂↑","CuCl replaces the diazonium group by chlorine.","CuCl डाइऐज़ोनियम समूह को क्लोरीन से बदलता है।"]]},
+{cls:12,ord:9,re:/Azo coupling/i,items:[["C₆H₅N₂⁺Cl⁻ + C₆H₅OH → p-HOC₆H₄−N=N−C₆H₅ + HCl","Coupling with phenol in mildly alkaline medium gives an azo dye.","हल्के क्षारीय माध्यम में फीनॉल से युग्मन होकर ऐज़ो रंग बनता है।"]]},
+{cls:12,ord:10,re:/glucose.*oxidation|bromine water/i,items:[["C₆H₁₂O₆ + Br₂ + H₂O → C₆H₁₂O₇ + 2HBr","Bromine water oxidises the aldehyde group of glucose to gluconic acid.","ब्रोमीन जल ग्लूकोज़ के ऐल्डिहाइड समूह का ऑक्सीकरण ग्लूकोनिक अम्ल में करता है।"]]},
+{cls:12,ord:10,re:/glucose.*reduction|hydrogenation of glucose/i,items:[["C₆H₁₂O₆ + H₂ → C₆H₁₄O₆","Hydrogenation gives sorbitol (glucitol).","हाइड्रोजनीकरण से सोर्बिटॉल (ग्लूसीटॉल) बनता है।"]]},
+{cls:12,ord:10,re:/sucrose hydrolysis/i,items:[["C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆","Hydrolysis gives glucose and fructose; invertase or dilute acid.","जल-अपघटन से ग्लूकोज़ और फ्रक्टोज़; इन्वर्टेज़ या तनु अम्ल।"]]}
+];
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function addPanel(section,items){
  var en='<section class="vj-chemistry-reaction-sheet"><h3>Topic-specific reactions</h3><p>Each equation below is tied to this topic. Check the substrate, reagent, medium, temperature and product before applying it.</p><ol>';
@@ -127,15 +173,16 @@ function addPanel(section,items){
  return items.length;
 }
 var count=0,byChapter=[];
-rules.forEach(function(rule){
- var ch=CH.find(function(c){return c.subject==='chemistry'&&c.cls===rule.cls&&(rule.id?c.id===rule.id:c.ord===rule.ord);});
- if(!ch)return;
- var matched=0;
+var count=0,byChapter=[];
+CH.filter(function(ch){return ch.subject==='chemistry'&&(ch.cls===11||ch.cls===12);}).forEach(function(ch){
+ var matched=0,examples=0;
  ch.sections.forEach(function(section){
   var title=section.h&&section.h.en?section.h.en:'';
-  if(rule.re.test(title)){count+=addPanel(section,rule.items);matched++;}
+  var selected=topicRules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
+  if(!selected)selected=rules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
+  if(selected){var n=addPanel(section,selected.items);count+=n;examples+=n;matched++;}
  });
- byChapter.push({id:ch.id,matchedTopics:matched,reactionExamples:matched*rule.items.length});
+ if(matched)byChapter.push({id:ch.id,matchedTopics:matched,reactionExamples:examples});
 });
 var xii=CH.find(function(c){return c.subject==='chemistry'&&c.cls===12&&c.ord===1;});
 var xii2=CH.find(function(c){return c.subject==='chemistry'&&c.cls===12&&c.ord===2;});
