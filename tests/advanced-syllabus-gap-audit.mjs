@@ -10,6 +10,8 @@ const files = [
   ...Array.from({length:9},(_,i)=>"src/classes/class-11/chemistry/master-850/chapter-"+String(i+1).padStart(2,"0")+".js"),
   "src/classes/class-11/chemistry/master-850/advanced-syllabus-extensions.js",
   "src/classes/class-11/physics/chapter-10-thermal-properties-of-matter/index.js",
+  "src/classes/class-11/physics/chapter-11-thermodynamics/index.js",
+  "src/classes/class-11/physics/chapter-12-kinetic-theory/index.js",
   "src/classes/class-11/mathematics/chapter-09-straight-lines/index.js",
   "src/classes/class-12/physics/content.js",
   "src/classes/class-12/chemistry/content.js",
