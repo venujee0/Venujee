@@ -1040,7 +1040,11 @@ try {
   const class12VisualAudit = await page.evaluate(() => {
     const chapters=(window.VENU_CHAPTERS_DATA||[]).filter(ch=>ch.cls===12&&["physics","chemistry","maths"].includes(ch.subject));
     const counts={chapters:chapters.length,topics:0,diagrams:0,models:0};
-    if(chapters.length!==37)throw new Error("Expected 37 Class XII chapters, found "+chapters.length);
+    if(chapters.length!==37){
+      const subjectCounts=Object.fromEntries(["physics","chemistry","maths"].map(subject=>[subject,chapters.filter(ch=>ch.subject===subject).length]));
+      const ids=chapters.map(ch=>ch.id);
+      throw new Error("Expected 37 Class XII chapters, found "+chapters.length+"; subject counts="+JSON.stringify(subjectCounts)+"; loaded IDs="+JSON.stringify(ids));
+    }
     const samples=[];
     for(const ch of chapters){
       if(!ch.sections?.length)throw new Error("No lessons in "+ch.id);
