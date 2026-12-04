@@ -9,6 +9,7 @@ const modules = [
   "src/classes/class-12/chemistry/content.js",
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
+  "src/classes/class-12/worked-examples-extension.js",
   "src/classes/class-12/visuals.js"
 ];
 for (const file of modules) vm.runInContext(fs.readFileSync(file, "utf8"), context, { filename: file });
@@ -34,5 +35,5 @@ assert.ok(topics >= 500, "Expected at least 500 Class 12 topic lessons; found " 
 assert.equal(missing2d.length, 0, "Missing 2D topic diagrams: " + missing2d.slice(0, 12).join(", "));
 assert.equal(missing3d.length, 0, "Missing interactive 3D topic models: " + missing3d.slice(0, 12).join(", "));
 assert.equal(emptyBodies.length, 0, "Empty topic explanations: " + emptyBodies.slice(0, 12).join(", "));
-assert.ok(examples >= chapters.length, "Each Class 12 chapter must have at least one worked example");
+assert.ok(examples >= chapters.length * 2, "Each Class 12 chapter must have at least two worked examples");
 console.log("Class 12 audit passed:", chapters.length, "chapters,", topics, "topic lessons,", Object.keys(window.VENU_DG).length, "2D diagrams,", Object.keys(window.VENU_D3).length, "3D models,", examples, "worked examples.");
