@@ -13,6 +13,7 @@ var files=[
   "src/classes/class-11/chemistry/master-850/chapter-07.js",
   "src/classes/class-11/chemistry/master-850/chapter-08.js",
   "src/classes/class-11/chemistry/master-850/chapter-09.js",
+  "src/classes/class-11/chemistry/master-850/advanced-syllabus-extensions.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/index.js",
   "src/classes/class-11/physics/chapter-02-motion-straight-line/index.js",
   "src/classes/class-11/physics/chapter-03-motion-in-a-plane/index.js",
