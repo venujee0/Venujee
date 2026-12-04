@@ -110,6 +110,6 @@ const match = loader.match(/var files=(\[[\s\S]*?\]);/);
 assert.ok(match, "content loader manifest not found");
 const manifest = JSON.parse(match[1].replace(/,\s*\]/g, "]"));
 const chemistry = manifest.filter((p) => p.includes("/class-11/chemistry/"));
-assert.equal(chemistry.length, 11, "only the new engine, periodic table data and nine chapter files may be active");
+assert.equal(chemistry.length, 12, "engine, periodic table data, nine core chapter files and the advanced syllabus extension must be active");
 assert.ok(chemistry.every((p) => p.includes("/chemistry/master-850/")), "legacy Chemistry topic packs are still active");
 console.log("Chemistry master audit passed: 850 bilingual topics; selective topic-relevant 2D/3D registrations; sourced real-photo references; exact chapter counts, formulas and examples. " + JSON.stringify(shapesByChapter));
