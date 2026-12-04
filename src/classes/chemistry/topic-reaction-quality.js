@@ -116,6 +116,23 @@ var rules=[
 ]}
 ];
 var topicRules=[
+{cls:11,ord:6,re:/pH of strong acid.base mixtures/i,items:[["HCl + NaOH → NaCl + H₂O","Strong acid–strong base neutralisation; at equivalence, pH is approximately 7 at 25 °C.","प्रबल अम्ल–प्रबल क्षार उदासीनीकरण; 25 °C पर तुल्यता बिंदु के निकट pH लगभग 7।"]]},
+{cls:11,ord:6,re:/salt hydrolysis|salt.solution pH|pH of salts/i,items:[["CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻","Hydrolysis of acetate; basic salt solution.","एसीटेट का जल-अपघटन; लवण का विलयन क्षारीय।"],["NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺","Hydrolysis of ammonium; acidic salt solution.","अमोनियम का जल-अपघटन; लवण का विलयन अम्लीय।"]]},
+{cls:11,ord:6,re:/buffer capacity|buffer solutions|Henderson.Hasselbalch/i,items:[["CH₃COOH ⇌ H⁺ + CH₃COO⁻","Acid component of an acetate buffer; added H⁺ is consumed by CH₃COO⁻.","एसीटेट बफर का अम्ल घटक; जोड़ा गया H⁺, CH₃COO⁻ द्वारा उपभोग होता है।"],["CH₃COONa → CH₃COO⁻ + Na⁺","Salt supplies the conjugate base in the buffer.","लवण बफर में संयुग्मी क्षार उपलब्ध कराता है।"]]},
+{cls:11,ord:6,re:/solubility product|selective precipitation|pH effect on salt solubility/i,items:[["AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)","Ksp = [Ag⁺][Cl⁻]; precipitation begins when ionic product exceeds Ksp.","Ksp = [Ag⁺][Cl⁻]; आयनिक गुणनफल Ksp से अधिक होने पर अवक्षेपण शुरू होता है।"]]},
+{cls:11,ord:6,re:/degree of ionisation|Ostwald dilution law/i,items:[["HA + H₂O ⇌ H₃O⁺ + A⁻","Weak-acid ionisation; for a weak 1:1 electrolyte, Ostwald's dilution law applies under ideal dilute conditions.","दुर्बल अम्ल का आयनीकरण; आदर्श तनु दशा में दुर्बल 1:1 विद्युत-अपघट्य पर ऑस्टवाल्ड का तनुता नियम लागू।"]]},
+{cls:11,ord:7,re:/half.reaction balancing in acidic|ion.electron method in acidic/i,items:[["MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O","Acidic medium; permanganate accepts five electrons.","अम्लीय माध्यम; परमैंगनेट पाँच इलेक्ट्रॉन ग्रहण करता है।"]]},
+{cls:11,ord:7,re:/half.reaction balancing in basic|balancing redox equations in basic/i,items:[["MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻","Neutral/basic medium; Mn(+7) is reduced to Mn(+4).","उदासीन/क्षारीय माध्यम; Mn(+7) का अपचयन Mn(+4) में।"]]},
+{cls:11,ord:7,re:/disproportionation of halogens|disproportionation and comproportionation/i,items:[["Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O","Cold, dilute alkali; hot concentrated alkali instead forms chlorate.","ठंडा, तनु क्षार; गर्म सान्द्र क्षार में क्लोरेट बनता है।"]]},
+{cls:11,ord:7,re:/redox of metals with acids and water/i,items:[["Zn + 2H⁺ → Zn²⁺ + H₂↑","Metal oxidation coupled to proton reduction; use the activity series to assess feasibility.","धातु का ऑक्सीकरण प्रोटॉन के अपचयन के साथ; संभवता के लिए सक्रियता श्रेणी देखें।"]]},
+{cls:11,ord:7,re:/peroxides, superoxides/i,items:[["2H₂O₂ → 2H₂O + O₂","Disproportionation of peroxide oxygen (−1) into water oxygen (−2) and oxygen gas (0).","परॉक्साइड का असमानुपातन: ऑक्सीजन −1 से जल में −2 और O₂ में 0।"]]},
+{cls:11,ord:8,re:/Lassaigne test/i,items:[["Na + C + N → NaCN","Fusion converts covalently bound nitrogen into water-soluble cyanide; idealised test representation.","संलयन सहसंयोजक नाइट्रोजन को जल-विलेय सायनाइड में बदलता है; परीक्षण का आदर्शीकृत निरूपण।"],["Na₂S + Pb(CH₃COO)₂ → PbS↓ + 2CH₃COONa","Sulphur gives black PbS with lead acetate.","सल्फर लेड एसीटेट से काला PbS देता है।"],["NaX + AgNO₃ → AgX↓ + NaNO₃","After acidifying the extract with HNO₃: AgCl white, AgBr cream, AgI yellow.","अर्क को HNO₃ से अम्लीकृत करने के बाद: AgCl सफेद, AgBr क्रीम, AgI पीला।"]]},
+{cls:11,ord:9,re:/Acid.catalysed hydration of alkenes/i,items:[["CH₃CH=CH₂ + H₂O → CH₃CH(OH)CH₃","Dilute acid; Markovnikov hydration gives propan-2-ol.","तनु अम्ल; मार्कोवनीकॉफ जलयोजन से प्रोपेन-2-ऑल।"]]},
+{cls:11,ord:9,re:/Oxymercuration/i,items:[["CH₃CH=CH₂ → CH₃CH(OH)CH₃","Hg(OAc)₂/H₂O followed by NaBH₄; Markovnikov hydration without carbocation rearrangement.","Hg(OAc)₂/H₂O के बाद NaBH₄; कार्बधनायन पुनर्विन्यास के बिना मार्कोवनीकॉफ जलयोजन।"]]},
+{cls:11,ord:9,re:/Acetylide ions/i,items:[["HC≡CH + NaNH₂ → HC≡CNa + NH₃","Strong base removes the terminal alkyne proton; acetylide ion acts as a carbon nucleophile.","प्रबल क्षार टर्मिनल ऐल्काइन का प्रोटॉन हटाता है; एसीटिलाइड कार्बन नाभिकस्नेही है।"],["HC≡CNa + CH₃I → CH₃C≡CH + NaI","SN2 alkylation extends the carbon chain; primary alkyl halides are preferred.","SN2 ऐल्किलीकरण से कार्बन शृंखला बढ़ती है; प्राथमिक ऐल्किल हैलाइड उपयुक्त।"]]},
+{cls:11,ord:9,re:/Oxidative cleavage of alkynes/i,items:[["CH₃C≡CCH₃ + 3[O] + H₂O → 2CH₃COOH","Hot KMnO₄ or oxidative work-up cleaves the triple bond; internal symmetrical alkyne gives two acids.","गर्म KMnO₄ या ऑक्सीकारक वर्क-अप त्रिबंध तोड़ता है; सममित आंतरिक ऐल्काइन से दो अम्ल।"]]},
+{cls:11,ord:9,re:/Allylic bromination/i,items:[["CH₂=CHCH₃ + NBS → CH₂=CHCH₂Br","NBS under radical conditions (light/peroxide); allylic substitution, not addition across C=C.","मुक्त-मूलक दशा में प्रकाश/परॉक्साइड के साथ NBS; ऐलिलिक प्रतिस्थापन, C=C पर योग नहीं।"]]},
+
 {cls:11,ord:9,re:/Wurtz reaction/i,items:[["2CH₃Br + 2Na → C₂H₆ + 2NaBr","Dry ether; symmetrical alkane coupling.","शुष्क ईथर; सममित ऐल्केन युग्मन।"]]},
 {cls:11,ord:9,re:/soda.lime|decarboxylation/i,items:[["CH₃COONa + NaOH → CH₄ + Na₂CO₃","Soda-lime and heat; one carbon is removed as carbonate.","सोडा-लाइम और ताप; एक कार्बन कार्बोनेट के रूप में निकलता है।"]]},
 {cls:11,ord:9,re:/Kolbe electrolysis/i,items:[["2CH₃COO⁻ → C₂H₆ + 2CO₂ + 2e⁻","Anodic coupling of acetate ions during Kolbe electrolysis.","कोल्बे विद्युत-अपघटन में ऐनोड पर एसीटेट आयनों का युग्मन।"]]},
@@ -179,7 +196,7 @@ CH.filter(function(ch){return ch.subject==='chemistry'&&(ch.cls===11||ch.cls===1
  ch.sections.forEach(function(section){
   var title=section.h&&section.h.en?section.h.en:'';
   var selected=topicRules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
-  if(!selected&&!(ch.cls===11&&ch.ord===9)&&!(ch.cls===12&&ch.ord>=6&&ch.ord<=10))selected=rules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
+  if(!selected&&!(ch.cls===11&&ch.ord>=6&&ch.ord<=9)&&!(ch.cls===12&&ch.ord>=6&&ch.ord<=10))selected=rules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
   if(selected){var n=addPanel(section,selected.items);count+=n;examples+=n;matched++;}
  });
  if(matched)byChapter.push({id:ch.id,matchedTopics:matched,reactionExamples:examples});
