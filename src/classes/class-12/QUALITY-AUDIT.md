@@ -6,6 +6,12 @@
 - Class 12 lesson modules and worked-example modules are loaded by `src/classes/class-11/content-loader.js`.
 - Mock Test content and unrelated Class 12 areas are outside this audit and were not edited.
 
+## Latest follow-up pass
+- Added `reference-pack.js` with formula/reference sheets for all 37 Class XII chapters and a third worked example for each chapter (111 total target across the existing and new example modules).
+- Added bilingual revision checks/common-mistake reminders to every chapter.
+- Strengthened the Class XII CI audit so every chapter must have at least three worked examples and at least three formula/reference entries.
+- Corrected the Class XI Waves browser-audit expected topic count from 35 to the current 36-topic inventory; the earlier browser run stopped on this stale assertion.
+
 ## Changes made in this pass
 1. Added `visuals.js`: every active Class 12 lesson section now receives its own 2D diagram key and 3D model key, with bilingual labels and a model-scale control.
 2. Added `worked-examples-extension.js`: one additional worked example per chapter, with bilingual prompts, formulas, step-by-step working and final answers. Together with the existing examples, the target is at least two worked examples in every chapter.
@@ -17,8 +23,8 @@
 These are not marked complete merely because a visual key or a test exists.
 
 - **Depth of explanations:** Physics lessons still repeat a broad numerical/derivation template around the topic title. Chemistry uses three broad templates (physical, organic, inorganic), and Mathematics reuses chapter-level solving methods. Many lessons therefore need genuinely topic-specific teaching: definitions, intuition, derivations/reaction mechanisms, worked sub-cases, exceptions, misconceptions and practice sets.
-- **Formula/reference coverage:** Chapter-level `formulas` arrays are currently empty in the Class 12 content modules. Formula sheets and symbol/units tables need to be populated and checked against each chapter.
-- **Worked-example quantity:** The modules now target two examples per chapter (74 total), which is still a starter set, not enough practice for every lesson or difficulty level. Numerical, conceptual, derivation, reaction-conversion and graph questions need multiple graded examples per topic.
+- **Formula/reference coverage:** Chapter formula sheets are now populated with core relations. They still need expert syllabus-by-syllabus verification, symbol definitions, SI units, and broader derivation/reference coverage.
+- **Worked-example quantity:** The modules now target three examples per chapter (111 total), still not enough practice for every lesson or difficulty level. Numerical, conceptual, derivation, reaction-conversion and graph questions need multiple graded examples per topic.
 - **Hindi completeness:** The chapter titles are translated, and examples/teaching templates are bilingual, but several topic headings and technical explanations still retain English scope text or mixed terminology. A subject-aware Hindi edit and terminology glossary are still needed.
 - **Visual fidelity:** The new atlas gives each topic a separate registry key and creates 2D/3D schematics by concept family. Many topics in the same family share a schematic/model geometry. These are not yet individually engineered, high-fidelity apparatus/molecule/graph models, nor do they provide topic-specific real photos or fully synchronized experimental animations.
 - **Browser acceptance:** CI now checks Class 12 visual registry coverage and actual 3D canvas painting. The overall existing browser suite has previously failed on the latest pre-audit revision; the current run must pass before browser acceptance can be claimed.
@@ -34,4 +40,4 @@ These are not marked complete merely because a visual key or a test exists.
 - Final Pages deployment succeeds and the deployed site is verified.
 
 ## Verification status
-The new audit and browser checks were added in this pass. Their final CI results are pending; this document intentionally does not claim the full acceptance criteria are already met.
+The latest CI and Pages runs are in progress after the follow-up changes. This document intentionally does not claim the full acceptance criteria are already met.
