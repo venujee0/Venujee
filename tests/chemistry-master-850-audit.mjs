@@ -30,6 +30,14 @@ assert.equal(w.VENU_PERIODIC_TABLE_META.license, "CC BY-SA 3.0", "periodic-table
 assert.equal(w.VENU_CHEMISTRY_TOPIC_AUDIT.complete, true, "master audit must be complete");
 assert.equal(w.VENU_CHEMISTRY_DUPLICATE_AUDIT.uniqueTopicTitles, 850, "all topic titles must be unique");
 
+const entropyTopic = chapters.find(ch => ch.ord === 5)?.sections.find(section =>
+  /entropy and microstate interpretation/i.test(section.h.en)
+);
+assert.ok(entropyTopic, "Class XI Chemistry entropy/microstate topic must exist");
+assert.ok(entropyTopic.body.en.includes("S = k_B ln Ω"), "Boltzmann entropy equation is missing from its own topic");
+assert.ok(entropyTopic.body.hi.includes("S = k_B ln Ω"), "Boltzmann entropy equation is missing from Hindi topic content");
+assert.ok(entropyTopic.body.en.includes("ΔS = k_B ln(Ω₂/Ω₁)"), "Boltzmann entropy-change equation is missing");
+
 let total = 0;
 const allIds = new Set();
 const allTitles = new Set();
