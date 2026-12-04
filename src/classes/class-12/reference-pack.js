@@ -66,7 +66,7 @@ var refs={
 'maths-integrals':[
 ['Power rule / घात नियम','∫xⁿdx = xⁿ⁺¹/(n+1)+C, n≠−1'],['Log integral / लघुगणक समाकल','∫dx/x = ln|x|+C'],['By parts / खंडशः समाकलन','∫u dv = uv − ∫v du'],['Definite integral / निश्चित समाकल','∫ₐᵇf(x)dx = F(b)−F(a)']],
 'maths-applications-of-integrals':[
-['Area under curve / वक्र के नीचे क्षेत्रफल','A = ∫ₐᵇ y dx (y≥0)'],['Area between curves / दो वक्रों के बीच क्षेत्रफल','A = ∫ₐᵇ (top−bottom) dx']],
+['Area under curve / वक्र के नीचे क्षेत्रफल','A = ∫ₐᵇ y dx (y≥0)'],['Area between curves / दो वक्रों के बीच क्षेत्रफल','A = ∫ₐᵇ (top−bottom) dx'],['Horizontal strips / क्षैतिज पट्टियाँ','A = ∫ᶜᵈ (xright−xleft) dy']],
 'maths-differential-equations':[
 ['Order / कोटि','Highest derivative order'],['Degree / घात','Power of highest-order derivative after polynomial form'],['Separable form / पृथक्करणीय रूप','dy/dx = g(x)h(y) ⇒ dy/h(y)=g(x)dx'],['Linear DE / रैखिक अवकल समीकरण','dy/dx + Py = Q; IF = e^(∫Pdx)']],
 'maths-vector-algebra':[
