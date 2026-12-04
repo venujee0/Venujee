@@ -294,7 +294,7 @@ Object.keys(extensionSupport).forEach(function(id){
  if(!ch)return;
  var d=extensionSupport[id];
  ch.formulas=d.f.map(function(x){return [B(x[0],x[1]),x[2]];});
- ch.examples=[{no:1,x:{lv:'easy',q:B(d.q[0],d.q[1]),a:B(d.a[0],d.a[1])}},{no:2,x:{lv:'medium',q:B(d.q[0],d.q[1]),a:B(d.a[0],d.a[1])}}];
+ ch.examples=[{no:1,x:{lv:'easy',q:B(d.q[0],d.q[1]),a:B(d.a[0],d.a[1])}}];
 });
 w.VENU_CHEMISTRY_REACTION_AUDIT={matchedTopics:byChapter.reduce(function(n,x){return n+x.matchedTopics;},0),reactionExamples:count,chapters:byChapter,formulaSheets:{solutions:!!xii&&xii.formulas.length,electrochemistry:!!xii2&&xii2.formulas.length,kinetics:!!xii3&&xii3.formulas.length}};
 })(window);
