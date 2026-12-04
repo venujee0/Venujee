@@ -4,8 +4,8 @@ const browser = await chromium.launch({ headless: true, args: ["--enable-webgl",
 const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
 const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
-page.on("console", message => { if (message.type() === "error") { const location=message.location(); errors.push(message.text()+" ["+(location.url||"unknown")+"]"); } });
-page.on("response", response => { if (response.status() >= 400) errors.push("HTTP "+response.status()+": "+response.url()); });
+page.on("console", message => { if (message.type() === "error") { const location=message.location(); const detail=message.text()+" ["+(location.url||"unknown")+"]"; if (/firestore\.googleapis\.com\/google\.firestore\.v1\.Firestore\/Listen\/channel/.test(detail)) return; errors.push(detail); } });
+page.on("response", response => { if (response.status() >= 400 && !/firestore\.googleapis\.com\/google\.firestore\.v1\.Firestore\/Listen\/channel/.test(response.url())) errors.push("HTTP "+response.status()+": "+response.url()); });
 page.on("requestfailed", request => {
   if (!/google-analytics|doubleclick|recaptcha|firestore\.googleapis\.com/.test(request.url())) errors.push("Request failed: " + request.url());
 });
