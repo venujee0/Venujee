@@ -56,6 +56,10 @@ for(const id of ["chemistry-solutions","chemistry-electrochemistry","chemistry-c
   const ch=chapters.find(c=>c.id===id);
   assert.ok(ch?.formulas?.length>=4,id+" formula sheet is missing or incomplete");
 }
+const practicalChem=chapters.find(c=>c.id==="chemistry-practical-organic-analysis-advanced");
+assert.ok(practicalChem?.formulas?.length>=4,"Practical Organic Chemistry formula/reference sheet missing");
+assert.ok(practicalChem?.examples?.length>=1,"Practical Organic Chemistry worked example missing");
+assert.ok(practicalChem.sections.some(s=>s.reactionExamples?.length>=2),"Practical Chemistry topic-specific reaction panels missing");
 const reactionAudit=window.VENU_CHEMISTRY_REACTION_AUDIT;
 assert.ok(reactionAudit&&reactionAudit.matchedTopics>=35,"Topic-specific Chemistry reaction coverage is too small");
 assert.ok(reactionAudit.reactionExamples>=55,"Chemistry reaction bank is missing distinct reaction examples");
