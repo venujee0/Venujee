@@ -46,10 +46,10 @@ assert.ok(chapters.some(c=>c.id==="physics-kinetic-theory"&&c.sections.some(s=>/
 const hydrocarbons=chapters.find(c=>c.id==="chemistry-hydrocarbons");
 assert.ok(hydrocarbons,"Class XI Hydrocarbons chapter missing");
 const hydroTitles=hydrocarbons.sections.map(s=>s.h?.en||"").join("\n");
-for(const wrong of ["Radial probability distribution","Degenerate orbitals","Shell, subshell and orbital distinction","Electronic configurations of transition-metal ions","Magnetic moment from unpaired electrons"]){
+for(const wrong of ["Radial probability distribution","Degenerate orbitals","Shell, subshell and orbital distinction","Electronic configurations of transition-metal ions","Magnetic moment from unpaired electrons","Radial nodes and angular nodes","The n plus l rule and its limitations","Paramagnetic and diamagnetic species","Hydrogen spectral series limits","Energy and wavelength of electronic transitions"]){
   assert.ok(!hydroTitles.includes(wrong),"Misplaced atomic-structure topic remains in Hydrocarbons: "+wrong);
 }
-for(const right of ["Acid-catalysed hydration of alkenes","Oxymercuration","Acetylide ions","Oxidative cleavage of alkynes","Allylic bromination"]){
+for(const right of ["Acid-catalysed hydration of alkenes","Oxymercuration","Acetylide ions","Oxidative cleavage of alkynes","Allylic bromination","Terminal alkyne qualitative tests","Trimerisation of ethyne","Hydrogenation of benzene","Hydrocarbon combustion","Thermal cracking"]){
   assert.ok(hydroTitles.includes(right),"Hydrocarbons replacement topic missing: "+right);
 }
 for(const id of ["chemistry-solutions","chemistry-electrochemistry","chemistry-chemical-kinetics"]){
