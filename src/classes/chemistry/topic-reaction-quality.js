@@ -1,0 +1,148 @@
+(function(w){
+'use strict';
+var CH=w.VENU_CHAPTERS_DATA||(w.VENU_CHAPTERS_DATA=[]),B=function(en,hi){return {en:en,hi:hi};};
+var rules=[
+{cls:11,ord:6,re:/buffer|hydrolysis|solubility product|common ion|neutralisation|acid.base|ionic equilibrium/i,items:[
+["CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺","Weak-acid ionisation; write Ka using equilibrium concentrations.","दुर्बल अम्ल का आयनीकरण; साम्य सांद्रताओं से Ka लिखें।"],
+["CH₃COONa → CH₃COO⁻ + Na⁺","Salt dissociation; acetate hydrolysis makes an aqueous solution basic.","लवण का वियोजन; एसीटेट का जल-अपघटन विलयन को क्षारीय बनाता है।"],
+["NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺","Conjugate-acid hydrolysis; the solution is acidic.","संयुग्मी अम्ल का जल-अपघटन; विलयन अम्लीय होता है।"],
+["AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)","Ksp = [Ag⁺][Cl⁻]; omit the pure solid from the expression.","Ksp = [Ag⁺][Cl⁻]; शुद्ध ठोस को व्यंजक में शामिल न करें।"]
+]},
+{cls:11,ord:7,re:/permanganate|dichromate|redox|oxidation number|half.reaction|disproportionation/i,items:[
+["MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O","Acidic medium: Mn(+7) is reduced to Mn(+2); five electrons are accepted.","अम्लीय माध्यम: Mn(+7) से Mn(+2) बनता है; पाँच इलेक्ट्रॉन ग्रहण होते हैं।"],
+["Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O","Acidic medium: dichromate accepts six electrons.","अम्लीय माध्यम में डाइक्रोमेट छह इलेक्ट्रॉन ग्रहण करता है।"],
+["Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O","Cold, dilute alkali: chlorine disproportionates to chloride and hypochlorite.","ठंडे, तनु क्षार में क्लोरीन का असमानुपातन होकर क्लोराइड और हाइपोक्लोराइट बनते हैं।"]
+]},
+{cls:11,ord:8,re:/lassaigne|nitrogen|sulphur|sulfur|halogen|phosphorus|functional.group test|purification|chromatography/i,items:[
+["Na + C + N → NaCN","Lassaigne fusion converts covalently bound nitrogen into water-soluble sodium cyanide (idealised representation).","लैसैग्ने संलयन सहसंयोजक नाइट्रोजन को जल-विलेय सोडियम सायनाइड में बदलता है (आदर्शीकृत रूप)।"],
+["Na₂S + Pb(CH₃COO)₂ → PbS↓ + 2CH₃COONa","Sulphur test: black PbS precipitate with lead acetate after sodium fusion.","सल्फर परीक्षण: सोडियम संलयन के बाद लेड एसीटेट से काला PbS अवक्षेप।"],
+["NaX + AgNO₃ → AgX↓ + NaNO₃","Halogen test after acidifying the extract with HNO₃; AgCl white, AgBr pale yellow, AgI yellow.","HNO₃ से अम्लीकरण के बाद हैलोजन परीक्षण; AgCl सफेद, AgBr हल्का पीला, AgI पीला।"]
+]},
+{cls:11,ord:9,re:/wurtz|decarboxylation|kolbe electrolysis|alkane|halogenation|combustion|alkene|addition|hydrogenation|ozonolysis|alkyne|benzene|aromatic|friedel|polymerisation|polymerization/i,items:[
+["2CH₃Br + 2Na → C₂H₆ + 2NaBr","Wurtz coupling; dry ether; best for symmetrical alkanes.","वुर्ट्ज युग्मन; शुष्क ईथर; सममित ऐल्केन बनाने के लिए उपयुक्त।"],
+["CH₃COONa + NaOH → CH₄ + Na₂CO₃","Soda-lime decarboxylation on heating; the alkane has one carbon fewer.","गर्म सोडा-लाइम से विकार्बोक्सिलीकरण; ऐल्केन में एक कार्बन कम होता है।"],
+["CH₃COONa + H₂O → CH₃COOH + NaOH","Kolbe electrolysis is not this hydrolysis; use the anode equation below.","कोल्बे विद्युत-अपघटन यह जल-अपघटन नहीं है; नीचे ऐनोड समीकरण देखें।"],
+["2CH₃COO⁻ → C₂H₆ + 2CO₂ + 2e⁻","Kolbe electrolysis: carboxylate radicals couple at the anode; aqueous electrolysis.","कोल्बे विद्युत-अपघटन: ऐनोड पर कार्बोक्सिलेट मूलक युग्मित होते हैं; जलीय विद्युत-अपघटन।"],
+["CH₃CH=CH₂ + HBr → CH₃CHBrCH₃","No peroxide: Markovnikov addition gives 2-bromopropane.","परॉक्साइड नहीं: मार्कोवनीकॉफ योग से 2-ब्रोमोप्रोपेन बनता है।"],
+["CH₃CH=CH₂ + HBr → CH₃CH₂CH₂Br","Peroxide present: radical anti-Markovnikov addition of HBr.","परॉक्साइड की उपस्थिति: HBr का मुक्त-मूलक एंटी-मार्कोवनीकॉफ योग।"],
+["C₆H₆ + Br₂ → C₆H₅Br + HBr","FeBr₃ catalyst; electrophilic aromatic substitution preserves aromaticity.","FeBr₃ उत्प्रेरक; इलेक्ट्रॉनस्नेही एरोमैटिक प्रतिस्थापन एरोमैटिकता बनाए रखता है।"],
+["HC≡CH + 2H₂ → CH₃CH₃","Excess H₂ with Ni/Pt/Pd; complete catalytic hydrogenation.","Ni/Pt/Pd के साथ अधिक H₂; पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण।"]
+]},
+{cls:11,id:"chemistry-hydrogen-advanced",re:/hydrogen peroxide|H₂O₂|hydrogen preparation|hydrides|water|heavy water/i,items:[
+["2H₂O₂ → 2H₂O + O₂","Decomposition; MnO₂ catalyses the reaction.","अपघटन; MnO₂ अभिक्रिया को उत्प्रेरित करता है।"],
+["Zn + 2HCl → ZnCl₂ + H₂↑","Laboratory preparation of hydrogen using a reactive metal and dilute acid.","सक्रिय धातु और तनु अम्ल से हाइड्रोजन की प्रयोगशाला तैयारी।"],
+["2Na + 2H₂O → 2NaOH + H₂↑","Vigorous reaction of sodium with cold water.","ठंडे जल के साथ सोडियम की तीव्र अभिक्रिया।"]
+]},
+{cls:11,id:"chemistry-s-block-advanced",re:/group 1|group 2|important compounds|carbonate|bicarbonate|plaster of paris|lime|sodium hydroxide/i,items:[
+["2Na + 2H₂O → 2NaOH + H₂↑","Alkali metal with cold water; reactivity increases down Group 1.","ठंडे जल के साथ क्षार धातु; समूह 1 में नीचे जाने पर अभिक्रियाशीलता बढ़ती है।"],
+["2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O","Thermal decomposition of sodium hydrogencarbonate.","सोडियम हाइड्रोजनकार्बोनेट का ऊष्मीय अपघटन।"],
+["CaCO₃ → CaO + CO₂","Thermal decomposition (calcination) of limestone.","चूना पत्थर का ऊष्मीय अपघटन (निस्तापन)।"],
+["CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O","Plaster of Paris sets to gypsum by hydration.","जलयोजन से प्लास्टर ऑफ पेरिस जिप्सम बनकर जमता है।"]
+]},
+{cls:11,id:"chemistry-p-block-advanced",re:/borax|boric acid|aluminium|ammonia|nitric acid|phosphorus|halogen|sulphur|sulfur|group 13|group 14|group 15|group 16|group 17|group 18/i,items:[
+["NH₃ + HCl → NH₄Cl","White fumes of ammonium chloride; acid-base reaction.","अमोनियम क्लोराइड के सफेद धुएँ; अम्ल-क्षार अभिक्रिया।"],
+["2Al + 6HCl → 2AlCl₃ + 3H₂↑","Aluminium reacts with dilute hydrochloric acid.","ऐलुमिनियम तनु हाइड्रोक्लोरिक अम्ल से अभिक्रिया करता है।"],
+["Cl₂ + 2NaOH → NaCl + NaClO + H₂O","Cold, dilute alkali; hot concentrated alkali gives chlorate instead.","ठंडा, तनु क्षार; गर्म सान्द्र क्षार में क्लोरेट बनता है।"]
+]},
+{cls:11,id:"chemistry-metallurgy-advanced",re:/metallurgy|roasting|calcination|reduction|extraction|thermite|flux|slag/i,items:[
+["2ZnS + 3O₂ → 2ZnO + 2SO₂","Roasting of sulphide ore in excess air.","सल्फाइड अयस्क का अधिक वायु में भर्जन।"],
+["ZnCO₃ → ZnO + CO₂","Calcination of carbonate ore in limited/no air.","कार्बोनेट अयस्क का सीमित/बिना वायु निस्तापन।"],
+["Fe₂O₃ + 2Al → 2Fe + Al₂O₃","Thermite reduction; highly exothermic; used for rail welding.","थर्माइट अपचयन; अत्यधिक ऊष्माक्षेपी; रेल वेल्डिंग में उपयोग।"]
+]},
+{cls:11,id:"chemistry-qualitative-analysis-advanced",re:/qualitative|salt analysis|cation|anion|confirmatory test|precipitation/i,items:[
+["Ag⁺ + Cl⁻ → AgCl↓","White curdy precipitate; dissolves in dilute NH₃.","सफेद दही जैसा अवक्षेप; तनु NH₃ में घुलता है।"],
+["Ba²⁺ + SO₄²⁻ → BaSO₄↓","White precipitate insoluble in dilute mineral acids.","सफेद अवक्षेप जो तनु खनिज अम्लों में अघुलनशील है।"],
+["Fe³⁺ + SCN⁻ ⇌ [FeSCN]²⁺","Blood-red complex in the confirmatory test.","पुष्टिकरण परीक्षण में रक्त-लाल संकुल बनता है।"]
+]},
+{cls:11,id:"chemistry-polymers-advanced",re:/polymer|addition polymer|condensation polymer|nylon|terylene|bakelite|polythene|PVC/i,items:[
+["nCH₂=CH₂ → (−CH₂−CH₂−)ₙ","Polyethene by addition polymerisation; initiator/catalyst and pressure depend on process.","योगात्मक बहुलकीकरण से पॉलीएथीन; आरंभक/उत्प्रेरक और दाब प्रक्रिया पर निर्भर।"],
+["nCH₂=CHCl → (−CH₂−CHCl−)ₙ","PVC from vinyl chloride by addition polymerisation.","विनाइल क्लोराइड के योगात्मक बहुलकीकरण से PVC।"],
+["nH₂N(CH₂)₆NH₂ + nHOOC(CH₂)₄COOH → [−NH(CH₂)₆NHCO(CH₂)₄CO−]ₙ + 2nH₂O","Nylon-6,6 by condensation polymerisation; idealised repeat-unit equation.","संघनन बहुलकीकरण से नायलॉन-6,6; आदर्शीकृत पुनरावृत्ति-इकाई समीकरण।"]
+]},
+{cls:11,id:"chemistry-everyday-life-advanced",re:/soap|detergent|saponification|drug|antacid|antibiotic|analgesic|food preservative/i,items:[
+["C₃H₅(OOCR)₃ + 3NaOH → C₃H₅(OH)₃ + 3RCOONa","Saponification of a triglyceride; forms glycerol and sodium salts of fatty acids (soap).","ट्राइग्लिसराइड का साबुनीकरण; ग्लिसरॉल और वसीय अम्लों के सोडियम लवण (साबुन) बनते हैं।"],
+["HCl + NaHCO₃ → NaCl + H₂O + CO₂","Representative antacid neutralisation reaction.","प्रतिनिधि एंटासिड उदासीनीकरण अभिक्रिया।"]
+]},
+{cls:12,ord:2,re:/cell reactions|daniel|galvanic|cell notation|electrode reaction|anode|cathode|lead storage|fuel cell|corrosion|electrolysis/i,items:[
+["Zn(s) → Zn²⁺(aq) + 2e⁻","Daniell cell anode (oxidation).","डेनियल सेल का ऐनोड (ऑक्सीकरण)।"],
+["Cu²⁺(aq) + 2e⁻ → Cu(s)","Daniell cell cathode (reduction).","डेनियल सेल का कैथोड (अपचयन)।"],
+["2H₂(g) + O₂(g) → 2H₂O(l)","Overall hydrogen–oxygen fuel-cell reaction; alkaline half-cells differ by medium.","हाइड्रोजन–ऑक्सीजन ईंधन सेल की कुल अभिक्रिया; क्षारीय अर्ध-सेलों में माध्यम के अनुसार रूप अलग होता है।"],
+["Fe → Fe²⁺ + 2e⁻;  O₂ + 2H₂O + 4e⁻ → 4OH⁻","Simplified anodic/cathodic steps in neutral, aerated rusting conditions.","उदासीन, वायुमिश्रित दशा में जंग लगने के सरल ऐनोड/कैथोड चरण।"]
+]},
+{cls:12,ord:4,re:/dichromate|permanganate|potassium dichromate|potassium permanganate|oxidising action|oxidizing action/i,items:[
+["Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O","Acidic medium; orange dichromate is reduced to green Cr³⁺.","अम्लीय माध्यम; नारंगी डाइक्रोमेट का अपचयन हरे Cr³⁺ में।"],
+["MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O","Acidic medium; purple permanganate is reduced to nearly colourless Mn²⁺.","अम्लीय माध्यम; बैंगनी परमैंगनेट का अपचयन लगभग रंगहीन Mn²⁺ में।"],
+["2MnO₄⁻ + H₂O → 2MnO₂ + 2OH⁻ + 3[O]","Neutral/weakly alkaline medium gives MnO₂; use balanced half-reaction form for quantitative work.","उदासीन/कम क्षारीय माध्यम में MnO₂ बनता है; मात्रात्मक कार्य में संतुलित अर्ध-अभिक्रिया लिखें।"]
+]},
+{cls:12,ord:5,re:/complex formation|coordination entity|ligand|werner|isomerism|complex ion|nomenclature/i,items:[
+["Ag⁺ + 2NH₃ ⇌ [Ag(NH₃)₂]⁺","Formation of diamminesilver(I); ligand substitution/complex formation.","डाइऐम्मीनसिल्वर(I) का निर्माण; लिगैंड प्रतिस्थापन/संकुल निर्माण।"],
+["Cu²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄]²⁺","Deep-blue tetraamminecopper(II) complex in excess ammonia.","अधिक NH₃ में गहरा नीला टेट्राऐम्मीनकॉपर(II) संकुल।"],
+["[Co(H₂O)₆]²⁺ + 6Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O","Ligand substitution; equilibrium and colour depend on chloride concentration and temperature.","लिगैंड प्रतिस्थापन; साम्य और रंग क्लोराइड सांद्रता तथा ताप पर निर्भर।"]
+]},
+{cls:12,ord:6,re:/sn1|sn2|nucleophilic substitution|wurtz|finkelstein|swarts|grignard|dehydrohalogenation|haloalkane|haloarene/i,items:[
+["CH₃CH₂Br + OH⁻ → CH₃CH₂OH + Br⁻","Aqueous hydroxide; primary haloalkane undergoes SN2 substitution.","जलीय हाइड्रॉक्साइड; प्राथमिक हैलोऐल्केन SN2 प्रतिस्थापन करता है।"],
+["CH₃CH₂Br + KOH(alc) → CH₂=CH₂ + KBr + H₂O","Alcoholic KOH and heat favour β-elimination.","ऐल्कोहॉलिक KOH और ताप β-विलोपन को बढ़ाते हैं।"],
+["2CH₃Br + 2Na → C₂H₆ + 2NaBr","Wurtz reaction in dry ether; symmetrical coupling.","शुष्क ईथर में वुर्ट्ज अभिक्रिया; सममित युग्मन।"],
+["RBr + NaI → RI + NaBr","Finkelstein halogen exchange; typically acetone, driven by NaBr precipitation.","फिंकेलस्टीन हैलोजन विनिमय; सामान्यतः एसीटोन में NaBr अवक्षेपण से आगे बढ़ता है।"],
+["RBr + Mg → RMgBr","Grignard reagent formation in absolutely dry ether; moisture destroys RMgBr.","पूर्णतः शुष्क ईथर में ग्रिग्नार्ड अभिकर्मक; नमी RMgBr नष्ट करती है।"]
+]},
+{cls:12,ord:7,re:/dehydration|oxidation of alcohol|esterification|phenol|kolbe.schmitt|reimer|williamson|ether cleavage|alcohol|ether/i,items:[
+["CH₃CH₂OH → CH₂=CH₂ + H₂O","Conc. H₂SO₄, about 443 K; dehydration of ethanol to ethene.","सान्द्र H₂SO₄, लगभग 443 K; एथेनॉल का निर्जलीकरण होकर एथीन।"],
+["2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂↑","Alcohol reacts with sodium to form sodium ethoxide.","ऐल्कोहॉल सोडियम से अभिक्रिया कर सोडियम एथॉक्साइड बनाता है।"],
+["C₆H₅OH + 3Br₂(aq) → 2,4,6-C₆H₂Br₃OH↓ + 3HBr","Bromine water; phenol gives a white 2,4,6-tribromophenol precipitate.","ब्रोमीन जल; फीनॉल से सफेद 2,4,6-ट्राइब्रोमोफीनॉल अवक्षेप।"],
+["C₆H₅ONa + CO₂ → o-HOC₆H₄COONa →(H⁺) o-HOC₆H₄COOH","Kolbe–Schmitt reaction; sodium phenoxide, CO₂ pressure/heat, then acidification.","कोल्बे–श्मिट अभिक्रिया; सोडियम फीनॉक्साइड, CO₂ दाब/ताप, फिर अम्लीकरण।"],
+["C₆H₅OH + CHCl₃ + 3NaOH → o-HOC₆H₄CHO + 3NaCl + 2H₂O","Reimer–Tiemann; alkaline medium and heat, followed by work-up.","रीमर–टीमैन; क्षारीय माध्यम और ताप, फिर वर्क-अप।"],
+["RONa + R'X → ROR' + NaX","Williamson ether synthesis; primary alkyl halide favours SN2.","विलियमसन ईथर संश्लेषण; प्राथमिक ऐल्किल हैलाइड SN2 को बढ़ाता है।"]
+]},
+{cls:12,ord:8,re:/tollens|fehling|aldol|cannizzaro|haloform|iodoform|cyanohydrin|bisulphite|bisulfite|grignard|clemmensen|wolff|carboxylic acid|esterification|carbonyl|aldehyde|ketone/i,items:[
+["RCHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → RCOO⁻ + 2Ag↓ + 4NH₃ + 2H₂O","Tollens' test; aldehyde gives a silver mirror, ketones generally do not.","टोलेन्स परीक्षण; ऐल्डिहाइड रजत दर्पण देता है, सामान्य कीटोन नहीं।"],
+["RCHO + 2Cu²⁺ + 5OH⁻ → RCOO⁻ + Cu₂O↓ + 3H₂O","Fehling's test for suitable aliphatic aldehydes; brick-red Cu₂O.","उपयुक्त ऐलिफैटिक ऐल्डिहाइड के लिए फेलिंग परीक्षण; ईंट-लाल Cu₂O।"],
+["2CH₃CHO → CH₃CH(OH)CH₂CHO","Aldol addition with dilute base; heating can dehydrate the β-hydroxy aldehyde.","तनु क्षार में ऐल्डोल योग; गर्म करने पर β-हाइड्रॉक्सी ऐल्डिहाइड का निर्जलीकरण हो सकता है।"],
+["2HCHO + NaOH → HCOONa + CH₃OH","Cannizzaro reaction; aldehyde has no α-hydrogen; concentrated alkali.","कैनिज़ारो अभिक्रिया; ऐल्डिहाइड में α-H नहीं; सान्द्र क्षार।"],
+["CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃↓ + CH₃COONa + 3NaI + 3H₂O","Iodoform test; methyl ketone gives yellow CHI₃ precipitate.","आयोडोफॉर्म परीक्षण; मिथाइल कीटोन से पीला CHI₃ अवक्षेप।"],
+["CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O","Acid-catalysed esterification; equilibrium reaction.","अम्ल-उत्प्रेरित एस्टरीकरण; साम्य अभिक्रिया।"]
+]},
+{cls:12,ord:9,re:/diazot|sandmeyer|carbylamine|gabriel|hoffmann|hofmann|hinsberg|nitrous acid|azo coupling|amine|nitro|nitrile/i,items:[
+["C₆H₅NH₂ + NaNO₂ + 2HCl → C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O","Diazotisation at 273–278 K; aromatic primary amine gives diazonium salt.","273–278 K पर डाइऐज़ोटीकरण; प्राथमिक एरोमैटिक ऐमीन से डाइऐज़ोनियम लवण।"],
+["C₆H₅N₂⁺Cl⁻ + CuCl → C₆H₅Cl + N₂↑","Sandmeyer reaction; copper(I) chloride replaces diazonium group.","सैंडमेयर अभिक्रिया; कॉपर(I) क्लोराइड डाइऐज़ोनियम समूह को बदलता है।"],
+["C₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂↑ + HCl","Hydrolysis on warming gives phenol.","गर्म करने पर जल-अपघटन से फीनॉल बनता है।"],
+["RNH₂ + CHCl₃ + 3KOH → RNC + 3KCl + 3H₂O","Carbylamine test; only primary amines, on heating with alcoholic KOH.","कार्बाइलऐमीन परीक्षण; केवल प्राथमिक ऐमीन, ऐल्कोहॉलिक KOH के साथ गर्म करने पर।"],
+["RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O","Hofmann bromamide degradation; product amine has one carbon fewer.","हॉफमैन ब्रोमामाइड अपघटन; उत्पाद ऐमीन में एक कार्बन कम होता है।"]
+]},
+{cls:12,ord:10,re:/glucose|fructose|reducing sugar|sucrose|maltose|lactose|starch|cellulose|protein|peptide|amino acid/i,items:[
+["C₆H₁₂O₆ + Br₂ + H₂O → C₆H₁₂O₇ + 2HBr","Bromine water oxidises the aldehyde group of glucose to gluconic acid.","ब्रोमीन जल ग्लूकोज़ के ऐल्डिहाइड समूह का ऑक्सीकरण ग्लूकोनिक अम्ल में करता है।"],
+["C₆H₁₂O₆ + H₂ → C₆H₁₄O₆","Hydrogenation/reduction of glucose gives sorbitol (glucitol).","ग्लूकोज़ का हाइड्रोजनीकरण/अपचयन करने पर सोर्बिटॉल (ग्लूसीटॉल) बनता है।"],
+["C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆","Sucrose hydrolysis gives glucose and fructose; enzyme/invertase or dilute acid.","सुक्रोज के जल-अपघटन से ग्लूकोज़ और फ्रक्टोज़; इन्वर्टेज़ या तनु अम्ल।"]
+]}
+];
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function addPanel(section,items){
+ var en='<section class="vj-chemistry-reaction-sheet"><h3>Topic-specific reactions</h3><p>Each equation below is tied to this topic. Check the substrate, reagent, medium, temperature and product before applying it.</p><ol>';
+ var hi='<section class="vj-chemistry-reaction-sheet"><h3>इस विषय की विशिष्ट अभिक्रियाएँ</h3><p>हर समीकरण इसी विषय से संबंधित है। उपयोग से पहले अभिकारक, अभिकर्मक, माध्यम, ताप और उत्पाद जाँचें।</p><ol>';
+ items.forEach(function(x){en+='<li><code>'+esc(x[0])+'</code><p>'+esc(x[1])+'</p></li>';hi+='<li><code>'+esc(x[0])+'</code><p>'+esc(x[2])+'</p></li>';});
+ en+='</ol></section>';hi+='</ol></section>';
+ section.body=section.body||B('','');
+ if(typeof section.body==='object'){section.body.en=(section.body.en||'')+en;section.body.hi=(section.body.hi||'')+hi;}
+ section.reactionExamples=items.map(function(x){return {equation:x[0],conditions:x[1],conditionsHi:x[2]};});
+ return items.length;
+}
+var count=0,byChapter=[];
+rules.forEach(function(rule){
+ var ch=CH.find(function(c){return c.subject==='chemistry'&&c.cls===rule.cls&&(rule.id?c.id===rule.id:c.ord===rule.ord);});
+ if(!ch)return;
+ var matched=0;
+ ch.sections.forEach(function(section){
+  var title=section.h&&section.h.en?section.h.en:'';
+  if(rule.re.test(title)){count+=addPanel(section,rule.items);matched++;}
+ });
+ byChapter.push({id:ch.id,matchedTopics:matched,reactionExamples:matched*rule.items.length});
+});
+var xii=CH.find(function(c){return c.subject==='chemistry'&&c.cls===12&&c.ord===1;});
+var xii2=CH.find(function(c){return c.subject==='chemistry'&&c.cls===12&&c.ord===2;});
+var xii3=CH.find(function(c){return c.subject==='chemistry'&&c.cls===12&&c.ord===3;});
+function formulas(ch,items){if(!ch)return;ch.formulas=items.map(function(x){return [B(x[0],x[1]),x[2]];});}
+formulas(xii,[["Concentration terms","सांद्रता की पदावली","M = n/V(solution); m = n/mass(solvent); xᵢ = nᵢ/Σnᵢ; ppm = (mass solute/mass solution)×10⁶"],["Raoult's law","राउल्ट का नियम","pᵢ = xᵢpᵢ°; Ptotal = Σpᵢ"],["Elevation of boiling point","क्वथनांक में उन्नयन","ΔTb = Kb m; for electrolytes, ΔTb = iKb m"],["Depression of freezing point","हिमांक में अवनमन","ΔTf = Kf m; for electrolytes, ΔTf = iKf m"],["Osmotic pressure","परासरण दाब","π = CRT = (n/V)RT"],["van't Hoff factor","वान्ट हॉफ गुणांक","i = observed colligative property/calculated value for no association or dissociation"]]);
+formulas(xii2,[["Nernst equation","नर्न्स्ट समीकरण","E = E° − (RT/nF)ln Q; at 298 K: E = E° − (0.0591/n)log₁₀Q"],["Cell potential","सेल विभव","E°cell = E°cathode − E°anode"],["Gibbs energy and cell potential","गिब्स ऊर्जा एवं सेल विभव","ΔG = −nFE; ΔG° = −nFE°"],["Equilibrium constant","साम्य स्थिरांक","ΔG° = −RT ln K; E° = (RT/nF)ln K"],["Conductivity","चालकता","κ = cell constant/R; Λm = κ×1000/C (C in mol L⁻¹)"],["Faraday electrolysis","फैराडे विद्युत-अपघटन","m = (MIt)/(nF); Q = It; F ≈ 96485 C mol⁻¹"]]);
+formulas(xii3,[["Rate law","दर नियम","rate = k[A]^m[B]^n; overall order = m+n"],["Zero-order integrated law","शून्य-कोटि समाकलित नियम","[A]t = [A]₀ − kt; t½ = [A]₀/(2k)"],["First-order integrated law","प्रथम-कोटि समाकलित नियम","ln([A]₀/[A]t) = kt; t½ = 0.693/k"],["Arrhenius equation","आर्हेनियस समीकरण","k = Ae^(−Ea/RT); ln(k₂/k₁) = (Ea/R)(1/T₁−1/T₂)"],["Rate constant units","दर स्थिरांक के मात्रक","For order n: [k] = (concentration)^(1−n) time⁻¹"]]);
+w.VENU_CHEMISTRY_REACTION_AUDIT={matchedTopics:byChapter.reduce(function(n,x){return n+x.matchedTopics;},0),reactionExamples:count,chapters:byChapter,formulaSheets:{solutions:!!xii&&xii.formulas.length,electrochemistry:!!xii2&&xii2.formulas.length,kinetics:!!xii3&&xii3.formulas.length}};
+})(window);
