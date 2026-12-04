@@ -8,7 +8,7 @@ function classChapters(cls){
     (plan[sub]||[]).forEach(function(p,i){
       var id=sub+'-'+p[0], c=have[id];
       if(c&&c.cls===cls){c.ord=i+1;out.push(c)}
-      else{out.push({id:id,subject:sub,cls:cls,ord:i+1,title:B(p[1],p[2]),pending:true})}
+      else{out.push({id:id,subject:sub,cls:cls,ord:i+1,title:(p[1]&&typeof p[1]==='object')?p[1]:B(p[1],p[2]),pending:true})}
     });
   });
   CH.forEach(function(c){if(c.cls===cls&&!out.some(function(o){return o.id===c.id})){out.push(c)}});

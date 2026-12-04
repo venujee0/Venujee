@@ -17,7 +17,10 @@ function saveProfile(user,profile,method){
  var uid=user.uid, ref=userRef(uid), data={
   name:String(profile.name||'').trim().slice(0,50),
   nameLower:String(profile.name||'').trim().toLowerCase().slice(0,50),
+  age:profile.age?Number(profile.age):null,
   class:Number(profile.class),
+  targetExam:profile.targetExam?String(profile.targetExam).slice(0,40):'JEE Main',
+  language:profile.language==='hi'?'hi':'en',
   confirmed:true,
   loginMethod:method||'unknown',
   email:user.email||null,

@@ -820,6 +820,7 @@ var files=[
   "src/classes/class-11/physics/experimental-skills/topics/31-master-plan-missing-skills.js",
   "src/classes/class-11/physics/experimental-skills/diagrams-2d/topic-diagrams.js",
   "src/classes/class-11/physics/experimental-skills/models-3d/topic-models.js",
+  "src/classes/class-11/physics/physics-formulas-examples-complete.js",
   "src/classes/class-11/physics/physics-math-typography.js",
   "src/classes/class-11/content-extensions.js",
   "src/classes/class-11/mathematics/chapter-02-relations-functions/topics/01-ordered-pairs.js",
@@ -1118,7 +1119,13 @@ var files=[
   "src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/hard.js",
   "src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/answer-keys.js",
   "src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/test-generator.js",
+  "src/classes/class-12/board-practicals-upgrade.js",
+  "src/classes/class-11/physics/physics-step2-master-upgrade.js",
+  "src/classes/class-11/chemistry/chemistry-step2-master-upgrade.js",
+  "src/classes/class-11/mathematics/maths-step2-master-upgrade.js",
+  "src/visuals/engines/pbr-realistic-3d-upgrade.js",
   "src/features/books/navigation.js",
+  "src/features/topic-viewer/gemini-ai-tutor.js",
   "mock-test-engine.js",
   "src/features/auth/auth.js",
   "src/classes/class-11/physics/topic-visual-factory.js",
@@ -1127,7 +1134,7 @@ var files=[
   "src/classes/class-11/physics/physics-4d-animations.js",
   "src/classes/class-11/physics/experimental-skills/visuals.js",
 ];
-var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
+var root=document.getElementById('app'), index=0, batchSize=64, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function status(){
  if(!root)return;

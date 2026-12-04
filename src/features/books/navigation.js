@@ -136,7 +136,7 @@ var PLAN12={physics:[
   ['vector-algebra',B('Vector Algebra','सदिश बीजगणित')],
   ['three-dimensional-geometry',B('Three-Dimensional Geometry','त्रिविमीय ज्यामिति')],
   ['linear-programming',B('Linear Programming','रैखिक प्रोग्रामन')],
-  ['probability',B('Probability','प्रायिकता')]
+  ['probability-class-12',B('Probability','प्रायिकता')]
 ]};
 
 /* ---------- book model ---------- */
@@ -219,6 +219,7 @@ function testView(cls,psub,chapter){
 /* ---------- routing ---------- */
 function route(anim,top){
   var h=location.hash.slice(1), m;
+  if(/^(mock|mock-|mock11|mock12|pyq|instructions)/.test(h)){pager.hidden=true;cur={book:false,prev:'',next:''};return;}
   if((m=/^b(11|12)-(physics|chemistry|maths)(?:-(toc|p(\d+)))?$/.exec(h))){
     bookView(+m[1],m[2],m[3]==='toc'?'toc':'',m[4],anim);
     }else if((m=/^t11-maths-(sets-relations)$/.exec(h))){

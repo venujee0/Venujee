@@ -1,10 +1,10 @@
 (function(){'use strict';var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='physics-motion-in-a-plane';})[0];if(!ch)throw new Error('Missing chapter 3');var B=function(en,hi){return {en:en,hi:hi};};
 ch.formulas.push(
-[B('Vector magnitude and components','सदिश का परिमाण और घटक'),'A=Aₓi+Aᵧj+A_zk ; |A|=√(Aₓ²+Aᵧ²+A_z²)'],
+[B('Vector magnitude and components','सदिश का परिमाण और घटक'),'A=Aₓi+Aᵧj+A_z k ; |A|=√(Aₓ²+Aᵧ²+A_z²)'],
 [B('2D vector components','2D सदिश के घटक'),'Aₓ=A cosθ ; Aᵧ=A sinθ'],
 [B('Vector addition','सदिश जोड़'),'R=A+B ; Rₓ=Aₓ+Bₓ ; Rᵧ=Aᵧ+Bᵧ'],
 [B('Vector subtraction','सदिश घटाव'),'A−B=A+(−B)'],
-[B('Dot product','अदिश गुणनफल'),'A·B=AB cosθ=AₓBₓ+AᵧBᵧ+A_zB_z'],
+[B('Dot product','अदिश गुणनफल'),'A·B=AB cosθ=AₓBₓ+AᵧBᵧ+A_z B_z'],
 [B('Cross product magnitude','सदिश गुणनफल का परिमाण'),'|A×B|=AB sinθ'],
 [B('Position, velocity and acceleration','स्थिति, वेग और त्वरण'),'r=xi+yj ; v=dr/dt ; a=dv/dt'],
 [B('Projectile components','प्रक्षेप्य के घटक'),'uₓ=u cosθ ; uᵧ=u sinθ'],
