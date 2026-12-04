@@ -1127,21 +1127,18 @@ var files=[
   "src/classes/class-11/physics/physics-4d-animations.js",
   "src/classes/class-11/physics/experimental-skills/visuals.js",
 ];
-var root=document.getElementById('app'), index=0, batchSize=32, loaded=0;
+var root=document.getElementById('app'), loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function status(){
- if(!root)return;
- var count=root.querySelector('.startup-count');
- if(count){count.textContent=loaded+' / '+files.length+' modules loaded';return;}
- if(loaded===0)root.innerHTML='<div class="in startup" role="status" aria-live="polite" style="padding:48px 18px;text-align:center;min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px"><div aria-hidden="true" style="width:30px;height:30px;border:3px solid var(--edge,#64748b);border-top-color:var(--accent,#e879a9);border-radius:50%;animation:venu-spin .8s linear infinite"></div><strong>Venu JEE</strong><span>Loading study material…</span><small class="startup-count">0 / '+files.length+' modules loaded</small></div>';
+ if(!root||loaded!==0)return;
+ root.innerHTML='<div class="in startup" role="status" aria-live="polite" style="padding:48px 18px;text-align:center;min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px"><div aria-hidden="true" style="width:30px;height:30px;border:3px solid var(--edge,#64748b);border-top-color:var(--accent,#e879a9);border-radius:50%;animation:venu-spin .8s linear infinite"></div><strong>Venu JEE</strong><span>Loading your book…</span></div>';
 }
 function fail(src,error){
  if(root)root.innerHTML='<div class="in" role="alert" style="padding:28px 18px"><h2>Venu JEE could not finish loading</h2><p>Failed module: <code>'+escapeHTML(src)+'</code></p><p>'+escapeHTML(error&&error.message||'Network or script loading error')+'</p><button type="button" onclick="location.reload()">Reload website</button></div>';
 }
-function loadBatch(){
- if(index>=files.length)return;
- var batch=files.slice(index,index+batchSize);index+=batch.length;
- var jobs=batch.map(function(src){
+function loadAll(){
+ // Queue every script immediately. async=false preserves manifest execution order.
+ var jobs=files.map(function(src){
   return new Promise(function(resolve,reject){
    var el=document.createElement('script');el.src=src+'??v=154';el.async=false;
    el.onload=function(){loaded++;resolve();};
@@ -1149,8 +1146,8 @@ function loadBatch(){
    document.body.appendChild(el);
   });
  });
- Promise.all(jobs).then(function(){status();loadBatch()}).catch(function(error){fail(error.src||batch[0],error)});
+ Promise.all(jobs).catch(function(error){fail(error.src||'unknown module',error)});
 }
 var style=document.createElement('style');style.textContent='@keyframes venu-spin{to{transform:rotate(360deg)}}';document.head.appendChild(style);
-status();loadBatch();
+status();loadAll();
 })();
