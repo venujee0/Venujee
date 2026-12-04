@@ -1102,6 +1102,7 @@ var files=[
   "src/classes/class-12/advanced-visual-atlas.js",
   "src/classes/class-12/reference-pack.js",
   "src/classes/class-12/teaching-coach.js",
+  "src/classes/class-12/advanced-learning-layer.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
