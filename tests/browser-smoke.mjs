@@ -865,7 +865,7 @@ try {
       ["physics-mechanical-solids",20,20],
       ["physics-mechanical-fluids",39,39],
       ["physics-thermal-properties",30,30],
-      ["physics-thermodynamics",29,29],
+      ["physics-thermodynamics",30,29],
       ["physics-kinetic-theory",19,19],
       ["physics-oscillations",31,31],
       ["physics-waves",35,35],
