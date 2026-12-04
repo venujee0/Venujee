@@ -316,6 +316,7 @@ var files=[
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/screw.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/concepts.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/visuals.js",
+  "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/complete-atlas.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/parsec.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/pendulum-measurement.js",
   "src/classes/class-11/physics/chapter-01-units-dimensions/diagrams-2d/string-frequency.js",
