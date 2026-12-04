@@ -1,0 +1,38 @@
+import fs from "node:fs";
+import vm from "node:vm";
+import assert from "node:assert/strict";
+
+const window = { VENU_CHAPTERS_DATA: [], VENU_DG: {}, VENU_D3: {} };
+const context = vm.createContext({ window, console, Math, Number, String, Array, Object, RegExp, Error });
+const modules = [
+  "src/classes/class-12/physics/content.js",
+  "src/classes/class-12/chemistry/content.js",
+  "src/classes/class-12/mathematics/content.js",
+  "src/classes/class-12/worked-examples.js",
+  "src/classes/class-12/visuals.js"
+];
+for (const file of modules) vm.runInContext(fs.readFileSync(file, "utf8"), context, { filename: file });
+
+const chapters = window.VENU_CHAPTERS_DATA.filter(ch => ch.cls === 12 && ["physics", "chemistry", "maths"].includes(ch.subject));
+const bySubject = Object.fromEntries(["physics", "chemistry", "maths"].map(subject => [subject, chapters.filter(ch => ch.subject === subject)]));
+assert.equal(bySubject.physics.length, 14, "Class 12 Physics must have 14 chapters");
+assert.equal(bySubject.chemistry.length, 10, "Class 12 Chemistry must have 10 chapters");
+assert.equal(bySubject.maths.length, 13, "Class 12 Mathematics must have 13 chapters");
+
+let topics = 0, missing2d = [], missing3d = [], examples = 0, emptyBodies = [];
+for (const ch of chapters) {
+  assert.ok(Array.isArray(ch.sections) && ch.sections.length, ch.id + " has no topic lessons");
+  examples += (ch.examples || []).length;
+  for (const [index, section] of ch.sections.entries()) {
+    topics++;
+    if (!section.body?.en || section.body.en.replace(/<[^>]+>/g, " ").trim().length < 80) emptyBodies.push(ch.id + "#" + (index + 1));
+    if (!section.dg || typeof window.VENU_DG[section.dg] !== "function") missing2d.push(ch.id + "#" + (index + 1));
+    if (!section.d3 || typeof window.VENU_D3[section.d3]?.frame !== "function") missing3d.push(ch.id + "#" + (index + 1));
+  }
+}
+assert.ok(topics >= 500, "Expected at least 500 Class 12 topic lessons; found " + topics);
+assert.equal(missing2d.length, 0, "Missing 2D topic diagrams: " + missing2d.slice(0, 12).join(", "));
+assert.equal(missing3d.length, 0, "Missing interactive 3D topic models: " + missing3d.slice(0, 12).join(", "));
+assert.equal(emptyBodies.length, 0, "Empty topic explanations: " + emptyBodies.slice(0, 12).join(", "));
+assert.ok(examples >= chapters.length, "Each Class 12 chapter must have at least one worked example");
+console.log("Class 12 audit passed:", chapters.length, "chapters,", topics, "topic lessons,", Object.keys(window.VENU_DG).length, "2D diagrams,", Object.keys(window.VENU_D3).length, "3D models,", examples, "worked examples.");
