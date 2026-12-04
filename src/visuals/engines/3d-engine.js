@@ -62,25 +62,29 @@ var D3R=window.VENU_D3R;
     var moving=manual?Math.abs(m.drive.speed)>0.08:(m.play&&m.t>(m.P.rest||0));
     var manifest=window.VENU_MOTION_MODELS||{},audioMap=manifest.audio||{};
     var source=bike?audioMap.bike:audioMap.car;
+    // Do not fetch engine audio for stationary models or when the sound toggle is off.
+    // This avoids repeated network requests while users browse/switch 3D objects.
+    if(!audible||!moving||!source){
+      if(m.sampleAudio)m.sampleAudio.pause();
+      return;
+    }
     if(!m.sampleAudio){
       m.sampleAudio=new Audio();
       m.sampleAudio.loop=true;
-      m.sampleAudio.preload='auto';
+      m.sampleAudio.preload='none';
     }
-    if(source&&m.sampleAudio.src!==new URL(source,document.baseURI).href){
+    var resolvedSource=new URL(source,document.baseURI).href;
+    if(m.sampleAudio.src!==resolvedSource){
       m.sampleAudio.pause();
-      m.sampleAudio.src=source;
+      m.sampleAudio.src=resolvedSource;
+      m.sampleAudio.preload='auto';
       m.sampleAudio.load();
     }
-    if(audible&&moving&&source){
-      var speed=manual?Math.abs(m.drive.speed):Math.max(0.5,Math.abs(Number(m.P.v)||4));
-      m.sampleAudio.playbackRate=Math.max(0.72,Math.min(1.65,0.78+speed/24));
-      m.sampleAudio.volume=0.82;
-      var playPromise=m.sampleAudio.play();
-      if(playPromise&&playPromise.catch)playPromise.catch(function(error){console.warn('[VenuJEE] Engine audio could not start:',error);});
-    }else if(m.sampleAudio){
-      m.sampleAudio.pause();
-    }
+    var speed=manual?Math.abs(m.drive.speed):Math.max(0.5,Math.abs(Number(m.P.v)||4));
+    m.sampleAudio.playbackRate=Math.max(0.72,Math.min(1.65,0.78+speed/24));
+    m.sampleAudio.volume=0.82;
+    var playPromise=m.sampleAudio.play();
+    if(playPromise&&playPromise.catch)playPromise.catch(function(error){console.warn('[VenuJEE] Engine audio could not start:',error);});
   }
   function render(m){
     var ctx=m.ctx,W=m.w,H=m.h,def=m.def,items=[];
