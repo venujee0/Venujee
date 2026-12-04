@@ -1127,7 +1127,7 @@ var files=[
   "src/classes/class-11/physics/physics-4d-animations.js",
   "src/classes/class-11/physics/experimental-skills/visuals.js",
 ];
-var root=document.getElementById('app'), index=0, batchSize=16, loaded=0;
+var root=document.getElementById('app'), index=0, batchSize=32, loaded=0;
 function escapeHTML(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function status(){
  if(!root)return;
