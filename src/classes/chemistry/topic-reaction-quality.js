@@ -116,6 +116,19 @@ var rules=[
 ]}
 ];
 var topicRules=[
+{cls:12,ord:2,re:/Cell reactions|Daniell cell|Galvanic\/voltaic cell/i,items:[["Zn(s) → Zn²⁺(aq) + 2e⁻","Daniell cell anode; zinc is oxidised.","डेनियल सेल का ऐनोड; जस्ता ऑक्सीकृत होता है।"],["Cu²⁺(aq) + 2e⁻ → Cu(s)","Daniell cell cathode; copper(II) is reduced.","डेनियल सेल का कैथोड; कॉपर(II) का अपचयन होता है।"]]},
+{cls:12,ord:2,re:/Dry cell/i,items:[["Zn + 2MnO₂ + 2NH₄Cl → ZnCl₂ + Mn₂O₃ + 2NH₃ + H₂O","Representative overall discharge reaction of a Leclanché dry cell.","लेक्लांशे शुष्क सेल की निरूपक कुल विसर्जन अभिक्रिया।"]]},
+{cls:12,ord:2,re:/Lead storage battery/i,items:[["Pb + PbO₂ + 2H₂SO₄ ⇌ 2PbSO₄ + 2H₂O","Overall lead–acid battery reaction; discharge proceeds to the right, charging reverses it.","लेड-अम्ल बैटरी की कुल अभिक्रिया; विसर्जन दाईं ओर, चार्जिंग में उलटी दिशा।"]]},
+{cls:12,ord:2,re:/Fuel cells/i,items:[["2H₂ + O₂ → 2H₂O","Overall hydrogen–oxygen fuel-cell reaction; water is the product.","हाइड्रोजन–ऑक्सीजन ईंधन सेल की कुल अभिक्रिया; जल उत्पाद है।"]]},
+{cls:12,ord:2,re:/Corrosion|rusting/i,items:[["Fe → Fe²⁺ + 2e⁻","Anodic dissolution of iron during corrosion.","संक्षारण के दौरान लोहे का ऐनोडिक विलयन।"],["O₂ + 2H₂O + 4e⁻ → 4OH⁻","Cathodic oxygen reduction in neutral aerated water.","उदासीन वायुमिश्रित जल में कैथोडिक ऑक्सीजन अपचयन।"]]},
+{cls:12,ord:2,re:/Electrolysis|Faraday.*law/i,items:[["2H₂O(l) → 2H₂(g) + O₂(g)","Overall water electrolysis; actual electrode products depend on electrolyte and electrode material.","जल का कुल विद्युत-अपघटन; वास्तविक उत्पाद विद्युत-अपघट्य और इलेक्ट्रोड पदार्थ पर निर्भर।"]]},
+{cls:12,ord:4,re:/Dichromate in acidic medium|potassium dichromate|dichromate.*oxidising/i,items:[["Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O","Acidic medium; orange dichromate is reduced to green Cr³⁺.","अम्लीय माध्यम; नारंगी डाइक्रोमेट का अपचयन हरे Cr³⁺ में।"]]},
+{cls:12,ord:4,re:/Permanganate reactions in acidic|potassium permanganate|permanganate.*acidic/i,items:[["MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O","Acidic medium; purple permanganate is reduced to Mn²⁺.","अम्लीय माध्यम; बैंगनी परमैंगनेट का अपचयन Mn²⁺ में।"]]},
+{cls:12,ord:4,re:/neutral and alkaline media|permanganate.*neutral|permanganate.*alkaline/i,items:[["MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻","Neutral/alkaline medium; brown MnO₂ is formed.","उदासीन/क्षारीय माध्यम; भूरा MnO₂ बनता है।"]]},
+{cls:12,ord:5,re:/Formation of complexes|complex formation/i,items:[["Cu²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄]²⁺","Excess ammonia forms the deep-blue tetraamminecopper(II) complex.","अधिक अमोनिया से गहरा नीला टेट्राऐम्मीनकॉपर(II) संकुल बनता है।"]]},
+{cls:12,ord:5,re:/Importance in qualitative analysis|selective precipitation/i,items:[["AgCl(s) + 2NH₃ ⇌ [Ag(NH₃)₂]⁺ + Cl⁻","White AgCl dissolves in aqueous ammonia by complex formation.","सफेद AgCl जलीय अमोनिया में संकुल निर्माण से घुलता है।"]]},
+{cls:12,ord:5,re:/Linkage isomerism|ambidentate ligand/i,items:[["[Co(NH₃)₅NO₂]²⁺ ⇌ [Co(NH₃)₅ONO]²⁺","Nitro/nitrito linkage isomerism: the ambidentate NO₂⁻ ligand binds through N or O.","नाइट्रो/नाइट्रिटो लिंकिज समावयवता: द्विदंती NO₂⁻ लिगैंड N या O से जुड़ता है।"]]},
+
 {cls:11,ord:6,re:/pH of strong acid.base mixtures/i,items:[["HCl + NaOH → NaCl + H₂O","Strong acid–strong base neutralisation; at equivalence, pH is approximately 7 at 25 °C.","प्रबल अम्ल–प्रबल क्षार उदासीनीकरण; 25 °C पर तुल्यता बिंदु के निकट pH लगभग 7।"]]},
 {cls:11,ord:6,re:/salt hydrolysis|salt.solution pH|pH of salts/i,items:[["CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻","Hydrolysis of acetate; basic salt solution.","एसीटेट का जल-अपघटन; लवण का विलयन क्षारीय।"],["NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺","Hydrolysis of ammonium; acidic salt solution.","अमोनियम का जल-अपघटन; लवण का विलयन अम्लीय।"]]},
 {cls:11,ord:6,re:/buffer capacity|buffer solutions|Henderson.Hasselbalch/i,items:[["CH₃COOH ⇌ H⁺ + CH₃COO⁻","Acid component of an acetate buffer; added H⁺ is consumed by CH₃COO⁻.","एसीटेट बफर का अम्ल घटक; जोड़ा गया H⁺, CH₃COO⁻ द्वारा उपभोग होता है।"],["CH₃COONa → CH₃COO⁻ + Na⁺","Salt supplies the conjugate base in the buffer.","लवण बफर में संयुग्मी क्षार उपलब्ध कराता है।"]]},
@@ -196,7 +209,7 @@ CH.filter(function(ch){return ch.subject==='chemistry'&&(ch.cls===11||ch.cls===1
  ch.sections.forEach(function(section){
   var title=section.h&&section.h.en?section.h.en:'';
   var selected=topicRules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
-  if(!selected&&!(ch.cls===11&&ch.ord>=6&&ch.ord<=9)&&!(ch.cls===12&&ch.ord>=6&&ch.ord<=10))selected=rules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
+  if(!selected&&!(ch.cls===11&&ch.ord>=6&&ch.ord<=9)&&!(ch.cls===12&&ch.ord>=2&&ch.ord<=10))selected=rules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
   if(selected){var n=addPanel(section,selected.items);count+=n;examples+=n;matched++;}
  });
  if(matched)byChapter.push({id:ch.id,matchedTopics:matched,reactionExamples:examples});
