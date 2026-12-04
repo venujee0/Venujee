@@ -598,12 +598,15 @@ try {
     const physics=all.filter(c=>c.subject==="physics");
     const maths=all.filter(c=>c.subject==="maths");
     const chemistry=all.filter(c=>c.subject==="chemistry");
+    const coreChemistry=chemistry.filter(c=>c.ord>=1&&c.ord<=9);
+    const supplementalChemistry=chemistry.filter(c=>c.ord>=10);
     if(physics.length!==15)throw new Error("Expected 15 active Class XI Physics chapters (including practical experimental skills), found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
-    if(chemistry.length!==9)throw new Error("Expected all nine replacement Chemistry chapters, found "+chemistry.length);
+    if(coreChemistry.length!==9)throw new Error("Expected all nine core Chemistry chapters, found "+coreChemistry.length);
+    if(supplementalChemistry.length!==12)throw new Error("Expected 11 advanced Chemistry chapters plus Practical Organic Chemistry, found "+supplementalChemistry.length);
     const expectedChemistryCounts=[84,102,78,108,120,80,48,121,109];
-    if(chemistry.reduce((n,ch)=>n+ch.sections.length,0)!==850)throw new Error("Active Chemistry topics must total exactly 850");
-    for(let i=0;i<expectedChemistryCounts.length;i++){const ch=chemistry.find(x=>x.ord===i+1);if(!ch||ch.sections.length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" count mismatch");}
+    if(coreChemistry.reduce((n,ch)=>n+ch.sections.length,0)!==850)throw new Error("Core Chemistry topics must total exactly 850");
+    for(let i=0;i<expectedChemistryCounts.length;i++){const ch=coreChemistry.find(x=>x.ord===i+1);if(!ch||ch.sections.length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" count mismatch");}
     const S=new Proxy({}, {get:()=>()=>{}});
     let topics=0,visual2d=0,visual3d=0;
     for(let pass=1;pass<=20;pass++){
