@@ -10,6 +10,7 @@ const modules = [
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
+  "src/classes/class-12/advanced-practice-bank.js",
   "src/classes/class-12/visuals.js",
   "src/classes/class-12/advanced-visual-atlas.js",
   "src/classes/class-12/reference-pack.js",
@@ -28,6 +29,7 @@ assert.ok(chapters.some(ch => ch.id === "maths-probability-class-12"), "Class XI
 let topics = 0, coached = 0, missing2d = [], missing3d = [], examples = 0, emptyBodies = [];
 assert.equal(window.VENU_CLASS12_ADVANCED_VISUALS?.enabled, true, "Advanced Class XII visual atlas must load");
 assert.ok(window.VENU_CLASS12_ADVANCED_LEARNING?.totalTopics > 500, "Advanced bilingual learning layer must cover Class XII topics");
+assert.equal(window.VENU_CLASS12_ADVANCED_PRACTICE?.chapters, 37, "Each Class XII chapter must have an original JEE Advanced challenge");
 const visualConcepts = new Set();
 for (const ch of chapters) {
   assert.ok(Array.isArray(ch.sections) && ch.sections.length, ch.id + " has no topic lessons");
@@ -54,7 +56,7 @@ assert.equal(missing2d.length, 0, "Missing 2D topic diagrams: " + missing2d.slic
 assert.equal(missing3d.length, 0, "Missing interactive 3D topic models: " + missing3d.slice(0, 12).join(", "));
 assert.ok(visualConcepts.size >= 20, "Expected at least 20 distinct Class XII concept diagram families; found " + visualConcepts.size);
 assert.equal(emptyBodies.length, 0, "Empty topic explanations: " + emptyBodies.slice(0, 12).join(", "));
-const lowExampleChapters = chapters.filter(ch => (ch.examples || []).length < 3).map(ch => ch.id + ":" + (ch.examples || []).length);
-assert.equal(lowExampleChapters.length, 0, "Each Class 12 chapter must have at least three worked examples: " + lowExampleChapters.join(", "));
+const lowExampleChapters = chapters.filter(ch => (ch.examples || []).length < 4).map(ch => ch.id + ":" + (ch.examples || []).length);
+assert.equal(lowExampleChapters.length, 0, Each Class 12 chapter must have at least four worked examples including an Advanced challenge:  + lowExampleChapters.join(", "));
 for (const ch of chapters) assert.ok(ch.formulas?.length >= 3, ch.id + " must have a populated formula/reference sheet");
 console.log("Class 12 audit passed:", chapters.length, "chapters,", topics, "topic lessons,", Object.keys(window.VENU_DG).length, "2D diagrams,", Object.keys(window.VENU_D3).length, "3D models,", examples, "worked examples; coached", coached, "topics.");
