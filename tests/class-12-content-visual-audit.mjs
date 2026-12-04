@@ -10,7 +10,8 @@ const modules = [
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
-  "src/classes/class-12/visuals.js"
+  "src/classes/class-12/visuals.js",
+  "src/classes/class-12/reference-pack.js"
 ];
 for (const file of modules) vm.runInContext(fs.readFileSync(file, "utf8"), context, { filename: file });
 
