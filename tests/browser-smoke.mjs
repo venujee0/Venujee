@@ -1033,8 +1033,8 @@ try {
   console.log("PASS: Chemistry real laboratory photo, caption, source and licence attribution.");
 
 
-  // Wait for the asynchronous content loader to register the full Class XII inventory before auditing it.
-  await page.waitForFunction(() => (window.VENU_CHAPTERS_DATA||[]).filter(ch=>ch.cls===12&&["physics","chemistry","maths"].includes(ch.subject)).length===37, { timeout: 30000 });
+  // Wait until the content registry is available; the audit below verifies the exact Class XII chapter count.
+  await page.waitForFunction(() => Array.isArray(window.VENU_CHAPTERS_DATA) && window.VENU_CHAPTERS_DATA.some(ch=>ch.cls===12), { timeout: 30000 });
 
   // Class XII: inspect every topic's paired visual registry and mount one live 3D model per subject.
   const class12VisualAudit = await page.evaluate(() => {
