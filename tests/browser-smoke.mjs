@@ -922,7 +922,7 @@ try {
       ["physics-thermodynamics",30,30],
       ["physics-kinetic-theory",20,20],
       ["physics-oscillations",32,32],
-      ["physics-waves",36,35],
+      ["physics-waves",36,36],
       ["physics-experimental-skills",35,35]
     ];
     const report=[],languageFlags=[],globalD2=new Set(),globalD3=new Set();
