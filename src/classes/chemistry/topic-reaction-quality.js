@@ -179,7 +179,7 @@ CH.filter(function(ch){return ch.subject==='chemistry'&&(ch.cls===11||ch.cls===1
  ch.sections.forEach(function(section){
   var title=section.h&&section.h.en?section.h.en:'';
   var selected=topicRules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
-  if(!selected)selected=rules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
+  if(!selected&&!(ch.cls===11&&ch.ord===9)&&!(ch.cls===12&&ch.ord>=6&&ch.ord<=10))selected=rules.find(function(rule){return rule.cls===ch.cls&&(rule.id?rule.id===ch.id:rule.ord===ch.ord)&&rule.re.test(title);});
   if(selected){var n=addPanel(section,selected.items);count+=n;examples+=n;matched++;}
  });
  if(matched)byChapter.push({id:ch.id,matchedTopics:matched,reactionExamples:examples});
