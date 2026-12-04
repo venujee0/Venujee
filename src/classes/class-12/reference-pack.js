@@ -16,7 +16,7 @@ var refs={
 'physics-electromagnetic-induction':[
 ['Magnetic flux / चुंबकीय फ्लक्स','ΦB = BA cosθ'],['Faraday law / फैराडे नियम','ε = −N dΦB/dt'],['Motional emf / गतिज प्रेरित emf','ε = Blv'],['Self-induction / स्व-प्रेरकत्व','ε = −L dI/dt'],['Inductor energy / प्रेरक ऊर्जा','U = ½LI²']],
 'physics-alternating-current':[
-['AC current / प्रत्यावर्ती धारा','i = I₀ sinωt'],['RMS current / RMS धारा','Irms = I₀/√2'],['Inductive reactance / प्रेरकीय प्रतिघात','XL = ωL'],['Capacitive reactance / धारितीय प्रतिघात','XC = 1/(ωC)'],['Impedance / प्रतिबाधा','Z = √(R² + (XL−XC)²'],['Resonance / अनुनाद','ω₀ = 1/√(LC)']],
+['AC current / प्रत्यावर्ती धारा','i = I₀ sinωt'],['RMS current / RMS धारा','Irms = I₀/√2'],['Inductive reactance / प्रेरकीय प्रतिघात','XL = ωL'],['Capacitive reactance / धारितीय प्रतिघात','XC = 1/(ωC)'],['Impedance / प्रतिबाधा','Z = √(R² + (XL−XC)²)'],['Resonance / अनुनाद','ω₀ = 1/√(LC)']],
 'physics-electromagnetic-waves':[
 ['Wave speed / तरंग चाल','c = νλ'],['Electric-magnetic field relation / विद्युत-चुंबकीय क्षेत्र संबंध','E₀ = cB₀'],['Energy density / ऊर्जा घनत्व','u = ½ε₀E² + B²/(2μ₀)']],
 'physics-ray-optics-and-optical-instruments':[
