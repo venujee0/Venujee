@@ -1096,6 +1096,7 @@ var files=[
   "src/classes/class-11/mathematics/chapter-01-sets/topics/29-master-plan-gap-lessons.js",
   "src/classes/class-12/physics/content.js",
   "src/classes/class-12/chemistry/content.js",
+  "src/classes/chemistry/topic-reaction-quality.js",
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
@@ -1142,7 +1143,7 @@ function loadBatch(){
  var batch=files.slice(index,index+batchSize);index+=batch.length;
  var jobs=batch.map(function(src){
   return new Promise(function(resolve,reject){
-   var el=document.createElement('script');el.src=src+'??v=150';el.async=false;
+   var el=document.createElement('script');el.src=src+'??v=151';el.async=false;
    el.onload=function(){loaded++;resolve();};
    el.onerror=function(){var error=new Error('Network request failed');error.src=src;reject(error);};
    document.body.appendChild(el);
