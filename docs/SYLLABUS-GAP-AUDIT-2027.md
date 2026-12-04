@@ -63,7 +63,7 @@ Added dedicated bilingual lessons for:
 
 These are kept as advanced extensions where they exceed the stated CBSE/JEE Main unit wording.
 
-**Total additions in this pass: 49 dedicated topic lessons** (Physics 11, Chemistry 29, Mathematics 9). Class XII increased from 854 to **868 topic sections** after 14 dedicated Physics/Mathematics lessons.
+**Total additions in this pass: 49 dedicated topic lessons (Physics 11, Chemistry 29, Mathematics 9). Class XII increased from 854 to **868 topic sections** after 14 dedicated Physics/Mathematics lessons.
 
 ## Official syllabus cross-check and remaining acceptance gates
 
