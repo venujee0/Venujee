@@ -97,7 +97,22 @@ var CHBY={};CH.forEach(function(c){CHBY[c.id]=c});
 
 /* ---------- NCERT 2023 chapter plan (Class 11) ---------- */
 var PLAN11={physics:[],chemistry:[],maths:[["sets","Sets","समुच्चय"],["relations-functions","Relations and Functions","संबंध एवं फलन"],["trigonometric-functions","Trigonometric Functions","त्रिकोणमितीय फलन"],["complex-numbers","Complex Numbers and Quadratic Equations","सम्मिश्र संख्याएँ एवं द्विघातीय समीकरण"],["linear-inequalities","Linear Inequalities","रैखिक असमिकाएँ"]].map(function(p){return [p[0],B(p[1],p[2])];})};
-var PLAN12={physics:[],chemistry:[],maths:[]};
+var PLAN12={physics:[
+  ['electric-charges-and-fields',B('Electric Charges and Fields','विद्युत आवेश तथा क्षेत्र')],
+  ['electrostatic-potential-and-capacitance',B('Electrostatic Potential and Capacitance','वैद्युत विभव तथा धारिता')],
+  ['current-electricity',B('Current Electricity','विद्युत धारा')],
+  ['moving-charges-and-magnetism',B('Moving Charges and Magnetism','गतिमान आवेश तथा चुंबकत्व')],
+  ['magnetism-and-matter',B('Magnetism and Matter','चुंबकत्व तथा पदार्थ')],
+  ['electromagnetic-induction',B('Electromagnetic Induction','विद्युतचुंबकीय प्रेरण')],
+  ['alternating-current',B('Alternating Current','प्रत्यावर्ती धारा')],
+  ['electromagnetic-waves',B('Electromagnetic Waves','विद्युतचुंबकीय तरंगें')],
+  ['ray-optics-and-optical-instruments',B('Ray Optics and Optical Instruments','किरण प्रकाशिकी तथा प्रकाशीय यंत्र')],
+  ['wave-optics',B('Wave Optics','तरंग प्रकाशिकी')],
+  ['dual-nature-of-radiation-and-matter',B('Dual Nature of Radiation and Matter','विकिरण तथा पदार्थ की द्वैत प्रकृति')],
+  ['atoms',B('Atoms','परमाणु')],
+  ['nuclei',B('Nuclei','नाभिक')],
+  ['semiconductor-electronics',B('Semiconductor Electronics: Materials, Devices and Simple Circuits','अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ')]
+],chemistry:[],maths:[]};
 
 /* ---------- book model ---------- */
 var SUBS=['physics','chemistry','maths'];
