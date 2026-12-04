@@ -921,9 +921,9 @@ try {
       ["physics-gravitation",28,28],
       ["physics-mechanical-solids",20,20],
       ["physics-mechanical-fluids",39,39],
-      ["physics-thermal-properties",30,30],
-      ["physics-thermodynamics",30,30],
-      ["physics-kinetic-theory",20,20],
+      ["physics-thermal-properties",33,33],
+      ["physics-thermodynamics",31,31],
+      ["physics-kinetic-theory",21,21],
       ["physics-oscillations",32,32],
       ["physics-waves",36,36],
       ["physics-experimental-skills",35,35]
