@@ -20,6 +20,8 @@ jobs:
         run: python build.py
       - name: Parse every active JavaScript module
         run: node tests/check-js-syntax.mjs
+      - name: Audit Class XII chapters, topic explanations, worked examples and paired visuals
+        run: node tests/class-12-content-visual-audit.mjs
       - name: Test bilingual Class XI Sets & Relations mock-test generator
         run: node tests/mock-test-generator.test.cjs
       - name: Audit all 850 Class XI Chemistry topics and visuals
