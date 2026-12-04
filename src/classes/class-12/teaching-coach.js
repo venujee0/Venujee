@@ -44,11 +44,16 @@ maths:[
 [/probability|bayes|conditional|independent/i,['Define events clearly and identify whether they are disjoint, independent or conditional. For Bayes, write the full partition denominator before substituting values.','घटनाएँ स्पष्ट परिभाषित करें और परस्पर अपवर्जी, स्वतंत्र या सशर्त स्थिति पहचानें। बेयज़ में मान रखने से पहले पूर्ण विभाजन हर लिखें।','Independence is not the same as mutually exclusive events.','स्वतंत्रता और परस्पर अपवर्जन एक ही बात नहीं हैं।']]
 ]
 };
+var fallback={
+physics:[ 'Start by drawing the physical situation and listing known quantities with SI units. Identify the governing principle, state its assumptions, solve symbolically, then check dimensions, direction and limiting cases.','भौतिक स्थिति का चित्र बनाएँ और ज्ञात राशियाँ SI मात्रकों सहित लिखें। मूल सिद्धांत और उसकी मान्यताएँ पहचानें, पहले प्रतीकात्मक हल करें, फिर विमा, दिशा और सीमांत स्थितियाँ जाँचें।','A formula is not valid until its assumptions and sign convention are checked.','मान्यताएँ और चिह्न परंपरा जाँचे बिना सूत्र लागू न करें।' ],
+chemistry:[ 'Identify the particles, bonding or functional group involved. Write the balanced equation, state conditions, track charge and atoms, and explain the observation using structure or energetics.','संबंधित कण, बंधन या क्रियात्मक समूह पहचानें। संतुलित समीकरण और परिस्थितियाँ लिखें, आवेश व परमाणुओं का हिसाब रखें और संरचना या ऊर्जा से प्रेक्षण समझाएँ।','Do not omit the medium, conditions, charge balance or stoichiometry.','माध्यम, परिस्थितियाँ, आवेश-संतुलन या रासायनिक अनुपात न छोड़ें।' ],
+maths:[ 'State the definition and domain first. Select a theorem or identity whose conditions are satisfied, show intermediate algebraic steps, and verify the result in the original statement or graph.','पहले परिभाषा और प्रांत लिखें। ऐसी प्रमेय या सर्वसमिका चुनें जिसकी शर्तें पूरी हों, बीच के बीजीय चरण दिखाएँ और मूल कथन या ग्राफ से उत्तर जाँचें।','Do not skip domain restrictions or divide by an expression that may be zero.','प्रांत की शर्तें न छोड़ें और शून्य हो सकने वाले व्यंजक से भाग न दें।' ]
+};
 var count=0,unmatched=[];
 chapters.filter(function(c){return c.cls===12&&bank[c.subject];}).forEach(function(ch){
  (ch.sections||[]).forEach(function(s){
   var title=(s.h&&s.h.en)||'',match=(bank[ch.subject]||[]).find(function(rule){return rule[0].test(title);});
-  if(!match){unmatched.push(ch.id+': '+title);return;}
+  if(!match){unmatched.push(ch.id+': '+title);match=[/.*/,fallback[ch.subject]];}
   var v=match[1],en='<div class="good"><h3>Topic reasoning and solving method</h3><p>'+v[0]+'</p><p><b>Common trap:</b> '+v[2]+'</p></div>',hi='<div class="good"><h3>अवधारणा और प्रश्न हल करने की विधि</h3><p>'+v[1]+'</p><p><b>सामान्य गलती:</b> '+v[3]+'</p></div>';
   s.body=s.body||{en:'',hi:''};
   s.body.en=(typeof s.body.en==='string'?s.body.en:'')+en;
