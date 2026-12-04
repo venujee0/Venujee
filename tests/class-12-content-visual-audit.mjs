@@ -39,6 +39,7 @@ assert.ok(coached >= topics * 0.75, "At least 75% of topics must receive subject
 assert.equal(missing2d.length, 0, "Missing 2D topic diagrams: " + missing2d.slice(0, 12).join(", "));
 assert.equal(missing3d.length, 0, "Missing interactive 3D topic models: " + missing3d.slice(0, 12).join(", "));
 assert.equal(emptyBodies.length, 0, "Empty topic explanations: " + emptyBodies.slice(0, 12).join(", "));
-assert.ok(examples >= chapters.length * 3, "Each Class 12 chapter must have at least three worked examples");
+const lowExampleChapters = chapters.filter(ch => (ch.examples || []).length < 3).map(ch => ch.id + ":" + (ch.examples || []).length);
+assert.equal(lowExampleChapters.length, 0, "Each Class 12 chapter must have at least three worked examples: " + lowExampleChapters.join(", "));
 for (const ch of chapters) assert.ok(ch.formulas?.length >= 3, ch.id + " must have a populated formula/reference sheet");
 console.log("Class 12 audit passed:", chapters.length, "chapters,", topics, "topic lessons,", Object.keys(window.VENU_DG).length, "2D diagrams,", Object.keys(window.VENU_D3).length, "3D models,", examples, "worked examples; coached", coached, "topics.");
