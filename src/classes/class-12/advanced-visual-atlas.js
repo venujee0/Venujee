@@ -94,7 +94,7 @@ function svg(title,hi,k){
  case 'probability': s='<path d="M110 230V80M110 230H530" stroke="#64748b" stroke-width="3"/>'+Array.from({length:7},(_,i)=>'<rect x="'+(145+i*52)+'" y="'+(220-[18,42,75,105,75,42,18][i])+'" width="32" height="'+[18,42,75,105,75,42,18][i]+'" fill="#93c5fd" stroke="#2563eb"/>').join('')+'<text x="320" y="275" text-anchor="middle">Σ P(X=x) = 1</text>';break;
  default: s=axes+'<path d="M90 215L510 75" stroke="#2563eb" stroke-width="4"/><circle cx="320" cy="145" r="9" fill="#d97706"/>';
  }
- return '<svg viewBox="0 0 640 310" role="img" aria-label="'+titleText+'" class="diagram2d"><text x="320" y="25" text-anchor="middle" font-size="15" font-weight="700" fill="#172033">'+titleText+'</text>'+s+'<g fill="#475569" font-size="11" text-anchor="middle"><text x="160" y="303">'+L[0]+'</text><text x="320" y="303">'+L[1]+'</text><text x="480" y="303">'+L[2]+'</text></g></svg>';
+ return '<svg data-concept="'+k+'" viewBox="0 0 640 310" role="img" aria-label="'+titleText+'" class="diagram2d"><text x="320" y="25" text-anchor="middle" font-size="15" font-weight="700" fill="#172033">'+titleText+'</text>'+s+'<g fill="#475569" font-size="11" text-anchor="middle"><text x="160" y="303">'+L[0]+'</text><text x="320" y="303">'+L[1]+'</text><text x="480" y="303">'+L[2]+'</text></g></svg>';
 }
 function modelFrame(S,k,t,P,title){
  var q=t*Math.PI*2,scale=+(P.scale||1),x;
