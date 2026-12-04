@@ -84,4 +84,4 @@ for(const term of ["L’Hôpital rule","Intermediate value property","Equation o
 }
 const straight=chapters.find(c=>c.id==="maths-straight-lines");
 assert.ok(straight?.sections.some(s=>/Shift of origin/i.test(s.h?.en||"")),"Class XI shift-of-origin lesson missing");
-console.log("Advanced syllabus gap audit passed:",chem.length,"supplemental Chemistry chapters,",chemLessons,"paired 2D/3D Chemistry lessons, blackbody/Wien Physics lessons, six dedicated Class XII Physics additions and eight Class XII Mathematics additions.");
+console.log("Advanced syllabus gap audit passed:",chem.length,"supplemental Chemistry chapters,",chemLessons,"paired 2D/3D Chemistry lessons, blackbody/Wien Physics lessons, six dedicated Class XII Physics additions, eight dedicated Class XII Mathematics additions, and",reactionAudit.matchedTopics,"topic-specific Chemistry reaction panels with",reactionAudit.reactionExamples,"reaction examples.");
