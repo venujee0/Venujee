@@ -1033,6 +1033,47 @@ try {
   console.log("PASS: Chemistry real laboratory photo, caption, source and licence attribution.");
 
 
+  // Class XII: inspect every topic's paired visual registry and mount one live 3D model per subject.
+  const class12VisualAudit = await page.evaluate(() => {
+    const chapters=(window.VENU_CHAPTERS_DATA||[]).filter(ch=>ch.cls===12&&["physics","chemistry","maths"].includes(ch.subject));
+    const counts={chapters:chapters.length,topics:0,diagrams:0,models:0};
+    if(chapters.length!==37)throw new Error("Expected 37 Class XII chapters, found "+chapters.length);
+    const samples=[];
+    for(const ch of chapters){
+      if(!ch.sections?.length)throw new Error("No lessons in "+ch.id);
+      for(const section of ch.sections){
+        counts.topics++;
+        if(typeof window.VENU_DG?.[section.dg]!=="function")throw new Error("Missing Class XII 2D diagram: "+ch.id+" / "+section.h.en);
+        const svg=window.VENU_DG[section.dg]("en");
+        if(!svg.includes("<svg"))throw new Error("Invalid Class XII SVG: "+ch.id+" / "+section.h.en);
+        counts.diagrams++;
+        const model=window.VENU_D3?.[section.d3];
+        if(!model?.frame)throw new Error("Missing Class XII 3D model: "+ch.id+" / "+section.h.en);
+        counts.models++;
+        if(samples.length<3&&!samples.some(x=>x.subject===ch.subject))samples.push({subject:ch.subject,model:section.d3});
+      }
+    }
+    const host=document.createElement("div");
+    host.id="class12-live-model-audit";
+    host.style.cssText="position:fixed;left:-10000px;top:0;width:390px;display:block";
+    host.innerHTML=samples.map(x=>window.d3HTML(x.model)).join("");
+    document.body.appendChild(host);
+    window.mount3d(host);
+    const canvases=host.querySelectorAll("canvas.d3c").length;
+    if(canvases!==3)throw new Error("Expected 3 Class XII live model canvases, got "+canvases);
+    return {...counts,canvases};
+  });
+  await page.waitForTimeout(400);
+  const class12Painted=await page.locator("#class12-live-model-audit canvas.d3c").evaluateAll(cvs=>cvs.filter(cv=>{
+    if(!cv.width||!cv.height)return false;
+    const px=cv.getContext("2d").getImageData(0,0,cv.width,cv.height).data;
+    for(let i=3;i<px.length;i+=4)if(px[i]>0)return true;
+    return false;
+  }).length);
+  await page.locator("#class12-live-model-audit").evaluate(el=>el.remove());
+  if(class12Painted!==3)throw new Error("Only "+class12Painted+"/3 Class XII 3D models painted");
+  console.log("PASS: Class XII",class12VisualAudit.chapters,"chapters,",class12VisualAudit.topics,"topic pairs,",class12VisualAudit.diagrams,"2D diagrams,",class12VisualAudit.models,"3D models; live canvases painted:",class12Painted);
+
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));
   console.log("PASS: first-screen login, Google/email/guest controls, protected Mock Test route." +
     (process.env.TEST_EMAIL ? " Authenticated Notes navigation also passed." : " Set TEST_EMAIL and TEST_PASSWORD to run authenticated Notes navigation."));
