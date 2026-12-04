@@ -11,7 +11,8 @@ const modules = [
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
   "src/classes/class-12/visuals.js",
-  "src/classes/class-12/reference-pack.js"
+  "src/classes/class-12/reference-pack.js",
+  "src/classes/class-12/teaching-coach.js"
 ];
 for (const file of modules) vm.runInContext(fs.readFileSync(file, "utf8"), context, { filename: file });
 
@@ -21,21 +22,23 @@ assert.equal(bySubject.physics.length, 14, "Class 12 Physics must have 14 chapte
 assert.equal(bySubject.chemistry.length, 10, "Class 12 Chemistry must have 10 chapters");
 assert.equal(bySubject.maths.length, 13, "Class 12 Mathematics must have 13 chapters");
 
-let topics = 0, missing2d = [], missing3d = [], examples = 0, emptyBodies = [];
+let topics = 0, coached = 0, missing2d = [], missing3d = [], examples = 0, emptyBodies = [];
 for (const ch of chapters) {
   assert.ok(Array.isArray(ch.sections) && ch.sections.length, ch.id + " has no topic lessons");
   examples += (ch.examples || []).length;
   for (const [index, section] of ch.sections.entries()) {
     topics++;
+    if (section.coached) coached++;
     if (!section.body?.en || section.body.en.replace(/<[^>]+>/g, " ").trim().length < 80) emptyBodies.push(ch.id + "#" + (index + 1));
     if (!section.dg || typeof window.VENU_DG[section.dg] !== "function") missing2d.push(ch.id + "#" + (index + 1));
     if (!section.d3 || typeof window.VENU_D3[section.d3]?.frame !== "function") missing3d.push(ch.id + "#" + (index + 1));
   }
 }
 assert.ok(topics >= 500, "Expected at least 500 Class 12 topic lessons; found " + topics);
+assert.ok(coached >= topics * 0.75, "At least 75% of topics must receive subject-specific coaching; found " + coached + "/" + topics);
 assert.equal(missing2d.length, 0, "Missing 2D topic diagrams: " + missing2d.slice(0, 12).join(", "));
 assert.equal(missing3d.length, 0, "Missing interactive 3D topic models: " + missing3d.slice(0, 12).join(", "));
 assert.equal(emptyBodies.length, 0, "Empty topic explanations: " + emptyBodies.slice(0, 12).join(", "));
 assert.ok(examples >= chapters.length * 3, "Each Class 12 chapter must have at least three worked examples");
 for (const ch of chapters) assert.ok(ch.formulas?.length >= 3, ch.id + " must have a populated formula/reference sheet");
-console.log("Class 12 audit passed:", chapters.length, "chapters,", topics, "topic lessons,", Object.keys(window.VENU_DG).length, "2D diagrams,", Object.keys(window.VENU_D3).length, "3D models,", examples, "worked examples.");
+console.log("Class 12 audit passed:", chapters.length, "chapters,", topics, "topic lessons,", Object.keys(window.VENU_DG).length, "2D diagrams,", Object.keys(window.VENU_D3).length, "3D models,", examples, "worked examples; coached", coached, "topics.");
