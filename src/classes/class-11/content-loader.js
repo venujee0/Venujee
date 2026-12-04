@@ -1096,6 +1096,7 @@ var files=[
   "src/classes/class-12/physics/content.js",
   "src/classes/class-12/chemistry/content.js",
   "src/classes/class-12/mathematics/content.js",
+  "src/classes/class-12/worked-examples.js",
   "app.js",
   "src/features/home/home.js",
   "src/features/chapter-list/class-view.js",
