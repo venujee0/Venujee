@@ -112,7 +112,18 @@ var PLAN12={physics:[
   ['atoms',B('Atoms','परमाणु')],
   ['nuclei',B('Nuclei','नाभिक')],
   ['semiconductor-electronics',B('Semiconductor Electronics: Materials, Devices and Simple Circuits','अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ')]
-],chemistry:[],maths:[]};
+],chemistry:[
+  ['solutions',B('Solutions','विलयन')],
+  ['electrochemistry',B('Electrochemistry','वैद्युत रसायन')],
+  ['chemical-kinetics',B('Chemical Kinetics','रासायनिक बलगतिकी')],
+  ['d-and-f-block-elements',B('The d- and f-Block Elements','d- एवं f-ब्लॉक के तत्व')],
+  ['coordination-compounds',B('Coordination Compounds','उपसहसंयोजन यौगिक')],
+  ['haloalkanes-and-haloarenes',B('Haloalkanes and Haloarenes','हैलोऐल्केन तथा हैलोएरीन')],
+  ['alcohols-phenols-and-ethers',B('Alcohols, Phenols and Ethers','ऐल्कोहॉल, फीनॉल तथा ईथर')],
+  ['aldehydes-ketones-and-carboxylic-acids',B('Aldehydes, Ketones and Carboxylic Acids','ऐल्डिहाइड, कीटोन तथा कार्बोक्सिलिक अम्ल')],
+  ['amines',B('Amines','ऐमीन')],
+  ['biomolecules',B('Biomolecules','जैव-अणु')]
+],maths:[]};
 
 /* ---------- book model ---------- */
 var SUBS=['physics','chemistry','maths'];
