@@ -29,7 +29,7 @@ Counts are repository module/section counts, not official prescribed counts and 
 3. Separate Class XII lesson sections for **RC transients**, **LR transients**, **ideal LC oscillations**, and **series LCR resonance**. These were previously mentioned inline; they are now independently navigable lessons.
 4. Separate Class XII lessons for **characteristic X-ray spectra**, **continuous X-ray cutoff wavelength**, and **Moseley’s law**. These were previously only partially represented inline.
 
-These close specific JEE Advanced 2026 Physics syllabus gaps. JEE Main 2027 Physics remains the controlling source for the Main course; do not mark JEE Advanced-only details as Main-required.
+5. Class XI additions for **Newton’s law of cooling**, **Carnot cycle/maximum efficiency**, and **specific heats of ideal gases/Mayer relation**.\n\nThese close specific JEE Advanced 2026 Physics syllabus gaps. JEE Main 2027 Physics remains the controlling source for the Main course; do not mark JEE Advanced-only details as Main-required.
 
 ### Chemistry
 
@@ -45,7 +45,7 @@ Added deeper standalone lessons under the previously added supplemental chapters
 - Environmental Chemistry: green chemistry and atom economy.
 - Polymers: biodegradable polymers and copolymers.
 - Chemistry in Everyday Life: drug-target interaction and therapeutic classes.
-- A separate **Practical Organic Chemistry and Characterisation** strand: purification, Lassaigne detection (N/S/P/halogens), functional-group tests, quantitative elemental analysis and salt-analysis workflow.
+- A separate **Practical Organic Chemistry and Characterisation** strand: purification, Lassaigne detection (N/S/P/halogens), functional-group tests, quantitative elemental analysis, salt-analysis workflow, titrimetric exercises, named salt/organic preparations, enthalpy experiments, colloid preparation, iodide–peroxide kinetics and JEE Main-specific NH₄⁺/Ni²⁺/NO₂⁻/Br⁻/I⁻ tests.
 
 ### Mathematics
 
@@ -56,11 +56,11 @@ Added dedicated bilingual lessons for:
 - Coplanarity and shortest distance between skew lines.
 - Scalar and vector triple products with geometric interpretation.
 - Discrete random-variable distribution, expectation and variance.
-- Shift of origin in coordinate geometry.
+- Shift of origin in coordinate geometry.\n- Angle between two planes and line–plane angle.
 
 These are kept as advanced extensions where they exceed the stated CBSE/JEE Main unit wording.
 
-## Official syllabus cross-check and remaining acceptance gates
+**Total additions in this pass: 49 dedicated topic lessons** (Physics 11, Chemistry 29, Mathematics 9). Class XII increased from 854 to **868 topic sections** after 14 dedicated Physics/Mathematics lessons.\n\n## Official syllabus cross-check and remaining acceptance gates
 
 | Subject | Officially required coverage cross-checked | Status after this pass |
 |---|---|---|
