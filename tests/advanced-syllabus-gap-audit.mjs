@@ -15,6 +15,7 @@ const files = [
   "src/classes/class-11/mathematics/chapter-09-straight-lines/index.js",
   "src/classes/class-12/physics/content.js",
   "src/classes/class-12/chemistry/content.js",
+  "src/classes/chemistry/topic-reaction-quality.js",
   "src/classes/class-12/mathematics/content.js",
   "src/classes/class-12/worked-examples.js",
   "src/classes/class-12/worked-examples-extension.js",
@@ -41,6 +42,16 @@ assert.ok(thermal.sections.some(s=>/Wien displacement/i.test(s.h?.en||"")),"Wien
 assert.ok(thermal.sections.some(s=>/Newton’s law of cooling/i.test(s.h?.en||"")),"Newton cooling lesson missing");
 assert.ok(chapters.some(c=>c.id==="physics-thermodynamics"&&c.sections.some(s=>/Carnot cycle/i.test(s.h?.en||""))),"Carnot cycle lesson missing");
 assert.ok(chapters.some(c=>c.id==="physics-kinetic-theory"&&c.sections.some(s=>/Specific heats of ideal gases/i.test(s.h?.en||""))),"Gas specific heat lesson missing");
+const reactionAudit=window.VENU_CHEMISTRY_REACTION_AUDIT;
+assert.ok(reactionAudit&&reactionAudit.matchedTopics>=35,"Topic-specific Chemistry reaction coverage is too small");
+assert.ok(reactionAudit.reactionExamples>=55,"Chemistry reaction bank is missing distinct reaction examples");
+assert.ok(reactionAudit.formulaSheets.solutions&&reactionAudit.formulaSheets.electrochemistry&&reactionAudit.formulaSheets.kinetics,"Class XII physical Chemistry formula sheets are missing");
+for(const ch of chapters.filter(c=>c.subject==="chemistry")){
+  for(const s of ch.sections.filter(s=>s.reactionExamples)){
+    assert.ok(s.body.en.includes("Topic-specific reactions")&&s.body.hi.includes("इस विषय की विशिष्ट अभिक्रियाएँ"),ch.id+" has a one-language reaction sheet");
+    assert.ok(s.reactionExamples.length>0,ch.id+" has an empty reaction sheet");
+  }
+}
 const physics=chapters.filter(c=>c.cls===12&&c.subject==="physics");
 const physicsTitles=physics.flatMap(c=>c.sections.map(s=>s.h?.en||"")).join("\n");
 for(const term of ["RC circuit transients","LR circuit current","Ideal LC oscillations","Series LCR circuit","Characteristic X-rays","Continuous and characteristic X-ray"]){
