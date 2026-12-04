@@ -339,6 +339,25 @@
 15. Parameter-based probability problems (JEE Advanced).
 16. Common errors: reversing conditional probability, wrong partition and double counting.
 
+## ISC-specific detailed additions (latest accessible official CISCE Class XII syllabus; verify against Year 2027 release before final lock)
+1. Binary operations: definition on a set; closure; commutative, associative and distributive properties; identity and inverse elements; examples and counterexamples.
+2. Relation-on-a-set language; identity, empty and universal relations as named cases.
+3. Inverse and composite functions: algebraic functions; conditions for invertibility and domain restrictions.
+4. Inverse-trigonometric identities: principal values, reciprocal inverse relations and compound formulae such as double/triple inverse-tangent forms with branch checks.
+5. Matrices: elementary row and column operations; inverse by elementary operations; order up to 3 where specified.
+6. Linear systems: matrix consistency conditions in two and three variables; solving simultaneous equations; Cramer's/Martin-style rule only when explicitly in the board syllabus version used.
+7. Determinants: determinant properties; minors/cofactors; area and collinearity; derivatives of determinants where included in the chosen ISC syllabus.
+8. Calculus: Rolle's theorem and Lagrange mean value theorem with geometric interpretation; continuity of greatest-integer/fractional-part type functions; removable discontinuity.
+9. Differentiation: successive differentiation to second order; differentiation of a function with respect to another function; L'Hôpital's rule only if explicitly prescribed in the current ISC edition.
+10. Applications of derivatives: approximation, rate measures, stationary/turning points, local/absolute extrema, point of inflexion and optimisation word problems.
+11. Integration: definite integral as limit of a sum; symmetry properties; standard integral families and reducible forms.
+12. Differential equations: formation by eliminating constants; variable-separable, homogeneous and linear equations; growth/decay, velocity-acceleration and population applications; second-order equations excluded in the cited edition.
+13. Probability: random variables and probability distributions; mean and variance; repeated independent Bernoulli trials; binomial distribution and its mean/variance.
+14. Vectors: unit-vector notation i-hat, j-hat, k-hat; dot and cross products; scalar triple product; triangle inequalities and coplanarity.
+15. Three-dimensional geometry: symmetric and non-symmetric line equations; coplanar/skew lines; line-plane and plane-plane angles; plane equations and point-to-plane distance where prescribed.
+16. Alternative ISC Section C (edition-dependent): application of calculus, linear regression and linear programming; keep optional/section-choice status explicit and do not silently merge as compulsory CBSE topics.
+17. ISC project work: project topic, mathematical formulation, data collection, computation, interpretation and presentation.
+
 ## Olympiad and advanced enrichment (separate extension bank; not Class XII Board core)
 1. Inequalities: AM-GM, Cauchy-Schwarz, rearrangement and Jensen (depth-tagged).
 2. Functional equations: injectivity, surjectivity, bijections and composition.
@@ -362,7 +381,7 @@
 
 ## Source register
 - CBSE Academic, Mathematics 2026–27: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf
-- ISC Mathematics, Examination Year 2027: use the current CISCE Year 2027 syllabus release and cross-check the 7-unit/13-part structure; final topic-level CISCE tags must be verified against its PDF before marking complete.
+- ISC Mathematics: the latest accessible official detailed Class XII PDF used for the above scope additions is the CISCE revised syllabus (2026 edition); the 2027 examination-year PDF must be checked against the current CISCE release before the ISC tags are marked final. https://cisce.org/wp-content/uploads/2024/04/18.-ISC-Mathematics-XII_020424_ISC2026.pdf
 - JEE Main 2027 official syllabus: https://jeemain.nta.nic.in/document/syllabus-2027/
 - JEE Advanced 2027 syllabus status: https://jeeadv.ac.in/syllabus.html (currently “Coming soon”; provisional cross-check uses latest published 2026 brochure).
 - HBCSE Mathematical Olympiad syllabus: https://olympiads.hbcse.tifr.res.in/syllabus/
