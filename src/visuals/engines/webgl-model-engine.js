@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  let THREE = null, GLTFLoader = null, FBXLoader = null, OrbitControls = null, KTX2Loader = null, MeshoptDecoder = null, imports = null;
+  let THREE = null, GLTFLoader = null, OrbitControls = null, KTX2Loader = null, MeshoptDecoder = null, imports = null;
   const mounted = new WeakMap();
   const active = new Set();
   let raf = 0;
@@ -20,14 +20,12 @@
       imports = Promise.all([
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js'),
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/FBXLoader.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.js'),
         import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/meshopt_decoder.module.js')
-      ]).then(([three, loader, fbx, controls, ktx2, meshopt]) => {
+      ]).then(([three, loader, controls, ktx2, meshopt]) => {
         THREE = three;
         GLTFLoader = loader.GLTFLoader;
-        FBXLoader = fbx.FBXLoader;
         OrbitControls = controls.OrbitControls;
         KTX2Loader = ktx2.KTX2Loader;
         MeshoptDecoder = meshopt.MeshoptDecoder;
@@ -334,7 +332,7 @@
     container.dataset.modelState = 'loading';
     mounted.set(container, state);
     active.add(state);
-    loadRoadsideAssets(state).catch(error => console.warn('[VenuJEE 3D] Roadside vegetation failed:', error));
+    // Keep the built-in road and grass scene; defer optional external tree kits to avoid three large startup downloads.
 
     const resize = () => {
       if (!host.isConnected) return;
@@ -608,20 +606,13 @@
       state.activeClipName = '';
       const task = (async () => {
         let loadedRoot, loadedAnimations = [];
-        if (item.format === 'fbx') {
-          const fbxLoader = new FBXLoader();
-          const fbx = await fbxLoader.loadAsync(new URL(item.asset, document.baseURI).href);
-          loadedRoot = fbx;
-          loadedAnimations = fbx.animations || [];
-        } else {
-          const loader = new GLTFLoader();
-          const ktx2 = new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(state.renderer);
-          loader.setKTX2Loader(ktx2);
-          loader.setMeshoptDecoder(MeshoptDecoder);
-          const gltf = await loader.loadAsync(new URL(item.asset, document.baseURI).href);
-          loadedRoot = gltf.scene;
-          loadedAnimations = gltf.animations || [];
-        }
+        const loader = new GLTFLoader();
+        const ktx2 = new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(state.renderer);
+        loader.setKTX2Loader(ktx2);
+        loader.setMeshoptDecoder(MeshoptDecoder);
+        const gltf = await loader.loadAsync(new URL(item.asset, document.baseURI).href);
+        loadedRoot = gltf.scene;
+        loadedAnimations = gltf.animations || [];
         if (!container.isConnected || state.objectKey !== key) {
           disposeObject(loadedRoot);
           return false;
