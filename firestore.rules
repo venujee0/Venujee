@@ -17,7 +17,7 @@ service cloud.firestore {
 
     match /users/{uid} {
       allow create: if owner(uid) && !isGuest()
-        && request.resource.data.keys().hasOnly(['name','nameLower','class','confirmed','loginMethod','email','phoneNumber','createdAt','updatedAt','lastLoginAt'])
+        && request.resource.data.keys().hasOnly(['name','nameLower','age','class','targetExam','language','confirmed','loginMethod','email','phoneNumber','createdAt','updatedAt','lastLoginAt'])
         && request.resource.data.name is string
         && request.resource.data.name.size() >= 2
         && request.resource.data.name.size() <= 50
@@ -26,7 +26,7 @@ service cloud.firestore {
         && request.resource.data.confirmed == true;
       allow read: if owner(uid) || isAdmin();
       allow update: if (owner(uid) && !isGuest()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name','nameLower','class','confirmed','loginMethod','email','phoneNumber','updatedAt','lastLoginAt'])
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name','nameLower','age','class','targetExam','language','confirmed','loginMethod','email','phoneNumber','updatedAt','lastLoginAt'])
         && request.resource.data.name is string
         && request.resource.data.name.size() >= 2
         && request.resource.data.name.size() <= 50
