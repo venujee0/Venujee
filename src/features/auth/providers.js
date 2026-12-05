@@ -15,8 +15,13 @@ function method(user){
 function google(){
  var provider=new w.firebase.auth.GoogleAuthProvider();
  provider.setCustomParameters({prompt:'select_account'});
- return auth.setPersistence(w.firebase.auth.Auth.Persistence.LOCAL).then(function(){return auth.signInWithPopup(provider);}).catch(function(e){
-  if(e&&['auth/popup-blocked','auth/operation-not-supported-in-this-environment'].indexOf(e.code)>-1)return auth.signInWithRedirect(provider);
+ var mobile=/Android|iPhone|iPad|iPod/i.test(w.navigator&&w.navigator.userAgent||'');
+ return auth.setPersistence(w.firebase.auth.Auth.Persistence.LOCAL).then(function(){
+  // Redirect is more reliable than popups inside mobile browsers and installed web views.
+  if(mobile)return auth.signInWithRedirect(provider);
+  return auth.signInWithPopup(provider);
+ }).catch(function(e){
+  if(e&&['auth/popup-blocked','auth/operation-not-supported-in-this-environment','auth/web-storage-unsupported'].indexOf(e.code)>-1)return auth.signInWithRedirect(provider);
   throw e;
  });
 }
