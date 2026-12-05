@@ -204,12 +204,13 @@ chapters.forEach(function(ch){
   var kind=kindFor(ch.id,s.h.en);
   var id=String(s.id||('topic-'+i)).replace(/[^A-Za-z0-9_]/g,'_');
   var chapterKey=String(ch.id).replace(/[^A-Za-z0-9_]/g,'_');var dk='physics_topic2d_'+chapterKey+'_'+id,mk='physics_topic3d_'+chapterKey+'_'+id;
-  s.dg=dk;s.d3=mk;
-  DG[dk]=function(l){return svgFor(s,kind,i,l==='hi'?'hi':'en');};
+  var keep2D=!!(s.dg&&DG[s.dg]),keep3D=!!(s.d3&&D3[s.d3]);
+  if(!keep2D){s.dg=dk;DG[dk]=function(l){return svgFor(s,kind,i,l==='hi'?'hi':'en');};}
+  if(!keep3D){s.d3=mk;}
   var params=kind==='oscillation'||kind==='wave'?[{k:'A',en:'Amplitude',hi:'आयाम',min:.1,max:1,val:.35,step:.05}]:[];
-  D3[mk]={en:s.h.en,hi:s.h.hi,h:1.25,duration:8,view:{yaw:-.42,pitch:.14,zoom:1},params:params,frame:function(S,t,P,l){frame(S,kind,s,l,t,P||{});S.hud(.5,.9,l==='hi'?s.h.hi:s.h.en,'accent',10,'center',true);S.hud(.5,.96,l==='hi'?'विषय-विशिष्ट त्रि-विमीय मॉडल':'Topic-specific 3D model','ink',10,'center',true);}};
-  s.cap={en:'Topic-specific 2D schematic: '+s.h.en,hi:'विषय-विशिष्ट द्वि-विमीय चित्र: '+s.h.hi};
-  s.cap3={en:'Topic-specific 3D schematic: '+s.h.en,hi:'विषय-विशिष्ट त्रि-विमीय मॉडल: '+s.h.hi};
+  if(!keep3D)D3[mk]={en:s.h.en,hi:s.h.hi,h:1.25,duration:8,view:{yaw:-.42,pitch:.14,zoom:1},params:params,frame:function(S,t,P,l){frame(S,kind,s,l,t,P||{});S.hud(.5,.9,l==='hi'?s.h.hi:s.h.en,'accent',10,'center',true);S.hud(.5,.96,l==='hi'?'विषय-विशिष्ट त्रि-विमीय मॉडल':'Topic-specific 3D model','ink',10,'center',true);}};
+  if(!s.cap)s.cap={en:'Topic-specific 2D schematic: '+s.h.en,hi:'विषय-विशिष्ट द्वि-विमीय चित्र: '+s.h.hi};
+  if(!s.cap3)s.cap3={en:'Topic-specific 3D schematic: '+s.h.en,hi:'विषय-विशिष्ट त्रि-विमीय मॉडल: '+s.h.hi};
  });
 });
 })();
