@@ -253,6 +253,7 @@ chapters.forEach(function(ch){
   var id=String(s.id||('section-'+i)).replace(/[^a-z0-9_-]/gi,'-');
   var key='physics_advanced3d_'+chapterSlug+'_'+id;
   var kind=sceneFor(ch.id,title);
+  if(s.d3&&D3[s.d3]&&!/^physics_topic3d_/.test(s.d3))return;
   s.d3=key;
   s.cap3={en:'A dedicated advanced 3D model for '+title+'. Rotate, zoom and observe the concept in motion.',hi:title+' के लिए अलग उन्नत 3D मॉडल। घुमाएँ, ज़ूम करें और अवधारणा को गति में देखें।'};
   D3[key]={en:title,hi:hi,h:1.35,duration:12,view:{yaw:-.48,pitch:.16,zoom:1},params:[{k:'A',en:'Amplitude / scale',hi:'आयाम / पैमाना',min:.1,max:1.2,val:.45,step:.05},{k:'v',en:'Speed / rate',hi:'चाल / दर',min:1,max:10,val:4,step:.5},{k:'m',en:'Mass / load',hi:'द्रव्यमान / भार',min:1,max:10,val:2,step:.5}],frame:makeFrame(kind,title,hi,i+chapterSlug.length*7)};
