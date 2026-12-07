@@ -238,27 +238,11 @@
         main.querySelector('#u-q').oninput = drawUsers;
         drawUsers();
       } else if (activeMod === 'content') {
-        var optsCh = chs.length ? chs.map(function (c, i) { return '<option value="' + i + '">' + esc((c.title && c.title.en) || c.id) + '</option>'; }).join('') : '<option value="0">physics-motion-in-a-plane (Demo)</option>';
-        main.innerHTML =
-          '<h2 style="margin:0 0 10px">📚 3. Academic Content Management (Live CMS — No ZIP Re-upload Needed)</h2>' +
-          '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px">' +
-            '<select id="cms-ch" style="padding:8px;border:1px solid #cbd5e1;border-radius:8px">' + optsCh + '</select>' +
-            '<select id="cms-lang" style="padding:8px;border:1px solid #cbd5e1;border-radius:8px"><option value="hi">Hindi (हिं)</option><option value="en">English (EN)</option></select>' +
-          '</div>' +
-          '<input id="cms-topic" type="text" placeholder="Topic Title / Subtopic" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:8px">' +
-          '<textarea id="cms-notes" rows="5" placeholder="Edit Notes / Formula / 2D or 3D Tag..." style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;font-family:inherit"></textarea>' +
-          '<div style="display:flex;gap:8px;margin-top:10px"><button id="cms-save" style="padding:8px 14px;border-radius:8px;border:none;background:#1d4ed8;color:#fff;font-weight:700;cursor:pointer">Publish Live Override</button><span id="cms-msg" style="align-self:center;font-weight:600;color:#15803d"></span></div>';
-        main.querySelector('#cms-save').onclick = function () {
-          var chIdx = parseInt(main.querySelector('#cms-ch').value || '0', 10);
-          var chId = (chs[chIdx] && chs[chIdx].id) || 'demo';
-          var rec = { id: 'ov_' + Date.now(), chapterId: chId, lang: main.querySelector('#cms-lang').value, topic: main.querySelector('#cms-topic').value || 'Updated Topic', body: main.querySelector('#cms-notes').value, at: new Date().toLocaleString() };
-          st.overrides.unshift(rec);
-          st.versions.unshift({ version: 'v' + (st.versions.length + 1), chapterId: chId, summary: rec.topic, at: rec.at });
-          saveState(st);
-          syncFirestore('content_overrides', rec.id, rec);
-          logAudit('Published live content override for ' + chId, 'Content CMS');
-          main.querySelector('#cms-msg').textContent = '✓ Saved live to Firestore & Local Cache!';
-        };
+        if (window.VENU_CONTENT_CMS && typeof window.VENU_CONTENT_CMS.render === 'function') {
+          window.VENU_CONTENT_CMS.render(main, { db: opts.db, adminEmail: opts.adminEmail });
+        } else {
+          main.innerHTML = '<h2>📚 Content CMS</h2><p>Content CMS services could not be loaded. Refresh the page and check the browser console.</p>';
+        }
       } else if (activeMod === 'questions') {
         main.innerHTML =
           '<h2 style="margin:0 0 10px">📝 4. Question Bank Management</h2>' +
