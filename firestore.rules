@@ -125,6 +125,25 @@ service cloud.firestore {
       allow read, delete: if isAdmin();
     }
 
+    // Hybrid CMS: drafts and processing jobs are private to administrators.
+    match /contentDrafts/{draftId} {
+      allow read, create, update, delete: if isAdmin();
+    }
+
+    // Only approved documents are public. All mutations remain admin-only.
+    match /publishedContent/{contentId} {
+      allow read: if (resource.data.status == 'published') || isAdmin();
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /contentJobs/{jobId} {
+      allow read, create, update, delete: if isAdmin();
+    }
+
+    match /contentAssets/{assetId} {
+      allow read, create, update, delete: if isAdmin();
+    }
+
     match /{document=**} { allow read, write: if false; }
   }
 }
