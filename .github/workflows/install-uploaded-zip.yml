@@ -1,0 +1,78 @@
+name: Install uploaded VenuJEE ZIP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/install-uploaded-zip.yml
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract ZIP into repository root
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil, zipfile
+
+          archive = Path("Venujee-Complete-Final (3).zip")
+          if not archive.is_file():
+              raise SystemExit("Uploaded ZIP not found")
+          with zipfile.ZipFile(archive) as z:
+              bad = z.testzip()
+              if bad:
+                  raise SystemExit(f"Corrupt ZIP member: {bad}")
+              names = [n for n in z.namelist() if n and not n.endswith("/")]
+              if not names or not all(n.startswith("Venujee-main/") for n in names):
+                  raise SystemExit("Unexpected ZIP structure; refusing extraction")
+              staging = Path("/tmp/venujee-extract")
+              if staging.exists():
+                  shutil.rmtree(staging)
+              staging.mkdir()
+              for info in z.infolist():
+                  name = info.filename
+                  if not name.startswith("Venujee-main/"):
+                      continue
+                  rel = Path(name[len("Venujee-main/"):])
+                  if not rel.parts:
+                      continue
+                  target = staging / rel
+                  if info.is_dir():
+                      target.mkdir(parents=True, exist_ok=True)
+                  else:
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      with z.open(info) as src, target.open("wb") as dst:
+                          shutil.copyfileobj(src, dst)
+
+          for item in Path(".").iterdir():
+              if item.name == ".git":
+                  continue
+              if item.is_dir():
+                  shutil.rmtree(item)
+              else:
+                  item.unlink()
+
+          for item in staging.iterdir():
+              dest = Path(".") / item.name
+              if item.is_dir():
+                  shutil.copytree(item, dest)
+              else:
+                  shutil.copy2(item, dest)
+          print(f"Extracted {len(names)} files from uploaded ZIP")
+          PY
+
+      - name: Commit extracted website
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Install VenuJEE website from uploaded ZIP"
+          git push
