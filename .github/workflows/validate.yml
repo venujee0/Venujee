@@ -1,0 +1,101 @@
+name: Validate Venu JEE
+
+on:
+  push:
+    branches: ["main", "refactor/**"]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate modular paths
+        run: python build.py
+      - name: Parse every active JavaScript module
+        run: node tests/check-js-syntax.mjs
+      - name: Audit Class XII chapters, topic explanations, worked examples and paired visuals
+        run: node tests/class-12-content-visual-audit.mjs
+      - name: Audit expanded Physics, Chemistry and Mathematics syllabus gap lessons
+        run: node tests/advanced-syllabus-gap-audit.mjs
+      - name: Test bilingual Class XI Sets & Relations mock-test generator
+        run: node tests/mock-test-generator.test.cjs
+      - name: Audit all 850 Class XI Chemistry topics and visuals
+        run: node tests/chemistry-master-850-audit.mjs
+      - name: Install browser test runner
+        run: npm install --no-save playwright
+      - name: Install Chromium
+        run: npx playwright install chromium --only-shell
+      - name: Run browser smoke tests
+        run: |
+          python -m http.server 4173 > /tmp/venu-http.log 2>&1 &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID" EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node tests/browser-smoke.mjs
+      - name: Audit actual Class XI Mathematics topic visuals
+        if: always()
+        run: node tests/math-topic-visual-audit.mjs
+      - name: Audit Class XI Motion topic visuals
+        if: always()
+        run: node tests/motion-topic-visuals-audit.mjs
+      - name: Audit Class XI Laws of Motion topic content and visuals
+        if: always()
+        run: node tests/laws-of-motion-audit.mjs
+      - name: Audit Class XI Motion in a Plane extension
+        if: always()
+        run: node tests/motion-plane-topic-audit.mjs
+      - name: Audit Class XI Work Energy Power topic content and visuals
+        if: always()
+        run: node tests/work-energy-power-audit.mjs
+      - name: Audit Class XI Rotational Motion topic content and visuals
+        if: always()
+        run: node tests/rotational-motion-audit.mjs
+      - name: Audit Class XI Gravitation topic content and visuals
+        if: always()
+        run: node tests/gravitation-audit.mjs
+      - name: Audit Class XI Solids topic content and visuals
+        if: always()
+        run: node tests/solids-audit.mjs
+      - name: Audit Class XI Fluids topic content and visuals
+        if: always()
+        run: node tests/fluids-audit.mjs
+      - name: Audit Class XI Thermal Properties topic content and visuals
+        if: always()
+        run: node tests/thermal-audit.mjs
+      - name: Audit Class XI Thermodynamics topic content and visuals
+        if: always()
+        run: node tests/thermodynamics-audit.mjs
+      - name: Audit Class XI Kinetic Theory topic content and visuals
+        if: always()
+        run: node tests/kinetic-theory-audit.mjs
+      - name: Audit Class XI Oscillations topic content and visuals
+        if: always()
+        run: node tests/oscillations-audit.mjs
+      - name: Audit Class XI Physics practical experimental skills
+        if: always()
+        run: node tests/physics-practical-skills-audit.mjs
+      - name: Audit Class XI Waves topic content and visuals
+        if: always()
+        run: node tests/waves-audit.mjs
+      - name: Audit Physics core chapters 1 to 3 ten times
+        if: always()
+        run: node tests/physics-core-ten-pass-audit.mjs
+      - name: Run Physics motion kinematics regression
+        if: always()
+        run: node tests/motion-kinematics.mjs
+      - name: Run manual driving physics tests
+        if: always()
+        run: node tests/manual-driving.mjs
+      - name: Audit original bilingual Mathematics challenge banks
+        if: always()
+        run: node tests/math-question-bank-audit.mjs

@@ -1,0 +1,1 @@
+(function(){'use strict';var ch=window.VENU_CHAPTERS_DATA.filter(function(x){return x.id==='physics-motion-straight-line';})[0];if(!ch)throw new Error('Missing chapter 2');var B=function(en,hi){return {en:en,hi:hi};};ch.formulas.push([B("Acceleration-time graph","त्वरण-समय ग्राफ"),"Δv=∫ₜ₁ᵗ₂a(t)dt ; constant a: Δv=aΔt ; v=u+aΔt"]);})();
