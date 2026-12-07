@@ -44,6 +44,12 @@ docs/                         architecture and maintenance notes
 tests/                        structural validation guidance
 ```
 
+## Hybrid Dynamic CMS foundation
+
+The feature branch `feature/hybrid-dynamic-foundation` adds a versioned academic content schema, Firestore draft/review/publish repository, and an Admin Content CMS approval screen. The CMS is loaded from the existing entrypoint. Published content is stored separately from drafts; the current static notes and test renderers remain the fallback until the student-side dynamic renderer and lossless migration are completed.
+
+See `docs/HYBRID-DYNAMIC-IMPLEMENTATION.md` for the approved migration phases, preservation rules and AI gateway security model. Gemini and Groq keys must be configured as server-side secrets; the browser Admin panel must not store provider keys in Firestore.
+
 ## Modular loading
 
 `index.html` loads shared preferences and visual engines, then `src/classes/class-11/content-loader.js`. The active Class XI Chemistry notes load the master-850 engine, periodic-table data and nine chapter modules. The 207 files from the former Chemistry chapter packs have been preserved under `legacy/class-11-chemistry/` and are not loaded into the current notes. Physics, Mathematics and Mock Test modules continue through their own loader entries.
