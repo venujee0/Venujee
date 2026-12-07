@@ -45,7 +45,8 @@
     });
   }
   function listPublished(filters) {
-    ready(); filters = filters || {};
+    if (!fb || !fb.ready || !fb.db) throw new Error('VenuJEE database is not ready.');
+    filters = filters || {};
     var query = fb.db.collection('publishedContent').where('status', '==', 'published');
     if (filters.classLevel) query = query.where('classLevel', '==', Number(filters.classLevel));
     if (filters.subject) query = query.where('subject', '==', filters.subject);
