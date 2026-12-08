@@ -28,3 +28,21 @@ jobs:
         run: python3 build.py
       - name: Parse active JavaScript modules
         run: node tests/check-js-syntax.mjs
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Start static website server
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/venujee-http.log 2>&1 &
+          echo $! > /tmp/venujee-http.pid
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/venujee-http.log
+          exit 1
+      - name: Browser smoke test for login, 2D and 3D visuals
+        env:
+          BASE_URL: http://127.0.0.1:4173/
+        run: node tests/browser-smoke.mjs
