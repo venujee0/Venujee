@@ -114,10 +114,10 @@ try {
   const chapterLoadState = await page.evaluate(() => {
     const data = window.VENU_CHAPTERS_DATA || [];
     const pick = id => { const ch = data.find(x => x.id === id); return ch ? { sections: ch.sections.length, title: ch.title && ch.title.en } : null; };
-    return { motion: pick("physics-motion-straight-line"), plane: pick("physics-motion-in-a-plane"), practical: pick("physics-experimental-skills"), practicalTopics: (data.find(x => x.id === "physics-experimental-skills")?.sections || []).map(s => s.h?.en), chapterCount: data.length, startup: document.querySelector(".startup")?.innerText || null, appText: document.querySelector("#app")?.innerText?.slice(0,300) || null };
+    return { motion: pick("physics-motion-straight-line"), plane: pick("physics-motion-in-a-plane"), practical: pick("physics-experimental-skills"), practicalTopics: (data.find(x => x.id === "physics-experimental-skills")?.sections || []).filter(s => !/practice exercise|hard practice problems/i.test(s.h?.en || "")).map(s => s.h?.en), chapterCount: data.length, startup: document.querySelector(".startup")?.innerText || null, appText: document.querySelector("#app")?.innerText?.slice(0,300) || null };
   });
   if (!chapterLoadState.motion || !chapterLoadState.plane || !chapterLoadState.practical ||
-      chapterLoadState.motion.sections < 20 || chapterLoadState.plane.sections < 20 || chapterLoadState.practical.sections !== 35) {
+      chapterLoadState.motion.sections < 20 || chapterLoadState.plane.sections < 20 || chapterLoadState.practicalTopics.length !== 35) {
     throw new Error("Physics chapter data did not load to the expected counts: " + JSON.stringify(chapterLoadState));
   }
   const registryCheck = await page.evaluate(() => {
@@ -153,17 +153,18 @@ try {
 
   const practicalModels = await page.evaluate(() => {
     const lab = window.VENU_CHAPTERS_DATA.find(x => x.id === "physics-experimental-skills");
-    if (!lab || lab.sections.length !== 35) throw new Error("Expected 35 practical experimental-skill topics");
-    const dg = lab.sections.map(x => x.dg), d3 = lab.sections.map(x => x.d3);
+    const topics = (lab?.sections || []).filter(x => !/practice exercise|hard practice problems/i.test(x.h?.en || ""));
+    if (!lab || topics.length !== 35) throw new Error("Expected 35 practical experimental-skill topics");
+    const dg = topics.map(x => x.dg), d3 = topics.map(x => x.d3);
     if (new Set(dg).size !== 35 || new Set(d3).size !== 35) throw new Error("Practical visual keys are not unique");
-    for (const section of lab.sections) {
+    for (const section of topics) {
       if (typeof window.VENU_DG[section.dg] !== "function" || !window.VENU_DG[section.dg]("en").includes("<svg")) throw new Error("Missing practical 2D SVG: " + section.h.en);
       if (!window.VENU_D3[section.d3]?.frame) throw new Error("Missing practical 3D model: " + section.h.en);
     }
     const audit = document.createElement("div");
     audit.id = "venu-practical-3d-audit";
     audit.style.cssText = "position:fixed;left:-10000px;top:0;width:390px;display:block";
-    audit.innerHTML = lab.sections.map(x => window.d3HTML(x.d3)).join("");
+    audit.innerHTML = topics.map(x => window.d3HTML(x.d3)).join("");
     document.body.appendChild(audit);
     window.mount3d(audit);
     return audit.querySelectorAll("canvas.d3c").length;
@@ -941,13 +942,13 @@ try {
     ];
     const report=[],languageFlags=[],globalD2=new Set(),globalD3=new Set();
     const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;
-    const actualPhysicsCounts=expected.map(([id])=>{const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);let topics=(ch?.sections||[]).filter(s=>!/practice exercise/i.test(s.h?.en||""));if(["physics-motion-straight-line","physics-motion-in-a-plane","physics-laws-of-motion"].includes(id))topics=topics.filter(s=>/^[0-9]+[.][0-9]+/.test((s.h?.en||"").trim()));return {id,sections:ch?.sections.length??0,topics:topics.length};});
+    const actualPhysicsCounts=expected.map(([id])=>{const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);let topics=(ch?.sections||[]).filter(s=>!/practice exercise|hard practice problems/i.test(s.h?.en||""));if(["physics-motion-straight-line","physics-motion-in-a-plane","physics-laws-of-motion"].includes(id))topics=topics.filter(s=>/^[0-9]+[.][0-9]+/.test((s.h?.en||"").trim()));return {id,sections:ch?.sections.length??0,topics:topics.length};});
     console.log("FULL PHYSICS COUNTS",JSON.stringify(actualPhysicsCounts));
     for (const [id,sectionCount,topicCount] of expected) {
       const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);
       if(!ch) throw new Error("Physics chapter was not loaded: "+id);
       if(ch.sections.length!==sectionCount) throw new Error(id+": expected "+sectionCount+" sections, got "+ch.sections.length);
-      let topics=ch.sections.filter(s=>!/practice exercise/i.test(s.h?.en||"")); if(["physics-motion-straight-line","physics-motion-in-a-plane","physics-laws-of-motion"].includes(id)) topics=topics.filter(s=>/^\s*\d+\.\d+/.test(s.h?.en||""));
+      let topics=ch.sections.filter(s=>!/practice exercise|hard practice problems/i.test(s.h?.en||"")); if(["physics-motion-straight-line","physics-motion-in-a-plane","physics-laws-of-motion"].includes(id)) topics=topics.filter(s=>/^\s*\d+\.\d+/.test(s.h?.en||""));
       if(topics.length!==topicCount) throw new Error(id+": expected "+topicCount+" teaching topics, got "+topics.length);
       const d2=new Set(),d3=new Set(),shapes2=new Set(),shapes3=new Set();
       for(const s of topics){
