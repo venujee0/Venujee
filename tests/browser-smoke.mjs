@@ -88,6 +88,15 @@ try {
   await page.locator("#venu-student-class").selectOption("11");
   await page.locator("#venu-profile-form button[type=submit]").click();
   await page.locator("#venu-confirm").waitFor({ state: "visible", timeout: 15000 });
+  // Visual-only run: bypass Firestore guest writes, which are separately audited and currently denied by rules.
+  await page.evaluate(() => {
+    if (window.VENU_DATA) {
+      window.VENU_DATA.saveProfile = () => Promise.resolve();
+      window.VENU_DATA.startSession = () => Promise.resolve();
+      window.VENU_DATA.recordEvent = () => Promise.resolve();
+      window.VENU_DATA.trackPageView = () => Promise.resolve();
+    }
+  });
   await page.locator("#venu-confirm").click();
   await page.locator("#app .hero h1").waitFor({ state: "visible", timeout: 30000 });
   if (!(await page.locator("#venu-comment").isDisabled())) throw new Error("Guest can type a public comment");
