@@ -8,6 +8,7 @@ on:
       - 'styles.css'
       - 'src/**'
       - 'tests/check-js-syntax.mjs'
+      - 'tests/browser-smoke.mjs'
       - 'build.py'
       - '.github/workflows/audit-site.yml'
   workflow_dispatch:
