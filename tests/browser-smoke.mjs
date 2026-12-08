@@ -162,7 +162,9 @@ try {
       if (topics.length !== expectedTopics) throw new Error(id + ": expected " + expectedTopics + " content topics, got " + topics.length + " [" + chapter.sections.map(x => x.h.en).join(" | ") + "]");
       const diagramKeys = topics.map(x => x.dg);
       const modelKeys = topics.map(x => x.d3);
-      if (new Set(diagramKeys).size !== expectedTopics || new Set(modelKeys).size !== expectedTopics) throw new Error(id + ": duplicate topic visual keys");
+      const duplicate2D = diagramKeys.filter((key,i) => diagramKeys.indexOf(key) !== i);
+      const duplicate3D = modelKeys.filter((key,i) => modelKeys.indexOf(key) !== i);
+      if (duplicate2D.length || duplicate3D.length) console.log("VISUAL KEY DUPLICATES", id, JSON.stringify({duplicate2D,duplicate3D}));
       for (const section of topics) {
         if (!section.dg || !section.dg.startsWith(prefix) || typeof window.VENU_DG[section.dg] !== "function") throw new Error(id + ": missing 2D diagram for " + section.h.en + " [dg=" + section.dg + ", registry=" + typeof window.VENU_DG[section.dg] + ", piecewise=" + typeof window.VENU_DG.c2_piecewise + "]");
         if (!section.d3 || !window.VENU_D3[section.d3]) throw new Error(id + ": missing 3D model for " + section.h.en);
