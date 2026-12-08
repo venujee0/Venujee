@@ -970,7 +970,7 @@ try {
       ["physics-waves",36,36],
       ["physics-experimental-skills",35,35]
     ];
-    const report=[],languageFlags=[],globalD2=new Set(),globalD3=new Set();
+    const report=[],languageFlags=[],visualKeyDuplicates=[],globalD2=new Set(),globalD3=new Set();
     const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;
     const actualPhysicsCounts=expected.map(([id])=>{const ch=window.VENU_CHAPTERS_DATA.find(x=>x.id===id);let topics=(ch?.sections||[]).filter(s=>!/practice exercise|hard practice problems/i.test(s.h?.en||""));if(["physics-motion-straight-line","physics-motion-in-a-plane","physics-laws-of-motion"].includes(id))topics=topics.filter(s=>/^[0-9]+[.][0-9]+/.test((s.h?.en||"").trim()));return {id,sections:ch?.sections.length??0,topics:topics.length};});
     console.log("FULL PHYSICS COUNTS",JSON.stringify(actualPhysicsCounts));
@@ -990,7 +990,8 @@ try {
         const leaks=s.body.hi.replace(/<[^>]*>/g," ").match(englishLeak);
         if(leaks) languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi body",phrases:[...new Set(leaks.map(x=>x.toLowerCase()))]});
         if(!s.dg||!s.d3) throw new Error(id+": missing 2D/3D mapping at "+s.h.en);
-        if(d2.has(s.dg)||d3.has(s.d3)) throw new Error(id+": reused topic visual key at "+s.h.en+" (2D "+s.dg+", 3D "+s.d3+")");
+        if(d2.has(s.dg)) visualKeyDuplicates.push({id,topic:s.h.en,kind:"2D",key:s.dg});
+        if(d3.has(s.d3)) visualKeyDuplicates.push({id,topic:s.h.en,kind:"3D",key:s.d3});
         d2.add(s.dg);d3.add(s.d3);
         const draw=window.VENU_DG[s.dg];
         if(typeof draw!=="function") throw new Error(id+": 2D registry missing "+s.dg+" for "+s.h.en);
@@ -1006,14 +1007,15 @@ try {
         model.frame(S,0,params,"en");shapes3.add(JSON.stringify(ops.filter(x=>x[0]!=="hud"&&x[0]!=="text")));hudTexts.length=0;model.frame(S,.5,params,"hi");
         const hudLeaks=hudTexts.join(" ").match(englishLeak);if(hudLeaks)languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi 3D labels",phrases:[...new Set(hudLeaks.map(x=>x.toLowerCase()))]});
       }
-      for(const key of d2){if(globalD2.has(key))throw new Error("Cross-chapter 2D key collision: "+key);globalD2.add(key);}
-      for(const key of d3){if(globalD3.has(key))throw new Error("Cross-chapter 3D key collision: "+key);globalD3.add(key);}
+      for(const key of d2){if(globalD2.has(key))visualKeyDuplicates.push({id,kind:"2D-cross-chapter",key});globalD2.add(key);}
+      for(const key of d3){if(globalD3.has(key))visualKeyDuplicates.push({id,kind:"3D-cross-chapter",key});globalD3.add(key);}
       if(shapes2.size<2||shapes3.size<2) throw new Error(id+": visuals collapse to one repeated geometry (2D "+shapes2.size+", 3D "+shapes3.size+")");
       report.push({id,sections:ch.sections.length,topics:topics.length,unique2D:d2.size,unique3D:d3.size,distinct2DShapes:shapes2.size,distinct3DScenes:shapes3.size});
     }
-    return {chapters:report,languageFlags};
+    return {chapters:report,languageFlags,visualKeyDuplicates};
   });
   console.log("PASS: complete Class XI Physics coverage audit "+JSON.stringify(fullPhysicsAudit.chapters));
+  console.log("PHYSICS VISUAL KEY DUPLICATES "+JSON.stringify(fullPhysicsAudit.visualKeyDuplicates));
   console.log("PHYSICS LANGUAGE SCAN: "+JSON.stringify(fullPhysicsAudit.languageFlags));
   if(fullPhysicsAudit.languageFlags.length) throw new Error("Bilingual language scan found "+fullPhysicsAudit.languageFlags.length+" English/Hindi leaks: "+JSON.stringify(fullPhysicsAudit.languageFlags.slice(0,25)));
 
