@@ -32,6 +32,7 @@ try {
     await page.locator("#venu-profile-form, #venu-confirm, #admin-user-list").first().waitFor({ state: "visible", timeout: 30000 });
     if (await page.locator("#venu-profile-form").count()) {
       await page.locator("#venu-student-name").fill(process.env.TEST_NAME || "VenuJEE Test");
+      await page.locator("#venu-student-age").fill(process.env.TEST_AGE || "17");
       await page.locator("#venu-student-class").selectOption(process.env.TEST_CLASS || "11");
       await page.locator("#venu-profile-form button[type=submit]").click();
     }
@@ -83,6 +84,7 @@ try {
   await page.locator("#venu-guest").click({ force: true });
   await page.locator("#venu-profile-form").waitFor({ state: "visible", timeout: 30000 });
   await page.locator("#venu-student-name").fill("VenuJEE Visual Test");
+  await page.locator("#venu-student-age").fill("17");
   await page.locator("#venu-student-class").selectOption("11");
   await page.locator("#venu-profile-form button[type=submit]").click();
   await page.locator("#venu-confirm").waitFor({ state: "visible", timeout: 15000 });
