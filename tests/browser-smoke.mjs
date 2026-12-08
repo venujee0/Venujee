@@ -110,6 +110,34 @@ try {
     throw new Error("Guest submission handler did not reject a comment");
   }
 
+  const runtimeInventory = await page.evaluate(() => {
+    const chapters = window.VENU_CHAPTERS_DATA || [];
+    const allSections = chapters.flatMap(ch => (ch.sections || []).map(section => ({ chapter: ch, section })));
+    const teaching = allSections.filter(({section}) => !/practice exercise|hard practice problems/i.test(section.h?.en || ""));
+    const twoD = teaching.filter(({section}) => section.dg && typeof window.VENU_DG?.[section.dg] === "function");
+    const threeD = teaching.filter(({section}) => section.d3 && typeof window.VENU_D3?.[section.d3]?.frame === "function");
+    const byClass = {};
+    for (const cls of [11, 12]) {
+      const group = chapters.filter(ch => ch.cls === cls);
+      byClass["class" + cls] = {
+        chapters: group.length,
+        topics: group.reduce((n,ch) => n + (ch.sections || []).filter(s => !/practice exercise|hard practice problems/i.test(s.h?.en || "")).length, 0)
+      };
+    }
+    return {
+      chapters: chapters.length,
+      byClass,
+      teachingTopics: teaching.length,
+      twoDTopicDiagrams: twoD.length,
+      threeDTopicModels: threeD.length,
+      unique2DKeys: new Set(twoD.map(x => x.section.dg)).size,
+      unique3DKeys: new Set(threeD.map(x => x.section.d3)).size,
+      missingRequired2D: teaching.filter(({section}) => section.visualPlan?.d2 && !(section.dg && typeof window.VENU_DG?.[section.dg] === "function")).length,
+      missingRequired3D: teaching.filter(({section}) => section.visualPlan?.d3 && !(section.d3 && typeof window.VENU_D3?.[section.d3]?.frame === "function")).length
+    };
+  });
+  console.log("RUNTIME CONTENT/VISUAL INVENTORY", JSON.stringify(runtimeInventory));
+
   await page.waitForTimeout(500);
   const chapterLoadState = await page.evaluate(() => {
     const data = window.VENU_CHAPTERS_DATA || [];
