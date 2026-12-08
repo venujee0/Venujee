@@ -1001,7 +1001,7 @@ try {
         const svgHindiWords=svgHi.replace(/<[^>]*>/g," ").match(englishLeak);
         if(svgHindiWords) languageFlags.push({id,topic:s.h.en,type:"English phrase in Hindi diagram",phrases:[...new Set(svgHindiWords.map(x=>x.toLowerCase()))]});
         const model=window.VENU_D3[s.d3];
-        if(!model?.frame) throw new Error(id+": 3D registry missing "+s.d3+" for "+s.h.en);
+        if(!model || typeof model.frame!=="function") throw new Error(id+": invalid 3D frame for "+s.h.en+" [key="+s.d3+", model="+typeof model+", frame="+typeof model?.frame+"]");
         const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
         const ops=[],hudTexts=[];const S=new Proxy({}, {get:(_t,k)=>(...a)=>{if(k==="hud")hudTexts.push(String(a[2]||""));else if(k==="text")hudTexts.push(String(a[1]||""));ops.push([k,...a]);}});
         model.frame(S,0,params,"en");shapes3.add(JSON.stringify(ops.filter(x=>x[0]!=="hud"&&x[0]!=="text")));hudTexts.length=0;model.frame(S,.5,params,"hi");
