@@ -1,0 +1,30 @@
+name: VenuJEE static and syntax audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'app.js'
+      - 'styles.css'
+      - 'src/**'
+      - 'tests/check-js-syntax.mjs'
+      - 'build.py'
+      - '.github/workflows/audit-site.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate local paths and content manifest
+        run: python3 build.py
+      - name: Parse active JavaScript modules
+        run: node tests/check-js-syntax.mjs
