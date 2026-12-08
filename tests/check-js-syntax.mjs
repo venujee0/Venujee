@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { spawnSync } from "node:child_process";
+import vm from "node:vm";
 
 const loaderPath = "src/classes/class-11/content-loader.js";
 const motionModules = [
@@ -10,20 +10,21 @@ const motionModules = [
 const loader = fs.readFileSync(loaderPath, "utf8");
 const match = loader.match(/var files=(\[[\s\S]*?\]);/);
 if (!match) throw new Error("Could not find sequential loader manifest.");
-// JavaScript array literals allow trailing commas; normalise before JSON parsing.
 const files = JSON.parse(match[1].replace(/,\s*\]/g, "]"));
-const filesToCheck = [...files, ...motionModules];
+const filesToCheck = [...new Set([...files, ...motionModules])];
 const missing = filesToCheck.filter((path) => !fs.existsSync(path));
 if (missing.length) throw new Error("Missing loader files:\n" + missing.join("\n"));
 
-let failed = 0;
+const failures = [];
 for (const path of filesToCheck) {
-  const result = spawnSync(process.execPath, ["--check", path], { encoding: "utf8" });
-  if (result.status !== 0) {
-    failed += 1;
-    process.stderr.write("\nSyntax error in " + path + "\n");
-    process.stderr.write(result.stderr || result.stdout || "node --check failed\n");
+  try {
+    new vm.Script(fs.readFileSync(path, "utf8"), { filename: path });
+  } catch (error) {
+    failures.push(path + ": " + (error.stack || error.message));
   }
 }
-if (failed) process.exit(1);
-console.log("Syntax check passed for " + files.length + " active loader modules and " + motionModules.length + " motion 3D modules.");
+if (failures.length) {
+  process.stderr.write(failures.join("\n\n") + "\n");
+  process.exit(1);
+}
+console.log("Syntax check passed for " + filesToCheck.length + " active loader and motion modules.");
