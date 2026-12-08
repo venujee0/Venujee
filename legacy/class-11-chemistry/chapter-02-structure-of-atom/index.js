@@ -1,4 +1,0 @@
-(function(){'use strict';
-var CH=window.VENU_CHAPTERS_DATA;var B=function(en,hi){return {en:en,hi:hi}};
-CH.push({id:'chemistry-structure-of-atom',cls:11,subject:'chemistry',ord:2,title:B('Structure of Atom','परमाणु की संरचना'),blurb:B('Subatomic particles, atomic models, radiation, Bohr theory and the quantum-mechanical model, with worked numerical methods.','उप-परमाण्विक कण, परमाणु मॉडल, विकिरण, बोहर सिद्धांत और क्वांटम यांत्रिक मॉडल — हल किए उदाहरणों सहित।'),sections:[],formulas:[],examples:[],rev:{en:['Keep charge and mass conventions consistent.','Use energy-level differences for emitted or absorbed photons.','Quantum numbers must satisfy their allowed ranges.','Apply Aufbau, Pauli and Hund rules in the correct order.'],hi:['आवेश और द्रव्यमान के संकेतों का सही उपयोग करें।','उत्सर्जित या अवशोषित फोटॉन के लिए ऊर्जा-स्तरों का अंतर लें।','क्वांटम संख्याएँ अपनी अनुमत सीमाओं में होनी चाहिए।','आफबाऊ, पाउली और हुंड नियम सही क्रम में लगाएँ।']}});
-})();
