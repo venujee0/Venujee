@@ -49,6 +49,9 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # The repository integration cannot push workflow-file changes.
+          # Keep only this extractor workflow; site source files are still committed.
+          rm -f .github/workflows/convert-man-model.yml .github/workflows/validate.yml
           git add -A
           if git diff --cached --quiet; then
             echo 'No extracted changes to commit.'
