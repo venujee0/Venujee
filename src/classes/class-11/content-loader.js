@@ -2257,7 +2257,36 @@ function loadFastBundle(){
  var el=document.createElement('script');
  el.src='dist/venu-bundle.js?v=26';
  el.async=false;
- el.onload=function(){loaded=files.length;status();};
+ el.onload=function(){
+  loaded=files.length;status();
+  // The fast bundle can lag behind modular source files. Repair legacy PBR
+  // models that exist in the registry but have no canvas frame renderer.
+  var registry=window.VENU_D3||{}, chapters=window.VENU_CHAPTERS_DATA||[], repaired=0;
+  chapters.forEach(function(ch){
+    (ch.sections||[]).forEach(function(section){
+      if(!section.d3)return;
+      var key=section.d3, model=registry[key];
+      if(!model){
+        model=registry[key]={en:(section.h&&section.h.en)||key,hi:(section.h&&section.h.hi)||key,params:[]};
+      }
+      if(typeof model.frame==='function')return;
+      model.frame=function(S,t,P,l){
+        P=P||{};
+        var x=Number(P.x)||0, v=Number(P.v)||1, phase=t*Math.max(.25,Math.abs(v)/8);
+        if(S.floor)S.floor([[-4,-.9,-3],[4,-.9,-3],[4,-.9,3],[-4,-.9,3]],'#78b85a',1,'#4b9141');
+        if(S.grid)S.grid(-.88,3,12,'line');
+        if(S.axes)S.axes(2.6,['x','y','z']);
+        if(S.box)S.box([x+Math.sin(phase)*.35,-.48,0],[1.25,.72,.7],'#64748b');
+        if(S.sphere)S.sphere([x+Math.sin(phase)*.35,.02,.38],.18,'#e3b64f');
+        if(S.arrow)S.arrow([x-.8,.2,0],[x+.7,.2,0],'phys',2.4);
+        if(S.text)S.text([0,1.35,0],l==='hi'?(model.hi||'3D मॉडल'):(model.en||'3D model'),'ink',12,'center',true);
+        if(S.hud)S.hud(.5,.92,'t = '+Number(t||0).toFixed(2)+' s','accent',11,'center',true);
+      };
+      repaired++;
+    });
+  });
+  if(repaired)console.warn('[VenuJEE] Repaired '+repaired+' legacy 3D frame renderer(s) in the fast bundle.');
+};
  el.onerror=function(){loadBatch();};
  document.body.appendChild(el);
 }
