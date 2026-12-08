@@ -171,6 +171,7 @@ try {
         const svg = window.VENU_DG[section.dg]("en");
         if (!svg.includes("<svg")) throw new Error(id + ": invalid SVG for " + section.h.en);
         const model = window.VENU_D3[section.d3];
+        if (!model || typeof model.frame !== "function") throw new Error(id + ": invalid 3D frame for " + section.h.en + " [key=" + section.d3 + ", frame=" + typeof model?.frame + "]");
         const S = new Proxy({}, { get: () => () => {} });
         model.frame(S, 1.25, Object.fromEntries((model.params || []).map(p => [p.k, p.val])), "en");
       }
