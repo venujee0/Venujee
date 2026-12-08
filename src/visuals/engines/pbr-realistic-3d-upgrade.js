@@ -84,7 +84,78 @@
       spin: false,
       view: { yaw: -0.65, pitch: 0.35, zoom: 1.1 },
       params: params,
-      build: function () { return []; }
+      build: function () { return []; },
+      // Canvas-engine fallback: every PBR model must also expose frame(S,t,P,l).
+      // The dedicated Three.js renderer upgrades this scene when WebGL is available.
+      frame: function (S, t, P, l) {
+        P = P || {};
+        var v = Number(P.v) || 0;
+        var phase = t * Math.max(0.25, Math.abs(v) / 8);
+        S.floor([[-5,-1.15,-3],[5,-1.15,-3],[5,-1.15,3],[-5,-1.15,3]], 'soft', 1, 'line');
+        for (var i=-4;i<=4;i++) {
+          S.line([i,-1.12,-3],[i,-1.12,3],'line',0.7);
+          S.line([-5,-1.12,i*.7],[5,-1.12,i*.7],'line',0.7);
+        }
+        if (pbrType === 'incline_car') {
+          S.poly([[-3,-.95,-1.1],[3,-.95,-1.1],[3,.45,1.1],[-3,.45,1.1]],'muted',.9,'line');
+          var x = Math.sin(phase)*1.6;
+          S.box([x,.02,0],[1.45,.48,.72],'phys');
+          S.box([x,.34,0],[.78,.36,.62],'accent');
+          [-.48,.48].forEach(function(dx){[-.32,.32].forEach(function(dz){S.ball([x+dx,-.27,dz],.19,'ink');});});
+          S.arrow([x,.85,0],[x+(v<0?-.9:.9),.85,0],'good',2.5);
+        } else if (pbrType === 'incline_block') {
+          S.poly([[-3,-.85,-1],[3,-.85,-1],[3,.65,1],[-3,-.85,1]],'muted',.95,'line');
+          S.box([Math.sin(phase)*.65,.15,0],[.85,.75,.85],'gold');
+          S.arrow([0,.8,0],[.85,1.25,0],'phys',2);
+          S.arrow([0,.8,0],[-.65,.2,0],'bad',2);
+        } else if (pbrType === 'collision_rig') {
+          var a=Math.sin(phase)*1.2;
+          S.ball([-1.25+a,0,0],.42,'phys');
+          S.ball([1.25-a,0,0],.42,'gold');
+          S.arrow([-2.1+a,.7,0],[-.65+a,.7,0],'good',2.5);
+          S.arrow([2.1-a,.7,0],[.65-a,.7,0],'bad',2.5);
+        } else if (pbrType === 'coupled_springs') {
+          S.box([-1.55,-.1,0],[.55,.75,.65],'phys');
+          S.box([1.55,-.1,0],[.55,.75,.65],'gold');
+          var pts1=[],pts2=[];
+          for(var j=0;j<=24;j++){var q=j/24;pts1.push([-.95+q*(.85+Math.sin(phase)*.2),-.1+.16*Math.sin(q*24*Math.PI),0]);pts2.push([-.7+q*(.85-Math.sin(phase)*.2),-.1+.16*Math.sin(q*24*Math.PI),.28]);}
+          S.path(pts1,'good',2,false);S.path(pts2,'accent',2,false);
+        } else if (pbrType === 'thermo_piston') {
+          S.box([0,-.15,0],[1.25,1.35,1.05],'phys');
+          S.box([0,.62,0],[1.38,.18,1.15],'gold');
+          S.rod([0,.72,0],[0,1.35,0],.07,'muted');
+          S.arrow([0,-.85,0],[0,-.25,0],'bad',2);
+        } else if (pbrType === 'chem_glassware') {
+          S.rod([-.8,1.2,0],[-.8,-.45,0],.045,'phys');
+          S.rod([-.8,-.45,0],[.8,-.45,0],.045,'phys');
+          S.rod([.8,-.45,0],[.8,1.2,0],.045,'phys');
+          S.box([0,-.18,0],[1.35,.38,.72],'good');
+          S.rod([0,1.25,0],[0,.72,0],.035,'gold');
+        } else if (pbrType === 'chem_molecule') {
+          var atoms=[[0,0,0],[-1,.55,0],[1,.55,0],[0,-.85,.65],[0,-.85,-.65]];
+          for(var aidx=1;aidx<atoms.length;aidx++)S.rod(atoms[0],atoms[aidx],.055,'muted');
+          atoms.forEach(function(p,idx){S.ball(p,idx===0?.3:.23,idx===0?'phys':'accent');});
+        } else if (pbrType === 'math_conic_cone') {
+          S.rod([0,1.45,0],[-1,-.85,-1],.045,'phys');
+          S.rod([0,1.45,0],[1,-.85,-1],.045,'phys');
+          S.rod([0,1.45,0],[1,-.85,1],.045,'phys');
+          S.rod([0,1.45,0],[-1,-.85,1],.045,'phys');
+          S.box([0,-.88,0],[2,.04,2],'gold');
+        } else if (pbrType === 'math_octant' || pbrType === 'calculus_surface') {
+          S.arrow([-2.6,-.95,0],[2.6,-.95,0],'bad',1.8);
+          S.arrow([0,-1.05,0],[0,1.8,0],'good',1.8);
+          S.arrow([0,-.95,-2.5],[0,-.95,2.5],'phys',1.8);
+          for(var n=-2;n<=2;n++)S.line([n,-.94,-2],[n,-.94,2],'line',.8);
+          if(pbrType==='calculus_surface'){
+            for(var m=-2;m<=2;m++)S.path([[-2, .25*Math.sin(m),m],[-1,.25*Math.sin(m+1),m],[0,.25*Math.sin(m+2),m],[1,.25*Math.sin(m+3),m],[2,.25*Math.sin(m+4),m]],'phys',1.5,false);
+          } else S.arrow([0,0,0],[1.6,1.1,1.6],'gold',2.4);
+        } else {
+          S.box([0,-.05,0],[1.25,1.1,.9],'phys');
+          S.arrow([-1.6,.7,0],[1.6,.7,0],'good',2);
+          S.ball([Math.sin(phase)*1.1,1.05,0],.2,'gold');
+        }
+        S.hud(.5,.9,l==='hi'?'3D मॉडल — पैरामीटर बदलकर गति देखें':'3D model — change the parameters to explore','accent',10,'center',true);
+      }
     };
   }
 
