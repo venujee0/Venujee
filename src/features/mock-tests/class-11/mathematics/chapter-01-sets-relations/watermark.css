@@ -1,0 +1,20 @@
+.vj-question-card{position:relative;isolation:isolate;overflow:hidden;margin:18px 0;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink)}.vj-question-card::before{content:"VenuJEE";position:absolute;inset:0;display:grid;place-items:center;z-index:0;pointer-events:none;user-select:none;color:currentColor;opacity:.065;font-weight:800;font-size:clamp(2.8rem,11vw,6rem);letter-spacing:.08em;transform:rotate(-24deg);white-space:nowrap}.vj-question-card>*{position:relative;z-index:1}.vj-question-head{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:.88rem}.vj-question-card h2{font:600 1.05rem/1.55 var(--font-b);margin:12px 0}.vj-options{display:grid;gap:8px}.vj-option{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}.vj-option input{margin-top:5px;accent-color:var(--accent);flex:0 0 auto}.vj-option span{line-height:1.55}.vj-explanation{margin-top:14px;padding:12px;border-radius:10px;background:var(--soft);border-left:3px solid var(--accent)}.vj-explanation p{margin:6px 0 0}.vj-explanation.is-correct{border-left-color:var(--good)}.vj-explanation.is-wrong{border-left-color:var(--bad)}.vj-question-card .vj-option:has(input:checked){border-color:var(--accent);background:var(--soft)}
+
+.mock-flow .mock-submit{display:inline-flex;align-items:center;justify-content:center;margin:18px 0 30px;padding:13px 24px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:600 1rem var(--font-b);cursor:pointer}.mock-flow .mock-submit:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.mock-result-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}.mock-result-grid>div{display:flex;flex-direction:column;align-items:center;gap:5px;padding:14px 8px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.mock-result-grid b{font-size:1.5rem}.mock-result-grid small{color:var(--muted);text-align:center}@media(max-width:520px){.mock-result-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Clean single-question test layout: plain text options, no option cards. */
+.vj-progress{margin:14px 0;color:var(--muted);font-weight:600}
+.vj-question-card{min-height:230px;padding:20px 16px}
+.vj-question-card h2{font-size:1.12rem;line-height:1.7;margin:20px 0 24px}
+.vj-options{gap:15px}
+.vj-option{display:flex;align-items:flex-start;gap:10px;padding:2px 0;border:0;border-radius:0;background:transparent;line-height:1.65}
+.vj-option input{margin:5px 0 0 2px;accent-color:var(--accent);flex:0 0 auto;width:17px;height:17px}
+.vj-option span{display:block;line-height:1.7}
+.vj-question-card .vj-option:has(input:checked){border:0;background:transparent;color:var(--accent);font-weight:600}
+.vj-question-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0}
+.mock-flow .mock-nav{padding:11px 18px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:600 1rem var(--font-b)}
+.mock-flow .vj-submit-secondary{display:block;margin:8px 0 28px}
+.vj-explanation{line-height:1.7}
+
+.vj-timer{position:sticky;top:8px;z-index:5;margin:12px 0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+.vj-performance{margin-top:12px}
