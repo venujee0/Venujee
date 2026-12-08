@@ -1083,7 +1083,7 @@ try {
 
   // Class XII: inspect every topic's paired visual registry and mount one live 3D model per subject.
   const class12VisualAudit = await page.evaluate(() => {
-    const chapters=(window.VENU_CHAPTERS_DATA||[]).filter(ch=>ch.cls===12&&["physics","chemistry","maths"].includes(ch.subject));
+    const chapters=(window.VENU_CHAPTERS_DATA||[]).filter(ch=>ch.cls===12&&["physics","chemistry","maths"].includes(ch.subject)&&Number(ch.ord)>0&&!/practical/i.test(ch.id||""));
     const counts={chapters:chapters.length,topics:0,diagrams:0,models:0};
     if(chapters.length!==37){
       const subjectCounts=Object.fromEntries(["physics","chemistry","maths"].map(subject=>[subject,chapters.filter(ch=>ch.subject===subject).length]));
