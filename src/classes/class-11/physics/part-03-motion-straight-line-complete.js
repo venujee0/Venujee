@@ -174,8 +174,8 @@
 
     return {
       h: sec.h,
-      dg: info.dgOverride || sec.dg || null,
-      d3: isCar3D ? 'motiontrack' : null,
+      dg: sec.dg || info.dgOverride || null,
+      d3: sec.d3 || (isCar3D ? 'motiontrack' : null),
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: sec.cap3 || sec.cap || { en: tEn, hi: tHi },
       body: { en: buildBody(false), hi: buildBody(true) }
