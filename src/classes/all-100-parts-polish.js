@@ -92,7 +92,7 @@
 (function(){
   'use strict';
   var DG=window.VENU_DG||{};
-  var aliases={phys1_dim_i2d:'physdims',phys1_sig_i2d:'physigfig',phys1_err_i2d:'physerrors',prac_vernier:'vernier'};
+  var aliases={phys1_dim_i2d:'physdims',phys1_sig_i2d:'physigfig',phys1_err_i2d:'physerrors',prac_vernier:'vernier',prac_screw_gauge:'screw'};
   Object.keys(aliases).forEach(function(key){
     var target=DG[aliases[key]];
     if(typeof target==='function'&&typeof DG[key]!=='function')DG[key]=target;
