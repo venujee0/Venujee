@@ -41,6 +41,10 @@
     };
     d.getElementById('venu-signup-open').onclick = signupView;
     d.getElementById('venu-guest').onclick = function () {
+      // Clear any protected hash left by the preceding route before the guest
+      // profile is rendered. A queued hashchange must not re-run the old route
+      // guard and replace this profile screen.
+      history.replaceState(null, '', location.pathname + location.search + '#login');
       try { sessionStorage.setItem('venu.guestMode', '1'); sessionStorage.removeItem('venu.guestProfile'); } catch (_) {}
       guest = true; user = null; profile = null; profileView(true);
     };
