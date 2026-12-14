@@ -674,8 +674,9 @@ try {
     if(coreChemistry.length!==9)throw new Error("Expected all nine core Chemistry chapters, found "+coreChemistry.length);
     if(supplementalChemistry.length!==12)throw new Error("Expected 11 advanced Chemistry chapters plus Practical Organic Chemistry, found "+supplementalChemistry.length+"; chapters="+JSON.stringify(supplementalChemistry.map(c=>({ord:c.ord,id:c.id,title:c.title&&c.title.en}))));
     const expectedChemistryCounts=[84,102,78,108,120,80,48,121,109];
-    if(coreChemistry.reduce((n,ch)=>n+ch.sections.length,0)!==850)throw new Error("Core Chemistry topics must total exactly 850");
-    for(let i=0;i<expectedChemistryCounts.length;i++){const ch=coreChemistry.find(x=>x.ord===i+1);if(!ch||ch.sections.length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" count mismatch");}
+    const masterChemistryTopics=ch=>ch.sections.filter(section=>!(/30 Hard Practice Problems|Chapter practice exercise/i.test(section.h&&section.h.en||"")));
+    if(coreChemistry.reduce((n,ch)=>n+masterChemistryTopics(ch).length,0)!==850)throw new Error("Core Chemistry master topics must total exactly 850, excluding separate practice banks");
+    for(let i=0;i<expectedChemistryCounts.length;i++){const ch=coreChemistry.find(x=>x.ord===i+1);if(!ch||masterChemistryTopics(ch).length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" master-topic count mismatch: "+(ch?masterChemistryTopics(ch).length:"missing"));}
     const S=new Proxy({}, {get:()=>()=>{}});
     let topics=0,visual2d=0,visual3d=0;
     for(let pass=1;pass<=20;pass++){
