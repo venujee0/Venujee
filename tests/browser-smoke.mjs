@@ -557,6 +557,7 @@ try {
     const twoD=document.createElement("div");
     twoD.id="venu-ch1-2d-live-audit";
     twoD.style.cssText="position:fixed;left:-12000px;top:0;width:900px;display:block";
+    const missingChapter1Svg=[];
     for(const section of visualSections){
       const draw=section.dg&&window.VENU_DG[section.dg];
       if(typeof draw!=="function")throw new Error("Chapter 1 missing 2D diagram: "+section.h.en);
@@ -564,11 +565,12 @@ try {
       if(!en.includes("<svg")||!hi.includes("<svg"))throw new Error("Chapter 1 invalid bilingual SVG: "+section.h.en);
       const item=document.createElement("div");
       item.innerHTML=en;
+      if(!item.querySelector("svg.diagram2d"))missingChapter1Svg.push({topic:section.h.en,key:section.dg,svgStart:en.slice(0,180)});
       twoD.appendChild(item);
     }
     document.body.appendChild(twoD);
     const svgCount=twoD.querySelectorAll("svg.diagram2d").length;
-    if(svgCount!==40)throw new Error("Chapter 1 rendered "+svgCount+"/40 2D SVG diagrams");
+    if(svgCount!==40)throw new Error("Chapter 1 rendered "+svgCount+"/40 2D SVG diagrams; missing="+JSON.stringify(missingChapter1Svg));
 
     const threeD=document.createElement("div");
     threeD.id="venu-ch1-3d-live-audit";
