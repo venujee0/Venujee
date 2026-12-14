@@ -7,10 +7,10 @@
   var DG = window.VENU_DG || {};
 
   DG['chem_stoich_i2d'] = function (lang) { return typeof DG.chem_stoichiometry === 'function' ? DG.chem_stoichiometry(lang) : '<svg class="diagram2d" viewBox="0 0 680 300" role="img"><text x="340" y="45" text-anchor="middle">Balanced equation → mole ratio</text><rect x="70" y="100" width="210" height="90" rx="10" fill="#dbeafe" stroke="#2563eb"/><rect x="400" y="100" width="210" height="90" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="175" y="150" text-anchor="middle">2H₂ + O₂</text><text x="340" y="150" text-anchor="middle">→</text><text x="505" y="150" text-anchor="middle">2H₂O</text><text x="340" y="245" text-anchor="middle">2 : 1 : 2</text></svg>'; };
-  DG['chem_bohr_i2d'] = '<div class="i2d" data-i2d="chem_bohr_2d"></div>';
-  DG['chem_thermo_i2d'] = '<div class="i2d" data-i2d="chem_thermo_2d"></div>';
-  DG['chem_ph_i2d'] = '<div class="i2d" data-i2d="chem_ph_eq_2d"></div>';
-  DG['chem_real_i2d'] = '<div class="i2d" data-i2d="chem_ideal_real_2d"></div>';
+  DG['chem_bohr_i2d'] = window.VENU_I2D_SVG('chem_bohr_2d');
+  DG['chem_thermo_i2d'] = window.VENU_I2D_SVG('chem_thermo_2d');
+  DG['chem_ph_i2d'] = window.VENU_I2D_SVG('chem_ph_eq_2d');
+  DG['chem_real_i2d'] = window.VENU_I2D_SVG('chem_ideal_real_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();

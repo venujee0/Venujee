@@ -7,9 +7,9 @@
   var DG = window.VENU_DG || {};
   var D3 = window.VENU_D3 = window.VENU_D3 || {};
 
-  DG['phys1_dim_i2d'] = '<div class="i2d" data-i2d="dim_homogeneity"></div>';
-  DG['phys1_sig_i2d'] = '<div class="i2d" data-i2d="sig_figs"></div>';
-  DG['phys1_err_i2d'] = '<div class="i2d" data-i2d="error_prop"></div>';
+  DG['phys1_dim_i2d'] = window.VENU_I2D_SVG('dim_homogeneity');
+  DG['phys1_sig_i2d'] = window.VENU_I2D_SVG('sig_figs');
+  DG['phys1_err_i2d'] = window.VENU_I2D_SVG('error_prop');
 
   D3['vernier-cad'] = {
     en: 'Vernier Calipers (Pro 3D Metallic CAD + Optical Scale Lens)',

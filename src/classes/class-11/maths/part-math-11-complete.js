@@ -7,10 +7,10 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['math_venn_i2d'] = '<div class="i2d" data-i2d="math_venn_2d"></div>';
-  DG['math_complex_i2d'] = '<div class="i2d" data-i2d="math_complex_2d"></div>';
-  DG['math_conic_i2d'] = '<div class="i2d" data-i2d="math_conic_2d"></div>';
-  DG['math_calc_i2d'] = '<div class="i2d" data-i2d="math_calc_2d"></div>';
+  DG['math_venn_i2d'] = window.VENU_I2D_SVG('math_venn_2d');
+  DG['math_complex_i2d'] = window.VENU_I2D_SVG('math_complex_2d');
+  DG['math_conic_i2d'] = window.VENU_I2D_SVG('math_conic_2d');
+  DG['math_calc_i2d'] = window.VENU_I2D_SVG('math_calc_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();

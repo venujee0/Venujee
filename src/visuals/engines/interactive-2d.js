@@ -2922,13 +2922,32 @@
     rel_motion_1d: renderRelMotion1D
   };
 
+  // Bilingual SVG adapter for the interactive 2D renderer registry.
+  var I2D_TITLES={"chem_vsepr_2d":["VSEPR molecular geometry","VSEPR आणविक ज्यामिति"],"chem_bohr_2d":["Atomic structure and Bohr model","परमाणु संरचना एवं बोर मॉडल"],"chem_thermo_2d":["Chemical thermodynamics","रासायनिक ऊष्मागतिकी"],"chem_ph_eq_2d":["Ionic equilibrium and pH","आयनिक साम्य एवं pH"],"chem_ideal_real_2d":["Ideal and real gases","आदर्श एवं वास्तविक गैसें"],"math_venn_2d":["Venn diagrams and sets","वेन आरेख एवं समुच्चय"],"math_complex_2d":["Complex plane","सम्मिश्र तल"],"math_conic_2d":["Conic sections","शंकु परिच्छेद"],"math_calc_2d":["Calculus curves and area","कलन, वक्र एवं क्षेत्रफल"],"math_itf_2d":["Inverse trigonometric functions","प्रतिलोम त्रिकोणमितीय फलन"],"math_lpp_2d":["Linear programming","रैखिक प्रोग्रामन"],"trig_approx":["Trigonometric approximation","त्रिकोणमितीय सन्निकटन"],"diff_slope":["Derivative and slope","अवकलज एवं ढाल"],"integ_area":["Integration and area","समाकलन एवं क्षेत्रफल"],"binom_approx":["Binomial approximation","द्विपद सन्निकटन"],"dim_homogeneity":["Dimensional homogeneity","विमीय समरूपता"],"sig_figs":["Significant figures","सार्थक अंक"],"error_prop":["Measurement error propagation","मापन त्रुटि प्रसार"],"kin_graphs":["Kinematics graphs","गतिकी के ग्राफ"],"rel_motion_1d":["Relative motion in one dimension","एक विमा में सापेक्ष गति"],"vec_add":["Vector addition","सदिश योग"],"proj_2d":["Projectile motion","प्रक्षेप्य गति"],"river_boat":["River boat relative motion","नदी-नाव सापेक्ष गति"],"circ_2d":["Circular motion","वृत्तीय गति"],"atwood_2d":["Atwood machine","एटवुड मशीन"],"friction_2d":["Friction forces","घर्षण बल"],"incline_2d":["Inclined plane","आनत तल"],"banked_2d":["Banked road","बैंक्ड सड़क"],"work_fx":["Work by a variable force","परिवर्ती बल द्वारा कार्य"],"spring_pe":["Spring potential energy","स्प्रिंग स्थितिज ऊर्जा"],"pe_curve":["Potential energy curve","स्थितिज ऊर्जा वक्र"],"collision_1d":["One-dimensional collision","एक-विमीय टक्कर"],"com_2d":["Centre of mass","द्रव्यमान केंद्र"],"torque_2d":["Torque","बल आघूर्ण"],"moi_2d":["Moment of inertia","जड़त्व आघूर्ण"],"rolling_race":["Rolling motion","लुढ़कन गति"],"grav_g_var":["Variation of gravitational acceleration","गुरुत्वीय त्वरण में परिवर्तन"],"grav_pot":["Gravitational potential","गुरुत्वीय विभव"],"orbit_2d":["Orbital motion","कक्षीय गति"],"kepler_2d":["Kepler laws","केप्लर के नियम"],"stress_strain_2d":["Stress-strain curve","प्रतिबल-विकृति वक्र"],"bernoulli_2d":["Bernoulli principle","बर्नौली सिद्धांत"],"thermal_cond_2d":["Thermal conduction","ऊष्मीय चालन"],"pv_thermo_2d":["Thermodynamic PV diagram","ऊष्मागतिक PV आरेख"],"maxwell_2d":["Maxwell speed distribution","मैक्सवेल वेग वितरण"],"shm_2d":["Simple harmonic motion","सरल आवर्त गति"],"standing_wave_2d":["Standing waves","अप्रगामी तरंगें"],"metre_bridge_2d":["Metre bridge","मीटर सेतु"],"mole_2d":["Mole concept","मोल अवधारणा"],"vsepr_2d":["VSEPR electron geometry","VSEPR इलेक्ट्रॉन ज्यामिति"],"thermo_chem_2d":["Chemical thermodynamics","रासायनिक ऊष्मागतिकी"],"cft_2d":["Crystal field splitting","क्रिस्टल क्षेत्र विभाजन"],"raoult_2d":["Raoult law and colligative properties","राउल्ट नियम एवं अणुसंख्य गुण"],"nernst_2d":["Nernst equation and electrochemistry","नर्नस्ट समीकरण एवं वैद्युत रसायन"],"kinetics_2d":["Chemical kinetics","रासायनिक गतिकी"],"coulomb_dipole_2d":["Coulomb force and dipole","कूलॉम बल एवं द्विध्रुव"],"capacitor_2d":["Capacitor","संधारित्र"],"rc_circuit_2d":["Electric circuit and resistance","विद्युत परिपथ एवं प्रतिरोध"],"lorentz_helix_2d":["Lorentz force and helical path","लॉरेंज़ बल एवं कुंडलित पथ"],"hysteresis_2d":["Magnetic hysteresis","चुंबकीय शैथिल्य"],"emi_lr_2d":["Electromagnetic induction","विद्युत चुंबकीय प्रेरण"],"lcr_ac_2d":["LCR alternating-current circuit","LCR प्रत्यावर्ती परिपथ"],"em_wave_2d":["Electromagnetic wave","विद्युत चुंबकीय तरंग"],"lens_2d":["Lens ray diagram","लेंस किरण आरेख"],"ydse_2d":["Young double-slit experiment","यंग द्वि-छिद्र प्रयोग"],"photoelectric_2d":["Photoelectric effect","प्रकाश वैद्युत प्रभाव"],"bohr_2d":["Bohr atomic model","बोर परमाणु मॉडल"],"decay_2d":["Radioactive decay","रेडियोधर्मी क्षय"],"diode_2d":["Semiconductor diode","अर्धचालक डायोड"]};
+  function xmlText(value){
+    return String(value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[ch];
+    });
+  }
+  window.VENU_I2D_SVG=window.VENU_I2D_SVG||function(rendererId){
+    var pair=I2D_TITLES[rendererId]||[String(rendererId).replace(/[_-]+/g,' '),'इंटरैक्टिव आरेख'];
+    return function(lang){
+      var title=xmlText(lang==='hi'?pair[1]:pair[0]);
+      var subtitle=lang==='hi'?'नीचे दिए गए मॉडल में मान बदलकर प्रभाव देखें':'Use the interactive model below to explore the relationship';
+      return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 104" role="img" aria-label="'+title+'"><rect x="2" y="2" width="716" height="100" rx="14" fill="#f1f5f9" stroke="#94a3b8"/><path d="M28 76 L72 54 L112 64 L154 28" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="76" r="5" fill="#2563eb"/><circle cx="154" cy="28" r="5" fill="#dc2626"/><text x="184" y="43" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#0f172a">'+title+'</text><text x="184" y="72" font-family="Arial,sans-serif" font-size="14" fill="#475569">'+xmlText(subtitle)+'</text></svg><div class="i2d" data-i2d="'+xmlText(rendererId)+'" aria-label="'+title+'"></div>';
+    };
+  };
+
+  function mount(box) {
+    if (box.dataset.i2dInit === '1') return;
+    var fn = RENDERERS[box.getAttribute('data-i2d')];
+    if (fn) { box.dataset.i2dInit = '1'; fn(box); }
+  }
+
   function scan(root) {
     if (!root || !root.querySelectorAll) return;
-    root.querySelectorAll('.i2d[data-i2d]').forEach(function (box) {
-      if (box.dataset.i2dInit === '1') return;
-      var fn = RENDERERS[box.getAttribute('data-i2d')];
-      if (fn) { box.dataset.i2dInit = '1'; fn(box); }
-    });
+    if (root.matches && root.matches('.i2d[data-i2d]')) mount(root);
+    root.querySelectorAll('.i2d[data-i2d]').forEach(mount);
   }
 
   var obs = new MutationObserver(function (recs) {
