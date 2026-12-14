@@ -551,11 +551,13 @@ try {
   // Render every Chapter 1 diagram and 3D model in Chromium, not just inspect registry mappings.
   const chapter1Render = await page.evaluate(() => {
     const chapter=window.VENU_CHAPTERS_DATA.find(x=>x.id==="physics-units-dimensions");
-    if(!chapter||chapter.sections.length!==41)throw new Error("Chapter 1 should expose all 41 sections; found "+(chapter&&chapter.sections.length)+"; sections="+JSON.stringify((chapter&&chapter.sections||[]).map(s=>({title:s.h&&s.h.en,dg:s.dg,d3:s.d3,photo:!!s.photo}))));
+    if(!chapter||chapter.sections.length!==42)throw new Error("Chapter 1 should expose 42 sections (40 visual topics and two practice banks), found "+(chapter&&chapter.sections.length));
+    const visualSections=chapter.sections.filter(section=>section.dg||section.d3);
+    if(visualSections.length!==40)throw new Error("Chapter 1 should expose exactly 40 paired visual topics, found "+visualSections.length);
     const twoD=document.createElement("div");
     twoD.id="venu-ch1-2d-live-audit";
     twoD.style.cssText="position:fixed;left:-12000px;top:0;width:900px;display:block";
-    for(const section of chapter.sections){
+    for(const section of visualSections){
       const draw=section.dg&&window.VENU_DG[section.dg];
       if(typeof draw!=="function")throw new Error("Chapter 1 missing 2D diagram: "+section.h.en);
       const en=draw("en"),hi=draw("hi");
@@ -566,12 +568,12 @@ try {
     }
     document.body.appendChild(twoD);
     const svgCount=twoD.querySelectorAll("svg.diagram2d").length;
-    if(svgCount!==41)throw new Error("Chapter 1 rendered "+svgCount+"/41 2D SVG diagrams");
+    if(svgCount!==40)throw new Error("Chapter 1 rendered "+svgCount+"/40 2D SVG diagrams");
 
     const threeD=document.createElement("div");
     threeD.id="venu-ch1-3d-live-audit";
     threeD.style.cssText="position:fixed;left:-12000px;top:0;width:390px;display:block";
-    for(const section of chapter.sections){
+    for(const section of visualSections){
       const model=section.d3&&window.VENU_D3[section.d3];
       if(!model||typeof model.frame!=="function")throw new Error("Chapter 1 missing 3D frame: "+section.h.en);
       const S=new Proxy({}, {get:()=>()=>{}});
@@ -579,13 +581,13 @@ try {
       model.frame(S,1.2,params,"en");
       model.frame(S,1.2,params,"hi");
     }
-    threeD.innerHTML=chapter.sections.map(section=>window.d3HTML(section.d3)).join("");
+    threeD.innerHTML=visualSections.map(section=>window.d3HTML(section.d3)).join("");
     document.body.appendChild(threeD);
     window.mount3d(threeD);
     return {svgCount,canvasCount:threeD.querySelectorAll("canvas.d3c").length};
   });
-  if(chapter1Render.svgCount!==41)throw new Error("Chapter 1 2D live render incomplete");
-  if(chapter1Render.canvasCount!==41)throw new Error("Chapter 1 mounted "+chapter1Render.canvasCount+"/41 3D canvases");
+  if(chapter1Render.svgCount!==40)throw new Error("Chapter 1 2D live render incomplete");
+  if(chapter1Render.canvasCount!==40)throw new Error("Chapter 1 mounted "+chapter1Render.canvasCount+"/40 3D canvases");
   await page.waitForTimeout(900);
   const chapter1Painted=await page.evaluate(()=>{
     return Array.from(document.querySelectorAll("#venu-ch1-3d-live-audit canvas.d3c")).filter(cv=>{
@@ -595,12 +597,12 @@ try {
       return false;
     }).length;
   });
-  if(chapter1Painted!==41)throw new Error("Chapter 1 only painted "+chapter1Painted+"/41 3D models");
+  if(chapter1Painted!==40)throw new Error("Chapter 1 only painted "+chapter1Painted+"/40 3D models");
   await page.evaluate(()=>{
     document.getElementById("venu-ch1-2d-live-audit")?.remove();
     document.getElementById("venu-ch1-3d-live-audit")?.remove();
   });
-  console.log("PASS: all 41 Chapter 1 2D diagrams rendered and all 41 3D models mounted and painted in Chromium");
+  console.log("PASS: all 40 Chapter 1 visual topics rendered in 2D and all 40 3D models mounted and painted; two practice banks preserved");
 
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
@@ -972,7 +974,7 @@ try {
 
   const fullPhysicsAudit = await page.evaluate(() => {
     const expected = [
-      ["physics-units-dimensions",41,40],
+      ["physics-units-dimensions",42,40],
       ["physics-motion-straight-line",29,21],
       ["physics-motion-in-a-plane",37,22],
       ["physics-laws-of-motion",48,46],
