@@ -3,7 +3,48 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['chem2_bohr_i2d'] = '<div class="i2d" data-i2d="bohr_2d"></div>';
+  DG['chem2_bohr_i2d'] = function (lang) {
+    var hi = lang === 'hi';
+    var labels = hi
+      ? { title: 'बोर का परमाणु मॉडल', nucleus: 'नाभिक', electron: 'इलेक्ट्रॉन', n1: 'n = 1', n2: 'n = 2', n3: 'n = 3', transition: 'ऊर्जा स्तर में संक्रमण', photon: 'उत्सर्जित फोटॉन', energy: 'ऊर्जा' }
+      : { title: "Bohr's Atomic Model", nucleus: 'Nucleus', electron: 'Electron', n1: 'n = 1', n2: 'n = 2', n3: 'n = 3', transition: 'Energy-level transition', photon: 'Emitted photon', energy: 'Energy' };
+    return `<svg class="diagram2d" viewBox="0 0 680 360" role="img" aria-label="${labels.title}" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="bohr-transition-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker>
+        <linearGradient id="bohr-nucleus" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+      </defs>
+      <rect x="1" y="1" width="678" height="358" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="340" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">${labels.title}</text>
+      <g fill="none" stroke="#64748b" stroke-width="2">
+        <circle cx="260" cy="180" r="45" stroke="#2563eb"/>
+        <circle cx="260" cy="180" r="85" stroke="#0d9488"/>
+        <circle cx="260" cy="180" r="125" stroke="#7c3aed"/>
+      </g>
+      <g font-size="13" font-weight="600">
+        <text x="260" y="127" text-anchor="middle" fill="#2563eb">${labels.n1}</text>
+        <text x="260" y="87" text-anchor="middle" fill="#0d9488">${labels.n2}</text>
+        <text x="260" y="47" text-anchor="middle" fill="#7c3aed">${labels.n3}</text>
+      </g>
+      <circle cx="260" cy="180" r="21" fill="url(#bohr-nucleus)" stroke="#881337" stroke-width="2"/>
+      <text x="260" y="184" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">${labels.nucleus}</text>
+      <circle cx="385" cy="180" r="7" fill="#0284c7" stroke="#075985" stroke-width="2"/>
+      <text x="397" y="165" font-size="12" fill="#075985">${labels.electron}</text>
+      <circle cx="345" cy="180" r="6" fill="#0f766e" stroke="#134e4a" stroke-width="2"/>
+      <path d="M378 180 L353 180" stroke="#d97706" stroke-width="3" marker-end="url(#bohr-transition-arrow)"/>
+      <text x="366" y="211" text-anchor="middle" font-size="11" fill="#92400e">${labels.transition}</text>
+      <path d="M430 180 q10 -18 20 0 t20 0 t20 0 t20 0" fill="none" stroke="#ea580c" stroke-width="3"/>
+      <path d="M510 180 L540 180" stroke="#ea580c" stroke-width="2" marker-end="url(#bohr-transition-arrow)"/>
+      <text x="488" y="211" text-anchor="middle" font-size="12" font-weight="600" fill="#c2410c">${labels.photon}</text>
+      <g font-size="12" fill="#334155">
+        <text x="500" y="270">${labels.energy}: E₃ → E₂</text>
+        <text x="500" y="292">ΔE = hν</text>
+      </g>
+      <g font-size="11" fill="#475569">
+        <text x="25" y="325">${hi ? 'स्थिर ऊर्जा स्तर' : 'Quantized energy levels'}</text>
+        <text x="655" y="325" text-anchor="end">${hi ? 'चित्र योजनात्मक है' : 'Schematic diagram'}</text>
+      </g>
+    </svg>`;
+  };
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
