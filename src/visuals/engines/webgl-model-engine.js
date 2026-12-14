@@ -125,6 +125,7 @@
   }
 
   async function loadRoadsideAssets(state) {
+    return;
     const loader = new GLTFLoader();
     const specs = [
       { key: 'grass', url: ROADSIDE_ASSETS.grass },
