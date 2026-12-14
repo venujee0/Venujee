@@ -162,7 +162,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || { kind: 'atomic-model', d2: !!sec.dg, d3: !!sec.d3, time: false, photo: null }, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || { kind: 'atomic-model', d2: !!sec.dg, d3: !!sec.d3, time: false, photo: null }, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var c = CH.filter(function (x) { return x.id === 'chemistry-structure-of-atom'; })[0];

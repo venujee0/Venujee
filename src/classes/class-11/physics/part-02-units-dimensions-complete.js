@@ -231,7 +231,7 @@
       photo: sec.photo || null,
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: sec.cap3 || sec.cap || { en: tEn, hi: tHi },
-      body: { en: buildBody(false), hi: buildBody(true) }
+      visualPlan: sec.visualPlan || null, body: { en: buildBody(false), hi: buildBody(true) }
     };
     return res;
   }

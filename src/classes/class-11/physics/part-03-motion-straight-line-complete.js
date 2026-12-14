@@ -178,7 +178,7 @@
       d3: sec.d3 || (isCar3D ? 'motiontrack' : null),
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: sec.cap3 || sec.cap || { en: tEn, hi: tHi },
-      body: { en: buildBody(false), hi: buildBody(true) }
+      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

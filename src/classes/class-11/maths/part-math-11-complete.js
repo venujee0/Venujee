@@ -341,7 +341,7 @@
       return out;
     }
 
-    return Object.assign({}, sec, { h: sec.h, dg: sec.dg || info.dg || null, d3: sec.d3 || (use3D ? info.d3Key : null), cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null), body: { en: buildBody(false), hi: buildBody(true) } });
+    return Object.assign({}, sec, { h: sec.h, dg: sec.dg || info.dg || null, d3: sec.d3 || (use3D ? info.d3Key : null), cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null), visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } });
   }
 
   Object.keys(BANK).forEach(function (cid) {

@@ -3,13 +3,26 @@
 'use strict';
 var CH=window.VENU_CHAPTERS_DATA||[];
 var DG=window.VENU_DG||{};
+  function bilingualDiagram(svg, titleEn, titleHi) {
+    function escapeXml(value) {
+      return String(value).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[ch]; });
+    }
+    return function (lang) {
+      var title = escapeXml(lang === 'hi' ? titleHi : titleEn);
+      var markup = svg.replace(/<svg\b([^>]*)>/, function (_match, attrs) {
+        attrs = attrs.replace(/\s+aria-label="[^"]*"/, '');
+        if (!/\sxmlns=/.test(attrs)) attrs += ' xmlns="http://www.w3.org/2000/svg"';
+        return '<svg' + attrs + ' role="img" aria-label="' + title + '"><title>' + title + '</title><desc>' + title + '</desc>';
+      });
+      return markup;
+    };
+  }
+
 var B=function(en,hi){return {en:en,hi:hi};};
 var byId=function(id){return CH.filter(function(x){return x.id===id;})[0];};
 
-DG['prac12_meter_bridge']='<svg viewBox="0 0 360 180" role="img" aria-label="Meter Bridge Wheatstone apparatus"><rect x="30" y="130" width="300" height="12" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="1.6"/><line x1="40" y1="120" x2="320" y2="120" stroke="var(--hi)" stroke-width="2.4"/><path d="M40,120 V45 H115" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="115" y="34" width="42" height="22" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="1.5"/><text x="136" y="49" font-size="11" font-weight="700" text-anchor="middle" fill="var(--phys)">R</text><line x1="157" y1="45" x2="205" y2="45" stroke="currentColor" stroke-width="1.8"/><rect x="205" y="34" width="42" height="22" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="1.5"/><text x="226" y="49" font-size="11" font-weight="700" text-anchor="middle" fill="var(--phys)">X</text><path d="M247,45 H320 V120" fill="none" stroke="currentColor" stroke-width="1.8"/><line x1="181" y1="45" x2="181" y2="85" stroke="currentColor" stroke-width="1.5"/><circle cx="181" cy="95" r="11" fill="var(--paper)" stroke="var(--hi)" stroke-width="1.8"/><text x="181" y="99" font-size="11" font-weight="700" text-anchor="middle" fill="var(--hi)">G</text><line x1="181" y1="106" x2="181" y2="120" stroke="var(--hi)" stroke-width="1.6"/><text x="110" y="160" font-size="11" font-weight="700" fill="currentColor">l cm</text><text x="245" y="160" font-size="11" font-weight="700" fill="currentColor">(100 − l) cm</text></svg>';
-
-DG['prac12_titration_kmno4']='<svg viewBox="0 0 360 190" role="img" aria-label="KMnO4 vs Oxalic Acid / Mohr Salt Titration"><rect x="158" y="14" width="16" height="88" fill="var(--chem-soft)" stroke="var(--chem)" stroke-width="1.8"/><line x1="166" y1="102" x2="166" y2="114" stroke="var(--hi)" stroke-width="2"/><polygon points="140,170 192,170 174,122 158,122" fill="var(--chem-soft)" stroke="var(--chem)" stroke-width="1.8"/><rect x="148" y="150" width="36" height="19" fill="var(--hi)" fill-opacity=".35"/><text x="245" y="55" font-size="11" font-weight="700" fill="var(--chem)">Burette: KMnO₄</text><text x="245" y="74" font-size="10" fill="currentColor">(Self-Indicator)</text><text x="245" y="156" font-size="11" font-weight="700" fill="var(--hi)">Flask: Mohr’s Salt + H₂SO₄</text></svg>';
-
+DG['prac12_meter_bridge']=bilingualDiagram('<svg viewBox="0 0 360 180" role="img" aria-label="Meter Bridge Wheatstone apparatus"><rect x="30" y="130" width="300" height="12" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="1.6"/><line x1="40" y1="120" x2="320" y2="120" stroke="var(--hi)" stroke-width="2.4"/><path d="M40,120 V45 H115" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="115" y="34" width="42" height="22" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="1.5"/><text x="136" y="49" font-size="11" font-weight="700" text-anchor="middle" fill="var(--phys)">R</text><line x1="157" y1="45" x2="205" y2="45" stroke="currentColor" stroke-width="1.8"/><rect x="205" y="34" width="42" height="22" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="1.5"/><text x="226" y="49" font-size="11" font-weight="700" text-anchor="middle" fill="var(--phys)">X</text><path d="M247,45 H320 V120" fill="none" stroke="currentColor" stroke-width="1.8"/><line x1="181" y1="45" x2="181" y2="85" stroke="currentColor" stroke-width="1.5"/><circle cx="181" cy="95" r="11" fill="var(--paper)" stroke="var(--hi)" stroke-width="1.8"/><text x="181" y="99" font-size="11" font-weight="700" text-anchor="middle" fill="var(--hi)">G</text><line x1="181" y1="106" x2="181" y2="120" stroke="var(--hi)" stroke-width="1.6"/><text x="110" y="160" font-size="11" font-weight="700" fill="currentColor">l cm</text><text x="245" y="160" font-size="11" font-weight="700" fill="currentColor">(100 − l) cm</text></svg>', "Metre bridge experiment", "मीटर सेतु प्रयोग");
+DG['prac12_titration_kmno4']=bilingualDiagram('<svg viewBox="0 0 360 190" role="img" aria-label="KMnO4 vs Oxalic Acid / Mohr Salt Titration"><rect x="158" y="14" width="16" height="88" fill="var(--chem-soft)" stroke="var(--chem)" stroke-width="1.8"/><line x1="166" y1="102" x2="166" y2="114" stroke="var(--hi)" stroke-width="2"/><polygon points="140,170 192,170 174,122 158,122" fill="var(--chem-soft)" stroke="var(--chem)" stroke-width="1.8"/><rect x="148" y="150" width="36" height="19" fill="var(--hi)" fill-opacity=".35"/><text x="245" y="55" font-size="11" font-weight="700" fill="var(--chem)">Burette: KMnO₄</text><text x="245" y="74" font-size="10" fill="currentColor">(Self-Indicator)</text><text x="245" y="156" font-size="11" font-weight="700" fill="var(--hi)">Flask: Mohr’s Salt + H₂SO₄</text></svg>', "Potassium permanganate titration", "पोटैशियम परमैंगनेट अनुमापन");
 if(!byId('physics-class-12-practicals')){
   CH.push({
     id:'physics-class-12-practicals',

@@ -155,7 +155,7 @@
       if (D3[info.d3Key]) resolvedD3 = info.d3Key;
       else if (sec.d3 && D3[sec.d3]) resolvedD3 = sec.d3;
     }
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: resolvedD3, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: resolvedD3 || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var c = CH.filter(function (x) { return x.id === 'chemistry-chemical-bonding'; })[0];
