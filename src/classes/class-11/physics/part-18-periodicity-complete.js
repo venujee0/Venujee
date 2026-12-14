@@ -142,7 +142,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: sec.dg || info.dgOverride || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var c = CH.filter(function (x) { return x.id === 'chemistry-periodicity'; })[0];

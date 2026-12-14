@@ -9,7 +9,7 @@
   D3['vsepr3d'] = D3['vsepr3d'] || {
     en: 'VSEPR molecular geometry explorer',
     hi: 'VSEPR आणविक ज्यामिति मॉडल',
-    h: 0.9, duration: 10, view: { yaw: -0.55, pitch: 0.35, zoom: 1.05 }, params: [],
+    h: 0.9, timeline: false, view: { yaw: -0.55, pitch: 0.35, zoom: 1.05 }, params: [],
     frame: function (S, t, P, lang) {
       S.ball([0, 0, 0], 0.22, 'gold');
       [[0, 1.1, 0], [1, -0.55, 0.65], [-1, -0.55, 0.65], [0, -0.55, -1]].forEach(function (p, i) {
@@ -22,7 +22,7 @@
   D3['mo3d'] = D3['mo3d'] || {
     en: 'Molecular orbital overlap model',
     hi: 'आणविक कक्षक अतिव्यापन मॉडल',
-    h: 0.9, duration: 10, view: { yaw: -0.55, pitch: 0.35, zoom: 1.05 }, params: [],
+    h: 0.9, timeline: false, view: { yaw: -0.55, pitch: 0.35, zoom: 1.05 }, params: [],
     frame: function (S, t, P, lang) {
       S.ball([-0.82, 0, 0], 0.22, 'accent');
       S.ball([0.82, 0, 0], 0.22, 'chem');
