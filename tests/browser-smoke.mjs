@@ -399,7 +399,8 @@ try {
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.38,{steps:5});
   await page.waitForTimeout(900);
   const walkStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(!(walkStatus.motionDistance>0.05)||!(walkStatus.motionSpeed>0)||(manModelStatus.loaded&&walkStatus.activeClip!=="walk"))throw new Error("Upward joystick drag must advance Man: "+JSON.stringify(walkStatus));
+  const joystickDebug=await page.evaluate(()=>{const el=document.querySelector("#app .fig3 .d3"),m=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el),base=el&&el.querySelector("[data-joy-base]");return m?{object:m.object,mode:m.drive.mode,joystick:m.drive.joystick,speed:m.drive.speed,displacement:m.drive.displacement,joyStatus:el.querySelector("[data-joy-status]")?.textContent,joyHidden:el.querySelector("[data-man-joystick]")?.hidden,baseRect:base?(()=>{const r=base.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}})():null}:null;});
+  if(!(walkStatus.motionDistance>0.05)||!(walkStatus.motionSpeed>0)||(manModelStatus.loaded&&walkStatus.activeClip!=="walk"))throw new Error("Upward joystick drag must advance Man: "+JSON.stringify({walkStatus,joystickDebug}));
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.82,{steps:5});
   await page.waitForFunction(() => {
     const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3"));
