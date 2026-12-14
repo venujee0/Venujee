@@ -14,7 +14,7 @@
       var hi=lang==='hi';
       var title=hi?(PRACTICAL_TITLES_HI[key]||'प्रायोगिक आरेख'):titleEn;
       var output=source.replace(/aria-label="[^"]*"/,'aria-label="'+escapeSvgText(title)+'"');
-      output=output.replace(/<svg([^>]*)>/,'<svg$1><title>'+escapeSvgText(title)+'</title>');
+      output=output.replace(/<svg([^>]*)>/,function(match,attrs){var cls=/\\bclass\\s*=/.test(attrs)?'':' class="diagram2d"';return '<svg'+cls+attrs+'><title>'+escapeSvgText(title)+'</title>';});
       if(hi)Object.keys(PRACTICAL_LABELS_HI).forEach(function(en){output=output.split(en).join(PRACTICAL_LABELS_HI[en]);});
       return output;
     };
