@@ -668,7 +668,7 @@ try {
     const maths=all.filter(c=>c.subject==="maths");
     const chemistry=all.filter(c=>c.subject==="chemistry");
     const coreChemistry=chemistry.filter(c=>c.ord>=1&&c.ord<=9);
-    const supplementalChemistry=chemistry.filter(c=>c.ord>=10);
+    const supplementalChemistry=chemistry.filter(c=>c.ord>=10&&c.id!=="chemistry-class-11-practicals");
     if(physics.length!==15)throw new Error("Expected 15 active Class XI Physics chapters (including practical experimental skills), found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
     if(coreChemistry.length!==9)throw new Error("Expected all nine core Chemistry chapters, found "+coreChemistry.length);
