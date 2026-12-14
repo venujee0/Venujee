@@ -688,7 +688,7 @@ try {
           const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:TODO|TBD)\b|(?:=\s*undefined\b)|(?:\{\{\s*undefined\s*\}\})/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
-            if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
+            if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg+" in "+ch.id+" / "+section.h.en+" (class="+ch.cls+", subject="+ch.subject+", ord="+ch.ord+")");
             const enVisual=String(draw("en")),hiVisual=String(draw("hi"));if(section.visualPlan&&section.visualPlan.kind==="periodic-table"){if(!enVisual.includes('role="grid"')||!hiVisual.includes('role="grid"')||(enVisual.match(/data-pt-element=/g)||[]).length!==118)throw new Error("Pass "+pass+": incomplete interactive periodic table "+section.dg);}else if(!enVisual.includes("<svg")||!hiVisual.includes("<svg"))throw new Error("Pass "+pass+": broken bilingual 2D diagram "+section.dg);
             visual2d++;
           }
