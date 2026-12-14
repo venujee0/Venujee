@@ -69,3 +69,20 @@
     });
   });
 })();
+
+
+/* Final invariant: exercise sections are question banks, not standalone teaching topics. */
+(function(){
+  'use strict';
+  (window.VENU_CHAPTERS_DATA||[]).forEach(function(ch){
+    (ch.sections||[]).forEach(function(section){
+      var title=section&&section.h&&section.h.en||'';
+      if(/practice exercise|hard practice problems/i.test(title)){
+        section.dg=null;
+        section.d3=null;
+        section.cap=null;
+        section.cap3=null;
+      }
+    });
+  });
+})();
