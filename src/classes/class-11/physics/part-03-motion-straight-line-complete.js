@@ -125,7 +125,7 @@
   function upgradeSection(sec) {
     if (!sec || !sec.h) return sec;
     var enH = sec.h.en || '', hiH = sec.h.hi || enH;
-    if (/30 Hard Practice|Chapter practice exercise/i.test(enH)) return sec;
+    if (/practice exercise|hard practice problems|30 hard practice/i.test(enH)) { sec.dg = null; sec.d3 = null; return sec; }
 
     var info = matchBank(enH);
     var tEn = cleanTitle(enH), tHi = cleanTitle(hiH);
