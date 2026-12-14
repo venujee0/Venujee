@@ -4,23 +4,23 @@ const browser = await chromium.launch({ headless: true, args: ["--enable-webgl",
 const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
 const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
-page.on("console", message => { if (message.type() === "error") { const location=message.location(); const detail=message.text()+" ["+(location.url||"unknown")+"]"; if (/firestore\.googleapis\.com\/google\.firestore\.v1\.Firestore\/Listen\/channel/.test(detail)) return; errors.push(detail); } });
-page.on("response", response => { if (response.status() >= 400 && !/firestore\.googleapis\.com\/google\.firestore\.v1\.Firestore\/Listen\/channel/.test(response.url())) errors.push("HTTP "+response.status()+": "+response.url()); });
+page.on("console", message => { if (message.type() === "error") { const location=message.location(); const detail=message.text()+" ["+(location.url||"unknown")+"]"; if (false) return; errors.push(detail); } });
+page.on("response", response => { if (response.status() >= 400 && true) errors.push("HTTP "+response.status()+": "+response.url()); });
 page.on("requestfailed", request => {
-  if (!/google-analytics|doubleclick|recaptcha|firestore\.googleapis\.com/.test(request.url())) errors.push("Request failed: " + request.url());
+  if (!/google-analytics|doubleclick|recaptcha/.test(request.url())) errors.push("Request failed: " + request.url());
 });
 try {
   const baseURL = process.env.BASE_URL || "http://127.0.0.1:4173/";
   await page.goto(baseURL, { waitUntil: "domcontentloaded" });
   await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 90000 });
-  for (const selector of ["#venu-email", "#venu-password", "#venu-google", "#venu-guest"]) {
+  for (const selector of ["#venu-email", "#venu-password", "#venu-guest"]) {
     await page.locator(selector).waitFor({ state: "visible" });
   }
   if (await page.locator("#app .hero h1").count()) throw new Error("Home page is visible before login");
   await page.goto(baseURL + "#mock", { waitUntil: "domcontentloaded" });
   await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 15000 });
   const authNotice = await page.locator("#venu-auth-message").innerText();
-  if (!/Sign in with your account to access Mock Tests and PYQs|मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें/.test(authNotice)) {
+  if (!/Sign in to access Mock Tests and PYQs|मॉक टेस्ट और PYQ के लिए लॉगिन करें/.test(authNotice)) {
     throw new Error("Protected Mock Test route did not show the account-login notice");
   }
 
@@ -88,7 +88,7 @@ try {
   await page.locator("#venu-student-class").selectOption("11");
   await page.locator("#venu-profile-form button[type=submit]").click();
   await page.locator("#venu-confirm").waitFor({ state: "visible", timeout: 15000 });
-  // Visual-only run: bypass Firestore guest writes, which are separately audited and currently denied by rules.
+  // Guest data is session-only and is never sent to the Cloudflare API.
   await page.evaluate(() => {
     if (window.VENU_DATA) {
       window.VENU_DATA.saveProfile = () => Promise.resolve();
@@ -102,7 +102,7 @@ try {
   if (!(await page.locator("#venu-comment").isDisabled())) throw new Error("Guest can type a public comment");
   if (!(await page.locator("#venu-public-feedback button[type=submit]").isDisabled())) throw new Error("Guest can submit a public comment");
   const guestCommentNotice = await page.locator("#venu-feedback-status").innerText();
-  if (!/Only registered-account users can post comments|केवल पंजीकृत खाते/.test(guestCommentNotice)) throw new Error("Guest comment restriction notice is missing");
+  if (!/Sign in with a registered account to post feedback|सुझाव भेजने के लिए पंजीकृत खाते से लॉगिन करें/.test(guestCommentNotice)) throw new Error("Guest comment restriction notice is missing");
   await page.locator("#venu-public-feedback").evaluate(form => {
     form.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
   });
