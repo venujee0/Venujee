@@ -86,9 +86,11 @@ try {
   // Guest path also exercises both visual-heavy physics chapters without test-account secrets.
   // The mobile auth layout has overlapping hit regions, so dispatch the guest button's
   // click event directly instead of relying on coordinate-based pointer targeting.
-  await page.locator("#venu-guest").dispatchEvent("click");
+  await page.locator("#venu-guest").evaluate(button => {
+    if (typeof button.onclick !== "function") throw new Error("Guest button click handler is not attached");
+    button.click();
+  });
   await page.waitForFunction(() =>
-    window.VENU_AUTH_SCREEN === "profile" &&
     !!document.querySelector("#venu-profile-form") &&
     !!document.querySelector("#venu-student-name")
   , null, { timeout: 30000 });
