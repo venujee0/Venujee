@@ -485,6 +485,8 @@ try {
   await page.locator("#app a.tl").filter({ hasText: "Motion in a Plane" }).click();
   await page.locator('#app a.tl[href^="#b11-physics-p"]').filter({ hasText: "Scalars and vectors" }).click();
   await page.locator("#app .fig2 svg").waitFor({ state: "visible", timeout: 15000 });
+  const chapter3Debug = await page.evaluate(() => { const c=window.VENU_CHAPTERS_DATA.find(x=>x.id==="physics-motion-in-a-plane"),s=c&&c.sections.find(x=>/Scalars and vectors/i.test(x.h&&x.h.en||"")),el=document.querySelector("#app .fig3");return {section:s&&{title:s.h.en,dg:s.dg,d3:s.d3,dgType:typeof window.VENU_DG[s.dg],d3Exists:!!window.VENU_D3[s.d3]},fig3:el&&el.innerHTML.slice(0,1000),fig3Hidden:el&&!!el.offsetParent,hash:location.hash}; });
+  console.log("CHAPTER 3 VECTOR RENDER DIAGNOSTIC "+JSON.stringify(chapter3Debug));
   await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
 
