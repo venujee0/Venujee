@@ -146,7 +146,7 @@
   function logout() {
     if(data.endSession)data.endSession();
     var p=api.token()?api.logout().catch(function(){}):Promise.resolve();
-    p.finally(function(){user=null;guest=false;profile=null;role='guest';w.VENU_PROFILE=null;w.VENU_AUTH_LOCKED=true;w.VENU_AUTH_SCREEN='';try{sessionStorage.removeItem('venu.guestMode');sessionStorage.removeItem('venu.guestProfile');}catch(_){}location.hash='login';loginView();});
+    return p.finally(function(){user=null;guest=false;profile=null;role='guest';w.VENU_PROFILE=null;w.VENU_AUTH_LOCKED=true;w.VENU_AUTH_SCREEN='';try{sessionStorage.removeItem('venu.guestMode');sessionStorage.removeItem('venu.guestProfile');}catch(_){}location.hash='login';loginView();});
   }
   function goHome(){w.VENU_AUTH_LOCKED=false;w.VENU_AUTH_SCREEN='';location.hash='home';renderHeader();}
   function guardRoute() {
