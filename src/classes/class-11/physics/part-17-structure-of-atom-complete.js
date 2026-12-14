@@ -143,7 +143,7 @@
       out += '<h3>7. ' + L('Formula Derivation — Step by Step', 'Formula की Derivation – Step by Step') + '</h3><ol><li>' + L(info.derivEn, info.derivHi) + '</li></ol>';
       out += '<h3>8. ' + L('Rules & Conditions', 'सभी नियम और Conditions') + '</h3><ul><li>' + L(info.rulesEn, info.rulesHi) + '</li></ul>';
       out += '<h3>9. ' + L('2D Diagrams & Graphs', '2D Diagrams और Graphs') + '</h3><p>' + L('Use the interactive Bohr Orbit & Spectrum simulator below.', 'नीचे दिए गए बोर कक्षा व हाइड्रोजन स्पेक्ट्रम सिमुलेटर में स्लाइडर चलाकर संक्रमण देखें।') + '</p><div class="slot-2d"></div>';
-      if (use3D) out += '<h3>10. ' + L('3D Model / Animation', '3D Model / Animation') + '</h3><p>' + L('Explore the interactive 3D atomic orbital / Bohr shell model below.', 'नीचे दिए गए 3D मॉडल में परमाणु कक्षक / बोर कक्षा का त्रिविमीय रूप देखें।') + '</p><div class="slot-3d"></div>';
+      if (sec.d3) out += '<h3>10. ' + L('3D Model / Animation', '3D Model / Animation') + '</h3><p>' + L('Explore the interactive 3D atomic orbital / Bohr shell model below.', 'नीचे दिए गए 3D मॉडल में परमाणु कक्षक / बोर कक्षा का त्रिविमीय रूप देखें।') + '</p><div class="slot-3d"></div>';
       out += '<h3>11. ' + L('Solved Examples — Easy to Hard', 'Solved Examples – आसान से कठिन') + '</h3><article class="ex"><div class="exh"><b>' + L('Hard Solved Example', 'कठिन हल किया गया उदाहरण') + '</b><span class="pill">JEE Advanced / Olympiad</span></div><div class="exq">' + L(info.qEn, info.qHi) + '</div><div class="sol-l">' + L('Solution', 'हल') + '</div><div class="exa">' + L(info.sEn, info.sHi) + '</div></article>';
       out += '<h3>12. ' + L('Question Solving Methods', 'अलग-अलग Question Solving Methods') + '</h3><ol><li>' + L('Check 1-electron applicability for Bohr, use hc ≈ 1240 eV·nm for photons, and verify (n − l − 1) / l for nodes.', 'बोर सूत्र केवल 1-इलेक्ट्रॉन तंत्र पर लगाएँ, फोटॉन में hc = 1240 eV·nm और नोड के लिए (n−l−1) व l जाँचें।') + '</li></ol>';
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
@@ -162,7 +162,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var c = CH.filter(function (x) { return x.id === 'chemistry-structure-of-atom'; })[0];
