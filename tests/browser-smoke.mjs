@@ -664,7 +664,7 @@ try {
 
   const twentyPassAudit = await page.evaluate(() => {
     const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11);
-    const physics=all.filter(c=>c.subject==="physics");
+    const physics=all.filter(c=>c.subject==="physics"&&c.ord>=1);
     const maths=all.filter(c=>c.subject==="maths");
     const chemistry=all.filter(c=>c.subject==="chemistry");
     const coreChemistry=chemistry.filter(c=>c.ord>=1&&c.ord<=9);
