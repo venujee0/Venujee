@@ -76,6 +76,10 @@ try {
     await page.locator("#app .paper").waitFor({ state: "visible" });
     await page.locator("a.brand").click();
     await page.locator("#app .hero h1").waitFor({ state: "visible" });
+    // Leave the optional authenticated-account scenario in a clean signed-out state
+    // before the independent guest-only browser flow begins.
+    await page.evaluate(() => window.VENU_AUTH.logout());
+    await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 30000 });
   }
 
 
