@@ -1137,9 +1137,8 @@ try {
   console.log("PASS: Chemistry real laboratory photo, caption, source and licence attribution.");
 
 
-  // Wait for the sequential content loader to finish before auditing the full Class XII registry.
-  await page.waitForFunction(() => !!document.getElementById("venu-bg-load"), { timeout: 30000 });
-  await page.waitForFunction(() => !document.getElementById("venu-bg-load") && Array.isArray(window.VENU_CHAPTERS_DATA) && window.VENU_CHAPTERS_DATA.some(ch=>ch.cls===12), { timeout: 90000 });
+  // The sequential loader may already have completed while earlier chapters were being tested.
+  await page.waitForFunction(() => !document.getElementById("venu-bg-load") && Array.isArray(window.VENU_CHAPTERS_DATA) && window.VENU_CHAPTERS_DATA.some(ch=>ch.cls===12), null, { timeout: 90000 });
 
   // Class XII chapters are currently 2D-first; practice banks are not visual topics and 3D mappings are optional.
   const class12VisualAudit = await page.evaluate(() => {
