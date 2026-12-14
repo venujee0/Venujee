@@ -1,5 +1,16 @@
 name: VenuJEE static and syntax audit
 on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'app.js'
+      - 'styles.css'
+      - 'src/**'
+      - 'tests/check-js-syntax.mjs'
+      - 'tests/browser-smoke.mjs'
+      - 'build.py'
+      - '.github/workflows/audit-site.yml'
   push:
     branches: [main]
     paths:
