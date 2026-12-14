@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys12_c3_i2d'] = '<div class="i2d" data-i2d="rc_circuit_2d"></div>';
+  DG['phys12_c3_i2d'] = window.VENU_I2D_SVG('rc_circuit_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/[.;]+$/, '').trim();

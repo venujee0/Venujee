@@ -5,9 +5,9 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['chem12_raoult_i2d'] = '<div class="i2d" data-i2d="raoult_2d"></div>';
-  DG['chem12_nernst_i2d'] = '<div class="i2d" data-i2d="nernst_2d"></div>';
-  DG['chem12_kinetics_i2d'] = '<div class="i2d" data-i2d="kinetics_2d"></div>';
+  DG['chem12_raoult_i2d'] = window.VENU_I2D_SVG('raoult_2d');
+  DG['chem12_nernst_i2d'] = window.VENU_I2D_SVG('nernst_2d');
+  DG['chem12_kinetics_i2d'] = window.VENU_I2D_SVG('kinetics_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
