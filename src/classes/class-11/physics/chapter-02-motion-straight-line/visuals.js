@@ -44,6 +44,8 @@ ch.sections.forEach(function(s){
  ];
  var found=null;for(var i=0;i<map.length;i++){if(map[i][0].test(t)){found=map[i];break;}}
  if(!found)return;
+ var diagramKey='c2_'+found[1];
+ if(typeof window.VENU_DG?.[diagramKey]==='function')s.dg=diagramKey;
  if(found[1]==='positionTime'&&D3.positionTimePiecewise3d){
   s.d3='positionTimePiecewise3d';
   s.cap3=B('A synchronized 3D position-time graph with a 2 s rest interval and 2 m/s motion.','2 सेकंड विराम और 2 m/s गति वाला समकालिक 3D स्थिति-समय ग्राफ।');
