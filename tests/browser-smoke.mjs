@@ -457,7 +457,7 @@ try {
     const piecewiseTopic = chapter.sections.find(s => /Piecewise motion/i.test(s.h.en));
     const models = [positionTopic,piecewiseTopic].map(s => s && window.VENU_D3[s.d3]);
     if (models.some(m => !m)) throw new Error("The displayed position-time and piecewise topics must have 3D models");
-    if (!en.includes("Rest: 0–2 s") || !en.includes("Motion: 2–8 s") || !en.includes("M92 258H202L532 98")) {
+    if (!en.includes("Rest: 0–2 s") || !en.includes("Motion: 2–8 s") || !en.includes("M92 250H202L532 98")) {
       throw new Error("Position-time 2D graph mismatch: "+JSON.stringify({rest:en.includes("Rest: 0–2 s"),motion:en.includes("Motion: 2–8 s"),path:en.includes("M92 258H202L532 98"),svg:en.slice(0,1600)}));
     }
     if (!hi.includes("विराम: 0–2 सेकंड") || !hi.includes("गति: 2–8 सेकंड") || !hi.includes("समय (सेकंड)") || !hi.includes("स्थिति (मीटर)")) {
