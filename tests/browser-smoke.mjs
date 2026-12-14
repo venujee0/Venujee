@@ -551,7 +551,7 @@ try {
   // Render every Chapter 1 diagram and 3D model in Chromium, not just inspect registry mappings.
   const chapter1Render = await page.evaluate(() => {
     const chapter=window.VENU_CHAPTERS_DATA.find(x=>x.id==="physics-units-dimensions");
-    if(!chapter||chapter.sections.length!==41)throw new Error("Chapter 1 should expose all 41 sections");
+    if(!chapter||chapter.sections.length!==41)throw new Error("Chapter 1 should expose all 41 sections; found "+(chapter&&chapter.sections.length)+"; sections="+JSON.stringify((chapter&&chapter.sections||[]).map(s=>({title:s.h&&s.h.en,dg:s.dg,d3:s.d3,photo:!!s.photo}))));
     const twoD=document.createElement("div");
     twoD.id="venu-ch1-2d-live-audit";
     twoD.style.cssText="position:fixed;left:-12000px;top:0;width:900px;display:block";
