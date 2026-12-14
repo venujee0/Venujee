@@ -74,7 +74,7 @@
     {
       re: /Planck|Photoelectric|Bohr|Spectrum|Rydberg|Hydrogen|de Broglie|Heisenberg|Dual nature/i,
       has3D: true,
-      d3Key: 'orbit3d',
+      d3Key: 'bohrOrbits',
       dgOverride: 'chem2_bohr_i2d',
       defEn: '<b>Bohr Model (1-electron species):</b> mvr = nh/(2π), r_n = 0.529(n²/Z) Å, v_n = 2.18×10⁶(Z/n) m/s, E_n = −13.6(Z²/n²) eV. <b>Rydberg:</b> 1/λ = R_H Z² (1/n₁² − 1/n₂²). <b>de Broglie:</b> λ = h/p = h/√(2mK). <b>Heisenberg:</b> Δx · Δp ≥ h/(4π).',
       defHi: '<b>बोर मॉडल:</b> mvr = nh/(2π), r_n = 0.529(n²/Z) Å, E_n = −13.6(Z²/n²) eV। <b>रिडबर्ग सूत्र:</b> 1/λ = R_H Z² (1/n₁² − 1/n₂²) । <b>डी-ब्रॉग्ली:</b> λ = h/p। <b>अनिश्चितता:</b> Δx·Δp ≥ h/(4π)।',
