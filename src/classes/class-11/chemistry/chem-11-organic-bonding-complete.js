@@ -6,7 +6,29 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
   var D3 = window.VENU_D3 = window.VENU_D3 || {};
-  DG['chem_vsepr_i2d'] = window.VENU_I2D_SVG('chem_vsepr_2d');
+  DG['chem_vsepr_i2d'] = function (lang) {
+    var hi = lang === 'hi';
+    var title = hi ? 'VSEPR: इलेक्ट्रॉन युग्म प्रतिकर्षण' : 'VSEPR: Electron-pair repulsion';
+    var central = hi ? 'केंद्रीय परमाणु' : 'Central atom';
+    var bonds = hi ? 'बंध युग्म' : 'Bond pairs';
+    var shape = hi ? 'AX₄: चतुष्फलकीय व्यवस्था' : 'AX₄: tetrahedral arrangement';
+    var note = hi ? 'युग्म अधिकतम दूरी पर व्यवस्थित होते हैं' : 'Electron pairs arrange as far apart as possible';
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" role="img" aria-label="' + title + '" style="width:100%;height:auto">' +
+      '<defs><linearGradient id="vseprBond" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>' +
+      '<rect x="8" y="8" width="624" height="374" rx="18" fill="#0b1220" stroke="#334155"/>' +
+      '<text x="320" y="42" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="700">' + title + '</text>' +
+      '<g stroke="url(#vseprBond)" stroke-width="8" stroke-linecap="round">' +
+      '<path d="M320 190 L320 91"/><path d="M320 190 L472 235"/><path d="M320 190 L168 235"/><path d="M320 190 L320 302"/>' +
+      '</g>' +
+      '<g fill="#38bdf8" stroke="#e0f2fe" stroke-width="2">' +
+      '<circle cx="320" cy="91" r="27"/><circle cx="472" cy="235" r="27"/><circle cx="168" cy="235" r="27"/><circle cx="320" cy="302" r="27"/>' +
+      '</g>' +
+      '<circle cx="320" cy="190" r="38" fill="#f59e0b" stroke="#fef3c7" stroke-width="3"/>' +
+      '<g fill="#07111f" font-size="17" font-weight="700" text-anchor="middle"><text x="320" y="97">Y</text><text x="472" y="241">Y</text><text x="168" y="241">Y</text><text x="320" y="308">Y</text><text x="320" y="197">X</text></g>' +
+      '<g fill="#e2e8f0" font-size="14" text-anchor="middle"><text x="320" y="70">' + bonds + '</text><text x="320" y="352">' + shape + '</text><text x="320" y="372" font-size="12">' + note + '</text></g>' +
+      '<text x="320" y="142" text-anchor="middle" fill="#cbd5e1" font-size="12">' + central + '</text>' +
+      '</svg>';
+  };
   D3['organic3d'] = D3['organic3d'] || {
     en: 'Tetrahedral organic carbon and substituents',
     hi: 'चतुष्फलकीय कार्बनिक कार्बन एवं प्रतिस्थापक',
