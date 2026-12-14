@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys8_ss_i2d'] = '<div class="i2d" data-i2d="stress_strain_2d"></div>';
+  DG['phys8_ss_i2d'] = window.VENU_I2D_SVG('stress_strain_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();

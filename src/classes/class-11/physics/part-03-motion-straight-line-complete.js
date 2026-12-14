@@ -6,8 +6,8 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys2_kin_i2d'] = '<div class="i2d" data-i2d="kin_graphs"></div>';
-  DG['phys2_rel_i2d'] = '<div class="i2d" data-i2d="rel_motion_1d"></div>';
+  DG['phys2_kin_i2d'] = window.VENU_I2D_SVG('kin_graphs');
+  DG['phys2_rel_i2d'] = window.VENU_I2D_SVG('rel_motion_1d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();

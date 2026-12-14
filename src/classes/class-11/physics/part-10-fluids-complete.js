@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys9_bern_i2d'] = '<div class="i2d" data-i2d="bernoulli_2d"></div>';
+  DG['phys9_bern_i2d'] = window.VENU_I2D_SVG('bernoulli_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
