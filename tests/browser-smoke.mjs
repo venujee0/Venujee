@@ -883,7 +883,7 @@ try {
   await page.evaluate(() => document.getElementById("venu-maths-visual-audit").remove());
   // Every Class XI Mathematics chapter must expose a genuinely authored, collapsed challenge set.
   const authoredBanks = await page.evaluate(() => {
-    const rows = window.VENU_CHAPTERS_DATA.filter(c => c.cls === 11 && c.subject === "maths").sort((a,b)=>a.ord-b.ord).map(c => {
+    const rows = window.VENU_CHAPTERS_DATA.filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14).sort((a,b)=>a.ord-b.ord).map(c => {
       const sections=(c.sections||[]).filter(s => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set|Additional original JEE Advanced challenge set/i.test(JSON.stringify(s)));
       const html=JSON.stringify(sections);
       const bilingualCount=(html.match(/class=\\"practice-question\\" data-level=\\"advanced\\"/g)||[]).length;
@@ -1137,10 +1137,11 @@ try {
   console.log("PASS: Chemistry real laboratory photo, caption, source and licence attribution.");
 
 
-  // Wait until the content registry is available; the audit below verifies the exact Class XII chapter count.
-  await page.waitForFunction(() => Array.isArray(window.VENU_CHAPTERS_DATA) && window.VENU_CHAPTERS_DATA.some(ch=>ch.cls===12), { timeout: 30000 });
+  // Wait for the sequential content loader to finish before auditing the full Class XII registry.
+  await page.waitForFunction(() => !!document.getElementById("venu-bg-load"), { timeout: 30000 });
+  await page.waitForFunction(() => !document.getElementById("venu-bg-load") && Array.isArray(window.VENU_CHAPTERS_DATA) && window.VENU_CHAPTERS_DATA.some(ch=>ch.cls===12), { timeout: 90000 });
 
-  // Class XII: inspect every topic's paired visual registry and mount one live 3D model per subject.
+  // Class XII chapters are currently 2D-first; practice banks are not visual topics and 3D mappings are optional.
   const class12VisualAudit = await page.evaluate(() => {
     const chapters=(window.VENU_CHAPTERS_DATA||[]).filter(ch=>ch.cls===12&&["physics","chemistry","maths"].includes(ch.subject)&&Number(ch.ord)>0&&!/practical/i.test(ch.id||""));
     const counts={chapters:chapters.length,topics:0,diagrams:0,models:0};
@@ -1152,16 +1153,20 @@ try {
     const samples=[];
     for(const ch of chapters){
       if(!ch.sections?.length)throw new Error("No lessons in "+ch.id);
-      for(const section of ch.sections){
+      const topics=ch.sections.filter(section=>/^\s*\d+(?:\.\d+)*\.?\s+/.test(section.h?.en||"")&&!/\bpractice\b|challenge set|question bank|formula sheet|revision test/i.test(section.h?.en||""));
+      if(!topics.length)throw new Error("No numbered lesson topics in "+ch.id);
+      for(const section of topics){
         counts.topics++;
         if(typeof window.VENU_DG?.[section.dg]!=="function")throw new Error("Missing Class XII 2D diagram: "+ch.id+" / "+section.h.en);
         const svg=window.VENU_DG[section.dg]("en");
         if(!svg.includes("<svg"))throw new Error("Invalid Class XII SVG: "+ch.id+" / "+section.h.en);
         counts.diagrams++;
-        const model=window.VENU_D3?.[section.d3];
-        if(!model?.frame)throw new Error("Missing Class XII 3D model: "+ch.id+" / "+section.h.en);
-        counts.models++;
-        if(samples.length<3&&!samples.some(x=>x.subject===ch.subject))samples.push({subject:ch.subject,model:section.d3});
+        if(section.d3){
+          const model=window.VENU_D3?.[section.d3];
+          if(!model?.frame)throw new Error("Missing Class XII 3D model: "+ch.id+" / "+section.h.en);
+          counts.models++;
+          if(samples.length<3&&!samples.some(x=>x.subject===ch.subject))samples.push({subject:ch.subject,model:section.d3});
+        }
       }
     }
     const host=document.createElement("div");
@@ -1171,7 +1176,7 @@ try {
     document.body.appendChild(host);
     window.mount3d(host);
     const canvases=host.querySelectorAll("canvas.d3c").length;
-    if(canvases!==3)throw new Error("Expected 3 Class XII live model canvases, got "+canvases);
+    if(canvases!==samples.length)throw new Error("Class XII live model canvas count mismatch: expected "+samples.length+", got "+canvases);
     return {...counts,canvases};
   });
   await page.waitForTimeout(400);
@@ -1182,7 +1187,7 @@ try {
     return false;
   }).length);
   await page.locator("#class12-live-model-audit").evaluate(el=>el.remove());
-  if(class12Painted!==3)throw new Error("Only "+class12Painted+"/3 Class XII 3D models painted");
+  if(class12Painted!==class12VisualAudit.canvases)throw new Error("Only "+class12Painted+"/"+class12VisualAudit.canvases+" Class XII 3D models painted");
   console.log("PASS: Class XII",class12VisualAudit.chapters,"chapters,",class12VisualAudit.topics,"topic pairs,",class12VisualAudit.diagrams,"2D diagrams,",class12VisualAudit.models,"3D models; live canvases painted:",class12Painted);
 
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));

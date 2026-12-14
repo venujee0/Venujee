@@ -69,7 +69,7 @@
     if (/30 Hard Practice|Chapter practice exercise/i.test(enH)) return sec;
     var info = matchBank(enH), tEn = cleanTitle(enH), tHi = cleanTitle(hiH);
     var origEn = (sec.body && sec.body.en) || '', origHi = (sec.body && sec.body.hi) || origEn;
-    var use3D = !!info.has3D && /Isomerism|Crystal field|Valence bond|Geometry/i.test(enH);
+    var use3D = !!info.has3D && /Isomerism|Crystal field|Valence bond|Geometry/i.test(enH) && !!(window.VENU_D3 && window.VENU_D3[info.d3Key] && typeof window.VENU_D3[info.d3Key].frame === 'function');
 
     function buildBody(isHi) {
       var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = isHi ? origHi : origEn;

@@ -370,7 +370,7 @@
     var info = BANK[chId] || BANK['maths-relations-and-functions'];
     var tEn = cleanTitle(enH), tHi = cleanTitle(hiH);
     var origEn = (sec.body && sec.body.en) || '', origHi = (sec.body && sec.body.hi) || origEn;
-    var use3D = !!info.has3D;
+    var use3D = !!info.has3D && !!(window.VENU_D3 && window.VENU_D3[info.d3Key] && typeof window.VENU_D3[info.d3Key].frame === 'function');
 
     function buildBody(isHi) {
       var L = function (e, h) { return isHi ? h : e; }, orig = isHi ? origHi : origEn;
