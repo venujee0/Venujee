@@ -500,8 +500,8 @@
 
     return {
       h: sec.h,
-      dg: info.dgOverride || sec.dg || null,
-      d3: use3D ? (info.d3Key || 'vector') : null,
+      dg: sec.dg || info.dgOverride || null,
+      d3: sec.d3 || (use3D ? (info.d3Key || 'vector') : null),
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null,
       body: { en: buildBody(false), hi: buildBody(true) }
