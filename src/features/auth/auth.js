@@ -150,7 +150,7 @@
     if(guest && /^(mock|mock-|mock\d|t11|t12|pyq|instructions)/.test(h)){guest=false;profile=null;try{sessionStorage.removeItem('venu.guestMode');sessionStorage.removeItem('venu.guestProfile');}catch(_){}location.hash='login';loginView(tr('Sign in to access Mock Tests and PYQs.','मॉक टेस्ट और PYQ के लिए लॉगिन करें।'));return;}
     if(!user&&!guest&&h!=='login'&&h!=='signup'&&h!=='help'){var protectedRoute=/^(mock|mock-|mock\\d|t11|t12|pyq|instructions)/.test(h);if(protectedRoute)pendingRoute=h;history.replaceState(null,'',location.pathname+location.search+'#login');loginView(protectedRoute?tr('Sign in to access Mock Tests and PYQs.','मॉक टेस्ट और PYQ के लिए लॉगिन करें।'):'');return;}
     if(h==='help'){helpView();return;}
-    if(h==='login'){if(user){goHome();}else loginView();}
+    if(h==='login'){if(user){goHome();}else if(authScreen==='login'){loginView();}}
   }
   w.addEventListener('hashchange',guardRoute);
   w.addEventListener('venu:languagechange',function(){if(authScreen==='login')loginView();else if(authScreen==='signup')signupView();else if(authScreen==='profile')profileView(guest);else if(authScreen==='help')helpView();renderHeader();});
