@@ -630,7 +630,10 @@ try {
       }else if(section.d3)throw new Error("Atom topic has an unnecessary 3D model: "+section.h.en);
     }
     if(atom2D!==36||atom3D!==12)throw new Error("Atom visual policy counts changed unexpectedly: "+atom2D+" 2D / "+atom3D+" 3D");
-    const seq=get("maths-sequences-series"),calculus=get("maths-limits-derivatives");
+    const seqMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="maths-sequences-series");
+    const seq=seqMatches.find(c=>c.cls===11&&c.subject==="maths"&&c.ord===8)||seqMatches[seqMatches.length-1]||null;
+    const calculusMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="maths-limits-derivatives");
+    const calculus=calculusMatches.find(c=>c.cls===11&&c.subject==="maths"&&c.ord===12)||calculusMatches[calculusMatches.length-1]||null;
     if(!seq||seq.sections.length<17)throw new Error("Sequence and Series missing HP, AGP or miscellaneous methods");
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
       if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
