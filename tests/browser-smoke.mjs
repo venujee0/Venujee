@@ -679,6 +679,11 @@ try {
     for(let i=0;i<expectedChemistryCounts.length;i++){const ch=coreChemistry.find(x=>x.ord===i+1);if(!ch||masterChemistryTopics(ch).length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" master-topic count mismatch: "+(ch?masterChemistryTopics(ch).length:"missing"));}
     const S=new Proxy({}, {get:()=>()=>{}});
     let topics=0,visual2d=0,visual3d=0;
+    const missingVisuals=new Map();
+    const noteMissing=(kind,key,ch,section,pass,reason)=>{
+      const id=[kind,key,ch.id,section.h.en].join("|");
+      if(!missingVisuals.has(id))missingVisuals.set(id,{kind,key,chapter:ch.id,topic:section.h.en,class:ch.cls,subject:ch.subject,ord:ch.ord,firstPass:pass,reason});
+    };
     for(let pass=1;pass<=20;pass++){
       for(const ch of all){
         if(pass>1 && !(ch.subject==="physics" && ch.ord<=3))continue;
@@ -688,22 +693,33 @@ try {
           const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:TODO|TBD)\b|(?:=\s*undefined\b)|(?:\{\{\s*undefined\s*\}\})/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
-            if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg+" in "+ch.id+" / "+section.h.en+" (class="+ch.cls+", subject="+ch.subject+", ord="+ch.ord+")");
-            const enVisual=String(draw("en")),hiVisual=String(draw("hi"));if(section.visualPlan&&section.visualPlan.kind==="periodic-table"){if(!enVisual.includes('role="grid"')||!hiVisual.includes('role="grid"')||(enVisual.match(/data-pt-element=/g)||[]).length!==118)throw new Error("Pass "+pass+": incomplete interactive periodic table "+section.dg);}else if(!enVisual.includes("<svg")||!hiVisual.includes("<svg"))throw new Error("Pass "+pass+": broken bilingual 2D diagram "+section.dg);
-            visual2d++;
+            if(typeof draw!=="function"){
+              noteMissing("2D",section.dg,ch,section,pass,"registry entry is not a function");
+            }else{
+              const enVisual=String(draw("en")),hiVisual=String(draw("hi"));
+              if(section.visualPlan&&section.visualPlan.kind==="periodic-table"){
+                if(!enVisual.includes('role="grid"')||!hiVisual.includes('role="grid"')||(enVisual.match(/data-pt-element=/g)||[]).length!==118)noteMissing("2D",section.dg,ch,section,pass,"interactive periodic table is incomplete");
+                else visual2d++;
+              }else if(!enVisual.includes("<svg")||!hiVisual.includes("<svg"))noteMissing("2D",section.dg,ch,section,pass,"bilingual SVG output is missing");
+              else visual2d++;
+            }
           }
           if(section.d3){
             const model=window.VENU_D3[section.d3];
-            if(!model||typeof model.frame!=="function")throw new Error("Pass "+pass+": unresolved 3D model "+section.d3+" in "+ch.id+" / "+section.h.en+" (class="+ch.cls+", subject="+ch.subject+", ord="+ch.ord+")");
-            if(model.params&&!Array.isArray(model.params))throw new Error("Pass "+pass+": invalid 3D parameter schema "+section.d3);
-            const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
-            model.frame(S,pass*.17,params,"en");model.frame(S,pass*.17,params,"hi");
-            visual3d++;
+            if(!model||typeof model.frame!=="function"){
+              noteMissing("3D",section.d3,ch,section,pass,"registry entry or frame function is missing");
+            }else{
+              if(model.params&&!Array.isArray(model.params))throw new Error("Pass "+pass+": invalid 3D parameter schema "+section.d3);
+              const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
+              model.frame(S,pass*.17,params,"en");model.frame(S,pass*.17,params,"hi");
+              visual3d++;
+            }
           }
           topics++;
         }
       }
     }
+    if(missingVisuals.size)throw new Error("Unresolved visual mappings across all audited chapters ("+missingVisuals.size+"): "+JSON.stringify(Array.from(missingVisuals.values())));
     const mole=all.find(c=>c.id==="chemistry-mole-concept");
     if(!mole||mole.examples.length<2)throw new Error("Chemistry Mole Concept worked examples are incomplete");
     const mole2D=mole.sections.filter(x=>x.visualPlan&&x.visualPlan.d2).length,mole3D=mole.sections.filter(x=>x.visualPlan&&x.visualPlan.d3).length;if(mole2D!==5||mole3D!==2||mole.sections.some(x=>!!x.dg!==!!(x.visualPlan&&x.visualPlan.d2))||mole.sections.some(x=>!!x.d3!==!!(x.visualPlan&&x.visualPlan.d3)))throw new Error("Chemistry Mole Concept selective visual policy mismatch: "+mole2D+" 2D / "+mole3D+" 3D");
