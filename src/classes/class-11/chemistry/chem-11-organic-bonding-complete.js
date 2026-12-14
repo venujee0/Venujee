@@ -5,7 +5,21 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
+  var D3 = window.VENU_D3 = window.VENU_D3 || {};
   DG['chem_vsepr_i2d'] = window.VENU_I2D_SVG('chem_vsepr_2d');
+  D3['organic3d'] = D3['organic3d'] || {
+    en: 'Tetrahedral organic carbon and substituents',
+    hi: 'चतुष्फलकीय कार्बनिक कार्बन एवं प्रतिस्थापक',
+    h: 0.9, duration: 10, view: { yaw: -0.55, pitch: 0.35, zoom: 1.05 }, params: [],
+    frame: function (S, t, P, lang) {
+      S.ball([0, 0, 0], 0.2, 'gold');
+      [[0, 1.1, 0], [1, -0.5, 0.7], [-1, -0.5, 0.7], [0, -0.5, -1]].forEach(function (p, i) {
+        S.path([[0, 0, 0], p], 'muted', 2, false, false);
+        S.ball(p, 0.14, ['accent', 'chem', 'bad', 'gold'][i]);
+      });
+      S.hud(0.5, 0.92, lang === 'hi' ? 'कार्बन के चार दिशात्मक सहसंयोजक बंध' : 'Four directional covalent bonds around carbon', 'accent', 11, 'center', true);
+    }
+  };
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
