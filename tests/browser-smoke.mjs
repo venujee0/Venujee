@@ -607,9 +607,10 @@ try {
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
     const atom=get("chemistry-structure-of-atom");
-    if(!atom||atom.sections.length!==102)throw new Error("Chemistry Structure of Atom must expose all 102 master topics");
+    const atomTopics=(atom&&atom.sections||[]).filter(section=>!(/30 Hard Practice|Chapter practice/i.test(section.h&&section.h.en||"")));
+    if(!atom||atomTopics.length!==102)throw new Error("Chemistry Structure of Atom must expose 102 master topics plus its separate practice bank, found "+atomTopics.length);
     let atom2D=0,atom3D=0;
-    for(const section of atom.sections){
+    for(const section of atomTopics){
       if(!section.body||!section.body.en||!section.body.hi)throw new Error("Atom topic has incomplete bilingual content: "+section.h.en);
       if(!section.visualPlan)throw new Error("Atom topic is missing its visual-need classification: "+section.h.en);
       if(section.visualPlan.d2){
@@ -651,7 +652,7 @@ try {
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
     if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")))throw new Error("Textbook lim subscript formatting was not applied");
-    return {atomTopics:atom.sections.length,atom2D,atom3D,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
+    return {atomTopics:atomTopics.length,atomPracticeBanks:atom.sections.length-atomTopics.length,atom2D,atom3D,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
   });
   console.log("PASS: deep Chemistry/Math coverage and notation audit "+JSON.stringify(deepSubjectAudit));
 
