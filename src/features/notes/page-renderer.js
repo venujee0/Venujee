@@ -140,7 +140,7 @@ function openerBody(bk,p){
 }
 
 function conceptBody(bk,p){
-  var c=bk.info[p.ci].c, s=c.sections[p.si], ownDiagram=!!(s.dg&&DG[s.dg]), keep3D=!!(s.d3&&((window.VENU_D3&&window.VENU_D3[s.d3]&&window.VENU_D3[s.d3].objectPicker)||/vernier|screw|section-24|section-26|grad3d/i.test(s.d3)));
+  var c=bk.info[p.ci].c, s=c.sections[p.si], ownDiagram=!!(s.dg&&DG[s.dg]), model3D=s.d3&&window.VENU_D3&&window.VENU_D3[s.d3], keep3D=!!(model3D&&typeof model3D==='object'&&typeof model3D.frame==='function');
   var bodyHtml=formatMathHTML(t(s.body));
   var fig2Html=ownDiagram?('<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+renderDG(s.dg)+'<figcaption><b>'+t(U.fig)+' '+(p.fig2||p.fig)+'.</b> '+t(s.cap)+'</figcaption></figure>'):(keep3D?'<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+diagram2D(s.d3,lang)+'</figure>':'');
   var fig3Html=keep3D?('<figure class="fig3">'+window.d3HTML(s.d3)+'<figcaption><b>'+t(U.fig)+' '+(ownDiagram?(p.fig||p.fig2):p.fig)+'.</b> '+t(s.cap3||s.cap)+'</figcaption></figure>'):'';
