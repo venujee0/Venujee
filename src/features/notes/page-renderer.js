@@ -145,6 +145,7 @@ function conceptBody(bk,p){
   var fig2Html=ownDiagram?('<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+renderDG(s.dg)+'<figcaption><b>'+t(U.fig)+' '+(p.fig2||p.fig)+'.</b> '+t(s.cap)+'</figcaption></figure>'):(keep3D?'<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+diagram2D(s.d3,lang)+'</figure>':'');
   var fig3Html=keep3D?('<figure class="fig3">'+window.d3HTML(s.d3)+'<figcaption><b>'+t(U.fig)+' '+(ownDiagram?(p.fig||p.fig2):p.fig)+'.</b> '+t(s.cap3||s.cap)+'</figcaption></figure>'):'';
   var extra2Html=(!ownDiagram&&s.dg&&DG[s.dg])?('<figure>'+renderDG(s.dg)+'<figcaption><b>'+t(U.fig)+' '+(p.fig2||p.fig)+'.</b> '+t(s.cap)+'</figcaption></figure>'):'';
+  var photoHtml=s.photo&&s.photo.url?('<figure class="realphoto"><img src="'+esc(s.photo.url)+'" alt="'+esc(t(s.photo.alt))+'"><figcaption>'+esc(t(s.photo.caption))+' <a href="'+esc(s.photo.source)+'" target="_blank" rel="noopener">'+t({en:'Source',hi:'स्रोत'})+'</a></figcaption></figure>'):'';
   if(bodyHtml.indexOf('slot-2d')!==-1){
     bodyHtml=bodyHtml.replace('<div class="slot-2d"></div>', fig2Html||extra2Html);
     fig2Html=''; extra2Html='';
@@ -153,7 +154,7 @@ function conceptBody(bk,p){
     bodyHtml=bodyHtml.replace('<div class="slot-3d"></div>', fig3Html);
     fig3Html='';
   }
-  return '<h2 class="ph">'+t(s.h)+'</h2><div class="sec">'+bodyHtml+fig2Html+fig3Html+extra2Html+'</div>';
+  return '<h2 class="ph">'+t(s.h)+'</h2><div class="sec">'+bodyHtml+photoHtml+fig2Html+fig3Html+extra2Html+'</div>';
 }
 
 function formulasBody(bk,p){
