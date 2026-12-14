@@ -128,7 +128,12 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
+    var resolvedD3 = null;
+    if (use3D) {
+      if (window.VENU_D3 && window.VENU_D3[info.d3Key]) resolvedD3 = info.d3Key;
+      else if (sec.d3 && window.VENU_D3 && window.VENU_D3[sec.d3]) resolvedD3 = sec.d3;
+    }
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: resolvedD3, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   CH.forEach(function (c) {

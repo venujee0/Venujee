@@ -694,7 +694,7 @@ try {
           }
           if(section.d3){
             const model=window.VENU_D3[section.d3];
-            if(!model||typeof model.frame!=="function")throw new Error("Pass "+pass+": unresolved 3D model "+section.d3);
+            if(!model||typeof model.frame!=="function")throw new Error("Pass "+pass+": unresolved 3D model "+section.d3+" in "+ch.id+" / "+section.h.en+" (class="+ch.cls+", subject="+ch.subject+", ord="+ch.ord+")");
             if(model.params&&!Array.isArray(model.params))throw new Error("Pass "+pass+": invalid 3D parameter schema "+section.d3);
             const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
             model.frame(S,pass*.17,params,"en");model.frame(S,pass*.17,params,"hi");
