@@ -606,7 +606,8 @@ try {
 
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
-    const atom=get("chemistry-structure-of-atom");
+    const atomMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="chemistry-structure-of-atom");
+    const atom=atomMatches.find(c=>c.cls===11&&c.subject==="chemistry"&&c.ord===2)||atomMatches[atomMatches.length-1]||null;
     const atomTopics=(atom&&atom.sections||[]).filter(section=>!(/30 Hard Practice|Chapter practice/i.test(section.h&&section.h.en||"")));
     if(!atom||atomTopics.length!==102)throw new Error("Chemistry Structure of Atom must expose 102 master topics plus its separate practice bank, found "+atomTopics.length);
     let atom2D=0,atom3D=0;
