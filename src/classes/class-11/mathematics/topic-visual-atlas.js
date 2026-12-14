@@ -431,25 +431,28 @@ function choose(ch,title,index){
  }
  return null;
 }
+DG['oly_jensen']=DG['oly_jensen']||svg("Jensen's inequality and convexity","जेन्सेन असमता एवं उत्तलता",'<path d="M55 275H625M75 290V35" stroke="#64748b" stroke-width="2"/><path d="M90 245 Q330 20 590 245" fill="none" stroke="#2563eb" stroke-width="4"/><path d="M160 180L510 180" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/><circle cx="160" cy="180" r="6" fill="#dc2626"/><circle cx="510" cy="180" r="6" fill="#dc2626"/><text x="340" y="315" text-anchor="middle">f(λx+(1−λ)y) ≤ λf(x)+(1−λ)f(y)</text>');
+DG['math15_mod_clock']=DG['math15_mod_clock']||svg("Modular arithmetic clock","मॉड्यूलर अंकगणित घड़ी",'<circle cx="340" cy="175" r="112" fill="none" stroke="#2563eb" stroke-width="3"/><g font-size="15" font-weight="700" text-anchor="middle">'+Array.from({length:12},(_,i)=>'<text x="'+(340+88*Math.sin(i*Math.PI/6))+'" y="'+(180-88*Math.cos(i*Math.PI/6))+'">'+(i===0?12:i)+'</text>').join('')+'</g><path d="M340 175L416 131" stroke="#dc2626" stroke-width="4"/><path d="M340 175L340 75" stroke="#059669" stroke-width="3"/><text x="340" y="315" text-anchor="middle">7 + 8 ≡ 3 (mod 12)</text>');
+DG['math16_radical_axis']=DG['math16_radical_axis']||svg("Radical axis of two circles","दो वृत्तों का मूल-अक्ष",'<circle cx="245" cy="175" r="105" fill="#60a5fa" fill-opacity=".12" stroke="#2563eb" stroke-width="3"/><circle cx="430" cy="175" r="82" fill="#f59e0b" fill-opacity=".10" stroke="#d97706" stroke-width="3"/><path d="M330 45V305" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/><circle cx="330" cy="175" r="5" fill="#dc2626"/><text x="340" y="315" text-anchor="middle">Power from both centres is equal on the radical axis</text>');
 CH.forEach(function(ch){
  if(ch.subject!=='maths')return;
  var n=Number(ch.ord),count=0,keyCounts={};
- (ch.sections||[]).forEach(function(s){if(s.dg&&DG[s.dg])keyCounts[s.dg]=(keyCounts[s.dg]||0)+1;});
+ (ch.sections||[]).forEach(function(s){if(s.dg&&typeof DG[s.dg]==='function')keyCounts[s.dg]=(keyCounts[s.dg]||0)+1;});
  (ch.sections||[]).forEach(function(s,i){
   var heading=(s.h&&s.h.en)||'';
   var numbered=/^\s*\d+(?:\.\d+)*\s+/.test(heading);
   var exact=authoredKey(n,heading);
-  var duplicate=s.dg&&DG[s.dg]&&keyCounts[s.dg]>1;
+  var duplicate=s.dg&&typeof DG[s.dg]==='function'&&keyCounts[s.dg]>1;
   var body=null;
   if(!numbered&&!exact){
    body=topicSpecific(n,heading,i)||choose(n,heading,i);
    if(!body)return;
   }
-  if(exact&&DG[exact]){s.dg=exact;return;}
-  if(s.dg&&DG[s.dg]&&keyCounts[s.dg]===1)return;
-  if(!body)body=(duplicate||!s.dg||!DG[s.dg])?topicSpecific(n,heading,i):null;
+  if(exact&&typeof DG[exact]==='function'){s.dg=exact;return;}
+  if(s.dg&&typeof DG[s.dg]==='function'&&keyCounts[s.dg]===1)return;
+  if(!body)body=(duplicate||!s.dg||typeof DG[s.dg]!=='function')?topicSpecific(n,heading,i):null;
   if(!body)body=choose(n,heading,i);
-  if(!body&&s.dg&&DG[s.dg])return;
+  if(!body&&s.dg&&typeof DG[s.dg]==='function')return;
   if(!body)return;
   var key='topic_auto_'+n+'_'+i;
   DG[key]=svg(heading,(s.h&&s.h.hi)||heading,body);

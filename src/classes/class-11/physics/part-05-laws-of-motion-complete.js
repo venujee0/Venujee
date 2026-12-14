@@ -5,7 +5,11 @@
 (function () {
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
-  var DG = window.VENU_DG || {};
+  var DG = window.VENU_DG || (window.VENU_DG = {});
+  DG['oly_variable_mass'] = function(lang) {
+    var hi = lang === 'hi';
+    return '<svg viewBox="0 0 360 190" role="img" aria-label="'+(hi?'परिवर्ती द्रव्यमान प्रणाली और रॉकेट गति':'Variable-mass system and rocket motion')+'"><path d="M55 95H300" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M190 70L245 95L190 120Z" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="2"/><rect x="135" y="78" width="55" height="34" rx="8" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="2"/><path d="M135 86L82 65M135 95L72 95M135 104L82 125" stroke="var(--hi)" stroke-width="2.2"/><path d="M245 95H320l-10 -7m10 7l-10 7" fill="none" stroke="var(--good)" stroke-width="2.4"/><text x="175" y="58" font-size="11" text-anchor="middle" fill="currentColor">m(t)</text><text x="82" y="48" font-size="11" fill="var(--hi)">ṁ relative to rocket</text><text x="320" y="82" font-size="11" text-anchor="end" fill="var(--good)">v</text><text x="180" y="165" font-size="11" text-anchor="middle" fill="currentColor">'+(hi?'रॉकेट समीकरण: m dv/dt = Fₑₓₜ − u dm/dt':'Rocket equation: m dv/dt = Fₑₓₜ − u dm/dt')+'</text></svg>';
+  };
 
   DG['phys4_atwood_i2d'] = window.VENU_I2D_SVG('atwood_2d');
   DG['phys4_friction_i2d'] = window.VENU_I2D_SVG('friction_2d');
