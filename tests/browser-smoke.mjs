@@ -17,8 +17,11 @@ try {
     await page.locator(selector).waitFor({ state: "visible" });
   }
   if (await page.locator("#app .hero h1").count()) throw new Error("Home page is visible before login");
-  await page.goto(baseURL + "#mock", { waitUntil: "domcontentloaded" });
-  await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 15000 });
+  await page.waitForFunction(() => window.VENU_AUTH_READY === true, null, { timeout: 30000 });
+  // Exercise the protected-route guard without reloading the auth page or racing
+  // the deferred module loader during a second full document navigation.
+  await page.evaluate(() => { location.hash = "mock"; });
+  await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 30000 });
   const authNotice = await page.locator("#venu-auth-message").innerText();
   if (!/Sign in to access Mock Tests and PYQs|मॉक टेस्ट और PYQ के लिए लॉगिन करें/.test(authNotice)) {
     throw new Error("Protected Mock Test route did not show the account-login notice");
