@@ -226,8 +226,8 @@
 
     var res = {
       h: sec.h,
-      dg: info.dgOverride || sec.dg || null,
-      d3: info.d3Override || sec.d3 || null,
+      dg: sec.dg || info.dgOverride || null,
+      d3: sec.d3 || info.d3Override || null,
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: sec.cap3 || sec.cap || { en: tEn, hi: tHi },
       body: { en: buildBody(false), hi: buildBody(true) }
