@@ -631,15 +631,17 @@ try {
     }
     if(atom2D!==36||atom3D!==12)throw new Error("Atom visual policy counts changed unexpectedly: "+atom2D+" 2D / "+atom3D+" 3D");
     const seqMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="maths-sequences-series");
-    const seq=seqMatches.find(c=>(c.sections||[]).some(x=>/^8\.\d+/.test(x.h&&x.h.en||"")))||seqMatches.find(c=>c.cls===11&&c.subject==="maths"&&c.ord===8)||seqMatches[seqMatches.length-1]||null;
+    const seqScore=c=>(c.sections||[]).filter(x=>/^8\.\d+/.test(x.h&&x.h.en||"")&&x.dg&&x.d3).length;
+    const seq=seqMatches.slice().sort((a,b)=>seqScore(b)-seqScore(a))[0]||null;
     const calculusMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="maths-limits-derivatives");
-    const calculus=calculusMatches.find(c=>(c.sections||[]).some(x=>/^\d+\.\d+/.test(x.h&&x.h.en||""))&&c.sections.some(x=>x.dg&&x.d3))||calculusMatches.find(c=>c.cls===11&&c.subject==="maths"&&c.ord===12)||calculusMatches[calculusMatches.length-1]||null;
+    const calculusScore=c=>(c.sections||[]).filter(x=>/^\d+\.\d+/.test(x.h&&x.h.en||"")&&x.dg&&x.d3).length;
+    const calculus=calculusMatches.slice().sort((a,b)=>calculusScore(b)-calculusScore(a))[0]||null;
     if(!seq||seq.sections.length<17)throw new Error("Sequence and Series missing HP, AGP or miscellaneous methods");
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
       if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
     }
     const seqTopics=seq.sections.filter(x=>/^8\.\d+/.test(x.h&&x.h.en||"")&&x.dg&&x.d3);
-    if(seqTopics.length!==17)throw new Error("Expected 17 numbered Sequences and Series teaching topics with matched visuals, found "+seqTopics.length);
+    if(seqTopics.length!==17)throw new Error("Expected 17 numbered Sequences and Series teaching topics with matched visuals, found "+seqTopics.length+"; candidates="+JSON.stringify(seqMatches.map(c=>({ord:c.ord,sections:c.sections.length,visuals:seqScore(c),sample:c.sections.slice(0,5).map(x=>({h:x.h&&x.h.en,dg:x.dg,d3:x.d3}))}))));
     if(!seqTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A Sequence and Series teaching topic is missing its matched 2D/3D visual");
     for(const section of seqTopics){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
