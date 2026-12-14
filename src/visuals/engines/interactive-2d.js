@@ -2934,7 +2934,7 @@
     return function(lang){
       var title=xmlText(lang==='hi'?pair[1]:pair[0]);
       var subtitle=lang==='hi'?'नीचे दिए गए मॉडल में मान बदलकर प्रभाव देखें':'Use the interactive model below to explore the relationship';
-      return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 104" role="img" aria-label="'+title+'"><rect x="2" y="2" width="716" height="100" rx="14" fill="#f1f5f9" stroke="#94a3b8"/><path d="M28 76 L72 54 L112 64 L154 28" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="76" r="5" fill="#2563eb"/><circle cx="154" cy="28" r="5" fill="#dc2626"/><text x="184" y="43" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#0f172a">'+title+'</text><text x="184" y="72" font-family="Arial,sans-serif" font-size="14" fill="#475569">'+xmlText(subtitle)+'</text></svg><div class="i2d" data-i2d="'+xmlText(rendererId)+'" aria-label="'+title+'"></div>';
+      return '<svg class="diagram2d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 104" role="img" aria-label="'+title+'"><rect x="2" y="2" width="716" height="100" rx="14" fill="#f1f5f9" stroke="#94a3b8"/><path d="M28 76 L72 54 L112 64 L154 28" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="76" r="5" fill="#2563eb"/><circle cx="154" cy="28" r="5" fill="#dc2626"/><text x="184" y="43" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#0f172a">'+title+'</text><text x="184" y="72" font-family="Arial,sans-serif" font-size="14" fill="#475569">'+xmlText(subtitle)+'</text></svg><div class="i2d" data-i2d="'+xmlText(rendererId)+'" aria-label="'+title+'"></div>';
     };
   };
 
