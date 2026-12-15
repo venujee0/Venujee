@@ -31,6 +31,7 @@
     origin: API_ORIGIN, request: request, token: readToken, clearSession: function () { writeToken(''); },
     register: function (input) { return request('/api/v1/auth/register', { method: 'POST', body: input }).then(function (r) { if (r.token) writeToken(r.token); return r; }); },
     login: function (email, password) { return request('/api/v1/auth/login', { method: 'POST', body: { email: email, password: password } }).then(function (r) { if (r.token) writeToken(r.token); return r; }); },
+    loginWithGoogle: function (idToken) { return request('/api/v1/auth/google', { method: 'POST', body: { idToken: idToken } }).then(function (r) { if (r.token) writeToken(r.token); return r; }); },
     me: function () { return request('/api/v1/auth/me'); },
     logout: function () { return request('/api/v1/auth/logout', { method: 'POST', body: {} }).finally(function () { writeToken(''); }); },
     getProfile: function () { return request('/api/v1/profile'); },

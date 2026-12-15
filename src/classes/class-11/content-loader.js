@@ -2682,7 +2682,7 @@ var style=document.createElement('style');style.textContent='@keyframes venu-spi
 function loadFastBundle(){
  // Load auth.js immediately so Profile, Help and Login/Home appear without waiting for all study material
  var authEl=document.createElement('script');
- authEl.src='src/features/auth/auth.js?v=6';
+ authEl.src='src/features/auth/auth.js?v=8';
  authEl.async=false;
  document.body.appendChild(authEl);
 
