@@ -44,6 +44,7 @@
     (function mountGoogleBtn(tries) {
       var host = d.getElementById('venu-google-btn');
       if (!host) return;
+      if (w.location && w.location.protocol !== 'https:') { host.style.display = 'none'; return; }
       if (w.google && w.google.accounts && w.google.accounts.id) {
         try {
           w.google.accounts.id.initialize({
