@@ -194,21 +194,29 @@
     }
   });
 
+  var syncingDoubts = false;
   function syncDoubtButtonsInDom() {
+    if (syncingDoubts) return;
     var btns = d.querySelectorAll('.vj-doubt-btn');
     if (!btns.length) return;
-    var list = readLocalDoubts();
-    var map = {};
-    list.forEach(function (x) { map[x.route] = true; });
-    btns.forEach(function (b) {
-      var rt = b.getAttribute('data-doubt-route');
-      if (map[rt]) { b.classList.add('is-marked'); b.textContent = '🔖 Marked ✓'; }
-      else { b.classList.remove('is-marked'); b.textContent = '🔖 Doubt'; }
-    });
+    syncingDoubts = true;
+    try {
+      var list = readLocalDoubts();
+      var map = {};
+      list.forEach(function (x) { map[x.route] = true; });
+      btns.forEach(function (b) {
+        var rt = b.getAttribute('data-doubt-route');
+        var wantMarked = !!map[rt];
+        var wantText = wantMarked ? '🔖 Marked ✓' : '🔖 Doubt';
+        if (b.classList.contains('is-marked') !== wantMarked) b.classList.toggle('is-marked', wantMarked);
+        if (b.textContent !== wantText) b.textContent = wantText;
+      });
+    } finally {
+      syncingDoubts = false;
+    }
   }
-  if (typeof MutationObserver === 'function') {
-    new MutationObserver(syncDoubtButtonsInDom).observe(app, { childList: true, subtree: true });
-  }
+  w.addEventListener('hashchange', function () { setTimeout(syncDoubtButtonsInDom, 60); });
+  w.addEventListener('venu:languagechange', function () { setTimeout(syncDoubtButtonsInDom, 60); });
 
   /* ===== Auth Views ===== */
   function vjBg() {
