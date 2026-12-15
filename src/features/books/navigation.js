@@ -83,8 +83,8 @@ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce
 var cur={book:false,prev:'',next:''};
 var activeMockTest=null,activeMockAnswers={},activeMockSubmitted=false,activeMockPersisted=false,activeMockAttemptId='',activeMockStartedAt=0,activeMockFinishedAt=0;
 function getClassTestCtx(){
-  var fb=window.VENU_FIREBASE,u=fb&&fb.auth&&fb.auth.currentUser;
-  if(u&&u.uid)return {uid:String(u.uid),isGuest:!!u.isAnonymous};
+  var u=window.VENU_AUTH&&window.VENU_AUTH.currentUser;
+  if(u&&(u.id||u.uid))return {uid:String(u.id||u.uid),isGuest:!!u.isAnonymous};
   return {uid:'guest',isGuest:true};
 }
 function classTestKey(){return 'venu.activeClassTest.'+getClassTestCtx().uid;}
@@ -250,6 +250,7 @@ function testView(cls,psub,chapter){
 
 /* ---------- routing ---------- */
 function route(anim,top){
+  if(window.VENU_AUTH_LOCKED||window.VENU_AUTH_SCREEN){pager.hidden=true;cur={book:false,prev:'',next:''};return;}
   var h=location.hash.slice(1), m;
   if(/^(mock|mock-|mock11|mock12|pyq|instructions)/.test(h)){pager.hidden=true;cur={book:false,prev:'',next:''};return;}
   if((m=/^b(11|12)-(physics|chemistry|maths)(?:-(toc|p(\d+)))?$/.exec(h))){

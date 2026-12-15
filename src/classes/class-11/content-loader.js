@@ -2687,9 +2687,16 @@ function loadFastBundle(){
  document.body.appendChild(authEl);
 
  var el=document.createElement('script');
- el.src='dist/venu-bundle.js?v=36';
+ el.src='dist/venu-bundle-1.js?v=37';
  el.async=false;
- el.onload=function(){loaded=allFiles.length;status();};
+ el.onload=function(){
+  var el2=document.createElement('script');
+  el2.src='dist/venu-bundle-2.js?v=37';
+  el2.async=false;
+  el2.onload=function(){loaded=allFiles.length;status();};
+  el2.onerror=function(){loadBatch();};
+  document.body.appendChild(el2);
+ };
  el.onerror=function(){loadBatch();};
  document.body.appendChild(el);
 }
